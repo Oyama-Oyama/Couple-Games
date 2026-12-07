@@ -277,7 +277,7 @@
         "beijo lento e terno contra a parede",
         "aproximar devagar olho no olho",
         "Mãos quentes sob a roupa",
-        "deixar o hálito roç e mordiscar do pescoço para baixo"
+        "deixar o hálito roçar e mordiscar do pescoço para baixo"
       ]
     },
     {
@@ -3162,6 +3162,51 @@
         "Uma vela que elogiou um dia",
         "Lembrancinha artesanal com data",
         "Os doces favoritos de surpresa"
+      ]
+    },
+    {
+      "id": "ai_qz_001",
+      "tier": 2,
+      "tags": [
+        "deep_talk",
+        "indoor"
+      ],
+      "prompt": "Se hoje à noite só pudesse ficar uma luz acesa, onde {p1} colocaria?",
+      "options": [
+        "Na cabeceira, para ver seu rosto",
+        "No corredor, no meio-termo",
+        "Tudo apagado, só o toque",
+        "No máximo, sem esconder nada"
+      ]
+    },
+    {
+      "id": "ai_qz_002",
+      "tier": 2,
+      "tags": [
+        "playful",
+        "deep_talk"
+      ],
+      "prompt": "Nos momentos quietos, como {p1} realmente gostaria de ser chamado?",
+      "options": [
+        "Pelo nome completo, bem sério",
+        "Só uma sílaba, baixinho",
+        "Um apelido que só nós entendemos",
+        "Sem nome, só chegando perto"
+      ]
+    },
+    {
+      "id": "ai_qz_003",
+      "tier": 3,
+      "tags": [
+        "roleplay",
+        "playful"
+      ],
+      "prompt": "Se a gente brincasse de «nos conhecer pela primeira vez», por onde {p1} começaria?",
+      "options": [
+        "Com uma cantada no bar",
+        "Fingindo um encontro no elevador",
+        "Com uma história de entrega errada na porta",
+        "Sem enrolação, direto no beijo"
       ]
     }
   ]

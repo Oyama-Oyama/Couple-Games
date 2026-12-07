@@ -22,11 +22,10 @@ public class EntitlementManager {
     private static final String KEY_SCREEN_SHIELD = "screen_privacy_shield";
 
     private final SharedPreferences prefs;
-    private final MutableLiveData<Boolean> premiumLiveData = new MutableLiveData<>();
+    private MutableLiveData<Boolean> premiumLiveData;
 
     public EntitlementManager(Context context) {
         this.prefs = context.getApplicationContext().getSharedPreferences(PREF_NAME, Context.MODE_PRIVATE);
-        this.premiumLiveData.setValue(isPremiumUnlocked());
     }
 
     public boolean isPremiumUnlocked() {
@@ -50,7 +49,25 @@ public class EntitlementManager {
     }
 
     public LiveData<Boolean> observePremiumStatus() {
+        return premiumLiveData();
+    }
+
+    /**
+     * Lazily creates the LiveData so the first observer always receives the latest cached
+     * entitlement (important after an offline cold start where no billing sync has run yet).
+     */
+    private MutableLiveData<Boolean> premiumLiveData() {
+        if (premiumLiveData == null) {
+            premiumLiveData = new MutableLiveData<>(isPremiumUnlocked());
+        }
         return premiumLiveData;
+    }
+
+    private void publishPremiumState() {
+        MutableLiveData<Boolean> liveData = premiumLiveData;
+        if (liveData != null) {
+            liveData.postValue(isPremiumUnlocked());
+        }
     }
 
     public boolean canAccessTier(int tierLevel) {
@@ -93,8 +110,9 @@ public class EntitlementManager {
             editor.putInt(KEY_SELECTED_MAX_TIER, FeatureGate.PREMIUM_MAX_TIER);
             editor.putBoolean(KEY_TIER_AUTO_PROMOTED, true);
         }
-        editor.apply();
-        premiumLiveData.postValue(isPremiumUnlocked());
+        // Synchronous write: the entitlement cache must survive an immediate process kill (offline cold start).
+        editor.commit();
+        publishPremiumState();
     }
 
     public void setSubscriptionActive(boolean active) {
@@ -103,8 +121,8 @@ public class EntitlementManager {
             editor.putInt(KEY_SELECTED_MAX_TIER, FeatureGate.PREMIUM_MAX_TIER);
             editor.putBoolean(KEY_TIER_AUTO_PROMOTED, true);
         }
-        editor.apply();
-        premiumLiveData.postValue(isPremiumUnlocked());
+        editor.commit();
+        publishPremiumState();
     }
 
     /** Pure-Java helper for unit testing dev VIP preview & real purchase resolution. */

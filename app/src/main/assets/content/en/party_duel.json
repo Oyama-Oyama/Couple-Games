@@ -702,7 +702,7 @@
         "bite_lick",
         "roleplay"
       ],
-      "text": "Never have I ever imagined checking into a penthouse suite under fake names late at night and wanting to soft kiss your chest, and ribcage at the kitchen counter."
+      "text": "Never have I ever imagined checking into a penthouse suite under fake names late at night and wanting to kiss your chest, and ribcage at the kitchen counter."
     },
     {
       "id": "nhie_v21_t3_05",
@@ -774,7 +774,7 @@
         "bite_lick",
         "roleplay"
       ],
-      "text": "Never have I ever imagined an after-hours VIP massage that crosses the line late at night and wanting to soft kiss your spine beside the closet mirror."
+      "text": "Never have I ever imagined an after-hours VIP massage that crosses the line late at night and wanting to kiss your spine beside the closet mirror."
     },
     {
       "id": "nhie_v21_t3_13",
@@ -1018,6 +1018,24 @@
         "clothing_dare"
       ],
       "text": "Never have I ever secretly wanted to try stand close together, unhurried, by the wall beside the bed with lights dimmed and explore your sensitive collarbone with one hand only while holding eye contact."
+    },
+    {
+      "id": "ai_nhie_001",
+      "tier": 1,
+      "tags": [
+        "deep_talk",
+        "playful"
+      ],
+      "text": "Never have I ever wanted an argument to end early just because I wanted to be kissed."
+    },
+    {
+      "id": "ai_nhie_002",
+      "tier": 2,
+      "tags": [
+        "deep_talk",
+        "indoor"
+      ],
+      "text": "Never have I ever kept a piece of clothing just because it still smelled like you."
     }
   ],
   "wyr": [
@@ -1090,8 +1108,8 @@
       "tags": [
         "bite_lick"
       ],
-      "optionA": "Soft soft kisses & warm breath on your neck",
-      "optionB": "Slow kisses & soft kiss along your collarbone"
+      "optionA": "soft kisses & warm breath on your neck",
+      "optionB": "Slow kisses & kiss along your collarbone"
     },
     {
       "id": "wyr_09",
@@ -1153,7 +1171,7 @@
       "tags": [
         "bite_lick"
       ],
-      "optionA": "Soft kiss & soft kiss along your neck",
+      "optionA": "Soft kiss & kiss along your neck",
       "optionB": "Slow wet soft, lingering kisses along your inner thighs"
     },
     {
@@ -1415,7 +1433,7 @@
         "deep_talk"
       ],
       "optionA": "Unwind at a candlelit warm bath whispering about the exact moment tonight you stopped thinking straight",
-      "optionB": "Move to the kitchen counter keeping keeping wrists pressed together with slow smooth warm palms slowly down behind the ear"
+      "optionB": "Move to the kitchen counter keeping wrists pressed together with slow smooth warm palms slowly down behind the ear"
     },
     {
       "id": "wyr_v21_t1_05",
@@ -1451,7 +1469,7 @@
         "deep_talk"
       ],
       "optionA": "Unwind at a starlit private courtyard whispering about what sound of theirs drives you completely wild",
-      "optionB": "Move to the lamp-lit window seat keeping keeping wrists pressed together with slow leave feather-light kisses across outer curve of the ear"
+      "optionB": "Move to the lamp-lit window seat keeping wrists pressed together with slow leave feather-light kisses across outer curve of the ear"
     },
     {
       "id": "wyr_v21_t1_09",
@@ -1487,7 +1505,7 @@
         "deep_talk"
       ],
       "optionA": "Unwind at a rain-streaked penthouse suite whispering about the hug you never wanted to end",
-      "optionB": "Move to beside the closet mirror keeping keeping wrists pressed together with slow feather-trace with your fingertips along nape hairline"
+      "optionB": "Move to beside the closet mirror keeping wrists pressed together with slow feather-trace with your fingertips along nape hairline"
     },
     {
       "id": "wyr_v21_t1_13",
@@ -1523,7 +1541,7 @@
         "deep_talk"
       ],
       "optionA": "Unwind at a dim boutique hotel bar whispering about a shy thought you had while holding my hand",
-      "optionB": "Move to the bedroom wall keeping keeping wrists pressed together with slow smooth warm palms slowly down neck"
+      "optionB": "Move to the bedroom wall keeping wrists pressed together with slow smooth warm palms slowly down neck"
     },
     {
       "id": "wyr_v21_t1_17",
@@ -1559,7 +1577,7 @@
         "deep_talk"
       ],
       "optionA": "Unwind at a midnight ocean balcony whispering about the exact moment tonight you stopped thinking straight",
-      "optionB": "Move to the kitchen counter keeping keeping wrists pressed together with slow leave feather-light kisses across behind the ear"
+      "optionB": "Move to the kitchen counter keeping wrists pressed together with slow leave feather-light kisses across behind the ear"
     },
     {
       "id": "wyr_v21_t1_21",
@@ -1778,7 +1796,7 @@
         "roleplay"
       ],
       "optionA": "Play out a private fitting room behind a velvet curtain focusing on waistline at the dim entryway",
-      "optionB": "Trade slow whispers and soft kiss softly, then kiss starting from lower back dimples"
+      "optionB": "Trade slow whispers and kiss softly, then kiss starting from lower back dimples"
     },
     {
       "id": "wyr_v21_t3_02",
@@ -1858,7 +1876,7 @@
         "roleplay"
       ],
       "optionA": "Play out a private fitting room behind a velvet curtain focusing on neck at the couch corner",
-      "optionB": "Trade slow whispers and soft kiss softly, then kiss starting from lower back dimples (tonight)"
+      "optionB": "Trade slow whispers and kiss softly, then kiss starting from lower back dimples (tonight)"
     },
     {
       "id": "wyr_v21_t3_10",
@@ -1938,7 +1956,7 @@
         "roleplay"
       ],
       "optionA": "Play out a private fitting room behind a velvet curtain focusing on chest and ribcage at the dim entryway",
-      "optionB": "Trade slow whispers and soft kiss softly, then kiss starting from lower back dimples (tonight) (variation 2)"
+      "optionB": "Trade slow whispers and kiss softly, then kiss starting from lower back dimples (tonight) (variation 2)"
     },
     {
       "id": "wyr_v21_t3_18",
@@ -2159,6 +2177,36 @@
       ],
       "optionA": "Try 'kneeling face-to-face on the bed' at a pile of plush floor pillows paired with a comfortable, hands-free pose with room to move (tonight)",
       "optionB": "Use your lips and teeth only (no hands) past one garment of your choice to explore inner thigh"
+    },
+    {
+      "id": "ai_wyr_001",
+      "tier": 2,
+      "tags": [
+        "deep_talk",
+        "indoor"
+      ],
+      "optionA": "Talk in the dark until you fall asleep",
+      "optionB": "Say nothing and let touch do the talking"
+    },
+    {
+      "id": "ai_wyr_002",
+      "tier": 3,
+      "tags": [
+        "physical_light",
+        "clothing_dare"
+      ],
+      "optionA": "Have every button undone slowly",
+      "optionB": "Be the one undoing every button"
+    },
+    {
+      "id": "ai_wyr_003",
+      "tier": 2,
+      "tags": [
+        "indoor",
+        "eye_contact"
+      ],
+      "optionA": "The bathroom mirror with the lights on",
+      "optionB": "The bedroom with one small lamp"
     }
   ]
 }

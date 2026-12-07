@@ -56,7 +56,7 @@
     },
     {
       "id": "act_lick",
-      "label": "息を沿わせてそっと息をそっと寄せてる",
+      "label": "やさしくキス",
       "icon": "👅",
       "tier": 3,
       "tags": [
@@ -65,7 +65,7 @@
     },
     {
       "id": "act_nibble",
-      "label": "甘く息む",
+      "label": "やさしく甘噛み",
       "icon": "🔥",
       "tier": 3,
       "tags": [
@@ -83,7 +83,7 @@
     },
     {
       "id": "act_lick_bite",
-      "label": "息をそっと寄せてからやさしいキス",
+      "label": "キス＆甘噛み",
       "icon": "⚡",
       "tier": 4,
       "tags": [

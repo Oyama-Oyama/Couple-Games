@@ -10,12 +10,15 @@ import androidx.fragment.app.Fragment;
 import com.velvet.couplesgame.AppContainer;
 import com.velvet.couplesgame.CouplesGameApp;
 import com.velvet.couplesgame.R;
+import com.velvet.couplesgame.core.daily.DailyQuestionProvider;
+import com.velvet.couplesgame.core.i18n.LocaleManager;
 import com.velvet.couplesgame.core.i18n.TagDisplayMapper;
 import com.velvet.couplesgame.core.model.TaskCard;
 import com.velvet.couplesgame.databinding.FragmentDailyRevealBinding;
 import com.velvet.couplesgame.ui.common.HapticHelper;
 import com.velvet.couplesgame.ui.common.PassPhoneDialog;
 import com.velvet.couplesgame.ui.common.PhysicsAnimator;
+import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Random;
@@ -32,6 +35,9 @@ public class DailyRevealFragment extends Fragment {
     private final List<TaskCard> pool = new ArrayList<>();
     private final Random random = new Random();
     private TaskCard current;
+    private TaskCard todaysQuestion;
+    private boolean showingToday;
+    private String lastPromptId;
     private String answerA;
     private String answerB;
     private boolean awaitingB;
@@ -71,12 +77,21 @@ public class DailyRevealFragment extends Fragment {
                 if (binding == null) return;
                 if (allCards != null) {
                     for (TaskCard card : allCards) {
-                        if (card != null && card.tags != null && card.tags.contains("deep_talk")) {
+                        if (card != null && card.tags != null && card.tags.contains("deep_talk")
+                                && container.consentFilter.isAllowed(card.tags)) {
                             pool.add(card);
                         }
                     }
                 }
-                if (pool.isEmpty() && allCards != null) pool.addAll(allCards);
+                if (pool.isEmpty() && allCards != null) {
+                    for (TaskCard card : allCards) {
+                        if (card != null && container.consentFilter.isAllowed(card.tags)) {
+                            pool.add(card);
+                        }
+                    }
+                }
+                todaysQuestion = DailyQuestionProvider.pickForDate(
+                        pool, LocalDate.now(), LocaleManager.resolveAssetLangDir());
                 nextPrompt();
             });
         });
@@ -84,7 +99,19 @@ public class DailyRevealFragment extends Fragment {
 
     private void nextPrompt() {
         if (pool.isEmpty()) return;
-        current = pool.get(random.nextInt(pool.size()));
+        if (!showingToday && todaysQuestion != null) {
+            // The first question of the day is deterministic: same couple, same question.
+            current = todaysQuestion;
+            showingToday = true;
+        } else {
+            current = pool.get(random.nextInt(pool.size()));
+            int guard = 0;
+            while (pool.size() > 1 && lastPromptId != null
+                    && lastPromptId.equals(current.id) && guard++ < 8) {
+                current = pool.get(random.nextInt(pool.size()));
+            }
+        }
+        lastPromptId = current.id;
         answerA = null;
         answerB = null;
         awaitingB = false;

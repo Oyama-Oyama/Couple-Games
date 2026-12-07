@@ -1,0 +1,342 @@
+[
+  {
+    "id": "pq_ice_01",
+    "propKey": "ice",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": ["indoor", "eye_contact"],
+    "texts": {
+      "zh": "把冰块托在掌心，和我对视，慢慢说出它有多冰，直到指尖微微发麻。",
+      "en": "Hold the ice in your palm and meet my gaze. Describe just how cold it feels, slowly, until your fingertips begin to tingle.",
+      "es": "Sostén el hielo en la palma y mírame a los ojos. Describe despacio lo frío que se siente hasta que tus dedos empiecen a hormiguear.",
+      "fr": "Tiens le glaçon dans ta paume et regarde-moi. Décris doucement à quel point il est froid, jusqu'à ce que tes doigts commencent à picoter.",
+      "ja": "氷を手のひらにのせて、私と目を合わせて。指先が少ししびれるまで、その冷たさをゆっくり言葉にして。",
+      "ko": "얼음을 손바닥에 올리고 내 눈을 바라봐. 손끝이 저려오기 시작할 때까지 그 차가움을 천천히 말해줘.",
+      "pt": "Segure o gelo na palma e olhe nos meus olhos. Descreva devagar o quanto ele é frio, até seus dedos começarem a formigar.",
+      "zh_tw": "把冰塊托在掌心，與我對視，慢慢說出它有多冰，直到指尖微微發麻。"
+    }
+  },
+  {
+    "id": "pq_ice_02",
+    "propKey": "ice",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": ["indoor", "playful"],
+    "texts": {
+      "zh": "冰块在两人掌心间传递，说说你第一次尝到冰的回忆，声音要轻得像它的裂响。",
+      "en": "Pass the ice between our palms and tell me your first memory of tasting ice. Keep your voice as soft as its tiny crack.",
+      "es": "Pasa el hielo entre nuestras palmas y cuéntame tu primer recuerdo de probarlo. Habla tan bajito como su pequeño crujido.",
+      "fr": "Fais passer le glaçon entre nos paumes et raconte-moi ton premier souvenir de glace goûtée. Parle aussi doucement que son léger craquement.",
+      "ja": "氷を二人の手のひらで受け渡しながら、初めて氷を味わった記憶を話して。その小さな割れる音みたいに、声は優しく。",
+      "ko": "얼음을 우리 손바닥 사이로 주고받으며, 얼음을 처음 맛봤던 기억을 들려줘. 그 작게 갈라지는 소리처럼 목소리를 낮춰줘.",
+      "pt": "Passe o gelo entre as nossas palmas e conte sua primeira memória de provar gelo. Fale baixinho como seu pequeno estalo.",
+      "zh_tw": "冰塊在兩人掌心間傳遞，說說你第一次嚐到冰的回憶，聲音要輕得像它細細的裂響。"
+    }
+  },
+  {
+    "id": "pq_ice_03",
+    "propKey": "ice",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": ["indoor", "playful"],
+    "texts": {
+      "zh": "把冰块放在桌上，一起盯着它，猜它完全化成一滩水要几秒，猜中的人亲一下。",
+      "en": "Set the ice on the table and watch it together. Guess how many seconds until it melts to a puddle—the winner gets a kiss.",
+      "es": "Pon el hielo en la mesa y mírenlo juntos. Adivina cuántos segundos tarda en derretirse del todo; quien acierte, gana un beso.",
+      "fr": "Pose le glaçon sur la table et observez-le ensemble. Devine combien de secondes il mettra à fondre entièrement—le gagnant reçoit un baiser.",
+      "ja": "氷をテーブルに置いて、一緒に見つめて。完全に水たまりになるまで何秒か当てて、当てた人はキスを一品。",
+      "ko": "얼음을 테이블에 놓고 함께 지켜봐. 완전히 녹아 물웅덩이가 되기까지 몇 초 걸릴지 맞혀봐. 이긴 사람은 키스 한 번.",
+      "pt": "Coloque o gelo na mesa e observem juntos. Adivinhe quantos segundos até ele virar uma poça—quem acertar ganha um beijo.",
+      "zh_tw": "把冰塊放在桌上，一起盯著它，猜它完全化成一攤水要幾秒，猜中的人親一下。"
+    }
+  },
+  {
+    "id": "pq_ice_04",
+    "propKey": "ice",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": ["indoor", "eye_contact"],
+    "texts": {
+      "zh": "用指尖碰着冰凉的杯壁，轮流说出一个你最爱我的地方，目光温柔地留在我脸上。",
+      "en": "Touch the chilled glass with your fingertips and take turns naming one thing you love about me, letting your gaze rest gently on my face.",
+      "es": "Toca el vaso frío con los dedos y por turnos nombra algo que amas de mí, dejando tu mirada posarse en mi rostro.",
+      "fr": "Touche le verre glacé du bout des doigts et dites à tour de rôle une chose que vous aimez chez moi, les yeux posés doucement sur mon visage.",
+      "ja": "冷たいグラスに指先を添えて、私の好きなところを一人ずつ言って。優しい視線を私の顔に預けて。",
+      "ko": "차가운 잔을 손끝으로 만지며, 내가 좋은 점을 하나씩 번갈아 말해줘. 부드러운 눈길을 내 얼굴에 머물게 해줘.",
+      "pt": "Toque o copo gelado com os dedos e, por vez, cite algo que você ama em mim, deixando o olhar descansar no meu rosto.",
+      "zh_tw": "用指尖碰著冰涼的杯壁，輪流說出一個你最愛我的地方，目光溫柔地留在我臉上。"
+    }
+  },
+  {
+    "id": "pq_ice_05",
+    "propKey": "ice",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": ["indoor", "physical_light", "playful"],
+    "texts": {
+      "zh": "两人各握一块冰，面对面坐好，像照镜子一样同时把冰贴上脸颊，看谁先笑。",
+      "en": "Each hold a cube and sit facing each other. Mirror me: press the ice to your cheek the moment I do—first to laugh loses.",
+      "es": "Cada uno sostiene un cubito y siéntense frente a frente. Imitame: pon el hielo en tu mejilla cuando yo lo haga; quien se ría primero pierde.",
+      "fr": "Tenez chacun un glaçon et asseyez-vous face à face. Imite-moi : pose le glaçon sur ta joue en même temps que moi—premier qui rit perd.",
+      "ja": "それぞれ氷を持って向かい合って座って。私と同じように同時に頬に氷を当てて、先に笑った方が負け。",
+      "ko": "각자 얼음을 들고 마주 앉아. 내가 하면 똑같이 볼에 얼음을 대봐. 먼저 웃는 사람이 지는 거야.",
+      "pt": "Cada um segura um cubo e sentem-se frente a frente. Imitem-me: encostem o gelo na bochecha ao mesmo tempo—quem rir primeiro perde.",
+      "zh_tw": "兩人各握一塊冰，面對面坐好，像照鏡子一樣同時把冰貼上臉頰，看誰先笑。"
+    }
+  },
+  {
+    "id": "pq_ice_06",
+    "propKey": "ice",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": ["indoor", "playful"],
+    "texts": {
+      "zh": "闭着眼，让我用冰块在你掌心写一个小字，你猜写的是什么，猜错就换手。",
+      "en": "Close your eyes while I trace a tiny word on your palm with an ice cube. Guess what I wrote—wrong answer, we switch hands.",
+      "es": "Cierra los ojos mientras escribo una palabra diminuta en tu palma con un cubito de hielo. Adivina qué escribí; si fallas, cambiamos de mano.",
+      "fr": "Ferme les yeux pendant que j'écris un tout petit mot sur ta paume avec un glaçon. Devine ce que j'ai écrit—si tu te trompes, on change de main.",
+      "ja": "目を閉じて、氷であなたの手のひらに小さな文字を書くよ。何と書いたか当てて。外したら手を替えるね。",
+      "ko": "눈 감아. 얼음으로 네 손바닥에 아주 작은 글자를 써줄게. 뭐라고 썼는지 맞혀봐. 틀리면 손을 바꾸자.",
+      "pt": "Feche os olhos enquanto escrevo uma palavrinha na sua palma com um cubo de gelo. Adivinhe o que escrevi—se errar, trocamos de mão.",
+      "zh_tw": "閉著眼，讓我用冰塊在你掌心寫一個小字，你猜寫的是什麼，猜錯就換手。"
+    }
+  },
+  {
+    "id": "pq_ice_07",
+    "propKey": "ice",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": ["indoor", "physical_light", "playful"],
+    "texts": {
+      "zh": "我交替用冰和温热的手背碰你手臂，你猜哪一下是冰，猜三次，错了要给个拥抱。",
+      "en": "I'll alternately touch your arm with ice and my warm hand—guess which is which. Three tries; a wrong one earns a hug.",
+      "es": "Alternaré tocar tu brazo con hielo y con mi mano tibia: adivina cuál es cuál. Tres intentos; si fallas, un abrazo.",
+      "fr": "Je toucherai ton bras alternativement avec le glaçon et ma main chaude—devine lequel est lequel. Trois essais ; un faux, un câlin.",
+      "ja": "氷と温かい手で交互にあなたの腕に触れるね。どっちが氷か当てて。三回勝負、外したら抱きしめて。",
+      "ko": "얼음과 따뜻한 손으로 네 팔을 번갈아 만질게. 어느 쪽이 얼음인지 맞혀봐. 세 번 기회고, 틀리면 안아줘.",
+      "pt": "Vou tocar seu braço alternando gelo e minha mão quente—adivinhe qual é qual. Três tentativas; se errar, ganha um abraço.",
+      "zh_tw": "我交替用冰和溫熱的手背碰你手臂，你猜哪一下是冰，猜三次，錯了要給個擁抱。"
+    }
+  },
+  {
+    "id": "pq_ice_08",
+    "propKey": "ice",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": ["indoor", "playful"],
+    "texts": {
+      "zh": "用鼻尖把冰块从桌子这头推到那头，谁先推到边谁赢，输的人轻轻刮一下鼻子。",
+      "en": "Push an ice cube across the table using only your nose—first to the edge wins. The loser gets a gentle nose boop.",
+      "es": "Empuja un cubito de hielo por la mesa solo con la nariz: quien llega primero al borde gana. El perdedor recibe un golpecito en la nariz.",
+      "fr": "Pousse un glaçon sur la table avec le bout du nez seulement—premier au bord gagne. Le perdant reçoit un petit coup sur le nez.",
+      "ja": "鼻先だけで氷をテーブルの端まで押すよ。先に着いたら勝ち。負けた人は軽く鼻をつまんで。",
+      "ko": "코끝으로만 얼음을 테이블 끝까지 밀어봐. 먼저 도착하면 이겨. 지는 사람은 코를 살짝 톡.",
+      "pt": "Empurre um cubo de gelo pela mesa usando só o nariz—quem chegar primeiro à borda ganha. Quem perder leva um toque leve no nariz.",
+      "zh_tw": "用鼻尖把冰塊從桌子這頭推到那頭，誰先推到邊誰贏，輸的人輕輕刮一下鼻子。"
+    }
+  },
+  {
+    "id": "pq_ice_09",
+    "propKey": "ice",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": ["indoor", "bite_lick"],
+    "texts": {
+      "zh": "用嘴唇把一小块冰递到我嘴边，我来接住；换你时，若化了就再取一块，慢慢来。",
+      "en": "Pass a small piece of ice from your lips to mine and I'll catch it. Then we switch—if it melts, just fetch another. No rush.",
+      "es": "Pasa un pedacito de hielo de tus labios a los míos y lo atrapo. Luego cambiamos; si se derrite, busca otro. Sin prisa.",
+      "fr": "Fais passer un petit morceau de glaçon de tes lèvres aux miennes et je le reçois. Puis on inverse—s'il fond, reprends-en un autre. Doucement.",
+      "ja": "小さな氷をくちびるから私の口へ渡して、受け取るね。交代して、溶けたらまた取って。急がなくていいよ。",
+      "ko": "작은 얼음을 입술로 내 입까지 건네줘. 내가 받을게. 이번엔 네가 받아. 녹으면 다시 가져와. 천천히 하자.",
+      "pt": "Passe um pedacinho de gelo dos seus lábios aos meus e eu pego. Depois trocamos—se derreter, pegue outro. Sem pressa.",
+      "zh_tw": "用嘴唇把一小塊冰遞到我嘴邊，我來接住；換你時，若化了就再取一塊，慢慢來。"
+    }
+  },
+  {
+    "id": "pq_ice_10",
+    "propKey": "ice",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": ["indoor", "playful"],
+    "texts": {
+      "zh": "把冰块放进玻璃杯，闭上眼听它融化时的细响，告诉我这声音让你想到什么。",
+      "en": "Drop the ice into a glass, close your eyes, and listen to its faint crackle as it melts. Tell me what that sound reminds you of.",
+      "es": "Deja caer el hielo en un vaso, cierra los ojos y escucha su leve crujido al derretirse. Dime qué te recuerda ese sonido.",
+      "fr": "Laisse tomber le glaçon dans un verre, ferme les yeux et écoute son léger crépitement en fondant. Dis-moi à quoi ce bruit te fait penser.",
+      "ja": "氷をグラスに入れて、目を閉じて、溶ける時の小さな音を聞いて。その音が何を思い出させるか教えて。",
+      "ko": "얼음을 잔에 넣고 눈 감아. 녹을 때 나는 작게 툭툭거리는 소리를 들어봐. 그 소리가 뭐 떠오르게 해?",
+      "pt": "Coloque o gelo num copo, feche os olhos e ouça seu leve estalo ao derreter. Me diga o que esse som lembra você.",
+      "zh_tw": "把冰塊放進玻璃杯，閉上眼聽它融化時的細響，告訴我這聲音讓你想到什麼。"
+    }
+  },
+  {
+    "id": "pq_ice_11",
+    "propKey": "ice",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "bite_lick"],
+    "texts": {
+      "zh": "我先用冰轻点你的锁骨，再用温热的唇覆上去，告诉我在冷热交汇那刻你感觉到什么。",
+      "en": "I'll touch your collarbone with the ice, then cover the same spot with my warm lips. Tell me what you feel the instant cold meets heat.",
+      "es": "Te tocaré la clavícula con el hielo y luego cubriré ese mismo punto con mis labios tibios. Dime qué sientes cuando el frío y el calor se encuentran.",
+      "fr": "Je toucherai ta clavicule avec le glaçon, puis je poserai mes lèvres chaudes au même endroit. Dis-moi ce que tu ressens quand le froid rencontre la chaleur.",
+      "ja": "まず氷で鎖骨を軽くつまんで、同じ場所を温かい唇で覆うよ。冷たさと温もりが出会う瞬間、何を感じるか教えて。",
+      "ko": "얼음으로 쇄골을 살짝 만졌다가, 같은 자리를 따뜻한 입술로 덮어줄게. 차가움과 따뜻함이 만나는 순간 뭐 느껴?",
+      "pt": "Vou tocar sua clavícula com o gelo e depois cobrir o mesmo ponto com meus lábios quentes. Me conte o que sente quando o frio encontra o calor.",
+      "zh_tw": "我先用冰輕點你的鎖骨，再用溫熱的唇覆上去，告訴我在冷熱交匯那刻你感覺到什麼。"
+    }
+  },
+  {
+    "id": "pq_ice_12",
+    "propKey": "ice",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "我们各含一小块冰，同时把微凉的唇印在对方手背上，气息相缠，慢慢来，别急着分开。",
+      "en": "Each hold a sliver of ice, then press cool lips to the other's hand at the same time. Let our breaths mingle—take your time parting.",
+      "es": "Cada uno sostiene un pedacito de hielo y posa labios fríos en la mano del otro a la vez. Dejen que sus alientos se mezclen; no se apresuren a separarse.",
+      "fr": "Tenez chacun un éclat de glaçon, puis posez vos lèvres fraîches sur la main de l'autre en même temps. Laissez vos souffles se mêler—ne vous éloignez pas trop vite.",
+      "ja": "それぞれ小さな氷を口に含んで、同時に冷たい唇を相手の手に押さえるよ。息が絡み合うまま、ゆっくり離れて。",
+      "ko": "각자 작은 얼음을 입에 물고, 동시에 차가운 입술을 상대의 손에 대줘. 숨이 섞이게 두고, 너무 빨리 떨어지지 마.",
+      "pt": "Cada um segura um pedacinho de gelo e pressiona lábios frios na mão do outro ao mesmo tempo. Deixem as respirações se misturarem—não se afastem depressa.",
+      "zh_tw": "我們各含一小塊冰，同時把微涼的唇印在對方手背上，氣息相纏，慢慢來，別急著分開。"
+    }
+  },
+  {
+    "id": "pq_ice_13",
+    "propKey": "ice",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "让一块冰沿你的脊柱缓缓滑下，数一数你打几个哆嗦，到第三次时我会停下来抱住你。",
+      "en": "Let a cube glide slowly down your spine and count how many shivers it draws. At the third, I'll stop and hold you close.",
+      "es": "Deja que un cubo resbale despacio por tu espalda y cuenta cuántos escalofríos provoca. En el tercero, paro y te abrazo.",
+      "fr": "Laisse un glaçon glisser lentement le long de ta colonne et compte combien de frissons il arrache. Au troisième, je m'arrête et te serre contre moi.",
+      "ja": "氷を背中にゆっくり滑らせて、震えた回数を数えて。三回目で止めて、ぎゅっと抱きしめるね。",
+      "ko": "얼음을 등 쪽으로 천천히 미끄러뜨리고, 몇 번 떨리는지 세어봐. 세 번째엔 멈추고 꽉 안아줄게.",
+      "pt": "Deixe um cubo deslizar devagar pela sua coluna e conte quantos arrepios ele causa. No terceiro, paro e te abraço.",
+      "zh_tw": "讓一塊冰沿你的脊柱緩緩滑下，數一數你打幾個哆嗦，到第三次時我會停下來抱住你。"
+    }
+  },
+  {
+    "id": "pq_ice_14",
+    "propKey": "ice",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "bite_lick"],
+    "texts": {
+      "zh": "冰贴在你手腕内侧，一边感受它融化，一边用一句话说说今晚最想被怎样对待，慢慢讲。",
+      "en": "With ice against your inner wrist, describe in one slow sentence how you most want to be touched tonight. Take your time.",
+      "es": "Con hielo en la muñeca interior, describe con una sola frase lenta cómo quieres que te toquen esta noche. Tómate tu tiempo.",
+      "fr": "Le glaçon contre l'intérieur de ton poignet, décris en une seule phrase lente comment tu veux le plus être touchée ce soir. Prends ton temps.",
+      "ja": "手首の内側に氷を当てながら、今夜一番こうされたいということを、ゆっくり一言で言って。時間はたっぷり。",
+      "ko": "손목 안쪽에 얼음을 대고, 오늘 밤 가장 이렇게 해줬으면 하는 걸 천천히 한 마디로 말해줘. 시간은 충분해.",
+      "pt": "Com gelo no interior do pulso, descreva numa única frase lenta como você mais quer ser tocada hoje. Vá com calma.",
+      "zh_tw": "冰貼在你手腕內側，一邊感受它融化，一邊用一句話說說今晚最想被怎樣對待，慢慢講。"
+    }
+  },
+  {
+    "id": "pq_ice_15",
+    "propKey": "ice",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "把冰块贴在你脸颊，再换成我的手，告诉我冰和我哪个更让你心动，理由要具体到一处。",
+      "en": "Press the ice to your cheek, then my hand in its place. Tell me which thrills you more—the cold or my touch—and why, down to one detail.",
+      "es": "Pon el hielo en tu mejilla y luego mi mano en su lugar. Dime cuál te excita más, si el frío o mi caricia, y por qué, con un detalle.",
+      "fr": "Pose le glaçon sur ta joue, puis ma main à sa place. Dis-moi ce qui te fait le plus vibrer—le froid ou mon toucher—et pourquoi, avec un détail précis.",
+      "ja": "頬に氷を当てて、次に私の手に替えるよ。冷たさと私の触れ方、どちらが胸を高鳴らせるか、具体的な理由を一言で。",
+      "ko": "볼에 얼음을 댔다가 내 손으로 바꿔줄게. 차가움과 내 손길 중 어느 쪽이 더 설레는지, 구체적인 이유까지 말해줘.",
+      "pt": "Encoste o gelo na sua bochecha e depois coloque minha mão no lugar. Me diga qual excita mais—o frio ou meu toque—e por quê, com um detalhe.",
+      "zh_tw": "把冰塊貼在你臉頰，再換成我的手，告訴我冰和我哪個更讓你心動，理由要具體到一處。"
+    }
+  },
+  {
+    "id": "pq_ice_16",
+    "propKey": "ice",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "bite_lick"],
+    "texts": {
+      "zh": "把融了一半的冰握在我们交扣的手心，让它慢慢化尽，然后给我一个长长的吻，手始终不分开。",
+      "en": "Hold the half-melted ice between our joined palms until it's gone, then give me a long kiss without parting our hands.",
+      "es": "Sostén el hielo a medio derretir entre nuestras manos entrelazadas hasta que desaparezca, luego dame un beso largo sin soltarnos.",
+      "fr": "Tiens le glaçon à moitié fondu entre nos paumes jointes jusqu'à ce qu'il disparaisse, puis donne-moi un long baiser sans nous séparer les mains.",
+      "ja": "半分溶けた氷を重ねた手のひらで挟み、すっかり溶けるまで待って。そのあと、手を離さず長いキスをして。",
+      "ko": "반쯤 녹은 얼음을 포개진 손바닥 사이에 끼우고 다 녹을 때까지 기다려. 그다음 손을 놓지 않고 긴 키스를 해줘.",
+      "pt": "Segure o gelo meio derretido entre as palmas unidas até sumir, então me dê um beijo longo sem soltar as mãos.",
+      "zh_tw": "把融了一半的冰握在我們交扣的手心，讓它慢慢化盡，然後給我一個長長的吻，手始終不分開。"
+    }
+  },
+  {
+    "id": "pq_ice_17",
+    "propKey": "ice",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "bite_lick"],
+    "texts": {
+      "zh": "用冰镇过的指尖划过你的后颈，再俯身用温唇贴着耳廓，把今晚最想听的那句话轻轻说出来。",
+      "en": "Trace your nape with chilled fingertips, then lean in and press warm lips to your ear, whispering the one thing you most want to hear.",
+      "es": "Recorre tu nuca con dedos fríos, luego inclínate y pega labios tibios a tu oreja, susurrando eso que más quieres oír.",
+      "fr": "Trace ta nuque avec des doigts glacés, puis penche-toi et pose des lèvres chaudes sur ton oreille, en murmurant ce que tu veux le plus entendre.",
+      "ja": "冷やした指先で首筋をなぞり、次に温かい唇を耳に寄せて、一番聞きたい言葉をそっとささやいて。",
+      "ko": "차가운 손끝으로 목덜미를 쓸어내리고, 따뜻한 입술을 귀에 대고 가장 듣고 싶은 말을 살짝 속삭여줘.",
+      "pt": "Trace a nuca com dedos gelados, depois incline-se e encoste lábios quentes na orelha, sussurrando o que você mais quer ouvir.",
+      "zh_tw": "用冰鎮過的指尖劃過你的後頸，再俯身用溫唇貼著耳廓，把今晚最想聽的那句話輕輕說出來。"
+    }
+  },
+  {
+    "id": "pq_ice_18",
+    "propKey": "ice",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "让冰从你肩头一路滑到手肘，我跟着用唇把那道凉意一寸寸吻干，直到你完全暖起来。",
+      "en": "Let the ice glide from your shoulder to your elbow, and I'll follow with my lips, kissing the cool trail dry until you're warm again.",
+      "es": "Deja que el hielo resbale del hombro al codo y yo seguiré con mis labios, besando la estela fría hasta que vuelvas a estar tibia.",
+      "fr": "Laisse le glaçon glisser de ton épaule à ton coude, et je suivrai avec mes lèvres, embrassant la trace froide jusqu'à ce que tu sois de nouveau chaude.",
+      "ja": "氷を肩から肘へと滑らせ、その冷たい筋を唇で一滴ずつ吻して、すっかり温もるまで続けるね。",
+      "ko": "얼음을 어깨에서 팔꿈치까지 미끄러뜨리고, 내 입술로 그 차가운 자국을 따라 키스해서 완전히 따뜻해질 때까지 할게.",
+      "pt": "Deixe o gelo deslizar do ombro ao cotovelo, e eu sigo com os lábios, beijando o rastro frio até você aquecer de novo.",
+      "zh_tw": "讓冰從你肩頭一路滑到手肘，我跟著用唇把那道涼意一寸寸吻乾，直到你完全暖起來。"
+    }
+  },
+  {
+    "id": "pq_ice_19",
+    "propKey": "ice",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "两块冰握在我们紧扣的手里，等它们彻底化成水，再把湿凉的手贴在你腰上，抱紧你。",
+      "en": "Hold two cubes in our clasped hands until they melt completely, then press our cool, damp palms to your waist and pull you close.",
+      "es": "Sostén dos cubos en nuestras manos entrelazadas hasta que se derritan del todo, luego pega nuestras palmas húmedas y frías a tu cintura y atráeme.",
+      "fr": "Tiens deux glaçons dans nos mains serrées jusqu'à ce qu'ils fondent entièrement, puis pose nos paumes froides et humides sur ta taille et serre-toi contre moi.",
+      "ja": "二つの氷を握り合った手で完全に溶かして、冷たく湿った手をくびれに当てて、ぎゅっと引き寄せるね。",
+      "ko": "얼음 두 개를 맞잡은 손에서 완전히 녹여놓고, 차갑고 축축한 손을 허리에 대고 꽉 안아줘.",
+      "pt": "Segure dois cubos nas mãos entrelaçadas até derreterem por completo, depois encoste as palmas frias e úmidas na sua cintura e puxe você para perto.",
+      "zh_tw": "兩塊冰握在我們緊扣的手裡，等它們徹底化成水，再把濕涼的手貼在你腰上，抱緊你。"
+    }
+  },
+  {
+    "id": "pq_ice_20",
+    "propKey": "ice",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "bite_lick"],
+    "texts": {
+      "zh": "含着最后一小块冰吻我，让它在我们唇间化掉，凉意散尽时，换成一个绵长温热的吻。",
+      "en": "Kiss me with the last sliver of ice held between our lips. When the chill fades into warmth, let it become one long, tender kiss.",
+      "es": "Bésame con el último pedacito de hielo entre nuestros labios. Cuando el frío se vuelva calor, déjalo ser un beso largo y tierno.",
+      "fr": "Embrasse-moi avec le dernier éclat de glaçon entre nos lèvres. Quand le froid cède à la chaleur, laisse-le devenir un long baiser tendre.",
+      "ja": "最後の小さな氷を唇の間で溶かしながらキスして。冷たさが温もりに変わったら、そのまま長く優しいキスへ。",
+      "ko": "마지막 얼음 조각을 입술 사이에 물고 키스해줘. 차가움이 따뜻함으로 바뀌면, 그대로 길고 다정한 키스로 이어지게 해줘.",
+      "pt": "Beije-me com o último pedacinho de gelo entre os lábios. Quando o frio virar calor, deixe-o se tornar um beijo longo e terno.",
+      "zh_tw": "含著最後一小塊冰吻我，讓它在我們唇間化掉，涼意散盡時，換成一個綿長溫熱的吻。"
+    }
+  }
+]

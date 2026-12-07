@@ -316,7 +316,7 @@
         "indoor"
       ],
       "title": "Desvestir Sin Manos",
-"text": "Si ambos quieren, compartan 45 segundos de besos y caricias suaves. Mantengan las manos libres; cualquiera puede parar o pasar."
+      "text": "Si ambos quieren, compartan 45 segundos de besos y caricias suaves. Mantengan las manos libres; cualquiera puede parar o pasar."
     },
     {
       "id": "sc_27",
@@ -473,7 +473,7 @@
         "bite_lick",
         "indoor"
       ],
-      "title": "Prueba de el aliento a Ciegas",
+      "title": "Prueba del aliento a Ciegas",
       "text": "Ojos vendados 45s: alterna aliento ardiente, el aliento en círculos y beso suaves en cuatro zonas."
     },
     {
@@ -499,7 +499,7 @@
         "indoor"
       ],
       "title": "Dulce y Caliente",
-      "text": "Coloca una gota de miel, hielo o copa en su bajo vientre y lámela por completo (50s)."
+      "text": "Coloca una gota de miel, hielo o copa bajo vientre y lámela por completo (50s)."
     },
     {
       "id": "sc_42",
@@ -643,8 +643,8 @@
         "restraint_light",
         "bite_lick"
       ],
-"title": "Besos compartidos 45s",
-"text": "\"Pórtate bien para mí…\" Si ambos quieren, compartan besos suaves en el cuello y el pecho durante 45 segundos. Manos libres; cualquiera puede parar o pasar."
+      "title": "Besos compartidos 45s",
+      "text": "\"Pórtate bien para mí…\" Si ambos quieren, compartan besos suaves en el cuello y el pecho durante 45 segundos. Manos libres; cualquiera puede parar o pasar."
     },
     {
       "id": "sc_v2_12",
@@ -1172,7 +1172,7 @@
         "indoor"
       ],
       "title": "Reto Suave · detrás de la oreja",
-      "text": "En detrás de las cortinas, mantén susurrando su apodo al oído y usa palmas tibias sobre la tela deslizándose a la piel sobre detrás de la oreja (30s), susurrando sobre un pensamiento tímido cuando nos damos la mano."
+      "text": "Detrás de las cortinas, mantén susurrando su apodo al oído y usa palmas tibias sobre la tela deslizándose a la piel sobre detrás de la oreja (30s), susurrando sobre un pensamiento tímido cuando nos damos la mano."
     },
     {
       "id": "sc_v21_d1_13",
@@ -1224,7 +1224,7 @@
         "indoor"
       ],
       "title": "Reto Suave · el cuello",
-      "text": "En frente al espejo, mantén susurrando su apodo al oído y usa uñas suaves seguidas de labios blandos sobre el cuello (30s), susurrando sobre en qué segundo exacto dejaste de pensar con calma."
+      "text": "Frente al espejo, mantén susurrando su apodo al oído y usa uñas suaves seguidas de labios blandos sobre el cuello (30s), susurrando sobre en qué segundo exacto dejaste de pensar con calma."
     },
     {
       "id": "sc_v21_d2_01",
@@ -1250,7 +1250,7 @@
         "indoor"
       ],
       "title": "Pulso Alto · la mejilla y mandíbula",
-      "text": "Acércate en junto a la cama a media luz, sigue 'susurra su nombre antes de cada nueva zona' y recorre con roza tímidamente con los labios de el pulso de la muñeca a la mejilla y mandíbula (35s)."
+      "text": "Acércate en junto a la cama a media luz, sigue 'susurra su nombre antes de cada nueva zona' y recorre con roza tímidamente con los labios del pulso de la muñeca a la mejilla y mandíbula (35s)."
     },
     {
       "id": "sc_v21_d2_03",
@@ -1276,7 +1276,7 @@
         "indoor"
       ],
       "title": "Pulso Alto · el hombro",
-      "text": "Acércate en el reposabrazos del sofá, sigue 'susurra su nombre antes de cada nueva zona' y recorre con acaricia suavemente de la nuca a el hombro (35s)."
+      "text": "Acércate en el reposabrazos del sofá, sigue 'susurra su nombre antes de cada nueva zona' y recorre con acaricia suavemente de la nuca al hombro (35s)."
     },
     {
       "id": "sc_v21_d2_05",
@@ -1289,7 +1289,7 @@
         "indoor"
       ],
       "title": "Pulso Alto · el borde de la oreja",
-      "text": "Acércate en el pie de la cama, sigue 'alterna roces de pluma con presión firme' y recorre con deja besos como pluma en de detrás de la oreja a el borde de la oreja (35s)."
+      "text": "Acércate en el pie de la cama, sigue 'alterna roces de pluma con presión firme' y recorre con deja besos como pluma en de detrás de la oreja al borde de la oreja (35s)."
     },
     {
       "id": "sc_v21_d2_06",
@@ -1328,7 +1328,7 @@
         "indoor"
       ],
       "title": "Pulso Alto · el antebrazo interior",
-      "text": "Acércate en un rincón lleno de cojines, sigue 'susurra su nombre antes de cada nueva zona' y recorre con sopla aliento cálido sobre de la espalda baja a el antebrazo interior (35s)."
+      "text": "Acércate en un rincón lleno de cojines, sigue 'susurra su nombre antes de cada nueva zona' y recorre con sopla aliento cálido sobre de la espalda baja al antebrazo interior (35s)."
     },
     {
       "id": "sc_v21_d2_09",
@@ -1354,7 +1354,7 @@
         "indoor"
       ],
       "title": "Pulso Alto · la punta del mentón",
-      "text": "Acércate frente al tocador tenue, sigue 'susurra su nombre antes de cada nueva zona' y recorre con roza suavemente con la nariz de el pulso de la muñeca a la punta del mentón (35s)."
+      "text": "Acércate frente al tocador tenue, sigue 'susurra su nombre antes de cada nueva zona' y recorre con roza suavemente con la nariz del pulso de la muñeca a la punta del mentón (35s)."
     },
     {
       "id": "sc_v21_d2_11",
@@ -1393,7 +1393,7 @@
         "indoor"
       ],
       "title": "Pulso Alto · el cuello",
-      "text": "Acércate frente al espejo, sigue 'alterna roces de pluma con presión firme' y recorre con roza con las yemas de los dedos de detrás de la oreja a el cuello (35s)."
+      "text": "Acércate frente al espejo, sigue 'alterna roces de pluma con presión firme' y recorre con roza con las yemas de los dedos de detrás de la oreja al cuello (35s)."
     },
     {
       "id": "sc_v21_d2_14",
@@ -1484,7 +1484,7 @@
         "indoor"
       ],
       "title": "Calor Puro · el lóbulo de la oreja",
-      "text": "En detrás de las cortinas, alterna aliento tibio con besos suaves en el lóbulo de la oreja, cumpliendo 'alterna roces de pluma con presión firme' (45s)."
+      "text": "Detrás de las cortinas, alterna aliento tibio con besos suaves en el lóbulo de la oreja, cumpliendo 'alterna roces de pluma con presión firme' (45s)."
     },
     {
       "id": "sc_v21_d3_07",
@@ -1536,7 +1536,7 @@
         "indoor"
       ],
       "title": "Calor Puro · la clavícula",
-      "text": "En frente al espejo, alterna aliento tibio y besos suaves en la clavícula, cumpliendo 'alterna roces de pluma con presión firme' (45s)."
+      "text": "Frente al espejo, alterna aliento tibio y besos suaves en la clavícula, cumpliendo 'alterna roces de pluma con presión firme' (45s)."
     },
     {
       "id": "sc_v21_d3_11",
@@ -1614,7 +1614,7 @@
         "indoor"
       ],
       "title": "Dominio Nocturno · el hueco de la cintura",
-      "text": "En un rincón lleno de cojines, usa Alza su mentón suavemente para que solo te mire, desliza el dorso de la mano y luego la boca bajo una cremallera o cintura y aplica lame muy despacio en el hueco de la cintura (55s)."
+      "text": "En un rincón lleno de cojines, usa Alza su mentón suavemente para que solo te mire, desliza el dorso de la mano y luego la boca bajo una cremallera o cintura y lame muy despacio en el hueco de la cintura (55s)."
     },
     {
       "id": "sc_v21_d4_03",
@@ -1627,7 +1627,7 @@
         "indoor"
       ],
       "title": "Dominio Nocturno · el bajo vientre",
-      "text": "En detrás de las cortinas, usa manos libres; si ambos quieren, pueden apoyarlas tras la nuca y moverlas cuando quieran, desliza guiando la propia mano de tu pareja bajo el borde de su camiseta y deja besos suaves en el bajo vientre (55s)."
+      "text": "Detrás de las cortinas, usa manos libres; si ambos quieren, pueden apoyarlas tras la nuca y moverlas cuando quieran, desliza guiando la propia mano de tu pareja bajo el borde de su camiseta y deja besos suaves en el bajo vientre (55s)."
     },
     {
       "id": "sc_v21_d4_04",
@@ -1640,7 +1640,7 @@
         "indoor"
       ],
       "title": "Dominio Nocturno · la curva de la cadera",
-      "text": "Frente al tocador tenue, usa las manos libres en una postura cómoda, con libertad para moverse o pausar, desliza solo aliento caliente y labios bajo una prenda a tu elección y aplica recorre con besos abiertos y calientes en la curva de la cadera (55s)."
+      "text": "Frente al tocador tenue, usa las manos libres en una postura cómoda, con libertad para moverse o pausar, desliza solo aliento caliente y labios bajo una prenda a tu elección y recorre con besos abiertos y calientes en la curva de la cadera (55s)."
     },
     {
       "id": "sc_v21_d4_05",
@@ -1653,7 +1653,7 @@
         "indoor"
       ],
       "title": "Dominio Nocturno · el muslo interior",
-      "text": "En la pared del dormitorio, usa Apóyala suavemente contra la pared por las caderas, desliza una sola mano sin dejar de mirarla bajo dos botones de su camisa y aplica llena de besos intensos en el muslo interior (55s)."
+      "text": "En la pared del dormitorio, usa Apóyala suavemente contra la pared por las caderas, desliza una sola mano sin dejar de mirarla bajo dos botones de su camisa y llena de besos intensos en el muslo interior (55s)."
     },
     {
       "id": "sc_v21_d4_06",
@@ -1666,7 +1666,7 @@
         "indoor"
       ],
       "title": "Dominio Nocturno · bajo la clavícula",
-      "text": "En el borde de la cama, usa Mantén sus manos sujetas detrás de la espalda, desliza tus labios y dientes (sin manos) bajo un tirante o prenda exterior y aplica traza caminos húmedos el aliento en bajo la clavícula (55s)."
+      "text": "En el borde de la cama, usa Mantén sus manos sujetas detrás de la espalda, desliza tus labios y dientes (sin manos) bajo un tirante o prenda exterior y traza caminos húmedos el aliento en bajo la clavícula (55s)."
     },
     {
       "id": "sc_v21_d4_07",
@@ -1679,7 +1679,7 @@
         "indoor"
       ],
       "title": "Dominio Nocturno · el pecho y las costillas",
-      "text": "En frente al espejo, elige una postura cómoda y mantén las manos libres, desliza las yemas de los dedos ultra despacio bajo un accesorio más una capa y da un beso suave en el pecho y las costillas (55s)."
+      "text": "Frente al espejo, elige una postura cómoda y mantén las manos libres, desliza las yemas de los dedos ultra despacio bajo un accesorio más una capa y da un beso suave en el pecho y las costillas (55s)."
     },
     {
       "id": "sc_v21_d4_08",
@@ -1692,7 +1692,7 @@
         "indoor"
       ],
       "title": "Dominio Nocturno · la línea de la cadera",
-      "text": "En el rincón del sofá, usa Alza su mentón suavemente para que solo te mire, desliza el dorso de la mano y luego la boca bajo una cremallera o cintura y aplica provoca con labios y dedos en la línea de la cadera (55s)."
+      "text": "En el rincón del sofá, usa Alza su mentón suavemente para que solo te mire, desliza el dorso de la mano y luego la boca bajo una cremallera o cintura y provoca con labios y dedos en la línea de la cadera (55s)."
     },
     {
       "id": "sc_v21_d4_09",
@@ -1705,7 +1705,7 @@
         "indoor"
       ],
       "title": "Dominio Nocturno · el final de la columna",
-      "text": "En la encimera de la cocina, usa manos libres; si ambos quieren, pueden apoyarlas tras la nuca y moverlas cuando quieran, desliza guiando la propia mano de tu pareja bajo el borde de su camiseta y aplica muerde suave y calma con besos en el final de la columna (55s)."
+      "text": "En la encimera de la cocina, usa manos libres; si ambos quieren, pueden apoyarlas tras la nuca y moverlas cuando quieran, desliza guiando la propia mano de tu pareja bajo el borde de su camiseta y muerde suave y calma con besos en el final de la columna (55s)."
     },
     {
       "id": "sc_v21_d4_10",
@@ -1718,7 +1718,7 @@
         "indoor"
       ],
       "title": "Dominio Nocturno · el hueco de la cintura",
-      "text": "En el umbral en penumbra, usa las manos libres en una postura cómoda, con libertad para moverse o pausar, desliza solo aliento caliente y labios bajo una prenda a tu elección y aplica lame muy despacio en el hueco de la cintura (55s)."
+      "text": "En el umbral en penumbra, usa las manos libres en una postura cómoda, con libertad para moverse o pausar, desliza solo aliento caliente y labios bajo una prenda a tu elección y lame muy despacio en el hueco de la cintura (55s)."
     },
     {
       "id": "sc_v21_d4_11",
@@ -1744,7 +1744,7 @@
         "indoor"
       ],
       "title": "Dominio Nocturno · la curva de la cadera",
-      "text": "En junto a la cama a media luz, usa Mantén sus manos sujetas detrás de la espalda, desliza tus labios y dientes (sin manos) bajo un tirante o prenda exterior y aplica recorre con besos abiertos y calientes en la curva de la cadera (55s)."
+      "text": "En junto a la cama a media luz, usa Mantén sus manos sujetas detrás de la espalda, desliza tus labios y dientes (sin manos) bajo un tirante o prenda exterior y recorre con besos abiertos y calientes en la curva de la cadera (55s)."
     },
     {
       "id": "sc_v21_l1_01",
@@ -1757,7 +1757,7 @@
         "indoor"
       ],
       "title": "Rincón Íntimo · junto al espejo del armario",
-      "text": "Convierte junto al espejo del armario en un bar de hotel con luz tenue: con guardas silencio absoluto, regala deja besos lentos en en la palma y los dedos (30s)."
+      "text": "Convierte junto al espejo del armario en un bar de hotel con luz tenue: con guardas silencio absoluto, regala deja besos lentos en la palma y los dedos (30s)."
     },
     {
       "id": "sc_v21_l1_02",
@@ -1770,7 +1770,7 @@
         "indoor"
       ],
       "title": "Rincón Íntimo · un rincón lleno de cojines",
-      "text": "Convierte un rincón lleno de cojines en una terraza termal privada: con dejas tus labios a 1 cm entre pausas, regala traza círculos tibios con tus dedos en en el antebrazo interior (30s)."
+      "text": "Convierte un rincón lleno de cojines en una terraza termal privada: con dejas tus labios a 1 cm entre pausas, regala traza círculos tibios con tus dedos en el antebrazo interior (30s)."
     },
     {
       "id": "sc_v21_l1_03",
@@ -1835,7 +1835,7 @@
         "indoor"
       ],
       "title": "Rincón Íntimo · frente al espejo",
-      "text": "Convierte frente al espejo en un patio secreto bajo las estrellas: con susurrando su apodo al oído, regala deja besos como pluma en en el cuello (30s)."
+      "text": "Convierte frente al espejo en un patio secreto bajo las estrellas: con susurrando su apodo al oído, regala deja besos como pluma en el cuello (30s)."
     },
     {
       "id": "sc_v21_l1_08",
@@ -1913,7 +1913,7 @@
         "indoor"
       ],
       "title": "Rincón Íntimo · el ventanal con lámpara cálida",
-      "text": "Convierte el ventanal con lámpara cálida en una furgoneta frente al mar: con guardas silencio absoluto, regala deja besos lentos en en la clavícula exterior (30s)."
+      "text": "Convierte el ventanal con lámpara cálida en una furgoneta frente al mar: con guardas silencio absoluto, regala deja besos lentos en la clavícula exterior (30s)."
     },
     {
       "id": "sc_v21_l1_14",
@@ -1926,7 +1926,7 @@
         "indoor"
       ],
       "title": "Rincón Íntimo · el reposabrazos del sofá",
-      "text": "Convierte el reposabrazos del sofá en una reto divertidoa con velas: con dejas tus labios a 1 cm entre pausas, regala traza círculos tibios con tus dedos en en el hombro (30s)."
+      "text": "Convierte el reposabrazos del sofá en una reto divertidoa con velas: con dejas tus labios a 1 cm entre pausas, regala traza círculos tibios con tus dedos en el hombro (30s)."
     },
     {
       "id": "sc_v21_l1_15",
@@ -1965,7 +1965,7 @@
         "indoor"
       ],
       "title": "Escena Cálida · frente al tocador tenue",
-      "text": "Toma frente al tocador tenue para los dos: recorre con agarre firme en la cadera seguido de yemas como pluma de el pulso de la muñeca hasta la punta del mentón (35s)."
+      "text": "Toma frente al tocador tenue para los dos: recorre con agarre firme en la cadera seguido de yemas como pluma del pulso de la muñeca hasta la punta del mentón (35s)."
     },
     {
       "id": "sc_v21_l2_02",
@@ -2069,7 +2069,7 @@
         "indoor"
       ],
       "title": "Escena Cálida · junto a la cama a media luz",
-      "text": "Toma junto a la cama a media luz para los dos: recorre con dos reto divertido ligeros seguidos de besos largos y abiertos de el pulso de la muñeca hasta la mejilla y mandíbula (35s)."
+      "text": "Toma junto a la cama a media luz para los dos: recorre con dos reto divertido ligeros seguidos de besos largos y abiertos del pulso de la muñeca hasta la mejilla y mandíbula (35s)."
     },
     {
       "id": "sc_v21_l2_10",
@@ -2147,7 +2147,7 @@
         "indoor"
       ],
       "title": "Zona Privada · frente al espejo",
-      "text": "En frente al espejo, si quieres 'alterna roces de pluma con presión firme' y atrae a tu pareja para dar un beso suave en la nuca (45s)."
+      "text": "Frente al espejo, si quieres 'alterna roces de pluma con presión firme' y atrae a tu pareja para dar un beso suave en la nuca (45s)."
     },
     {
       "id": "sc_v21_l3_02",
@@ -2303,7 +2303,7 @@
         "indoor"
       ],
       "title": "Zona Privada · detrás de las cortinas",
-      "text": "En detrás de las cortinas, si quieres 'alterna roces de pluma con presión firme' y atrae a tu pareja para dejar besos suaves en el muslo interior (45s)."
+      "text": "Detrás de las cortinas, si quieres 'alterna roces de pluma con presión firme' y atrae a tu pareja para dejar besos suaves en el muslo interior (45s)."
     },
     {
       "id": "sc_v21_l4_01",
@@ -2433,7 +2433,7 @@
         "indoor"
       ],
       "title": "Escenario Audaz · detrás de las cortinas",
-      "text": "En detrás de las cortinas, adopta 'arqueada suavemente sobre una almohada' con manos libres; si ambos quieren, pueden apoyarlas tras la nuca y moverlas cuando quieran y explora el bajo vientre a un ritmo cómodo, con pausas cuando quieran (55s)."
+      "text": "Detrás de las cortinas, adopta 'arqueada suavemente sobre una almohada' con manos libres; si ambos quieren, pueden apoyarlas tras la nuca y moverlas cuando quieran y explora el bajo vientre a un ritmo cómodo, con pausas cuando quieran (55s)."
     },
     {
       "id": "sc_v21_l4_11",
@@ -2498,7 +2498,7 @@
         "indoor"
       ],
       "title": "Sueño Dulce · un bar de hotel con luz tenue",
-      "text": "Imagina un bar de hotel con luz tenue: susurra sobre qué sonido suyo te vuelve completamente loco/a en la alfombra con velas mientras das deja besos como pluma en en la línea de la nuca (30s)."
+      "text": "Imagina un bar de hotel con luz tenue: susurra sobre qué sonido suyo te vuelve completamente loco/a en la alfombra con velas mientras das deja besos como pluma en la línea de la nuca (30s)."
     },
     {
       "id": "sc_v21_f1_03",
@@ -2576,7 +2576,7 @@
         "indoor"
       ],
       "title": "Sueño Dulce · un patio secreto bajo las estrellas",
-      "text": "Imagina un patio secreto bajo las estrellas: susurra sobre qué quieres que lleve — o se quite — esta noche junto al espejo del armario mientras das deja besos lentos en en la palma y los dedos (30s)."
+      "text": "Imagina un patio secreto bajo las estrellas: susurra sobre qué quieres que lleve — o se quite — esta noche junto al espejo del armario mientras das deja besos lentos en la palma y los dedos (30s)."
     },
     {
       "id": "sc_v21_f1_09",
@@ -2589,7 +2589,7 @@
         "indoor"
       ],
       "title": "Sueño Dulce · un cine privado a media luz",
-      "text": "Imagina un cine privado a media luz: susurra sobre un pensamiento travieso que tuviste hoy sobre ella en un rincón lleno de cojines mientras das traza círculos tibios con tus dedos en en el antebrazo interior (30s)."
+      "text": "Imagina un cine privado a media luz: susurra sobre un pensamiento travieso que tuviste hoy sobre ella en un rincón lleno de cojines mientras das traza círculos tibios con tus dedos en el antebrazo interior (30s)."
     },
     {
       "id": "sc_v21_f1_10",
@@ -2654,7 +2654,7 @@
         "indoor"
       ],
       "title": "Sueño Dulce · una furgoneta frente al mar",
-      "text": "Imagina una furgoneta frente al mar: susurra sobre en qué segundo exacto dejaste de pensar con calma frente al espejo mientras das deja besos como pluma en en el cuello (30s)."
+      "text": "Imagina una furgoneta frente al mar: susurra sobre en qué segundo exacto dejaste de pensar con calma frente al espejo mientras das deja besos como pluma en el cuello (30s)."
     },
     {
       "id": "sc_v21_f1_15",
@@ -3201,6 +3201,30 @@
       ],
       "title": "Fantasía Cumbre · bajo la clavícula",
       "text": "Elijan juntos una postura cómoda y compartan caricias y besos suaves durante el tiempo indicado. Mantengan las manos libres; cualquiera puede parar o pasar."
+    },
+    {
+      "id": "ai_sc_001",
+      "category": "DARE",
+      "tier": 2,
+      "durationSec": 30,
+      "tags": [
+        "eye_contact",
+        "deep_talk"
+      ],
+      "title": "Confesión frente al espejo",
+      "text": "Ponte detrás de mí y, mirándonos en el espejo, susúrrame el cumplido que nunca te has atrevido a decir (30s)."
+    },
+    {
+      "id": "ai_sc_002",
+      "category": "FANTASY",
+      "tier": 2,
+      "durationSec": 25,
+      "tags": [
+        "playful",
+        "eye_contact"
+      ],
+      "title": "El casi beso",
+      "text": "Describe el beso que me darías ahora y detente a un centímetro de mis labios; yo cierro la distancia (25s)."
     }
   ]
 }

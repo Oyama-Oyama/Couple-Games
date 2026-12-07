@@ -9,6 +9,7 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.widget.EditText;
 import android.widget.RadioGroup;
+import android.widget.TextView;
 import android.widget.Toast;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
@@ -91,6 +92,7 @@ public class HomeFragment extends Fragment {
         setupThemePicker();
         setupIntensitySelector();
         setupGameModesCatalog();
+        setupCollapsibleSections();
         updateSkipButtonLabel();
 
         container.profileManager.observeState().observe(getViewLifecycleOwner(), state -> {
@@ -156,6 +158,23 @@ public class HomeFragment extends Fragment {
             HapticHelper.tick(v);
             Navigation.findNavController(v).navigate(R.id.action_home_to_love_graph);
         });
+        binding.btnGrowthHubOpen.setOnClickListener(v -> {
+            HapticHelper.tick(v);
+            Navigation.findNavController(v).navigate(R.id.action_home_to_growth_hub);
+        });
+        // Private tools now open straight from the Lounge; the old hub page is gone.
+        binding.btnHomeCycle.setOnClickListener(v -> {
+            HapticHelper.tick(v);
+            Navigation.findNavController(v).navigate(R.id.action_home_to_cycle_calendar);
+        });
+        binding.btnHomeAffinity.setOnClickListener(v -> {
+            HapticHelper.tick(v);
+            Navigation.findNavController(v).navigate(R.id.action_home_to_affinity_log);
+        });
+        binding.btnHomeVault.setOnClickListener(v -> {
+            HapticHelper.tick(v);
+            Navigation.findNavController(v).navigate(R.id.action_home_to_vault);
+        });
         container.letterManager.observeLetters().observe(getViewLifecycleOwner(), ignored -> updateLetterStatus());
         updateLetterStatus();
 
@@ -179,16 +198,17 @@ public class HomeFragment extends Fragment {
         });
         updateDateNightCard();
 
-        // C item - tonight's one line (same-day overwrite, no export / share)
+        // C item - tonight's one line: tap to write or re-edit today's line; long-press for history.
         binding.btnTonightNoteOpen.setOnClickListener(v -> {
             HapticHelper.tick(v);
-            if (container.tonightNoteManager.hasNoteToday()) {
-                // Tonight already has a line -> open the read-back list
-                Navigation.findNavController(v).navigate(R.id.action_home_to_tonight_note_history);
-            } else {
-                TonightNoteDialogFragment.newInstance()
-                        .show(getChildFragmentManager(), TonightNoteDialogFragment.TAG);
-            }
+            TonightNoteDialogFragment.newInstance()
+                    .show(getChildFragmentManager(), TonightNoteDialogFragment.TAG);
+        });
+        binding.btnTonightNoteOpen.setOnLongClickListener(v -> {
+            if (!container.tonightNoteManager.hasNoteToday()) return false;
+            HapticHelper.tick(v);
+            Navigation.findNavController(v).navigate(R.id.action_home_to_tonight_note_history);
+            return true;
         });
         container.tonightNoteManager.observeNotes().observe(getViewLifecycleOwner(), ignored -> updateTonightNoteCard());
         updateTonightNoteCard();
@@ -271,6 +291,38 @@ public class HomeFragment extends Fragment {
         binding.btnToggleModesExpand.setOnClickListener(v -> toggleModesExpanded(true));
         updateSortFilterButtons();
         renderGameModesList();
+    }
+
+    /** Groups below the core cards start collapsed so the Lounge stays scannable. */
+    private void setupCollapsibleSections() {
+        setupCollapsibleSection(binding.sectionAppearanceHeader,
+                binding.tvSectionAppearanceToggle, binding.layoutSectionAppearance);
+        setupCollapsibleSection(binding.sectionRecordsHeader,
+                binding.tvSectionRecordsToggle, binding.layoutSectionRecords);
+        setupCollapsibleSection(binding.sectionGrowthHeader,
+                binding.tvSectionGrowthToggle, binding.layoutSectionGrowth);
+    }
+
+    private void setupCollapsibleSection(View header, TextView toggle, View content) {
+        final boolean[] expanded = {false};
+        content.setVisibility(View.GONE);
+        toggle.setText(R.string.home_section_expand);
+        View.OnClickListener listener = v -> {
+            HapticHelper.tick(v);
+            expanded[0] = !expanded[0];
+            content.setVisibility(expanded[0] ? View.VISIBLE : View.GONE);
+            toggle.setText(expanded[0]
+                    ? R.string.home_section_collapse : R.string.home_section_expand);
+            if (!expanded[0]) {
+                binding.scrollHome.post(() -> {
+                    if (binding != null) {
+                        binding.scrollHome.smoothScrollTo(0, Math.max(0, header.getTop() - 16));
+                    }
+                });
+            }
+        };
+        header.setOnClickListener(listener);
+        toggle.setOnClickListener(listener);
     }
 
     private void toggleModesExpanded(boolean scrollToHeaderOnCollapse) {
@@ -364,72 +416,13 @@ public class HomeFragment extends Fragment {
     }
 
     private void showIntimacyPreferenceDialog() {
-        IntimacyPreferenceManager manager = container.intimacyPreferenceManager;
-        java.util.Set<IntimacyPreferenceManager.Style> selected = manager.getSelectedStyles();
-        IntimacyPreferenceManager.Style[] styles = IntimacyPreferenceManager.Style.values();
-        int[] labelResources = {
-                R.string.intimacy_style_romantic,
-                R.string.intimacy_style_playful,
-                R.string.intimacy_style_sensory,
-                R.string.intimacy_style_imaginative
-        };
-        String[] labels = new String[styles.length];
-        boolean[] checked = new boolean[styles.length];
-        for (int i = 0; i < styles.length; i++) {
-            labels[i] = getString(labelResources[i]);
-            checked[i] = selected.contains(styles[i]);
-        }
-
-        int padding = Math.round(16f * getResources().getDisplayMetrics().density);
-        android.widget.LinearLayout content = new android.widget.LinearLayout(requireContext());
-        content.setOrientation(android.widget.LinearLayout.VERTICAL);
-        content.setPadding(padding, padding, padding, 0);
-
-        android.widget.TextView description = new android.widget.TextView(requireContext());
-        description.setText(R.string.intimacy_preferences_body);
-        description.setTextColor(resolveThemeColor(R.attr.velvetTextMuted));
-        description.setTextSize(14f);
-        description.setPadding(padding, padding, padding, padding);
-        description.setBackgroundResource(R.drawable.bg_card_velvet);
-        content.addView(description, new android.widget.LinearLayout.LayoutParams(
-                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
-
-        MaterialCheckBox[] checkBoxes = new MaterialCheckBox[styles.length];
-        for (int i = 0; i < styles.length; i++) {
-            MaterialCheckBox checkBox = new MaterialCheckBox(requireContext());
-            checkBox.setText(labels[i]);
-            checkBox.setTextColor(resolveThemeColor(R.attr.velvetTextPrimary));
-            checkBox.setChecked(checked[i]);
-            checkBoxes[i] = checkBox;
-            android.widget.LinearLayout.LayoutParams params =
-                    new android.widget.LinearLayout.LayoutParams(
-                            ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
-            params.topMargin = Math.round(4f * getResources().getDisplayMetrics().density);
-            content.addView(checkBox, params);
-        }
-
-        android.widget.ScrollView scrollView = new android.widget.ScrollView(requireContext());
-        scrollView.addView(content);
-        new MaterialAlertDialogBuilder(requireContext())
-                .setTitle(R.string.intimacy_preferences_title)
-                .setView(scrollView)
-                .setNegativeButton(android.R.string.cancel, null)
-                .setPositiveButton(R.string.intimacy_preferences_save, (dialog, which) -> {
-                    java.util.EnumSet<IntimacyPreferenceManager.Style> chosen =
-                            java.util.EnumSet.noneOf(IntimacyPreferenceManager.Style.class);
-                    for (int i = 0; i < styles.length; i++) {
-                        if (checkBoxes[i].isChecked()) chosen.add(styles[i]);
-                    }
-                    if (!manager.saveSelectedStyles(chosen)) {
-                        Toast.makeText(requireContext(), R.string.intimacy_preferences_save_failed,
-                                Toast.LENGTH_LONG).show();
-                        return;
-                    }
-                    renderGameModesList();
-                    Toast.makeText(requireContext(), R.string.intimacy_preferences_saved,
-                            Toast.LENGTH_SHORT).show();
-                })
-                .show();
+        // 使用可编辑/可删除的偏好弹窗（替代旧的一次性 CheckBox 弹窗）。
+        getChildFragmentManager().setFragmentResultListener(
+                com.velvet.couplesgame.ui.settings.IntimacyPreferencesDialogFragment.RESULT_KEY,
+                getViewLifecycleOwner(), (key, result) -> renderGameModesList());
+        com.velvet.couplesgame.ui.settings.IntimacyPreferencesDialogFragment.newInstance()
+                .show(getChildFragmentManager(),
+                        com.velvet.couplesgame.ui.settings.IntimacyPreferencesDialogFragment.TAG);
     }
 
     private int resolveThemeColor(int attrId) {
@@ -607,7 +600,7 @@ public class HomeFragment extends Fragment {
                 ? R.string.tonight_note_saved_toast
                 : R.string.tonight_note_empty_today);
         binding.btnTonightNoteOpen.setText(writtenToday
-                ? R.string.tonight_note_history_title
+                ? R.string.tonight_note_edit
                 : R.string.tonight_note_save);
     }
 

@@ -230,9 +230,12 @@ public class DateNightSessionEngine {
     private List<TaskCard> buildPool(int cap, boolean requirePreferredTag) {
         List<TaskCard> result = new ArrayList<>();
         for (TaskCard card : allCards) {
-            if (card.tier > cap) continue;
+            // User-authored cards stay available at every stage/heat; HARD_NO still applies.
+            if (!card.isCustom) {
+                if (card.tier > cap) continue;
+                if (requirePreferredTag && !matchesPreference(card)) continue;
+            }
             if (consentFilter != null && !consentFilter.isAllowed(card.tags)) continue;
-            if (requirePreferredTag && !matchesPreference(card)) continue;
             result.add(card);
         }
         return result;

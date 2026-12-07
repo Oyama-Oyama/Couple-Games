@@ -1,0 +1,794 @@
+{
+  "ideas": [
+    {
+      "id": "en_d001",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "If we could keep only one small habit between us, which one should stay?"
+    },
+    {
+      "id": "en_d002",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "When did you last feel truly heard by me?"
+    },
+    {
+      "id": "en_d003",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "When you are stressed, what should I do instead of what should I say?"
+    },
+    {
+      "id": "en_d004",
+      "tier": 1,
+      "tags": [
+        "deep_talk",
+        "playful"
+      ],
+      "text": "Describe us in three words, then explain one of them."
+    },
+    {
+      "id": "en_d005",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "What do I think you do not mind, that you actually mind a lot?"
+    },
+    {
+      "id": "en_d006",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "If we took one day off together, how would you spend it? No work allowed."
+    },
+    {
+      "id": "en_d007",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "Which strength of yours do you most want me to remember?"
+    },
+    {
+      "id": "en_d008",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "What have you wanted to tell me but never found the right moment for?"
+    },
+    {
+      "id": "en_d009",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "Which habit of ours do you hope is still here next year?"
+    },
+    {
+      "id": "en_d010",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "The first time we were alone together, what were you actually thinking?"
+    },
+    {
+      "id": "en_d011",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "Which apology works for you: naming it, repairing it, or not repeating it?"
+    },
+    {
+      "id": "en_d012",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "If you could teach me one thing that makes you comfortable, what is it?"
+    },
+    {
+      "id": "en_d013",
+      "tier": 1,
+      "tags": [
+        "playful",
+        "deep_talk"
+      ],
+      "text": "Pick a song for us now, and another for the year you hope we have."
+    },
+    {
+      "id": "en_d014",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "What shared experience was most worth the money?"
+    },
+    {
+      "id": "en_d015",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "When you need to be alone, how should I cooperate?"
+    },
+    {
+      "id": "en_d016",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "Describe one corner of a home you would want us to have."
+    },
+    {
+      "id": "en_d017",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "Which walk or trip would you take with me again?"
+    },
+    {
+      "id": "en_d018",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "How should we mark an anniversary: loud, quiet, or not at all?"
+    },
+    {
+      "id": "en_d019",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "If our relationship were one text message, what would it say?"
+    },
+    {
+      "id": "en_d020",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "Which small thing I did recently mattered more than I realized?"
+    },
+    {
+      "id": "en_d021",
+      "tier": 2,
+      "tags": [
+        "playful",
+        "indoor"
+      ],
+      "text": "Trade a private signal only we know, and see if the other can answer it."
+    },
+    {
+      "id": "en_d022",
+      "tier": 2,
+      "tags": [
+        "playful"
+      ],
+      "text": "Each write one thing you want praised tonight, then say it out loud."
+    },
+    {
+      "id": "en_d023",
+      "tier": 2,
+      "tags": [
+        "eye_contact"
+      ],
+      "text": "Hold eye contact for twenty seconds. Whoever laughs first shares a truth."
+    },
+    {
+      "id": "en_d024",
+      "tier": 2,
+      "tags": [
+        "playful",
+        "deep_talk"
+      ],
+      "text": "Imitate how the other comforts you, in their voice."
+    },
+    {
+      "id": "en_d025",
+      "tier": 2,
+      "tags": [
+        "indoor",
+        "playful"
+      ],
+      "text": "Leave one light on and each share the best thirty seconds of today."
+    },
+    {
+      "id": "en_d026",
+      "tier": 2,
+      "tags": [
+        "playful"
+      ],
+      "text": "Name one thing the other wore that you quietly liked, and why."
+    },
+    {
+      "id": "en_d027",
+      "tier": 2,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "If we confessed again, which line would you change and which would you keep?"
+    },
+    {
+      "id": "en_d028",
+      "tier": 2,
+      "tags": [
+        "playful",
+        "indoor"
+      ],
+      "text": "List three things we can do together next week in under an hour."
+    },
+    {
+      "id": "en_d029",
+      "tier": 2,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "What do you think I misunderstand about you the most?"
+    },
+    {
+      "id": "en_d030",
+      "tier": 2,
+      "tags": [
+        "playful"
+      ],
+      "text": "Swap wallpapers for a minute and explain why you chose yours."
+    },
+    {
+      "id": "en_d031",
+      "tier": 2,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "What kind of touch, if any, helps you relax? You can describe it without demonstrating."
+    },
+    {
+      "id": "en_d032",
+      "tier": 2,
+      "tags": [
+        "eye_contact",
+        "playful"
+      ],
+      "text": "One says \"I want\". The other may only answer \"yes\" or \"a different one\". Five rounds."
+    },
+    {
+      "id": "en_d033",
+      "tier": 2,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "After we argue, what is the first sentence you actually need?"
+    },
+    {
+      "id": "en_d034",
+      "tier": 2,
+      "tags": [
+        "playful",
+        "indoor"
+      ],
+      "text": "Give tonight a movie title and a one-line poster."
+    },
+    {
+      "id": "en_d035",
+      "tier": 2,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "If we kept one kind of date, would it be a meal, a walk, or staying in?"
+    },
+    {
+      "id": "en_d036",
+      "tier": 2,
+      "tags": [
+        "playful"
+      ],
+      "text": "Take turns naming one good detail about the other today. No repeats."
+    },
+    {
+      "id": "en_d037",
+      "tier": 2,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "Name one thing you want me to initiate, and one you want me to do less."
+    },
+    {
+      "id": "en_d038",
+      "tier": 2,
+      "tags": [
+        "indoor",
+        "playful"
+      ],
+      "text": "Make a two-person snack from whatever is already in the kitchen. Ten minutes."
+    },
+    {
+      "id": "en_d039",
+      "tier": 2,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "Which sentence from a conversation of ours do you still remember exactly?"
+    },
+    {
+      "id": "en_d040",
+      "tier": 2,
+      "tags": [
+        "playful",
+        "deep_talk"
+      ],
+      "text": "Each name a skill you want us to learn. If they match, it is decided."
+    },
+    {
+      "id": "en_d041",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "What smell or sound from your childhood home do you wish I could know?"
+    },
+    {
+      "id": "en_d042",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "If a friend asked why we are still together, how should I answer?"
+    },
+    {
+      "id": "en_d043",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "What did you do that nobody thanked you for, and you still want seen?"
+    },
+    {
+      "id": "en_d044",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "Which moment in this relationship makes you feel safest?"
+    },
+    {
+      "id": "en_d045",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "If we finished only one shared goal this year, what should it be?"
+    },
+    {
+      "id": "en_d046",
+      "tier": 2,
+      "tags": [
+        "playful",
+        "indoor"
+      ],
+      "text": "Sit on the floor together for ten minutes. Talk, no screens."
+    },
+    {
+      "id": "en_d047",
+      "tier": 2,
+      "tags": [
+        "eye_contact"
+      ],
+      "text": "Look at each other and say one fond thing you usually skip."
+    },
+    {
+      "id": "en_d048",
+      "tier": 2,
+      "tags": [
+        "playful"
+      ],
+      "text": "Each imitate one small gesture that is unmistakably the other."
+    },
+    {
+      "id": "en_d049",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "How should I introduce you: by role, by character, or by our story?"
+    },
+    {
+      "id": "en_d050",
+      "tier": 2,
+      "tags": [
+        "deep_talk",
+        "playful"
+      ],
+      "text": "Guess one thing you think the other dislikes. Check it immediately."
+    },
+    {
+      "id": "en_d051",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "Which silence feels fine, and which silence should I break first?"
+    },
+    {
+      "id": "en_d052",
+      "tier": 2,
+      "tags": [
+        "indoor",
+        "playful"
+      ],
+      "text": "Make one album page of us. One caption line per photo."
+    },
+    {
+      "id": "en_d053",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "What helps you trust me? Is there anything I could do to make that trust stronger?"
+    },
+    {
+      "id": "en_d054",
+      "tier": 2,
+      "tags": [
+        "playful"
+      ],
+      "text": "Trade compliments until one of you laughs."
+    },
+    {
+      "id": "en_d055",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "Which old pattern do you most want this relationship not to repeat?"
+    },
+    {
+      "id": "en_d056",
+      "tier": 2,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "Share one harmless small secret you have not told me yet."
+    },
+    {
+      "id": "en_d057",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "When I say \"I'm fine\", what do you wish I would do instead?"
+    },
+    {
+      "id": "en_d058",
+      "tier": 2,
+      "tags": [
+        "playful",
+        "indoor"
+      ],
+      "text": "Watch twenty minutes of a film neither of you finished, then swap reactions."
+    },
+    {
+      "id": "en_d059",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "How do you hope our friends would describe us?"
+    },
+    {
+      "id": "en_d060",
+      "tier": 2,
+      "tags": [
+        "eye_contact",
+        "playful"
+      ],
+      "text": "Press palms for thirty seconds. Whoever pulls away first tells a small story from today."
+    },
+    {
+      "id": "ai_dp_001",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "What is one small thing I do that makes you feel chosen, even on an ordinary day?"
+    },
+    {
+      "id": "ai_dp_002",
+      "tier": 2,
+      "tags": [
+        "deep_talk",
+        "indoor"
+      ],
+      "text": "When do you feel closest to me: during sex, right after, or in the quiet minutes in between?"
+    }
+  ],
+  "dates": [
+    {
+      "id": "en_dp_c01",
+      "category": "ritual",
+      "tier": 1,
+      "durationMin": 40,
+      "tags": [
+        "indoor",
+        "deep_talk"
+      ],
+      "title": "Write this year's three good things on one page",
+      "detail": "Three each. Read them aloud and circle one you want again next year."
+    },
+    {
+      "id": "en_dp_c02",
+      "category": "indoor",
+      "tier": 1,
+      "durationMin": 60,
+      "tags": [
+        "indoor",
+        "playful"
+      ],
+      "title": "Cook dinner from whatever is already at home",
+      "detail": "Check the fridge together, then split the work. A failed dish still counts."
+    },
+    {
+      "id": "en_dp_c03",
+      "category": "outdoor",
+      "tier": 1,
+      "durationMin": 50,
+      "tags": [
+        "outdoor",
+        "deep_talk"
+      ],
+      "title": "Walk a street you never take after work",
+      "detail": "No hurry. Stop when you want and tell one thing you did not say today."
+    },
+    {
+      "id": "en_dp_c04",
+      "category": "culture",
+      "tier": 1,
+      "durationMin": 70,
+      "tags": [
+        "indoor",
+        "playful"
+      ],
+      "title": "Write each other a one-page user manual",
+      "detail": "How to greet you, how to comfort you, and when you need space."
+    },
+    {
+      "id": "en_dp_c05",
+      "category": "ritual",
+      "tier": 1,
+      "durationMin": 30,
+      "tags": [
+        "indoor",
+        "eye_contact"
+      ],
+      "title": "Thirty minutes, notifications off, one hot drink",
+      "detail": "Phones face down. Whoever picks one up makes the next round."
+    },
+    {
+      "id": "en_dp_c06",
+      "category": "getaway",
+      "tier": 2,
+      "durationMin": 180,
+      "tags": [
+        "outdoor",
+        "playful"
+      ],
+      "title": "Go somewhere an hour away without looking it up",
+      "detail": "Decide food when you arrive. Getting lost is part of the plan."
+    },
+    {
+      "id": "en_dp_c07",
+      "category": "dining",
+      "tier": 1,
+      "durationMin": 80,
+      "tags": [
+        "indoor",
+        "deep_talk"
+      ],
+      "title": "Recreate a dish the other loved as a child",
+      "detail": "They only describe the taste. You try to make it."
+    },
+    {
+      "id": "en_dp_c08",
+      "category": "culture",
+      "tier": 2,
+      "durationMin": 90,
+      "tags": [
+        "indoor",
+        "playful"
+      ],
+      "title": "Swap your top-five films",
+      "detail": "Each recommends one. Tonight you only watch the opening of one."
+    },
+    {
+      "id": "en_dp_c09",
+      "category": "ritual",
+      "tier": 1,
+      "durationMin": 25,
+      "tags": [
+        "indoor",
+        "deep_talk"
+      ],
+      "title": "Write to next year's us and open it on the anniversary",
+      "detail": "Do not check each other's words. Store them in the same place."
+    },
+    {
+      "id": "en_dp_c10",
+      "category": "outdoor",
+      "tier": 1,
+      "durationMin": 45,
+      "tags": [
+        "outdoor",
+        "playful"
+      ],
+      "title": "Buy an inexpensive bunch of flowers and put them in a cup",
+      "detail": "The other person picks the color. No phones on the way."
+    },
+    {
+      "id": "en_dp_c11",
+      "category": "indoor",
+      "tier": 2,
+      "durationMin": 50,
+      "tags": [
+        "indoor",
+        "playful"
+      ],
+      "title": "Build a blanket camp in the living room",
+      "detail": "Pillows, one lamp, and snacks. That is the whole venue."
+    },
+    {
+      "id": "en_dp_c12",
+      "category": "dining",
+      "tier": 2,
+      "durationMin": 100,
+      "tags": [
+        "indoor",
+        "deep_talk"
+      ],
+      "title": "One orders, the other cooks",
+      "detail": "Three dishes at most. End with one honest sentence each."
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "en_rp_c01",
+      "tier": 1,
+      "tags": [
+        "roleplay",
+        "deep_talk"
+      ],
+      "title": "The last reader at the bookshop",
+      "subtitle": "Closing time, and neither of you is in a hurry",
+      "leadRole": "bookseller",
+      "partnerRole": "reader sheltering from the rain",
+      "acts": [
+        {
+          "actTitle": "Act 1 · The lock",
+          "durationSec": 40,
+          "direction": "{lead} tells {partner} the shop closes in ten minutes, and offers to find one book for tonight.",
+          "whisperLine": "\"It is still raining. I can lock up later if you are not in a rush.\""
+        },
+        {
+          "actTitle": "Act 2 · The same page",
+          "durationSec": 40,
+          "direction": "Stand by the same shelf. The reader opens a book to any page, and {lead} reads one line aloud.",
+          "whisperLine": "\"Does this line sound like the one we have not said yet?\""
+        },
+        {
+          "actTitle": "Act 3 · The library card",
+          "durationSec": 30,
+          "direction": "{partner} decides whether to leave a way to meet again, in one line only.",
+          "whisperLine": "\"Take the book. Next time it rains, bring it back.\""
+        }
+      ]
+    },
+    {
+      "id": "en_rp_c02",
+      "tier": 2,
+      "tags": [
+        "roleplay",
+        "playful",
+        "indoor"
+      ],
+      "title": "A restaurant with one table",
+      "subtitle": "Tonight the menu is written by the chef and the only guest",
+      "leadRole": "chef",
+      "partnerRole": "only guest",
+      "acts": [
+        {
+          "actTitle": "Act 1 · The order",
+          "durationSec": 40,
+          "direction": "{lead} asks {partner} to order an imaginary dish in three words.",
+          "whisperLine": "\"It is not on the menu. If you can name it, I will try.\""
+        },
+        {
+          "actTitle": "Act 2 · The tasting",
+          "durationSec": 40,
+          "direction": "{lead} offers a real snack with eyes closed. The other guesses what it is.",
+          "whisperLine": "\"Wrong is allowed. The one who misses shares one good thing from today.\""
+        },
+        {
+          "actTitle": "Act 3 · Closing",
+          "durationSec": 30,
+          "direction": "Clear up together and decide whether this counted as a date.",
+          "whisperLine": "\"Come back tomorrow? I will keep the table.\""
+        }
+      ]
+    },
+    {
+      "id": "en_rp_c03",
+      "tier": 1,
+      "tags": [
+        "roleplay",
+        "deep_talk"
+      ],
+      "title": "The wrong suitcase",
+      "subtitle": "Arrivals hall, two bags that look the same",
+      "leadRole": "traveler just landed",
+      "partnerRole": "traveler just landed",
+      "acts": [
+        {
+          "actTitle": "Act 1 · The zip",
+          "durationSec": 35,
+          "direction": "{lead} checks the bag and finds something that is clearly the other's, using a real nearby object.",
+          "whisperLine": "\"This is not mine. How far did you get in that book?\""
+        },
+        {
+          "actTitle": "Act 2 · The same ride",
+          "durationSec": 40,
+          "direction": "Sit together waiting for the next ride and each name one thing you hoped this trip would be.",
+          "whisperLine": "\"If you are also on your own, want something warm first?\""
+        },
+        {
+          "actTitle": "Act 3 · Returned",
+          "durationSec": 30,
+          "direction": "{partner} gives the bag back and decides whether to make a real plan to meet again.",
+          "whisperLine": "\"The bag is yours. The name, if you want to give it, I will take it.\""
+        }
+      ]
+    },
+    {
+      "id": "en_rp_c04",
+      "tier": 2,
+      "tags": [
+        "roleplay",
+        "indoor",
+        "playful"
+      ],
+      "title": "Borrowing sugar",
+      "subtitle": "The hall light is out. Three minutes, unless invited",
+      "leadRole": "neighbor",
+      "partnerRole": "the one who just got home",
+      "acts": [
+        {
+          "actTitle": "Act 1 · The knock",
+          "durationSec": 30,
+          "direction": "{lead} stands at the \"door\" and asks to borrow something that is actually in the kitchen.",
+          "whisperLine": "\"The light is out. Three minutes, unless you ask me to stay.\""
+        },
+        {
+          "actTitle": "Act 2 · The kitchen",
+          "durationSec": 40,
+          "direction": "{partner} leads the way and tells one small thing about the day.",
+          "whisperLine": "\"The sugar is here. If you are staying, tell me how today went.\""
+        },
+        {
+          "actTitle": "Act 3 · Returning it",
+          "durationSec": 30,
+          "direction": "Agree on a real time to \"return the sugar\".",
+          "whisperLine": "\"Weekend, then. I will bring something. It will not be a loan anymore.\""
+        }
+      ]
+    }
+  ]
+}

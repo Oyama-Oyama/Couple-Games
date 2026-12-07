@@ -77,7 +77,7 @@ public class PaywallDialogFragment extends DialogFragment implements PlayBilling
 
         binding.btnPaywallRestore.setOnClickListener(v -> {
             HapticHelper.tick(v);
-            container.billingBridge.queryActiveEntitlements();
+            container.billingBridge.restorePurchases();
             Toast.makeText(requireContext(), R.string.paywall_restoring, Toast.LENGTH_SHORT).show();
         });
 
@@ -143,6 +143,19 @@ public class PaywallDialogFragment extends DialogFragment implements PlayBilling
         requireActivity().runOnUiThread(() ->
                 Toast.makeText(requireContext(), R.string.paywall_play_unavailable, Toast.LENGTH_SHORT).show()
         );
+    }
+
+    @Override
+    public void onRestoreFinished(boolean restored) {
+        if (!isAdded()) return;
+        requireActivity().runOnUiThread(() -> {
+            if (restored) {
+                Toast.makeText(requireContext(), R.string.paywall_unlocked_toast, Toast.LENGTH_SHORT).show();
+                notifyUnlockedAndDismiss();
+            } else {
+                Toast.makeText(requireContext(), R.string.paywall_restore_not_found, Toast.LENGTH_LONG).show();
+            }
+        });
     }
 
     @Override

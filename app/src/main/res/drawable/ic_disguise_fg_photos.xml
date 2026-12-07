@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- White photo card with a blue frame -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M36,31 H72 A5,5 0 0 1 77,36 V72 A5,5 0 0 1 72,77 H36 A5,5 0 0 1 31,72 V36 A5,5 0 0 1 36,31 Z"
+        android:strokeColor="#1A73E8"
+        android:strokeWidth="2.5" />
+    <!-- Sun -->
+    <path
+        android:fillColor="#FBBC04"
+        android:pathData="M63,44 m-5.5,0 a5.5,5.5 0 1,0 11,0 a5.5,5.5 0 1,0 -11,0" />
+    <!-- Hills -->
+    <path
+        android:fillColor="#34A853"
+        android:pathData="M37,71 L49,53 L59,66 L67,56 L73,71 Z" />
+    <path
+        android:fillColor="#66BB6A"
+        android:pathData="M37,72 L46,62 L54,70 L60,65 L66,72 Z" />
+</vector>

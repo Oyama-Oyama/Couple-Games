@@ -1,0 +1,342 @@
+[
+  {
+    "id": "pq_paper_note_01",
+    "propKey": "paper_note",
+    "tier": 1,
+    "durationSec": 60,
+    "tags": ["indoor", "playful"],
+    "texts": {
+      "zh": "各自写下一句藏在心里的话，折好递给对方，然后慢慢念出声，让这句话在你们之间停留一会儿。",
+      "en": "Each of you writes down a secret little feeling, folds it, and passes it over. Then read it aloud slowly, letting the words linger between you for a quiet moment.",
+      "es": "Cada quien escribe un sentimiento secreto, lo dobla y se lo pasa. Luego léelo en voz alta despacio, dejando que las palabras se queden un momento entre los dos.",
+      "fr": "Chacun écrit un petit secret, le plie et le tend à l'autre. Puis lis-le à voix haute, lentement, en laissant les mots rester un instant entre vous deux.",
+      "ja": "それぞれ胸にしまった気持ちを一枚に書き、折って相手に渡します。そしてゆっくり声に出して読み、その言葉を二人の間で少し留めてください。",
+      "ko": "각자 마음속에 담아둔 한마디를 종이에 적어 접어 건넨 뒤, 천천히 소리 내어 읽어 보세요. 그 말이 둘 사이에 잠시 머물게 하세요.",
+      "pt": "Cada um escreve um sentimento secreto, dobra o papel e passa para o outro. Depois leia em voz alta devagar, deixando as palavras ficarem um instante entre vocês.",
+      "zh_tw": "各自寫下一句藏在心裡的話，摺好遞給對方，再慢慢念出聲，讓這句話在你們之間停留一會兒。"
+    }
+  },
+  {
+    "id": "pq_paper_note_02",
+    "propKey": "paper_note",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": ["indoor", "playful", "eye_contact"],
+    "texts": {
+      "zh": "一个人随手写几个字，另一个人猜猜这是谁的字迹、写的时候是什么心情，猜对了就交换角色再来一轮。",
+      "en": "One of you scribbles a few words, and the other guesses whose handwriting it is and the mood behind it. Swap roles and go again when the guess is right.",
+      "es": "Uno escribe unas palabras rápidas y el otro adivina de quién es la letra y con qué ánimo se escribieron. Si aciertan, cambian de rol y repiten.",
+      "fr": "L'un griffonne quelques mots, l'autre devine de qui est l'écriture et quelle humeur s'y cache. Si la réponse est juste, on échange les rôles et on recommence.",
+      "ja": "片方が適当に数文字書き、もう片方が誰の字か、どんな気持ちで書いたかを当てます。当たったら役割を入れ替えてもう一度。",
+      "ko": "한 사람이 글자 몇 개를 휘갈겨 쓰면 다른 사람이 누구의 글씨인지, 어떤 마음으로 썼는지 맞혀 보세요. 맞히면 역할을 바꿔 다시 해요.",
+      "pt": "Um rabisca algumas palavras e o outro advinha de quem é a letra e qual era o humor ao escrever. Se acertar, troquem de vez e repitam.",
+      "zh_tw": "一個人隨手寫幾個字，另一個人猜猜這是誰的字跡、寫的時候是什麼心情，猜對了就交換角色再來一輪。"
+    }
+  },
+  {
+    "id": "pq_paper_note_03",
+    "propKey": "paper_note",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": ["indoor", "eye_contact"],
+    "texts": {
+      "zh": "回忆你们第一次互写小纸条的情景，那时写了什么、当时的心跳，讲给对方听，看彼此记不记得同一个细节。",
+      "en": "Recall the first little note you ever passed each other — what it said and how your heart raced. Tell each other and see if you remember the same small detail.",
+      "es": "Recuerden la primera notita que se pasaron: qué decía y cómo latía el corazón. Cuéntenselo y vean si recuerdan el mismo detalle.",
+      "fr": "Rappelez-vous le premier petit mot échangé : ce qu'il disait et votre cœur qui battait. Racontez-le vous et voyez si vous vous souvenez du même détail.",
+      "ja": "初めて書き合った小さな走り書きを思い出して。何を書いたか、どんなに胸が高鳴ったかを話し合い、同じ細部を覚えているか確かめましょう。",
+      "ko": "처음 주고받은 쪽지를 떠올려 보세요. 뭐라고 썼는지, 심장이 얼마나 뛰었는지 이야기하고 같은 디테일을 기억하는지 확인해요.",
+      "pt": "Lembrem do primeiro bilhetinho que trocaram — o que dizia e como o coração acelerou. Contem um ao outro e vejam se lembram do mesmo detalhe.",
+      "zh_tw": "回想你們第一次互寫小紙條的情景，那時寫了什麼、當時的心跳，講給對方聽，看彼此記不記得同一個細節。"
+    }
+  },
+  {
+    "id": "pq_paper_note_04",
+    "propKey": "paper_note",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": ["indoor", "eye_contact"],
+    "texts": {
+      "zh": "不说话，只用眼神交流，把一张便签慢慢折成你喜欢的形状，折好后轻轻推到对方面前，看对方会不会笑。",
+      "en": "Without a word, using only your eyes, slowly fold a note into a shape you love. When it's done, slide it gently in front of your partner and watch if they smile.",
+      "es": "Sin decir una palabra, solo con la mirada, dobla despacio una nota hasta darle una forma que te guste. Al terminar, deslízala suavemente frente a tu pareja y mira si sonríe.",
+      "fr": "Sans un mot, seulement par le regard, plie lentement un mot pour lui donner une forme qui te plaît. Puis fais-le glisser doucement devant ton partenaire et regarde s'il sourit.",
+      "ja": "言葉を交わさず、目だけで伝えながら、便笺を好きな形にゆっくり折ります。折り終えたら相手の前にそっと滑らせ、笑顔が浮かぶか見てください。",
+      "ko": "말 없이 눈빛만 주고받으며 종이를 좋아하는 모양으로 천천히 접어요. 다 접으면 상대 앞에 살짝 밀어 주고, 웃는지 지켜보세요.",
+      "pt": "Sem dizer nada, só com o olhar, dobre devagar um bilhete até formar um formato que você gosta. Ao terminar, deslize suavemente até seu parceiro e veja se ele sorri.",
+      "zh_tw": "不說話，只用眼神交流，把一張便簽慢慢摺成你喜歡的形狀，摺好後輕輕推到對方面前，看對方會不會笑。"
+    }
+  },
+  {
+    "id": "pq_paper_note_05",
+    "propKey": "paper_note",
+    "tier": 1,
+    "durationSec": 90,
+    "tags": ["indoor", "playful"],
+    "texts": {
+      "zh": "在一张便签上写下爱情故事的第一句，传给对方接一句，再传回来你接着写，看看这个小故事最后会走到哪里。",
+      "en": "Write the first line of a love story on a note and pass it over. Your partner adds a line and passes it back, and you keep going to see where the little tale ends up.",
+      "es": "Escribe la primera línea de una historia de amor en una nota y pásala. Tu pareja añade otra y te la devuelve; sigan para ver cómo termina el cuento.",
+      "fr": "Écris la première phrase d'une histoire d'amour sur un mot et tends-le. Ton partenaire ajoute une phrase et te le rend ; continuez pour voir où mène ce petit récit.",
+      "ja": "恋物語の一文を便笺に書いて渡します。相手が一文足して返してくるので、さらに続けて、この小さな物語がどう終わるか見てみましょう。",
+      "ko": "연애 이야기의 첫 문장을 쪽지에 써서 건네요. 상대가 한 줄을 이어 써서 돌려주면 계속 이어 가며 이야기가 어디로 흘러가는지 보세요.",
+      "pt": "Escreva a primeira linha de uma história de amor num bilhete e passe. Seu parceiro acrescenta uma linha e devolve; continue para ver onde essa pequena história termina.",
+      "zh_tw": "在一張便簽上寫下愛情故事的第一句，傳給對方接一句，再傳回來你接著寫，看看這個小故事最後會走到哪裡。"
+    }
+  },
+  {
+    "id": "pq_paper_note_06",
+    "propKey": "paper_note",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": ["indoor", "playful"],
+    "texts": {
+      "zh": "把便签折好几层，在其中一道折痕里偷偷印一个唇印，让对方慢慢展开，找找那个藏在纸里的小小印记在哪里。",
+      "en": "Fold a note several times and secretly press a lipstick kiss into one crease. Let your partner unfold it slowly and hunt for the tiny mark hiding inside the paper.",
+      "es": "Dobra una nota varias veces y presiona en secreto un beso de labios en un pliegue. Deja que tu pareja la despliegue despacio y busque la pequeña marca escondida.",
+      "fr": "Plie un mot plusieurs fois et presse secrètement un baiser rouge dans un pli. Laisse ton partenaire le déplier lentement et chercher la petite trace cachée dans le papier.",
+      "ja": "便笺を何重にも折り、ある折り目にこっそり口紅のキスを押します。相手にゆっくり開かせ、紙の中に隠れた小さな印を見つけさせましょう。",
+      "ko": "쪽지를 여러 번 접어 접힌 자국 하나에 몰래 립스틱 키스를 남겨요. 상대가 천천히 펼치며 종이 속에 숨은 작은 자국을 찾아 보게 하세요.",
+      "pt": "Dobre um bilhete várias vezes e pressione secretamente um beijo de batom numa dobra. Deixe seu parceiro desdobrar devagar e procurar a pequena marca escondida no papel.",
+      "zh_tw": "把便簽摺好幾層，在其中一道摺痕裡偷偷印一個唇印，讓對方慢慢展開，找找那個藏在紙裡的小小印記在哪裡。"
+    }
+  },
+  {
+    "id": "pq_paper_note_07",
+    "propKey": "paper_note",
+    "tier": 2,
+    "durationSec": 60,
+    "tags": ["indoor", "blindfold", "playful"],
+    "texts": {
+      "zh": "在有淡淡香气的纸上写一句情话，蒙住对方的眼睛，一边念一边让对方猜纸上的香味是花是果，猜中了就把这句情话送给对方。",
+      "en": "Write a sweet line on lightly scented paper. Blindfold your partner and, as you read it, have them guess whether the scent is floral or fruity. Get it right and the line is theirs to keep.",
+      "es": "Escribe una frase tierna en papel con un aroma suave. Venda los ojos a tu pareja y, mientras lees, pídele que adivine si el aroma es floral o frutal. Si acierta, la frase es suya.",
+      "fr": "Écris une phrase douce sur un papier légèrement parfumé. Bande les yeux de ton partenaire et, en lisant, fais-lui deviner si le parfum est floral ou fruité. S'il devine juste, la phrase est à lui.",
+      "ja": "ほのかに香る紙に甘い一言を書き、目隠しした相手に読みながら、その香りが花か果実か当てさせます。当たったらその一言をプレゼント。",
+      "ko": "은은하게 향이 나는 종이에 다정한 한 줄을 쓰고, 상대의 눈을 가린 채 읽어 주세요. 꽃 향기인지 과일 향기인지 맞히면 그 문장을 선물해요.",
+      "pt": "Escreva uma frase doce num papel levemente perfumado. Vende os olhos do seu parceiro e, ao ler, peça para adivinhar se o aroma é floral ou frutado. Se acertar, a frase é dele.",
+      "zh_tw": "在有淡淡香氣的紙上寫一句情話，矇住對方的眼睛，一邊念一邊讓對方猜紙上的香味是花是果，猜中了就把這句情話送給對方。"
+    }
+  },
+  {
+    "id": "pq_paper_note_08",
+    "propKey": "paper_note",
+    "tier": 2,
+    "durationSec": 60,
+    "tags": ["indoor", "playful"],
+    "texts": {
+      "zh": "跟着轻轻拍手的节奏互传便签，每一轮把节奏稍微加快，写上一个字再传回去，看你们能不能跟上越来越快的心跳。",
+      "en": "Pass a note back and forth in time with a soft handclap, quickening the rhythm each round and adding one word before passing it on. See if you can keep up with your racing hearts.",
+      "es": "Pásense una nota al compás de un aplauso suave, acelerando el ritmo en cada vuelta y añadiendo una palabra antes de devolverla. Vean si siguen el latido cada vez más rápido.",
+      "fr": "Faites circuler un mot au rythme d'un léger battement de mains, en accélérant à chaque tour et en ajoutant un mot avant de le rendre. Voyez si vous suivez vos cœurs de plus en plus rapides.",
+      "ja": "軽く手を拍子を取りながら便笺を行き来させ、毎回少しずつ速くして、一言書き添えて渡します。高まる鼓動についていけるか試しましょう。",
+      "ko": "가볍게 박수를 치며 리듬에 맞춰 쪽지를 주고받고, 매 라운드마다 조금씩 빨라지게 해요. 한 단어를 적어 건네며 빨라지는 심장 박동을 따라가 보세요.",
+      "pt": "Passem um bilhete no compasso de leves palmas, acelerando a cada rodada e acrescentando uma palavra antes de devolver. Vejam se acompanham os corações cada vez mais rápidos.",
+      "zh_tw": "跟著輕輕拍手的節奏互傳便簽，每一輪把節奏稍微加快，寫上一個字再傳回去，看你們能不能跟上愈來愈快的心跳。"
+    }
+  },
+  {
+    "id": "pq_paper_note_09",
+    "propKey": "paper_note",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": ["indoor", "blindfold"],
+    "texts": {
+      "zh": "蒙上眼睛，摸一摸几张不同的纸：光滑的、粗糙的、压花的，描述摸起来的感觉，再猜哪一张最适合写下心里话。",
+      "en": "Blindfolded, feel several papers — silky, rough, embossed — and describe how each one feels. Then guess which would be the perfect one to write your innermost thoughts on.",
+      "es": "Con los ojos vendados, toca varios papeles — sedoso, áspero, con relieve — y describe cómo se siente cada uno. Luego adivina cuál sería ideal para escribir lo más íntimo.",
+      "fr": "Les yeux bandés, touchez plusieurs papiers — satiné, rugueux, gaufré — et décrivez la sensation de chacun. Puis devinez lequel serait parfait pour écrire vos pensées les plus intimes.",
+      "ja": "目隠しをして、つるつる・ざらざら・エンボス加工の紙を触り、それぞれの手触りを描写します。そしてどれが本音を書くのに一番合うか当てましょう。",
+      "ko": "눈을 가리고 매끈한 종이, 거친 종이, 양각 종이를 만져 보며 각 느낌을 묘사해요. 그러고 나서 속마음을 적기에 가장 어울리는 종이가 어느 것인지 맞혀 보세요.",
+      "pt": "De olhos vendados, apalhe vários papéis — sedoso, áspero, em relevo — e descreva como cada um parece. Depois adivinhe qual seria perfeito para escrever seus pensamentos mais íntimos.",
+      "zh_tw": "矇上眼睛，摸一摸幾張不同的紙：光滑的、粗糙的、壓花的，描述摸起來的感覺，再猜哪一張最適合寫下心裡話。"
+    }
+  },
+  {
+    "id": "pq_paper_note_10",
+    "propKey": "paper_note",
+    "tier": 2,
+    "durationSec": 60,
+    "tags": ["indoor", "playful"],
+    "texts": {
+      "zh": "在一张小便签上写下一个甜甜的字，念给对方听的同时，喂对方一小块巧克力，让甜味和这句话一起留在唇齿之间。",
+      "en": "Write a sweet word on a little note. As you read it aloud, feed your partner a small piece of chocolate, letting the sweetness and the word linger together on their lips.",
+      "es": "Escribe una palabra dulce en una notita. Mientras la lees en voz alta, dale a tu pareja un trocito de chocolate para que el dulzor y la palabra se queden juntos en sus labios.",
+      "fr": "Écris un mot doux sur un petit papier. En le lisant à voix haute, donne à ton partenaire un morceau de chocolat, pour que la douceur et le mot restent ensemble sur ses lèvres.",
+      "ja": "小さな便笺に甘い言葉を書き、声に出しながら相手にチョコレートを一口食べさせます。甘さとその言葉を唇の上で一緒に留めてもらいましょう。",
+      "ko": "작은 쪽지에 달콤한 단어를 쓰고, 읽어 주면서 상대에게 초콜릿 한 조각을 먹여 주세요. 달콤함과 그 말이 입술 위에 함께 남도록 해요.",
+      "pt": "Escreva uma palavra doce num bilhetinho. Ao ler em voz alta, dê ao seu parceiro um pedacinho de chocolate, deixando a doçura e a palavra ficarem juntas em seus lábios.",
+      "zh_tw": "在一張小便簽上寫下一個甜甜的字，念給對方聽的同時，餵對方一小塊巧克力，讓甜味和這句話一起留在唇齒之間。"
+    }
+  },
+  {
+    "id": "pq_paper_note_11",
+    "propKey": "paper_note",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "用指尖在对方掌心一笔一画写下对方的名字，像在皮肤上折一封看不见的信，写完后轻轻握住手，问对方猜到没有。",
+      "en": "With your fingertip, write your partner's name stroke by stroke on their palm, as if folding an invisible note onto their skin. When finished, close your hand gently over theirs and ask if they guessed.",
+      "es": "Con la yema del dedo, escribe el nombre de tu pareja trazo a trazo en su palma, como si doblaras una nota invisible sobre su piel. Al terminar, cierra suavemente tu mano sobre la suya y pregunta si lo adivinó.",
+      "fr": "Du bout du doigt, écris le prénom de ton partenaire trait par trait dans sa paume, comme si tu pliais un mot invisible sur sa peau. Puis referme doucement ta main sur la sienne et demande s'il a deviné.",
+      "ja": "指先で相手の名前を一画ずつ手のひらに書き、肌に見えない手紙を折り込むようにします。書き終えたらそっと手を包み、当てられたか聞いてみましょう。",
+      "ko": "손끝으로 상대의 이름을 획으로 하나씩 손바닥에 써 주세요. 보이지 않는 쪽지를 피부에 접어 넣듯이요. 다 쓰면 손을 살짝 감싸고 맞혔는지 물어보세요.",
+      "pt": "Com a ponta do dedo, escreva o nome do seu parceiro traço a traço na palma dele, como se dobrasse um bilhete invisível sobre a pele. Ao terminar, feche suavemente sua mão sobre a dele e pergunte se adivinhou.",
+      "zh_tw": "用指尖在對方掌心一筆一畫寫下對方的名字，像在皮膚上摺一封看不見的信，寫完後輕輕握住手，問對方猜到了沒有。"
+    }
+  },
+  {
+    "id": "pq_paper_note_12",
+    "propKey": "paper_note",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "physical_light", "playful"],
+    "texts": {
+      "zh": "把一张折好的便签悄悄放在对方的手背或脸颊旁，念出你藏它的位置线索，让对方找到后，在那个位置落下一个轻轻的吻。",
+      "en": "Slip a folded note onto the back of your partner's hand or near their cheek. Give a little clue to where you hid it, and once they find it, leave a soft kiss right on that spot.",
+      "es": "Desliza una nota doblada sobre el dorso de la mano de tu pareja o cerca de su mejilla. Da una pista de dónde la escondiste y, cuando la encuentre, deja un beso suave justo ahí.",
+      "fr": "Glisse un mot plié sur le dos de la main de ton partenaire ou près de sa joue. Donne un indice sur sa cachette et, quand il le trouve, dépose un baiser doux exactement à cet endroit.",
+      "ja": "折った便笺を相手の手の甲や頬のそばにそっと置き、隠した場所のヒントを伝えます。見つけたら、その場所にそっとキスをしてください。",
+      "ko": "접은 쪽지를 상대의 손등이나 볼 옆에 살짝 놓고, 숨긴 곳에 대한 힌트를 줘요. 찾으면 그 자리에 부드러운 입맞춤을 남겨 주세요.",
+      "pt": "Deslize um bilhete dobrado para o dorso da mão do seu parceiro ou perto da bochecha. Dê uma pista de onde escondeu e, quando ele encontrar, deixe um beijo suave exatamente ali.",
+      "zh_tw": "把一張摺好的便簽悄悄放在對方的手背或臉頰旁，念出你藏它的位置線索，讓對方找到後，在那個位置落下一個輕輕的吻。"
+    }
+  },
+  {
+    "id": "pq_paper_note_13",
+    "propKey": "paper_note",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "把脸靠近对方的耳边，展开那张写满情话的便签，用几乎听不见的气声慢慢念，让呼吸和字句一起拂过耳畔。",
+      "en": "Lean close to your partner's ear, unfold the note full of sweet words, and read it in a near-whisper, letting your breath and the words brush over their ear together.",
+      "es": "Acércate al oído de tu pareja, despliega la nota llena de palabras tiernas y léela en un susurro casi inaudible, dejando que tu aliento y las palabras rocen su oído juntos.",
+      "fr": "Penche-toi près de l'oreille de ton partenaire, déplie le mot rempli de douceurs et lis-le dans un souffle presque inaudible, pour que ton haleine et les mots frôlent son oreille ensemble.",
+      "ja": "相手の耳元に顔を近づけ、甘い言葉で埋まった便笺を広げ、ほとんど聞こえないささやきで読みます。息と言葉が一緒に耳を撫でるように。",
+      "ko": "상대의 귓가에 얼굴을 가까이하고, 다정한 말로 가득한 쪽지를 펼쳐 거의 들리지 않는 속삭임으로 읽어 주세요. 숨결과 글자가 함께 귓불을 스치게 해요.",
+      "pt": "Chegue perto do ouvido do seu parceiro, desdobre o bilhete cheio de palavras doces e leia num sussurro quase inaudível, deixando sua respiração e as palavras roçarem a orelha juntas.",
+      "zh_tw": "把臉靠近對方的耳邊，展開那張寫滿情話的便簽，用幾乎聽不見的氣聲慢慢念，讓呼吸和字句一起拂過耳畔。"
+    }
+  },
+  {
+    "id": "pq_paper_note_14",
+    "propKey": "paper_note",
+    "tier": 3,
+    "durationSec": 90,
+    "tags": ["indoor", "physical_light", "blindfold"],
+    "texts": {
+      "zh": "蒙住眼睛，用指尖在对方背上慢慢写一个字，再让对方在你的背上写同一个字，看看你们的笔迹能不能对上，猜对就相视一笑。",
+      "en": "Blindfolded, write a single character slowly on your partner's back with your fingertip, then have them write the same one on yours. See if your strokes match and smile when you guess right.",
+      "es": "Con los ojos vendados, escribe despacio un carácter en la espalda de tu pareja con la yema del dedo y haz que escriba el mismo en la tuya. Vean si coinciden y sonrían si adivinan.",
+      "fr": "Les yeux bandés, écris lentement un caractère dans le dos de ton partenaire du bout du doigt, puis fais-lui écrire le même sur le tien. Voyez si vos traits concordent et souriez si vous devinez juste.",
+      "ja": "目隠しをして、指先で相手の背中に一文字ゆっくり書き、相手にも同じ字を自分の背中に書かせます。線が合うか確かめ、当たったら笑い合いましょう。",
+      "ko": "눈을 가리고 손끝으로 상대 등에 한 글자를 천천히 쓴 뒤, 상대도 같은 글자를 내 등에 써 보게 해요. 획이 맞는지 확인하고 맞히면 함께 웃어요.",
+      "pt": "De olhos vendados, escreva devagar um caractere nas costas do seu parceiro com a ponta do dedo e peça que ele escreva o mesmo nas suas. Vejam se os traços coincidem e sorriam se acertarem.",
+      "zh_tw": "矇住眼睛，用指尖在對方背上慢慢寫一個字，再讓對方在你的背上寫同一個字，看看你們的筆跡能不能對上，猜對就相視一笑。"
+    }
+  },
+  {
+    "id": "pq_paper_note_15",
+    "propKey": "paper_note",
+    "tier": 3,
+    "durationSec": 90,
+    "tags": ["indoor", "physical_light", "clothing_dare"],
+    "texts": {
+      "zh": "把一个写着心愿的小便签悄悄塞进对方衣领或袖口，然后假装不经意地伸手，沿着手臂慢慢把那张纸取出来，取到时贴着皮肤停一下。",
+      "en": "Tuck a tiny wish-note into your partner's collar or cuff, then reach over casually and slowly draw the paper out along their arm, letting your fingers pause against their skin when you find it.",
+      "es": "Esconde una notita con un deseo en el cuello o la manga de tu pareja y, con aire casual, ve deslizando la mano por su brazo hasta sacar el papel, deteniendo los dedos en su piel al encontrarlo.",
+      "fr": "Glisse un petit mot de vœu dans le col ou la manche de ton partenaire, puis, l'air détendu, remonte lentement le long de son bras pour retirer le papier, en posant tes doigts sur sa peau quand tu le trouves.",
+      "ja": "願い事を書いた小さな便笺を相手の襟元や袖口に忍ばせ、何気ないふりで腕に沿ってゆっくり紙を取り出します。見つけた指先を肌に少し留めてください。",
+      "ko": "소원을 적은 작은 쪽지를 상대의 깃이나 소매에 몰래 넣고, 무심한 척 팔을 따라 천천히 종이를 꺼내 보세요. 찾은 손끝을 피부에 잠시 멈춰 주세요.",
+      "pt": "Enfie um bilhetinho com um desejo na gola ou na manga do seu parceiro e, com ar casual, deslize a mão lentamente pelo braço até retirar o papel, pousando os dedos na pele ao encontrá-lo.",
+      "zh_tw": "把一個寫著心願的小便簽悄悄塞進對方衣領或袖口，然後假裝不經意地伸手，沿著手臂慢慢把那張紙取出來，取到時貼著皮膚停一下。"
+    }
+  },
+  {
+    "id": "pq_paper_note_16",
+    "propKey": "paper_note",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "把最动情的一段话写在便签上，贴近对方一句一句念，每念完一句就在对方的唇角或手背上落一个吻，直到把整张纸念完。",
+      "en": "Write your most heartfelt passage on a note and read it close to your partner, line by line. After each line, leave a kiss on their lips or the back of their hand until the whole page is read.",
+      "es": "Escribe en una nota tu pasaje más sincero y léelo cerca de tu pareja, línea por línea. Tras cada línea, deja un beso en sus labios o en el dorso de su mano hasta terminar la página.",
+      "fr": "Écris sur un mot ton passage le plus sincère et lis-le tout près de ton partenaire, ligne après ligne. Après chaque ligne, dépose un baiser sur ses lèvres ou le dos de sa main jusqu'à la fin de la page.",
+      "ja": "一番気持ちのこもった一節を便笺に書き、相手に寄り添って一行ずつ読みます。一行読み終えるたびに唇や手の甲にキスをして、最後まで読み切りましょう。",
+      "ko": "가장 마음이 담긴 문장을 쪽지에 쓰고, 상대에게 바짝 다가가 한 줄씩 읽어 주세요. 한 줄 끝날 때마다 입술이나 손등에 입맞춤을 남기며 끝까지 읽어요.",
+      "pt": "Escreva num bilhete sua passagem mais sincera e leia bem perto do seu parceiro, linha por linha. Após cada linha, deixe um beijo nos lábios ou no dorso da mão até terminar a página.",
+      "zh_tw": "把最動情的一段話寫在便簽上，貼近對方一句一句念，每念完一句就在對方的唇角或手背上落一個吻，直到把整張紙念完。"
+    }
+  },
+  {
+    "id": "pq_paper_note_17",
+    "propKey": "paper_note",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "blindfold", "physical_light"],
+    "texts": {
+      "zh": "蒙住眼睛，让对方用指尖在你手臂上写几个字，你猜是哪句话；每猜对一次，就得到一个轻轻的吻，猜错就请求再写一遍。",
+      "en": "Blindfolded, have your partner write a few words on your arm with their fingertip and guess the phrase. Each correct guess earns a soft kiss, and a wrong one simply asks for another try.",
+      "es": "Con los ojos vendados, deja que tu pareja escriba unas palabras en tu brazo con la yema del dedo y adivina la frase. Cada acierto merece un beso suave y, si fallas, pide otra vuelta.",
+      "fr": "Les yeux bandés, fais écrire quelques mots sur ton bras par ton partenaire du bout du doigt et devine la phrase. Chaque bonne réponse mérite un baiser doux ; une erreur demande simplement un autre essai.",
+      "ja": "目隠しをして、相手に指先で腕に数文字書かせ、その文を当てます。当たるたびにやさしいキスのご褒美を。外れたらもう一度書いてもらいましょう。",
+      "ko": "눈을 가리고 상대가 손끝으로 팔에 글자 몇 개를 써 주면 그 문장을 맞혀 보세요. 맞힐 때마다 부드러운 입맞춤을 받고, 틀리면 한 번 더 써 달라고 해요.",
+      "pt": "De olhos vendados, peça que seu parceiro escreva algumas palavras no seu braço com a ponta do dedo e adivinhe a frase. Cada acerto ganha um beijo suave; se errar, peça outra tentativa.",
+      "zh_tw": "矇住眼睛，讓對方用指尖在你手臂上寫幾個字，你猜是哪句話；每猜對一次，就得到一個輕輕的吻，猜錯就請求再寫一遍。"
+    }
+  },
+  {
+    "id": "pq_paper_note_18",
+    "propKey": "paper_note",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "各自在便签上写下最喜欢对方的一个瞬间，交换后慢慢念出来，一边念一边轻轻抚摸对方的手臂，让感谢随着指尖传过去。",
+      "en": "Each of you writes down one moment you love most about the other. Exchange the notes and read them slowly while gently stroking your partner's arm, letting gratitude travel through your fingertips.",
+      "es": "Cada uno escribe en una nota el momento que más ama del otro. Intercambien las notas y léanlas despacio mientras acarician suavemente el brazo de su pareja, dejando que la gratitud pase por los dedos.",
+      "fr": "Chacun écrit sur un mot le moment préféré qu'il a avec l'autre. Échangez les mots et lisez-les lentement en caressant doucement le bras de ton partenaire, pour que la gratitude passe par tes doigts.",
+      "ja": "それぞれ相手の一番好きな瞬間を便笺に書き、交換してゆっくり読みます。読みながら相手の腕をやさしくなぞり、感謝を指先から伝えてください。",
+      "ko": "각자 상대의 가장 좋아하는 순간을 쪽지에 적고, 바꿔서 천천히 읽어 주세요. 읽으면서 상대의 팔을 부드럽게 쓰다듬어 감사가 손끝으로 전해지게 해요.",
+      "pt": "Cada um escreve num bilhete o momento que mais ama no outro. Troquem os bilhetes e leiam devagar enquanto acariciam suavemente o braço do parceiro, deixando a gratidão passar pelos dedos.",
+      "zh_tw": "各自在便簽上寫下最喜歡對方的一個瞬間，交換後慢慢念出來，一邊念一邊輕輕撫摸對方的手臂，讓感謝隨著指尖傳過去。"
+    }
+  },
+  {
+    "id": "pq_paper_note_19",
+    "propKey": "paper_note",
+    "tier": 4,
+    "durationSec": 60,
+    "tags": ["indoor", "eye_contact", "physical_light"],
+    "texts": {
+      "zh": "把写着一句话的便签折成一个吻的形状，在目光交汇中递到对方手上，握着手不松开，慢慢靠近，让沉默替你们说完剩下的话。",
+      "en": "Fold a note with one line into the shape of a kiss and place it in your partner's hand, holding their gaze. Keep hands joined, draw closer, and let silence finish the words.",
+      "es": "Dobra una nota con una sola frase en forma de beso y ponla en la mano de tu pareja mientras sostienes su mirada. Sin soltar las manos, acércate despacio y deja que el silencio termine lo que empezaron las palabras.",
+      "fr": "Plie un mot portant une seule phrase en forme de baiser et le pose dans la main de ton partenaire en soutenant son regard. Sans lâcher vos mains, rapproche-toi lentement et laisse le silence achever ce que les mots ont commencé.",
+      "ja": "一文だけの便笺をキスの形に折り、目を合わせたまま相手の手に置きます。手を離さずゆっくり近づき、言葉の続きは沈黙に任せましょう。",
+      "ko": "한 줄만 적은 쪽지를 입맞춤 모양으로 접어, 눈을 맞추며 상대 손에 쥐여 주세요. 손을 놓지 않고 천천히 가까워지며, 남은 말은 침묵이 대신하게 해요.",
+      "pt": "Dobre um bilhete com uma única frase em forma de beijo e coloque-o na mão do seu parceiro enquanto sustenta o olhar. Sem soltar as mãos, aproxime-se devagar e deixe o silêncio terminar o que as palavras começaram.",
+      "zh_tw": "把寫著一句話的便簽折成一個吻的形狀，在目光交會中遞到對方手上，握著手不鬆開，慢慢靠近，讓沉默替你們說完剩下的話。"
+    }
+  },
+  {
+    "id": "pq_paper_note_20",
+    "propKey": "paper_note",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "physical_light", "eye_contact"],
+    "texts": {
+      "zh": "把想许给对方的心愿写成一封短短的情书，念到最后一句时抬起头，看着对方的眼睛，用一个长长的吻为今晚所有的便签画上句点。",
+      "en": "Write the promises you want to make into a short love letter. When you reach the last line, look up into your partner's eyes and seal all of tonight's notes with one long, lingering kiss.",
+      "es": "Escribe en una breve carta de amor las promesas que quieres hacer. Al llegar a la última línea, mira a los ojos a tu pareja y sella todas las notas de esta noche con un beso largo y persistente.",
+      "fr": "Écris dans une courte lettre d'amour les promesses que tu veux faire. À la dernière ligne, lève les yeux vers ton partenaire et scelle tous les mots de ce soir par un long baiser qui s'attarde.",
+      "ja": "相手に約束したいことを短い恋文に書き、最後の一行で顔を上げて目を見つめ、今夜の便笺すべてを長く深いキスで締めくくってください。",
+      "ko": "상대에게 하고 싶은 약속을 짧은 연애 편지에 쓰고, 마지막 줄에서 고개를 들어 눈을 맞추세요. 오늘 밤의 모든 쪽지를 길고 깊은 입맞춤으로 마무리해요.",
+      "pt": "Escreva numa curta carta de amor as promessas que quer fazer. Ao chegar à última linha, olhe nos olhos do seu parceiro e feche todos os bilhetes desta noite com um beijo longo e demorado.",
+      "zh_tw": "把想許給對方的心願寫成一封短短的情書，念到最後一句時抬起頭，看著對方的眼睛，用一個長長的吻為今晚所有的便簽畫上句點。"
+    }
+  }
+]

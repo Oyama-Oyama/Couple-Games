@@ -23,6 +23,8 @@ public class DatePlanManager {
     private static final String KEY_ACTIVITY_ID = "activity_id";
     private static final String KEY_TITLE = "title";
     private static final String KEY_NOTE = "note";
+    private static final String KEY_SLOT = "slot";
+    private static final String KEY_REMIND = "remind";
     private static final String KEY_CREATED = "created";
     private static final int MAX_PLANS = 30;
     private static final int MAX_NOTE = 120;
@@ -33,13 +35,18 @@ public class DatePlanManager {
         public final String activityId;
         public final String title;
         public final String note;
+        public final String slot;
+        public final boolean remind;
         public final long createdAt;
 
-        public Plan(String dateIso, String activityId, String title, String note, long createdAt) {
+        public Plan(String dateIso, String activityId, String title, String note,
+                    String slot, boolean remind, long createdAt) {
             this.dateIso = dateIso;
             this.activityId = activityId;
             this.title = title;
             this.note = note;
+            this.slot = slot;
+            this.remind = remind;
             this.createdAt = createdAt;
         }
 
@@ -69,13 +76,16 @@ public class DatePlanManager {
     }
 
     /** Save (or replace) the plan for a given day. */
-    public void savePlan(LocalDate date, String activityId, String title, String note) {
+    public void savePlan(LocalDate date, String activityId, String title, String note,
+                         String slot, boolean remind) {
         if (date == null || activityId == null) return;
         String iso = date.format(DateTimeFormatter.ISO_LOCAL_DATE);
         prefs.edit()
                 .putString(KEY_PREFIX + iso + KEY_ACTIVITY_ID, activityId)
                 .putString(KEY_PREFIX + iso + KEY_TITLE, clean(title))
                 .putString(KEY_PREFIX + iso + KEY_NOTE, clean(note))
+                .putString(KEY_PREFIX + iso + KEY_SLOT, slot == null ? "evening" : slot)
+                .putBoolean(KEY_PREFIX + iso + KEY_REMIND, remind)
                 .putLong(KEY_PREFIX + iso + KEY_CREATED, System.currentTimeMillis())
                 .apply();
         trimOldPlans();
@@ -89,6 +99,8 @@ public class DatePlanManager {
                 .remove(KEY_PREFIX + iso + KEY_ACTIVITY_ID)
                 .remove(KEY_PREFIX + iso + KEY_TITLE)
                 .remove(KEY_PREFIX + iso + KEY_NOTE)
+                .remove(KEY_PREFIX + iso + KEY_SLOT)
+                .remove(KEY_PREFIX + iso + KEY_REMIND)
                 .remove(KEY_PREFIX + iso + KEY_CREATED)
                 .apply();
         refresh();
@@ -106,6 +118,8 @@ public class DatePlanManager {
                     prefs.getString(KEY_PREFIX + iso + KEY_ACTIVITY_ID, ""),
                     prefs.getString(KEY_PREFIX + iso + KEY_TITLE, ""),
                     prefs.getString(KEY_PREFIX + iso + KEY_NOTE, ""),
+                    prefs.getString(KEY_PREFIX + iso + KEY_SLOT, "evening"),
+                    prefs.getBoolean(KEY_PREFIX + iso + KEY_REMIND, false),
                     prefs.getLong(KEY_PREFIX + iso + KEY_CREATED, 0L)
             ));
         }
@@ -137,6 +151,8 @@ public class DatePlanManager {
                 prefs.getString(KEY_PREFIX + iso + KEY_ACTIVITY_ID, ""),
                 prefs.getString(KEY_PREFIX + iso + KEY_TITLE, ""),
                 prefs.getString(KEY_PREFIX + iso + KEY_NOTE, ""),
+                prefs.getString(KEY_PREFIX + iso + KEY_SLOT, "evening"),
+                prefs.getBoolean(KEY_PREFIX + iso + KEY_REMIND, false),
                 prefs.getLong(KEY_PREFIX + iso + KEY_CREATED, 0L)
         );
     }
@@ -150,6 +166,8 @@ public class DatePlanManager {
             editor.remove(KEY_PREFIX + iso + KEY_ACTIVITY_ID)
                     .remove(KEY_PREFIX + iso + KEY_TITLE)
                     .remove(KEY_PREFIX + iso + KEY_NOTE)
+                    .remove(KEY_PREFIX + iso + KEY_SLOT)
+                    .remove(KEY_PREFIX + iso + KEY_REMIND)
                     .remove(KEY_PREFIX + iso + KEY_CREATED);
         }
         editor.apply();

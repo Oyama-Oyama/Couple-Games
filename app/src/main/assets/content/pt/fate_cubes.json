@@ -56,7 +56,7 @@
     },
     {
       "id": "act_lick",
-      "label": "deixar o hálito roç Suavemente",
+      "label": "Beijar Suavemente",
       "icon": "👅",
       "tier": 3,
       "tags": [
@@ -83,7 +83,7 @@
     },
     {
       "id": "act_lick_bite",
-      "label": "deixar o hálito roç & Mordiscar",
+      "label": "Beijar & Mordiscar",
       "icon": "⚡",
       "tier": 4,
       "tags": [
@@ -101,7 +101,7 @@
     },
     {
       "id": "act_suck_tease",
-      "label": "Sugar & Provocar",
+      "label": "Provocar com os Lábios",
       "icon": "🍷",
       "tier": 4,
       "tags": [
@@ -137,7 +137,7 @@
     },
     {
       "id": "act_slow_lick",
-      "label": "deixar o hálito roç devagar e molhado",
+      "label": "deixar o hálito roçar devagar, úmido",
       "icon": "👅",
       "tier": 2,
       "tags": [
@@ -414,7 +414,7 @@
     },
     {
       "id": "act_v2_t3_02",
-      "label": "pousar beijos suaves perto de de leve até suspirar",
+      "label": "pousar beijos suaves perto de leve até suspirar",
       "icon": "❤️‍🔥",
       "tier": 3,
       "tags": [
@@ -499,7 +499,7 @@
     },
     {
       "id": "act_v2_t4_04",
-      "label": "Círculos de o calor do hálito até implorar",
+      "label": "Círculos do calor do hálito até implorar",
       "icon": "🌀",
       "tier": 4,
       "tags": [

@@ -1,0 +1,412 @@
+[
+  {
+    "id": "pq_music_01",
+    "propKey": "music",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": [
+      "indoor",
+      "eye_contact"
+    ],
+    "texts": {
+      "zh": "各自说出一首最能代表此刻心情的歌，看着对方的眼睛讲为什么是它，让旋律先替你们开口。",
+      "en": "Each of you names a song that fits your mood right now. Look into each other's eyes as you explain why — let the melody speak first.",
+      "es": "Cada uno nombra una canción que encaje con su ánimo ahora. Mírense a los ojos al explicar por qué; dejen que la melodía hable primero.",
+      "fr": "Chacun cite une chanson qui colle à son humeur du moment. Regardez-vous dans les yeux en expliquant pourquoi — laissez la mélodie parler d'abord.",
+      "ja": "今の気持ちに一番近い曲をそれぞれ挙げて、目を見合わせながらその理由を話してみて。まずは旋律に気持ちを語らせて。",
+      "ko": "지금 마음에 가장 가까운 노래를 각각 떠올리고, 눈을 맞추며 그 이유를 이야기해 봐. 먼저 멜로디가 마음을 대신 말하게 해줘.",
+      "pt": "Cada um cite uma música que combine com o seu humor agora. Olhem-se nos olhos ao explicar o porquê — deixem a melodia falar primeiro.",
+      "zh_tw": "各自說出最能代表此刻心情的一首歌，看著對方的眼睛說為什麼是它，讓旋律先替你們開口。"
+    }
+  },
+  {
+    "id": "pq_music_02",
+    "propKey": "music",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": [
+      "indoor",
+      "playful"
+    ],
+    "texts": {
+      "zh": "你哼出一段旋律，只给三秒线索，让对方猜歌名；猜中了就交换角色，看谁藏不住笑意。",
+      "en": "Hum a few bars of a melody and give your partner just three seconds to guess the title. Swap roles when they get it — see who can't stop smiling.",
+      "es": "Tararea unas notas y dale a tu pareja solo tres segundos para adivinar el título. Cambien de rol cuando acierte; vean quién no puede dejar de sonreír.",
+      "fr": "Fredonnez quelques mesures et donnez à votre partenaire trois secondes pour deviner le titre. Échangez les rôles quand il a trouvé — voyez qui ne peut s'empêcher de sourire.",
+      "ja": "メロディを少しだけ口ずさんで、3秒で曲名を当ててもらって。当たったら役割交替、笑いをこらえきれるのはどっち？",
+      "ko": "멜로디를 살짝 흥얼거리고, 3초 안에 제목을 맞혀 보게 해 줘. 맞추면 역할 바꾸기, 웃음을 참을 수 있는 사람이 누구일까?",
+      "pt": "Cante baixinho algumas notas e dê só três segundos para seu parceiro adivinhar o título. Troquem de papel quando acertar — vejam quem não consegue parar de sorrir.",
+      "zh_tw": "你哼出一小段旋律，只給三秒線索讓對方猜歌名；猜中就交換角色，看誰藏不住笑意。"
+    }
+  },
+  {
+    "id": "pq_music_03",
+    "propKey": "music",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": [
+      "indoor",
+      "eye_contact"
+    ],
+    "texts": {
+      "zh": "选一句你俩都熟的歌词，一人起头一人接，接到最后一句时同时看向对方，让歌词替你们说完心里话。",
+      "en": "Pick a lyric you both know. One starts, the other finishes, and on the last line you both look up — let the words say what you're feeling.",
+      "es": "Elijan una letra que ambos conozcan. Uno empieza y el otro termina; en el último verso mírense a los ojos y dejen que la letra hable por ustedes.",
+      "fr": "Choisissez une parole que vous connaissez tous les deux. L'un commence, l'autre finit, et au dernier vers regardez-vous — laissez les mots dire ce que vous ressentez.",
+      "ja": "二人とも知っている歌詞を選んで、片方が歌い出してもう片方が締める。最後の一節で目を合わせ、言葉に気持ちを託して。",
+      "ko": "둘 다 아는 가사를 골라 한 사람이 시작하고 다른 사람이 마무리해. 마지막 줄에서 서로 눈을 맞추며, 가사에 마음을 실어 보내 줘.",
+      "pt": "Escolham uma letra que os dois conhecem. Um começa, outro termina, e no último verso olhem-se — deixem as palavras dizerem o que vocês sentem.",
+      "zh_tw": "選一句你倆都熟的歌詞，一人起頭一人接，接到最後一句時同時看向對方，讓歌詞替你們說完心裡話。"
+    }
+  },
+  {
+    "id": "pq_music_04",
+    "propKey": "music",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "说出一首让你想起对方的歌，再讲清楚是哪个瞬间、哪句词把你带回到他身边的，让回忆慢慢漫出来。",
+      "en": "Name a song that reminds you of your partner. Then describe the exact moment, the exact line, that brings you back to them — let the memory unfold slowly.",
+      "es": "Nombra una canción que te recuerde a tu pareja. Describe el momento exacto, el verso exacto, que te devuelve a su lado; deja que el recuerdo se despliegue despacio.",
+      "fr": "Citez une chanson qui vous rappelle votre partenaire. Décrivez l'instant précis, le vers précis, qui vous ramène à lui — laissez le souvenir se déplier doucement.",
+      "ja": "相手を思い出す曲を一つ挙げて、どの瞬間、どの歌詞がその人へと連れて行ってくれるか話して。ゆっくりと記憶がよみがえるままに。",
+      "ko": "상대를 떠올리게 하는 노래를 하나 대고, 어느 순간 어느 가사가 그 사람 곁으로 데려가 주는지 말해 줘. 천천히 기억이 피어나게 두고.",
+      "pt": "Cite uma música que faz você lembrar do seu parceiro. Descreva o momento exato, o verso exato, que te traz de volta a ele — deixe a memória se desdobrar devagar.",
+      "zh_tw": "說出一首讓你想起對方的歌，再講清楚是哪個瞬間、哪句詞把你帶回到他身邊，讓回憶慢慢漫出來。"
+    }
+  },
+  {
+    "id": "pq_music_05",
+    "propKey": "music",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "各选三首歌当作你们故事的序章、高潮与尾声，轮流说说为什么，用旋律给这段关系排出一部小小的电影。",
+      "en": "Each pick three songs as the opening, the peak, and the ending of your story. Take turns explaining why — let the melodies edit your relationship into a little film.",
+      "es": "Cada uno elige tres canciones como inicio, clímax y final de su historia. Por turnos expliquen por qué; dejen que la melodía edite su relación en una película cortita.",
+      "fr": "Choisissez chacun trois chansons : l'ouverture, le sommet et la fin de votre histoire. Expliquez à tour de rôle — laissez la mélodie monter votre relation en un petit film.",
+      "ja": "あなたの物語の序章・クライマックス・結末にそれぞれ三曲ずつ選んで、理由を順に語って。メロディが二人の関係を短い映画に編集してくれるよ。",
+      "ko": "각자 세 곡을 골라 이야기의 서막, 클라이맥스, 결말로 삼고, 이유를 번갈아 말해 줘. 멜로디가 두 사람의 관계를 짧은 영화로 편집해 주게 해 줘.",
+      "pt": "Cada um escolha três músicas como abertura, clímax e final da sua história. Expliquem por turnos — deixem a melodia transformar vocês num curta-metragem.",
+      "zh_tw": "各選三首歌當作你們故事的序章、高潮與尾聲，輪流說說為什麼，用旋律幫這段關係剪出一部小電影。"
+    }
+  },
+  {
+    "id": "pq_music_06",
+    "propKey": "music",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "physical_light",
+      "playful"
+    ],
+    "texts": {
+      "zh": "用指尖在对方掌心敲出你选的歌的节奏，让他猜；轮到他时，故意敲错半拍逗你笑。",
+      "en": "Tap the rhythm of your chosen song onto your partner's palm with your fingertips. Let them guess. When they take their turn, a half-beat off is allowed — just to make you smile.",
+      "es": "Marca con los dedos el ritmo de tu canción en la palma de tu pareja para que adivine. Cuando le toque a él, medio compás de retraso está permitido solo para hacerte sonreír.",
+      "fr": "Tapotez du bout des doigts le rythme de votre chanson dans la paume de votre partenaire. À son tour, un demi-temps de décalage est permis — rien que pour vous faire sourire.",
+      "ja": "選んだ曲のリズムを指先で相手の手のひらに叩いて当ててもらって。順番が回ったら、半拍ずらして笑わせてくれていいよ。",
+      "ko": "고른 노래의 리듬을 손끝으로 상대의 손바닥에 두드려 맞혀 보게 해 줘. 차례가 바뀌면 반 박자 살짝 어긋나게 두드려 웃게 해 줘도 좋아.",
+      "pt": "Marque com os dedos o ritmo da sua música na palma do seu parceiro para ele adivinhar. Na vez dele, meio tempo de atraso é permitido — só para te fazer sorrir.",
+      "zh_tw": "用指尖在對方掌心敲出你選的歌的節奏讓他猜；換他時，故意敲錯半拍逗你笑。"
+    }
+  },
+  {
+    "id": "pq_music_07",
+    "propKey": "music",
+    "tier": 2,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "physical_light",
+      "playful"
+    ],
+    "texts": {
+      "zh": "随一首轻快的歌起舞，你带一步、他跟一步，再交换引导权；落后半拍也没关系，重点是贴着彼此的节奏呼吸。",
+      "en": "Dance to a lively song — you lead a step, they follow, then trade the lead. Half a beat behind is fine; what matters is breathing together, close to each other's rhythm.",
+      "es": "Bailen una canción alegre: tú marcas un paso, te sigue, y luego cambian de rol. Media nota de retraso está bien; lo importante es respirar juntos, pegados al mismo ritmo.",
+      "fr": "Dansez sur une chanson joyeuse : vous menez un pas, l'autre suit, puis échangez. Un demi-temps de retard n'est rien ; l'essentiel est de respirer au même rythme, tout contre l'autre.",
+      "ja": "軽い曲で踊って、まずあなたが一歩リードし、相手がついてきたら今度は役割を交代。半拍遅れても大丈夫、大事なのは二人で同じリズムを呼吸すること。",
+      "ko": "신나는 노래에 맞춰 춤을 추며, 네가 한 걸음 이끌면 상대가 따라오고, 그다음엔 역할을 바꿔. 반 박자 늦어도 괜찮아, 중요한 건 서로 같은 리듬으로 숨을 맞추는 거야.",
+      "pt": "Dancem uma música animada: você lidera um passo, seu parceiro segue, e depois trocam. Meio tempo de atraso tudo bem — o que importa é respirar junto, colado no mesmo ritmo.",
+      "zh_tw": "隨一首輕快的歌起舞，你帶一步、他跟一步，再交換引導權；落後半拍也沒關係，重點是貼著彼此的節奏呼吸。"
+    }
+  },
+  {
+    "id": "pq_music_08",
+    "propKey": "music",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "blindfold",
+      "playful"
+    ],
+    "texts": {
+      "zh": "戴上眼罩，让对方凑近耳边只哼一句歌词，你猜是哪首；没猜中也没关系，可以再听一遍，这次他会哼得更靠近些。",
+      "en": "Blindfolded, your partner leans close and hums a single line in your ear. Guess the song. Miss it and you can ask for another — this time they'll hum a little closer.",
+      "es": "Con los ojos vendados, tu pareja se acerca y te tararea una sola línea al oído. Adivina la canción; si fallas, pide otra — esta vez la tarareará más cerca.",
+      "fr": "Les yeux bandés, votre partenaire se penche et fredonne une seule ligne à votre oreille. Devinez la chanson ; si vous vous trompez, redemandez — il fredonnera plus près.",
+      "ja": "目隠しをして、相手が耳元で歌詞を一節だけ口ずさむ。曲名を当てて。外れてももう一度頼んでいいよ、今度はもっと近くで歌ってくれるから。",
+      "ko": "안대를 하고 상대가 귓가에 가사를 한 줄만 흥얼거려 줘. 노래 제목을 맞혀 봐. 틀려도 한 번 더 부탁해, 이번엔 더 가까이서 불러 줄 거야.",
+      "pt": "De olhos vendados, seu parceiro chega perto e canta baixinho uma linha no seu ouvido. Adivinhe a música; se errar, peça outra — dessa vez ele cantará mais pertinho.",
+      "zh_tw": "戴上眼罩，讓對方湊近耳邊只哼一句歌詞，你猜是哪首；沒猜中也沒關係，可以再聽一遍，這次他會哼得更靠近些。"
+    }
+  },
+  {
+    "id": "pq_music_09",
+    "propKey": "music",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "eye_contact",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "选一首你俩都能唱的歌，面对面调好呼吸，一人一句地叠成二重唱；唱到同一拍时，让声音和目光一起碰上。",
+      "en": "Choose a song you both know and face each other, breathing in sync. Layer your voices into a duet, meeting on the same beat with both your voice and your gaze.",
+      "es": "Elijan una canción que ambos sepan y mírense respirando al mismo tiempo. Superpongan sus voces verso por verso; en el mismo compás dejen que voz y mirada se encuentren.",
+      "fr": "Choisissez une chanson que vous connaissez tous les deux et respirez face à face. Superposez vos voix ligne par ligne — sur le même temps, laissez la voix et le regard se rejoindre.",
+      "ja": "二人とも歌える曲を選んで、向き合って息を合わせて。一行ずつ声を重ねてデュエットにして、同じ拍で声と視線をぶつけ合って。",
+      "ko": "둘 다 아는 노래를 골라 마주 보고 숨을 맞춰. 한 줄씩 목소리를 겹쳐 듀엣으로 만들고, 같은 박자에 목소리와 시선이 만나게 해 줘.",
+      "pt": "Escolham uma música que os dois cantam e respirem frente a frente. Sobreponham as vozes linha a linha — no mesmo tempo, deixem a voz e o olhar se encontrarem.",
+      "zh_tw": "選一首你倆都能唱的歌，面對面調好呼吸，一人一句地疊成二重唱；唱到同一拍時，讓聲音和目光一起碰上。"
+    }
+  },
+  {
+    "id": "pq_music_10",
+    "propKey": "music",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "放一首你最近单曲循环的歌，请对方用颜色和触感形容它——是丝绸、是暖水，还是带刺的糖？再交换答案。",
+      "en": "Play the song you've had on repeat lately and ask your partner to describe it using a color and a texture — silk, warm water, or sugary with a sting? Then swap answers.",
+      "es": "Pon la canción que más has repetido y pide a tu pareja que la describa con un color y una textura: ¿seda, agua tibia o azúcar con aguijón? Luego intercambien respuestas.",
+      "fr": "Passez la chanson que vous écoutez en boucle et demandez à votre partenaire de la décrire par une couleur et une texture : soie, eau tiède ou sucre piquant ? Échangez ensuite.",
+      "ja": "最近ずっとリピしている曲をかけて、色と手触りで形容してもらって。絹？ぬるま湯？それとも棘のある飴？最後に答えを交換して。",
+      "ko": "요즘 계속 반복해서 듣는 노래를 틀고, 색깔과 촉감으로 표현해 보게 해 줘. 비단? 미지근한 물? 아니면 가시 박힌 사탕? 그다음 답을 바꿔 봐.",
+      "pt": "Toque a música que você mais repetiu e peça ao seu parceiro para descrevê-la com uma cor e uma textura: seda, água morna ou açúcar com espinho? Depois troquem as respostas.",
+      "zh_tw": "放一首你最近單曲循環的歌，請對方用顏色和觸感形容它——是絲綢、是溫水，還是帶刺的糖？再交換答案。"
+    }
+  },
+  {
+    "id": "pq_music_11",
+    "propKey": "music",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "physical_light",
+      "eye_contact"
+    ],
+    "texts": {
+      "zh": "选最慢的一首，额头抵着额头，什么也不说，只随旋律轻轻摇晃；让呼吸合成一个节拍，停住时再一起睁眼。",
+      "en": "Put on the slowest song you know. Foreheads touching, say nothing and just sway to the melody — let your breathing become one beat. When it stops, open your eyes together.",
+      "es": "Pongan la canción más lenta que conozcan. Frente contra frente, no digan nada y déjense mecer por la melodía; que la respiración se vuelva un solo compás. Al terminar, abran los ojos juntos.",
+      "fr": "Mettez la chanson la plus lente que vous connaissiez. Front contre front, ne dites rien et laissez-vous bercer — que votre respiration devienne un seul battement. À la fin, ouvrez les yeux ensemble.",
+      "ja": "一番ゆっくりな曲をかけて、額を合わせて何も言わず、旋律に揺れて。息がひとつの拍になるまで。曲が終わったら、一緒に目を開けて。",
+      "ko": "가장 느린 노래를 틀고 이마를 맞댄 채 아무 말도 하지 않고 멜로디에 몸을 맡겨. 숨이 하나의 박자가 되게 해 줘. 곡이 끝나면 함께 눈을 떠.",
+      "pt": "Coloquem a música mais lenta que vocês conhecem. Testas encostadas, não digam nada e deixem-se balançar — que a respiração vire um só compasso. Quando acabar, abram os olhos juntos.",
+      "zh_tw": "選最慢的一首，額頭抵著額頭，什麼也不說，只隨旋律輕輕搖晃；讓呼吸合成一個節拍，停住時再一起睜眼。"
+    }
+  },
+  {
+    "id": "pq_music_12",
+    "propKey": "music",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "blindfold",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "蒙上眼睛，让对方用指尖在你掌心一笔一画写下歌名；从笔画的轻重里猜出是哪首，再换你来写。",
+      "en": "Blindfolded, your partner traces the title of a song onto your palm, stroke by stroke. Guess it from the pressure of each line, then trade places and write one for them.",
+      "es": "Con los ojos vendados, tu pareja te escribe el título de una canción en la palma, trazo a trazo. Adivínala por la presión de cada línea y luego cambien de lugar.",
+      "fr": "Les yeux bandés, votre partenaire trace le titre d'une chanson dans votre paume, trait par trait. Devinez d'après la pression de chaque ligne, puis échangez vos rôles.",
+      "ja": "目隠しをして、相手が曲名を手のひらに一画ずつ書き込む。線の強弱から曲を当てて、次はあなたが書いてあげて。",
+      "ko": "안대를 하고 상대가 노래 제목을 손바닥에 획 하나씩 써 줘. 선의 세기로 곡을 맞힌 다음, 이번엔 네가 써 줘.",
+      "pt": "De olhos vendados, seu parceiro escreve o título de uma música na sua palma, traço a traço. Adivinhe pela pressão de cada linha e depois troquem de lugar.",
+      "zh_tw": "蒙上眼睛，讓對方用指尖在你掌心一筆一畫寫下歌名；從筆畫的輕重裡猜出是哪首，再換你來寫。"
+    }
+  },
+  {
+    "id": "pq_music_13",
+    "propKey": "music",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "挑一句最想说给对方听的歌词，贴着他的耳边轻轻哼出来；唱完别急着退开，让这一个呼吸慢半拍再结束。",
+      "en": "Choose the lyric you most want your partner to hear and hum it softly right by their ear. When the line ends, don't pull away yet — let that breath linger half a beat longer.",
+      "es": "Elige la letra que más quieres que tu pareja escuche y tararéala suavemente junto a su oído. Al terminar, no te apartes enseguida: deja que ese aliento dure medio compás más.",
+      "fr": "Choisissez le vers que vous voulez le plus faire entendre et fredonnez-le tout doucement à son oreille. En finissant, ne vous éloignez pas : laissez ce souffle durer un demi-temps de plus.",
+      "ja": "相手に一番聞いてほしい歌詞を選んで、耳元でそっと口ずさんで。歌い終わってもすぐ離れず、その息を半拍だけ長く残して。",
+      "ko": "상대에게 가장 들려주고 싶은 가사를 골라 귓가에 살짝 흥얼거려 줘. 다 부르고 바로 떨어지지 말고, 그 숨을 반 박자만 더 머물게 해 줘.",
+      "pt": "Escolha a letra que você mais quer que seu parceiro ouça e cante baixinho bem perto do ouvido dele. Quando terminar, não se afaste ainda — deixe esse suspiro durar meio tempo a mais.",
+      "zh_tw": "挑一句最想說給對方聽的歌詞，貼著他的耳邊輕輕哼出來；唱完別急著退開，讓這一個呼吸慢半拍再結束。"
+    }
+  },
+  {
+    "id": "pq_music_14",
+    "propKey": "music",
+    "tier": 3,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "physical_light",
+      "playful"
+    ],
+    "texts": {
+      "zh": "跟着一首情歌轻轻吻对方，规定自己只在鼓点落下的那一秒吻下去；漏拍了就相视一笑，再来一次。",
+      "en": "Follow a love song and kiss your partner only on the second the drumbeat lands. If you miss a beat, share a smile and try again — the rhythm will wait for you.",
+      "es": "Sigan una canción de amor y besen a su pareja solo en el instante en que cae el tambor. Si se saltan un compás, sonrían y vuelvan a intentarlo; el ritmo espera.",
+      "fr": "Suivez une chanson d'amour et n'embrassez votre partenaire qu'à l'instant où tombe le tambour. Si vous manquez un temps, souriez et recommencez — le rythme vous attend.",
+      "ja": "ラブソングに合わせて、ドラムが鳴ったその瞬間だけキスをして。拍を外したら笑い合って、もう一度。リズムは待ってくれるから。",
+      "ko": "사랑 노래에 맞춰 드럼이 울리는 그 순간에만 입맞춰 줘. 박자를 놓치면 웃어 주고 다시 해 봐, 리듬이 기다려 줄 거야.",
+      "pt": "Siga uma música de amor e beije seu parceiro só no instante em que o tambor cai. Se perder o tempo, sorria e tente de novo — o ritmo espera por vocês.",
+      "zh_tw": "跟著一首情歌輕輕吻對方，規定自己只在鼓點落下的那一秒吻下去；漏拍了就相視一笑，再來一次。"
+    }
+  },
+  {
+    "id": "pq_music_15",
+    "propKey": "music",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "physical_light",
+      "eye_contact"
+    ],
+    "texts": {
+      "zh": "十指交扣着唱同一首歌，唱到你写下的那句时，把扣紧的手轻轻收一下；让对方从掌心的力道里听见你的心跳。",
+      "en": "Sing the same song with your fingers intertwined. When you reach the line you wrote down, squeeze gently — let your partner feel your heartbeat in the pressure of your hand.",
+      "es": "Canten la misma canción con los dedos entrelazados. Al llegar al verso que escribiste, aprietan suavemente; que tu pareja sienta tu latido en la presión de tu mano.",
+      "fr": "Chantez la même chanson, les doigts enlacés. En arrivant au vers que vous avez noté, serrez doucement — laissez votre partenaire sentir votre cœur dans la pression de votre main.",
+      "ja": "指を絡み合わせて同じ歌を歌って。書き留めた一節に来たら、そっと握りしめて。手のひらの力から相手に鼓動が伝わるように。",
+      "ko": "손가락을 깍지 끼고 같은 노래를 불러. 네가 적어 둔 가사에 닿으면 살짝 쥐어 줘. 손의 힘으로 상대에게 네 심장이 전해지게 해 줘.",
+      "pt": "Cantem a mesma música com os dedos entrelaçados. Ao chegar no verso que você anotou, aperte de leve — deixe seu parceiro sentir seu coração na pressão da sua mão.",
+      "zh_tw": "十指交扣著唱同一首歌，唱到你寫下的那句時，把扣緊的手輕輕收一下；讓對方從掌心的力道裡聽見你的心跳。"
+    }
+  },
+  {
+    "id": "pq_music_16",
+    "propKey": "music",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "挑那首属于你们的歌，把对方整个人轻轻圈进怀里，随前奏慢慢摇摆；让这首歌替你们把没说完的话唱完。",
+      "en": "Put on the song that belongs to you two and gather your partner gently into your arms, swaying slowly as the intro plays. Let the melody finish the words you never said.",
+      "es": "Pon la canción que es de ustedes y envuelve a tu pareja en tus brazos, meciéndote despacio con la introducción. Deja que la melodía termine las palabras que no dijeron.",
+      "fr": "Mettez la chanson qui vous appartient et serrez votre partenaire dans vos bras en berçant doucement sur l'introduction. Laissez la mélodie finir les mots que vous n'avez pas dits.",
+      "ja": "二人だけの曲をかけて、相手をそっと抱きしめ、前奏に合わせてゆっくり揺れて。言えなかった言葉を旋律が歌い終えてくれるように。",
+      "ko": "둘만의 노래를 틀고 상대를 살짝 안아 안으로, 인트로에 맞춰 천천히 흔들어 줘. 하지 못한 말을 멜로디가 대신 불러 주게 해 줘.",
+      "pt": "Coloque a música que é de vocês e envolva seu parceiro nos braços, balançando devagar na introdução. Deixe a melodia terminar as palavras que vocês não disseram.",
+      "zh_tw": "挑那首屬於你們的歌，把對方整個人輕輕圈進懷裡，隨前奏慢慢搖晃；讓這首歌替你們把沒說完的話唱完。"
+    }
+  },
+  {
+    "id": "pq_music_17",
+    "propKey": "music",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "physical_light",
+      "playful"
+    ],
+    "texts": {
+      "zh": "一起听一首歌，约好副歌响起时同时吻住对方；等待的几拍只用眼神倒数，谁先笑出来，就请对方点下一首。",
+      "en": "Listen to a song together and agree to kiss on the chorus's first note. In the beats before, count down with only your eyes — whoever smiles first lets the other pick the next song.",
+      "es": "Escuchen una canción y acuerden besarse en la primera nota del estribillo. En los compases previos, cuenten solo con la mirada; quien sonría primero deja que el otro elija la siguiente.",
+      "fr": "Écoutez une chanson et convenez de vous embrasser à la première note du refrain. Dans les temps qui précèdent, comptez des yeux — celui qui sourit en premier laisse l'autre choisir la suite.",
+      "ja": "一緒に曲を聴いて、サビの最初の音でキスしようと約束して。そのまでの数拍は目だけでカウント。先に笑ったほうが次の曲を選んであげて。",
+      "ko": "함께 노래를 들으며 후렴 첫 음에 입맞추기로 해. 그 전 몇 박자는 눈으로만 카운트하고, 먼저 웃는 사람이 다음 곡을 골라 주기로 해.",
+      "pt": "Ouçam uma música juntos e combinhem de se beijar na primeira nota do refrão. Nos tempos antes, contem só com os olhos — quem sorrir primeiro deixa o outro escolher a próxima.",
+      "zh_tw": "一起聽一首歌，約好副歌響起時同時吻住對方；等待的幾拍只用眼神倒數，誰先笑出來，就請對方點下一首。"
+    }
+  },
+  {
+    "id": "pq_music_18",
+    "propKey": "music",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "选一首慢歌，随旋律在对方肩颈轻轻探索，把歌哼成只有你俩懂的暗号；让每个音符都落在一个吻上。",
+      "en": "Choose a slow song and let the melody guide your hands over your partner's shoulder and neck. Hum it into a code only you two understand — every note landing as a soft kiss.",
+      "es": "Elige una canción lenta y deja que la melodía guíe tus manos por el hombro y cuello de tu pareja. Tararéala como un código que solo ustedes entiendan; cada nota cae en un beso.",
+      "fr": "Choisissez une chanson lente et laissez la mélodie guider vos mains sur l'épaule et le cou de l'autre. Fredonnez-la comme un code que vous seuls comprenez — que chaque note se pose en un baiser.",
+      "ja": "ゆっくりな曲を選んで、旋律に手を任せて相手の肩から首筋をそっと探って。二人だけわかる合図にして口ずさみ、音符ひとつひとつをキスに落として。",
+      "ko": "느린 노래를 골라 멜로디에 손을 맡기고 상대의 어깨와 목을 살짝 더듬어 봐. 둘만 아는 암호처럼 흥얼거리며, 음표 하나하나를 입맞춤에 담아 줘.",
+      "pt": "Escolha uma música lenta e deixe a melodia guiar suas mãos pelo ombro e pescoço do seu parceiro. Cante como um código só de vocês — que cada nota caia num beijo.",
+      "zh_tw": "選一首慢歌，隨旋律在對方肩頸輕輕探索，把歌哼成只有你倆懂的暗號；讓每個音符都落在一個吻上。"
+    }
+  },
+  {
+    "id": "pq_music_19",
+    "propKey": "music",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "把最后一首歌留给你俩：相拥着慢慢跳到尾音，在最后一个音符消散前吻住对方，让这一吻比歌曲多停留三秒。",
+      "en": "Save the last song for you two: hold each other and dance slowly to the final note. Kiss before it fades, and let that kiss linger three seconds longer than the music.",
+      "es": "Guarden la última canción para ustedes dos: abrácense y bailen despacio hasta el final. Bésense antes de que se apague la última nota y dejen que ese beso dure tres segundos más que la música.",
+      "fr": "Gardez la dernière chanson pour vous deux : serrez-vous et dansez lentement jusqu'à la fin. Embrassez-vous avant que la dernière note ne s'éteigne, et laissez ce baiser durer trois secondes de plus que la musique.",
+      "ja": "最後の一曲を二人のために取っておいて。抱き合ってゆっくり最後まで踊り、音が消える前にキスをして。そのキスを曲より三秒だけ長く残して。",
+      "ko": "마지막 곡을 둘만을 위해 남겨 둬. 안아서 천천히 끝까지 춤추고, 마지막 음이 사라지기 전에 입맞춰. 그 키스를 음악보다 3초 더 오래 남겨 줘.",
+      "pt": "Guarde a última música para vocês dois: abracem-se e dancem devagar até o fim. Beijem antes de a última nota se apagar e deixem esse beijo durar três segundos a mais que a música.",
+      "zh_tw": "把最後一首歌留給你倆：相擁著慢慢跳到尾音，在最後一個音符消散前吻住對方，讓這一吻比歌曲多停留三秒。"
+    }
+  },
+  {
+    "id": "pq_music_20",
+    "propKey": "music",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "physical_light",
+      "eye_contact"
+    ],
+    "texts": {
+      "zh": "一起为未来列三首歌：初见、此刻、多年以后。每写下一首，就看着对方的眼睛说一句约定，留给往后的日子。",
+      "en": "Make a playlist for the future together: first meeting, right now, and years from now. With each song, look into your partner's eyes and make a small promise to carry into the days ahead.",
+      "es": "Armen juntos una lista para el futuro: el primer encuentro, el ahora y dentro de años. Con cada canción, mírense a los ojos y hagan una pequeña promesa para los días que vienen.",
+      "fr": "Composez ensemble une playlist pour l'avenir : la première rencontre, maintenant, et dans des années. À chaque chanson, regardez votre partenaire dans les yeux et faites une petite promesse pour les jours à venir.",
+      "ja": "未来のためのプレイリストを一緒に作って。初めて会った日、今、そして何年か後。曲を追加するたびに目を見て、これからの日々への小さな約束をして。",
+      "ko": "미래를 위한 플레이리스트를 함께 만들어 봐. 처음 만난 날, 지금, 그리고 몇 년 뒤. 곡을 추가할 때마다 눈을 맞추고, 앞으로의 날들을 위한 작은 약속을 해 줘.",
+      "pt": "Façam juntos uma playlist para o futuro: o primeiro encontro, o agora e daqui a anos. A cada música, olhem-se nos olhos e façam uma pequena promessa para os dias que virão.",
+      "zh_tw": "一起為未來列三首歌：初見、此刻、多年以後。每寫下一首，就看著對方的眼睛說一句約定，留給往後的日子。"
+    }
+  }
+]

@@ -1,0 +1,342 @@
+[
+  {
+    "id": "pq_candle_01",
+    "propKey": "candle",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": ["indoor", "eye_contact"],
+    "texts": {
+      "zh": "一起点亮蜡烛，安静看着火苗跳动，各自用一个词形容它此刻的样子，再说说这束光让房间变得怎样。",
+      "en": "Light the candle together and watch the flame dance in silence; each name one word for how it looks, then say how this light has changed the room.",
+      "es": "Enciendan la vela juntos y miren bailar la llama en silencio; nombren cada uno una palabra para describirla y digan cómo ha cambiado la habitación esta luz.",
+      "fr": "Allumez la bougie ensemble et regardez la flamme danser en silence; nommez chacun un mot pour la décrire, puis dites comment cette lumière a changé la pièce.",
+      "ja": "一緒にろうそくに火を灯し、静かに揺れる炎を見つめて。一言で今の炎を表してから、この光で部屋がどう変わったか話してみて。",
+      "ko": "함께 촛불을 켜고 조용히 흔들리는 불꽃을 바라보세요. 한 단어로 지금의 불꽃을 표현하고, 이 빛이 방을 어떻게 바꿨는지 말해 보세요.",
+      "pt": "Acendam a vela juntos e observem a chama dançar em silêncio; digam cada um uma palavra para descrevê-la e contem como essa luz mudou o quarto.",
+      "zh_tw": "一起點亮蠟燭，安靜看著火苗跳動，各自用一個詞形容它此刻的樣子，再說說這束光讓房間變得怎樣。"
+    }
+  },
+  {
+    "id": "pq_candle_02",
+    "propKey": "candle",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": ["indoor", "eye_contact"],
+    "texts": {
+      "zh": "隔着蜡烛面对面坐好，轻轻牵起对方的手，目光穿过火苗看着彼此的眼睛，坚持几秒后轻轻笑一下。",
+      "en": "Sit facing each other across the candle and take each other's hands lightly; look into each other's eyes through the flame, hold it a few seconds, then smile softly.",
+      "es": "Siéntense frente a frente con la vela entre ambos y tómense las manos con suavidad; mírense a los ojos a través de la llama, sostengan unos segundos y luego sonrían apenas.",
+      "fr": "Asseyez-vous face à face de part et d'autre de la bougie et prenez-vous les mains doucement; regardez-vous dans les yeux à travers la flamme, tenez quelques secondes puis souriez.",
+      "ja": "ろうそくをはさんで向かい合い、そっと手を握り合って。炎越しに目を見つめ合い、数秒そのままにしてから優しく笑って。",
+      "ko": "촛불을 사이에 두고 마주 앉아 손을 살짝 잡으세요. 불꽃 너머로 눈을 맞추고 몇 초간 그대로 있다가 부드럽게 웃어 보세요.",
+      "pt": "Sentem-se frente a frente com a vela entre vocês e segurem as mãos suavemente; olhem-se nos olhos através da chama, segurem alguns segundos e sorriam de leve.",
+      "zh_tw": "隔著蠟燭面對面坐好，輕輕牽起對方的手，目光穿過火苗看著彼此的眼睛，堅持幾秒後輕輕笑一下。"
+    }
+  },
+  {
+    "id": "pq_candle_03",
+    "propKey": "candle",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": ["indoor", "playful"],
+    "texts": {
+      "zh": "轮流讲一个和烛光有关的小回忆，比如停电那晚、生日蛋糕或某次安静的晚餐，讲完让对方猜你当时的心情。",
+      "en": "Take turns telling a small memory tied to candlelight, a power-cut night, a birthday cake, a quiet dinner; let your partner guess how you felt then.",
+      "es": "Por turnos, cuenten un pequeño recuerdo ligado a la luz de las velas: una noche sin luz, un pastel de cumpleaños, una cena tranquila; dejen que el otro adivine qué sentían.",
+      "fr": "À tour de rôle, racontez un petit souvenir lié à la lumière des bougies : une soirée sans courant, un gâteau d'anniversaire, un dîner tranquille ; laissez l'autre deviner ce que vous ressentiez.",
+      "ja": "ろうそくの光にまつわる小さな思い出を交代で語って。停電の夜や誕生日のケーキ、静かな食事など。語り終えたら相手に当時の気持ちを当ててもらって。",
+      "ko": "촛불과 관련된 작은 추억을 번갈아 말해 보세요. 정전이었던 밤, 생일 케이크, 조용했던 저녁 식사 같은 것요. 다 말하면 그때의 마음을 상대가 맞혀 보게 하세요.",
+      "pt": "Contem, um por vez, uma pequena lembrança ligada à luz de velas: uma noite sem energia, um bolo de aniversário, um jantar tranquilo; deixem o outro adivinhar o que sentiam.",
+      "zh_tw": "輪流講一個和燭光有關的小回憶，比如停電那晚、生日蛋糕或某次安靜的晚餐，講完讓對方猜你當時的心情。"
+    }
+  },
+  {
+    "id": "pq_candle_04",
+    "propKey": "candle",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": ["indoor", "playful", "physical_light"],
+    "texts": {
+      "zh": "用烛光在墙上做手影，一人比出一种形状，比如兔子或小鸟，另一人猜是什么，猜中后交换来比。",
+      "en": "Use the candlelight to make hand shadows on the wall; one forms a shape, a rabbit or a bird, and the other guesses, then swap who makes the shadow.",
+      "es": "Usen la luz de la vela para hacer sombras de manos en la pared; uno forma una figura, un conejo o un pájaro, y el otro adivina, luego cambien.",
+      "fr": "Utilisez la lumière de la bougie pour faire des ombres chinoises sur le mur; l'un dessine une forme, un lapin ou un oiseau, et l'autre devine, puis échangez.",
+      "ja": "ろうそくの光で壁に手影を作ってみて。一人がうさぎや小鳥などの形を作り、もう一人が当ててみて。当てたら役割を交代。",
+      "ko": "촛불 빛으로 벽에 손그림자를 만들어 보세요. 한 사람이 토끼나 새 같은 모양을 만들면 다른 사람이 맞히고, 그다음 바꿔 보세요.",
+      "pt": "Usem a luz da vela para fazer sombras com as mãos na parede; um forma uma figura, um coelho ou um pássaro, e o outro adivinha, depois troquem.",
+      "zh_tw": "用燭光在牆上做手影，一人比出一種形狀，例如兔子或小鳥，另一人猜是什麼，猜中後交換來比。"
+    }
+  },
+  {
+    "id": "pq_candle_05",
+    "propKey": "candle",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": ["indoor", "playful"],
+    "texts": {
+      "zh": "并排放两支蜡烛，一起数到十，猜猜哪一支的火苗会先稳下来，答案揭晓后输的人负责把两支蜡烛吹熄。",
+      "en": "Place two candles side by side and count to ten together; guess which flame will settle first, and when you find out, the loser blows both candles out.",
+      "es": "Coloquen dos velas juntas y cuenten hasta diez; adivinen qué llama se calmará primero y, al saberlo, quien pierde apaga ambas velas.",
+      "fr": "Placez deux bougies côte à côte et comptez jusqu'à dix; devinez quelle flamme se stabilisera en premier, et le perdant soufflera les deux bougies.",
+      "ja": "ろうそくを二本並べて十まで数えて。どちらの炎が先に落ち着くか当ててみて。答えが出たら、負けた人が二本とも吹き消して。",
+      "ko": "초를 나란히 놓고 열까지 세어 보세요. 어느 불꽃이 먼저 안정될지 맞히고, 결과가 나오면 진 사람이 두 초를 다 끄세요.",
+      "pt": "Coloquem duas velas lado a lado e contem até dez; adivinhem qual chama se acalma primeiro e, ao descobrir, quem perde apaga as duas velas.",
+      "zh_tw": "並排放兩支蠟燭，一起數到十，猜猜哪一支的火苗會先穩下來，答案揭曉後輸的人負責把兩支蠟燭吹熄。"
+    }
+  },
+  {
+    "id": "pq_candle_06",
+    "propKey": "candle",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": ["indoor", "blindfold", "physical_light"],
+    "texts": {
+      "zh": "蒙住眼睛，让对方把蜡烛慢慢移近你的手背，你凭暖意猜火焰离你有多远，猜中后换人感受。",
+      "en": "Blindfolded, have your partner slowly bring the candle near the back of your hand; guess from the warmth how far the flame is, then swap who feels it.",
+      "es": "Con los ojos vendados, tu pareja acerca despacio la vela al dorso de tu mano; adivina por el calor qué tan lejos está la llama y luego cambien.",
+      "fr": "Yeux bandés, faites approcher doucement la bougie du dos de votre main par votre partenaire; devinez à la chaleur à quelle distance est la flamme, puis échangez.",
+      "ja": "目隠しをして、相手がろうそくを手の甲へゆっくり近づけて。温もりだけで炎がどれくらい近いか当ててみて。当てたら交代して感じてみて。",
+      "ko": "눈을 가린 채 연인이 촛불을 손등으로 천천히 가까이 가져가게 하세요. 온기만으로 불꽃이 얼마나 가까운지 맞히고, 그다음 바꿔 보세요.",
+      "pt": "De olhos vendados, peça ao parceiro para aproximar devagar a vela do dorso da sua mão; adivinhe pelo calor o quanto a chama está perto e depois troquem.",
+      "zh_tw": "矇住眼睛，讓對方把蠟燭慢慢移近你的手背，你憑暖意猜火焰離你有多遠，猜中後換人感受。"
+    }
+  },
+  {
+    "id": "pq_candle_07",
+    "propKey": "candle",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": ["indoor", "playful"],
+    "texts": {
+      "zh": "两人一起对着烛火轻轻吹气，看火苗偏向谁那边，再轮流单独吹，比较谁的呼吸更轻柔，输的人重新点烛。",
+      "en": "Blow gently on the flame together and see which way it leans, then blow one at a time and compare whose breath is softer; the loser relights the candle.",
+      "es": "Soplen suavemente la llama juntos y vean hacia dónde se inclina, luego soplen por turnos y comparen quién tiene el aliento más tierno; quien pierde vuelve a encender la vela.",
+      "fr": "Soufflez doucement sur la flamme ensemble et voyez de quel côté elle penche, puis soufflez chacun votre tour et comparez qui a le souffle le plus léger; le perdant rallume la bougie.",
+      "ja": "二人で一緒に炎へそっと息を吹きかけ、どちらに傾くか見て。それから交代で吹いて、誰の息がより優しいか比べてみて。負けた人が火を灯し直して。",
+      "ko": "함께 불꽃에 살짝 숨을 불어 어느 쪽으로 기울는지 보세요. 그다음 번갈아 불어 누구의 숨이 더 부드러운지 비교하고, 진 사람이 촛불을 다시 켜세요.",
+      "pt": "Soprem suavemente a chama juntos e vejam para onde ela inclina, depois soprem um por vez e comparem cujo sopro é mais suave; quem perde acende a vela de novo.",
+      "zh_tw": "兩人一起對著燭火輕輕吹氣，看火苗偏向誰那邊，再輪流單獨吹，比較誰的呼吸更輕柔，輸的人重新點燭。"
+    }
+  },
+  {
+    "id": "pq_candle_08",
+    "propKey": "candle",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": ["indoor", "eye_contact", "playful"],
+    "texts": {
+      "zh": "一人慢慢移动蜡烛，让火苗在房间里画出一条弧线，另一人只用眼睛跟着它，烛光停下时说出它最后停在哪儿。",
+      "en": "One slowly moves the candle so the flame draws an arc through the room while the other follows it with their eyes alone; when it stops, say where the light finally rested.",
+      "es": "Uno mueve despacio la vela para que la llama dibuje un arco por la habitación mientras el otro la sigue solo con los ojos; al detenerse, digan dónde se posó la luz.",
+      "fr": "L'un déplace lentement la bougie pour que la flamme dessine un arc dans la pièce pendant que l'autre la suit des seuls yeux; quand elle s'arrête, dites où la lumière s'est posée.",
+      "ja": "一人がろうそくをゆっくり動かして炎で部屋に弧を描き、もう一人は目だけで追ってみて。止まったら、光が最後にどこへ留まったか言ってみて。",
+      "ko": "한 사람이 촛불을 천천히 움직여 불꽃으로 방에 호를 그리면, 다른 사람은 눈만으로 따라가세요. 멈추면 빛이 마지막으로 어디에 머물렀는지 말해 보세요.",
+      "pt": "Um move devagar a vela para que a chama desenhe um arco pelo quarto enquanto o outro a segue só com os olhos; quando parar, digam onde a luz finalmente pousou.",
+      "zh_tw": "一人慢慢移動蠟燭，讓火苗在房間裡畫出一條弧線，另一人只用眼睛跟著它，燭光停下時說出它最後停在哪兒。"
+    }
+  },
+  {
+    "id": "pq_candle_09",
+    "propKey": "candle",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": ["indoor", "playful"],
+    "texts": {
+      "zh": "吹熄蜡烛后立刻数五秒，看谁能在数完前重新点燃它，点得最快的人可以让对方再许一个小愿望。",
+      "en": "Blow out the candle and immediately count five seconds; see who can relight it before the count ends, and the fastest gets to grant the other a small wish.",
+      "es": "Apaguen la vela y cuenten cinco segundos de inmediato; vean quién logra volver a encenderla antes de que termine, y el más rápido cumple un pequeño deseo del otro.",
+      "fr": "Soufflez la bougie et comptez cinq secondes aussitôt; voyez qui parvient à la rallumer avant la fin, et le plus rapide exaucera un petit vœu de l'autre.",
+      "ja": "ろうそくを吹き消してすぐ五秒数え、数え終わる前に火を灯し直せるか競って。一番早かった人が相手の小さな願いを叶えてあげて。",
+      "ko": "촛불을 끄고 바로 다섯을 세어 보세요. 세기 전에 다시 켤 수 있는 사람이 이기고, 가장 빠른 사람이 상대의 작은 소원을 들어 주세요.",
+      "pt": "Apaguem a vela e contem cinco segundos imediatamente; vejam quem consegue reacendê-la antes de acabar, e o mais rápido realiza um pequeno desejo do outro.",
+      "zh_tw": "吹熄蠟燭後立刻數五秒，看誰能在數完前重新點燃它，點得最快的人可以讓對方再許一個小願望。"
+    }
+  },
+  {
+    "id": "pq_candle_10",
+    "propKey": "candle",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": ["indoor", "playful", "eye_contact"],
+    "texts": {
+      "zh": "一人贴着烛火轻声说一个甜词，两人一起看火苗有没有跟着颤动，再换人说，看看哪个词让烛光跳得最欢。",
+      "en": "One whispers a sweet word close to the flame and you both watch whether it flickers in response, then swap and see which word makes the light dance most.",
+      "es": "Uno susurra una palabra dulce junto a la llama y ambos observan si tiembla en respuesta; luego cambien y vean qué palabra hace bailar más la luz.",
+      "fr": "L'un murmure un mot doux près de la flamme et vous regardez tous deux si elle tremble en réponse; échangez puis voyez quel mot fait le plus danser la lumière.",
+      "ja": "一人が炎のそばで甘い言葉をささやき、二人で火が揺れたか見てみて。交代して、どの言葉が一番光を踊らせたか比べてみて。",
+      "ko": "한 사람이 불꽃 곁에서 달콤한 단어를 속삭이면 둘 다 불이 흔들리는지 지켜보세요. 바꿔 가며 어떤 단어가 빛을 가장 많이 춤추게 하는지 비교해 보세요.",
+      "pt": "Um sussurra uma palavra doce perto da chama e vocês observam juntos se ela treme em resposta; troquem e vejam qual palavra faz a luz dançar mais.",
+      "zh_tw": "一人貼著燭火輕聲說一個甜詞，兩人一起看火苗有沒有跟著顫動，再換人說，看看哪個詞讓燭光跳得最歡。"
+    }
+  },
+  {
+    "id": "pq_candle_11",
+    "propKey": "candle",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "physical_light", "eye_contact"],
+    "texts": {
+      "zh": "一人把蜡烛移近对方的脸，让火光在脸颊上投下轻轻的影子，另一人静静看着，说出光影里最让你心动的一处。",
+      "en": "One brings the candle close to the other's face so the light casts soft shadows on their cheek; watch quietly and name the spot in the play of light that moves you most.",
+      "es": "Uno acerca la vela al rostro del otro para que la luz dibuje sombras suaves en su mejilla; observa en silencio y nombra el rincón de luz y sombra que más te conmueve.",
+      "fr": "L'un approche la bougie du visage de l'autre pour que la lumière dessine de douces ombres sur sa joue; regardez en silence et nommez l'endroit du clair-obscur qui vous émeut le plus.",
+      "ja": "一人がろうそくを相手の顔へ近づけ、頬に柔らかな影を落とす。もう一人は静かに見つめて、光と影の中でいちばん心を打つ場所を言ってみて。",
+      "ko": "한 사람이 촛불을 상대 얼굴에 가까이 대어 볼에 부드러운 그림자를 드리우게 하세요. 다른 사람은 조용히 바라보며 빛과 그림자 속에서 가장 마음이 가는 곳을 말해 보세요.",
+      "pt": "Um aproxima a vela do rosto do outro para que a luz desenhe sombras suaves na bochecha; observe em silêncio e diga o ponto entre luz e sombra que mais o emociona.",
+      "zh_tw": "一人把蠟燭移近對方的臉，讓火光在臉頰上投下輕輕的影子，另一人靜靜看著，說出光影裡最讓你心動的一處。"
+    }
+  },
+  {
+    "id": "pq_candle_12",
+    "propKey": "candle",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "bite_lick", "eye_contact"],
+    "texts": {
+      "zh": "两人一起数三下吹熄蜡烛，在突然的黑暗里找到对方的嘴唇，给一个温柔的吻，然后再把烛火点亮看看彼此。",
+      "en": "Count to three together and blow out the candle; in the sudden dark, find each other's lips and share a gentle kiss, then relight the flame and look at each other.",
+      "es": "Cuenten hasta tres juntos y apaguen la vela; en la oscuridad repentina, encuentren los labios del otro y compártan un beso tierno, luego enciendan de nuevo y mírense.",
+      "fr": "Comptez jusqu'à trois ensemble et soufflez la bougie; dans l'obscurité soudaine, trouvez vos lèvres et partagez un tendre baiser, puis rallumez la flamme et regardez-vous.",
+      "ja": "三つ数えて一緒にろうそくを吹き消して。急な暗がりの中で相手の唇を見つけて優しくキスをして、それからまた火を灯して見つめ合って。",
+      "ko": "셋을 세어 함께 촛불을 끄세요. 갑작스러운 어둠 속에서 상대의 입술을 찾아 다정한 키스를 나누고, 다시 불을 켜 서로를 바라보세요.",
+      "pt": "Contem até três juntos e apaguem a vela; na escuridão repentina, encontrem os lábios um do outro e troquem um beijo carinhoso, depois reacendam a chama e olhem-se.",
+      "zh_tw": "兩人一起數三下吹熄蠟燭，在突然的黑暗裡找到對方的嘴唇，給一個溫柔的吻，然後再把燭火點亮看看彼此。"
+    }
+  },
+  {
+    "id": "pq_candle_13",
+    "propKey": "candle",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "eye_contact"],
+    "texts": {
+      "zh": "把蜡烛放在两人中间，慢慢凑近，让火苗落在视线之间，透过那一小簇光看着对方的眼睛，谁先眨眼谁说句甜话。",
+      "en": "Set the candle between you and lean in slowly until the flame sits right between your lines of sight; look into each other's eyes through that small light, and whoever blinks first says something sweet.",
+      "es": "Coloquen la vela entre los dos y acérquense despacio hasta que la llama quede entre sus miradas; mírense a los ojos a través de esa pequeña luz y quien parpadee primero dice algo dulce.",
+      "fr": "Placez la bougie entre vous et penchez-vous jusqu'à ce que la flamme soit entre vos regards; regardez-vous à travers cette petite lueur, et celui qui cligne le premier dit un mot doux.",
+      "ja": "二人の間にろうそくを置き、炎が視線の間に入るまでゆっくり近づいて。その小さな光の向こうで目を見つめ合い、先に目を瞬いた人が甘い言葉を言って。",
+      "ko": "두 사람 사이에 초를 놓고 불꽃이 시선 사이에 오도록 천천히 가까이 가세요. 그 작은 빛 너머로 눈을 맞추고, 먼저 눈을 깜빡이는 사람이 달콤한 말을 해 주세요.",
+      "pt": "Coloquem a vela entre vocês e aproximem-se devagar até a chama ficar entre os olhares; olhem-se nos olhos através dessa pequena luz, e quem piscar primeiro diz algo doce.",
+      "zh_tw": "把蠟燭放在兩人中間，慢慢湊近，讓火苗落在視線之間，透過那一小簇光看著對方的眼睛，誰先眨眼誰說句甜話。"
+    }
+  },
+  {
+    "id": "pq_candle_14",
+    "propKey": "candle",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "关掉其他灯，只用烛光，一人用手在对方手臂上投出影子，慢慢改变手形让影子像小鸟或波浪，另一人猜是什么。",
+      "en": "Turn off the other lights and use only the candle; one casts a hand shadow on the other's arm, slowly changing the shape into a bird or a wave, and the other guesses.",
+      "es": "Apaguen las demás luces y usen solo la vela; uno proyecta una sombra de mano en el brazo del otro, cambiando despacio la forma en un pájaro o una ola, y el otro adivina.",
+      "fr": "Éteignez les autres lumières et n'utilisez que la bougie; l'un projette une ombre de main sur le bras de l'autre, transformant lentement la forme en oiseau ou en vague, et l'autre devine.",
+      "ja": "他の明かりを消してろうそくだけにして。一人が手で相手の腕に影を落とし、ゆっくり手の形を変えて小鳥や波に見せてみて。もう一人が当ててみて。",
+      "ko": "다른 불을 끄고 촛불만 남기세요. 한 사람이 손으로 상대 팔에 그림자를 만들고, 천천히 손모양을 바꿔 새나 물결처럼 보이게 하면 다른 사람이 맞혀 보세요.",
+      "pt": "Apaguem as outras luzes e usem só a vela; um projeta uma sombra da mão no braço do outro, mudando devagar a forma para um pássaro ou uma onda, e o outro adivinha.",
+      "zh_tw": "關掉其他燈，只用燭光，一人用手在對方手臂上投出影子，慢慢改變手形讓影子像小鳥或波浪，另一人猜是什麼。"
+    }
+  },
+  {
+    "id": "pq_candle_15",
+    "propKey": "candle",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "eye_contact", "bite_lick"],
+    "texts": {
+      "zh": "把蜡烛调暗，一人凑近对方面前，几乎唇碰唇地轻声说话，让对方同时感到呼吸的温度和火光，再说说感觉。",
+      "en": "Dim the candle and lean close to your partner until your lips almost touch, speaking softly so they feel both your breath and the light; then describe what that felt like.",
+      "es": "Atenúen la vela y acérquense hasta que los labios casi se toquen, hablando en voz baja para que el otro sienta a la vez tu aliento y la luz; luego describan esa sensación.",
+      "fr": "Baissez la flamme et approchez-vous jusqu'à ce que vos lèvres se frôlent, en parlant doucement pour que l'autre sente votre souffle et la lumière; décrivez ensuite cette sensation.",
+      "ja": "ろうそくを弱めて、唇が触れそうなほど相手に近づき、息と光を同時に感じられるよう小さく話してみて。それからその感覚を言葉にして。",
+      "ko": "촛불을 약하게 하고 입술이 닿을 듯 가까이 다가가 숨결과 빛을 동시에 느끼도록 작게 말해 보세요. 그다음 그 느낌을 말로 표현해 주세요.",
+      "pt": "Baixe a chama e chegue perto do parceiro até os lábios quase se tocarem, falando baixinho para que ele sinta seu hálito e a luz ao mesmo tempo; depois descreva essa sensação.",
+      "zh_tw": "把蠟燭調暗，一人湊近對方面前，幾乎唇碰唇地輕聲說話，讓對方同時感到呼吸的溫度和火光，再說說感覺。"
+    }
+  },
+  {
+    "id": "pq_candle_16",
+    "propKey": "candle",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "bite_lick", "eye_contact"],
+    "texts": {
+      "zh": "两人对着烛火吹一口气，让房间暗下来，在黑暗里慢慢吻住对方，再重新点亮蜡烛，看着彼此的眼睛不说一句话。",
+      "en": "Blow a soft breath at the flame together to darken the room, kiss slowly in the dark, then relight the candle and look into each other's eyes without a word.",
+      "es": "Soplen apenas la llama juntos para oscurecer la habitación, besen despacio en la oscuridad y luego vuelvan a encender la vela y mírense a los ojos sin decir nada.",
+      "fr": "Soufflez à peine sur la flamme ensemble pour plonger la pièce dans le noir, embrassez-vous doucement dans l'obscurité, puis rallumez la bougie et regardez-vous sans un mot.",
+      "ja": "二人で炎にそっと息を吹きかけて部屋を暗くし、闇の中でゆっくりキスをして。それから再び火を灯し、言葉もなく目を見つめ合って。",
+      "ko": "함께 불꽃에 살짝 숨을 불어 방을 어둡게 하고, 어둠 속에서 천천히 키스를 나누세요. 그다음 촛불을 다시 켜 말없이 서로의 눈을 바라보세요.",
+      "pt": "Soprem levemente a chama juntos para escurecer o quarto, beijem-se devagar no escuro e depois reacendam a vela e olhem-se nos olhos sem dizer palavra.",
+      "zh_tw": "兩人對著燭火輕輕吹一口氣，讓房間暗下來，在黑暗裡慢慢吻住對方，再重新點亮蠟燭，看著對方的眼睛不說一句話。"
+    }
+  },
+  {
+    "id": "pq_candle_17",
+    "propKey": "candle",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "physical_light", "eye_contact"],
+    "texts": {
+      "zh": "在两人中间点两支蜡烛，看着火苗一起摇晃，慢慢把手伸过去握住对方，任由光影在手上跳动，最后轻轻相拥。",
+      "en": "Light two candles between you and watch their flames sway together; reach slowly to take each other's hands, let the light play across them, and finally embrace.",
+      "es": "Enciendan dos velas entre los dos y vean cómo sus llamas se mecen juntas; extiendan despacio la mano para tomar la del otro, dejen que la luz juegue en ella y abrácense al final.",
+      "fr": "Allumez deux bougies entre vous et regardez leurs flammes osciller ensemble; avancez lentement la main pour saisir celle de l'autre, laissez la lumière y danser, puis serrez-vous.",
+      "ja": "二人の間にろうそくを二本灯し、炎が一緒に揺れるのを見て。ゆっくり手を伸ばして相手の手を握り、光が手の上で揺れるのを見ながら、最後に抱きしめて。",
+      "ko": "두 사람 사이에 초 두 개를 켜고 불꽃이 함께 흔들리는 모습을 보세요. 천천히 손을 내밀어 상대의 손을 잡고, 빛이 손 위에서 놀게 두었다가 마지막에 안아 주세요.",
+      "pt": "Acendam duas velas entre vocês e vejam as chamas balançarem juntas; estendam devagar a mão para segurar a do outro, deixem a luz brincar nela e abrace-se no fim.",
+      "zh_tw": "在兩人中間點兩支蠟燭，看著火苗一起搖晃，慢慢把手伸過去握住對方，任由光影在手上跳動，最後輕輕相擁。"
+    }
+  },
+  {
+    "id": "pq_candle_18",
+    "propKey": "candle",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "bite_lick", "physical_light"],
+    "texts": {
+      "zh": "借着烛光，一人用指尖轻轻描过对方的眉骨、鼻梁和嘴唇，描到哪儿就在哪儿落一个吻，描完把蜡烛吹熄相拥。",
+      "en": "By candlelight, one traces the other's brow, nose and lips with a fingertip, leaving a kiss wherever the finger stops; when finished, blow out the candle and hold each other.",
+      "es": "A la luz de la vela, uno recorre con la yema la ceja, la nariz y los labios del otro, dejando un beso donde el dedo se detiene; al terminar, apague la vela y abrácense.",
+      "fr": "À la lumière de la bougie, l'un suit du bout du doigt le sourcil, le nez et les lèvres de l'autre, posant un baiser là où le doigt s'arrête; soufflez la bougie et serrez-vous.",
+      "ja": "ろうそくの光で、一人が指先で相手の眉、鼻、唇をそっとたどり、指が止まったところにキスを重ねて。終わったら火を吹き消して抱きしめて。",
+      "ko": "촛불 빛을 받으며 한 사람이 손끝으로 상대의 눈썹, 코, 입술을 살짝 따라가고 손가락이 멈춘 곳마다 키스를 얹으세요. 끝나면 불을 끄고 안아 주세요.",
+      "pt": "À luz da vela, um traça com a ponta do dedo a sobrancelha, o nariz e os lábios do outro, deixando um beijo onde o dedo para; ao terminar, apague a vela e abrace-se.",
+      "zh_tw": "藉著燭光，一人用指尖輕輕描過對方的眉骨、鼻梁和嘴唇，描到哪兒就在哪兒落一個吻，描完把蠟燭吹熄相擁。"
+    }
+  },
+  {
+    "id": "pq_candle_19",
+    "propKey": "candle",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "eye_contact", "physical_light"],
+    "texts": {
+      "zh": "两人握住彼此的手，一起吹熄蜡烛，在黑暗里各自许一个不说出口的愿望，然后睁开眼找到对方，静静抱在一起。",
+      "en": "Hold each other's hands and blow out the candle together; in the dark each makes a silent wish, then open your eyes, find each other, and hold each other quietly.",
+      "es": "Tómense las manos y apaguen la vela juntos; en la oscuridad, cada quien pide un deseo en silencio, luego abran los ojos, encuéntrense y abrácense en silencio.",
+      "fr": "Prenez-vous les mains et soufflez la bougie ensemble; dans le noir, formez chacun un vœu silencieux, puis ouvrez les yeux, retrouvez-vous et serrez-vous en silence.",
+      "ja": "手を握り合って一緒にろうそくを吹き消し、闇の中で各自が心の中で願いを込めて。それから目を開けて相手を見つけ、静かに抱き合って。",
+      "ko": "서로 손을 잡고 함께 촛불을 끄세요. 어둠 속에서 각자 말하지 않는 소원을 빌고, 눈을 떠 상대를 찾아 조용히 안아 주세요.",
+      "pt": "Segurem as mãos e apaguem a vela juntos; no escuro, cada um faz um desejo silencioso, depois abram os olhos, encontrem-se e abrace-se em silêncio.",
+      "zh_tw": "兩人握住彼此的手，一起吹熄蠟燭，在黑暗裡各自許一個不說出口的願望，然後睜眼找到對方，靜靜抱在一起。"
+    }
+  },
+  {
+    "id": "pq_candle_20",
+    "propKey": "candle",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "physical_light", "eye_contact"],
+    "texts": {
+      "zh": "最后看着跳动的烛火，各自在心里选一个词送给此刻，然后一起吹熄它，在余温里闭上眼，久久相拥不说话。",
+      "en": "Look at the dancing flame and each choose a word in your heart for this moment; then blow it out together, close your eyes in the lingering warmth, and hold each other in silence.",
+      "es": "Miren por última vez la llama danzante y elijan cada uno una palabra en el corazón para este instante; luego apáguenla juntos, cierren los ojos en el calor que queda y abrácense en silencio.",
+      "fr": "Regardez une dernière fois la flamme danser et choisissez chacun un mot dans votre cœur pour cet instant; soufflez-la ensemble, fermez les yeux dans la chaleur qui reste et serrez-vous en silence.",
+      "ja": "最後に揺れる炎を見つめ、それぞれ心の中で今に一言選んで。それから一緒に吹き消し、残る温もりの中で目を閉じて、言葉もなく長く抱き合って。",
+      "ko": "마지막으로 흔들리는 불꽃을 바라보며 각자 마음속으로 지금에 어울리는 단어 하나를 고르세요. 그리고 함께 끄고, 남은 온기 속에서 눈을 감고 말없이 오래 안아 주세요.",
+      "pt": "Olhem a chama dançante uma última vez e escolham, cada um no coração, uma palavra para este momento; depois apaguem-na juntos, fechem os olhos no calor que fica e abrace-se em silêncio.",
+      "zh_tw": "最後看著跳動的燭火，各自在心裡選一個詞送給此刻，然後一起吹熄它，在餘溫裡閉上眼，久久相擁不說話。"
+    }
+  }
+]

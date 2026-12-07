@@ -1,0 +1,411 @@
+[
+  {
+    "id": "pq_rose_petals_01",
+    "propKey": "rose_petals",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": [
+      "indoor",
+      "eye_contact"
+    ],
+    "texts": {
+      "zh": "两人对视，在中间放一片玫瑰花瓣，各自许一个愿，再轮流说出花瓣让你想起的那个人。",
+      "en": "Face each other, place a single rose petal between you, each make a silent wish, then take turns naming the person that petal reminds you of.",
+      "es": "Mírense a los ojos, pongan un pétalo de rosa en el centro, cada quien pide un deseo en silencio y por turnos dicen a quién les recuerda.",
+      "fr": "Vous vous faites face, posez un pétale de rose entre vous, faites chacun un vœu silencieux, puis dites à tour de rôle qui ce pétale vous rappelle.",
+      "ja": "向かい合って間にバラの花びらを一枚置き、それぞれ黙って願いを込めて。その花びらが誰を思い出させるか、交互に言ってね。",
+      "ko": "마주 보며 사이에 장미 꽃잎 한 장을 놓고, 각자 조용히 소원을 빌어요. 그 꽃잎이 누군가를 떠올리게 하는지 번갈아 말해줘.",
+      "pt": "Olhem-se nos olhos, coloquem uma pétala de rosa entre vocês, cada um faça um desejo em silêncio e, por vez, digam quem essa pétala lembra.",
+      "zh_tw": "兩人對視，在中間放一片玫瑰花瓣，各自許一個願，再輪流說出花瓣讓你想起的那個人。"
+    }
+  },
+  {
+    "id": "pq_rose_petals_02",
+    "propKey": "rose_petals",
+    "tier": 1,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "各拈一片花瓣，轮流讲第一次收到花的故事；讲到一半时，把花瓣贴在心口再继续。",
+      "en": "Each pick up a petal and take turns telling the story of the first flowers you ever received; halfway through, press the petal to your heart and go on.",
+      "es": "Cada quien toma un pétalo y por turnos cuenta la historia de las primeras flores que recibió; a mitad, ponte el pétalo en el pecho y sigue.",
+      "fr": "Prenez chacun un pétale et racontez à tour de rôle l'histoire des premières fleurs reçues; à mi-chemin, pressez le pétale sur votre cœur et continuez.",
+      "ja": "それぞれ花びらを一枚摘まみ、初めて花をもらった話を交互にして。話の途中で花びらを胸に当ててから続けてね。",
+      "ko": "각자 꽃잎 한 장을 집어, 처음 꽃을 받았던 이야기를 번갈아 해요. 이야기 중간에 꽃잎을 가슴에 대고 계속해줘.",
+      "pt": "Cada um pegue uma pétala e conte, por vez, a história das primeiras flores que recebeu; na metade, pressione a pétala no peito e continue.",
+      "zh_tw": "各拈一片花瓣，輪流講第一次收到花的故事；講到一半時，把花瓣貼在心口再繼續。"
+    }
+  },
+  {
+    "id": "pq_rose_petals_03",
+    "propKey": "rose_petals",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "playful"
+    ],
+    "texts": {
+      "zh": "闭眼，由对方把花瓣一片片放进你手心，你数到几就停；睁眼一起核对，猜中的人再说一个愿望。",
+      "en": "Eyes closed, let your partner place petals one by one into your palm and stop when you reach a number; open your eyes and check together, then the closer one makes a wish.",
+      "es": "Ojos cerrados, deja que tu pareja ponga pétalos uno por uno en tu palma y di alto cuando llegues a un número; abre los ojos, comprueben y quien acierte pide un deseo.",
+      "fr": "Les yeux fermés, laissez votre partenaire déposer les pétales un à un dans votre paume et dites stop à un nombre choisi; ouvrez les yeux, vérifiez, et le plus juste fait un vœu.",
+      "ja": "目を閉じて、相手が花びらを一枚ずつ手のひらにのせていく。数えたところで「ストップ」。目を開けて確かめ、近かった人が願いを言ってね。",
+      "ko": "눈 감고, 상대가 꽃잎을 하나씩 손바닥에 올려 놓아요. 원하는 수에 이르면 멈춰요. 눈 뜨고 함께 확인하고, 더 정확한 사람이 소원을 말해요.",
+      "pt": "De olhos fechados, deixe seu parceiro colocar pétalas uma a uma na sua mão e diga pare quando chegar a um número; abram os olhos e confiram, e quem acertar faz um desejo.",
+      "zh_tw": "閉眼，由對方把花瓣一片片放進你手心，你數到幾就停；睜眼一起核對，猜中的人再說一個願望。"
+    }
+  },
+  {
+    "id": "pq_rose_petals_04",
+    "propKey": "rose_petals",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "把花瓣贴在鼻尖深深吸气，说出它让你想起的一段回忆；再让对方猜那是开心还是想念的日子。",
+      "en": "Press a petal to your nose and breathe in deeply, then name a memory it brings back; let your partner guess whether that day was joyful or wistful.",
+      "es": "Pon un pétalo en la nariz y respira hondo, luego cuenta un recuerdo que te traiga; deja que tu pareja adivine si aquel día fue alegre o nostálgico.",
+      "fr": "Pressez un pétale contre votre nez et respirez profondément, puis nommez un souvenir qu'il évoque; laissez votre partenaire deviner si ce jour était joyeux ou mélancolique.",
+      "ja": "花びらを鼻先に当てて深く息を吸い、思い出した場面を話して。その日が楽しかった日だったか、懐かしい日だったかを相手に当ててもらってね。",
+      "ko": "꽃잎을 코끝에 대고 깊게 숨을 들이마신 뒤, 떠오른 추억을 말해줘. 그날이 즐거웠던 날인지 그리웠던 날인지 상대가 맞히게 해요.",
+      "pt": "Aproxime uma pétala do nariz e respire fundo, depois conte uma lembrança que ela traz; deixe seu parceiro adivinhar se aquele dia foi alegre ou saudoso.",
+      "zh_tw": "把花瓣貼在鼻尖深深吸氣，說出它讓你想起的一段回憶；再讓對方猜那是開心還是想念的日子。"
+    }
+  },
+  {
+    "id": "pq_rose_petals_05",
+    "propKey": "rose_petals",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": [
+      "indoor",
+      "eye_contact"
+    ],
+    "texts": {
+      "zh": "各拿一片花瓣，闭眼用手背轻触，猜哪一片属于对方；睁眼对视揭晓，输的人夸对方一句。",
+      "en": "Each hold a petal, close your eyes and brush it with the back of your hand to guess which one belongs to the other; reveal with eye contact, and the loser pays a compliment.",
+      "es": "Cada quien tiene un pétalo, cierra los ojos y la roza con el dorso de la mano para adivinar cuál es la del otro; mírense al descubrirlo y quien pierde halaga al otro.",
+      "fr": "Vous tenez chacun un pétale, fermez les yeux et frôlez-le du dos de la main pour deviner lequel appartient à l'autre; révélez en vous regardant, et le perdant fait un compliment.",
+      "ja": "それぞれ花びらを持ち、目を閉じて手の甲で触れ、どちらが相手のものか当てて。目を見合って答えを出し、負けた人は相手を褒めてね。",
+      "ko": "각자 꽃잎을 들고 눈을 감아 손등으로 스치며, 어떤 것이 상대의 것인지 맞혀요. 눈을 맞추며 정답을 확인하고, 진 사람은 상대를 칭찬해줘.",
+      "pt": "Cada um segura uma pétala, fecha os olhos e a roça com o dorso da mão para adivinhar qual é a do outro; revelem olhando nos olhos, e quem perder elogia o parceiro.",
+      "zh_tw": "各拿一片花瓣，閉眼用手背輕觸，猜哪一片屬於對方；睜眼對視揭曉，輸的人誇對方一句。"
+    }
+  },
+  {
+    "id": "pq_rose_petals_06",
+    "propKey": "rose_petals",
+    "tier": 2,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "blindfold",
+      "playful"
+    ],
+    "texts": {
+      "zh": "蒙上眼睛，另一半把花瓣轻轻放在你手背、肩头或发间；猜中落点得分，五分后换你放。",
+      "en": "Blindfolded, have your partner rest a petal on your hand, shoulder, or hair; score when you guess the spot, and after five switch who places them.",
+      "es": "Vendado, tu pareja pone un pétalo en tu mano, hombro o cabello; ganas un punto si adivinas el lugar y a los cinco cambian de turno.",
+      "fr": "Les yeux bandés, votre partenaire pose un pétale sur votre main, votre épaule ou vos cheveux; marquez un point si vous devinez l'endroit, puis changez après cinq.",
+      "ja": "目隠しをして、相手が花びらを手や肩、髪にそっと置く。当てたらポイント、五点ついたら今度はあなたが置いてね。",
+      "ko": "눈을 가린 채, 상대가 꽃잎을 손이나 어깨, 머리카락에 살짝 올려요. 맞히면 점수, 다섯 점이 되면 이번엔 네가 올려줘.",
+      "pt": "De olhos vendados, seu parceiro apoia uma pétala na sua mão, ombro ou cabelo; ganhe um ponto ao adivinhar o lugar e troquem após cinco.",
+      "zh_tw": "蒙上眼睛，另一半把花瓣輕輕放在你手背、肩頭或髮間；猜中落點得分，五分後換你放。"
+    }
+  },
+  {
+    "id": "pq_rose_petals_07",
+    "propKey": "rose_petals",
+    "tier": 2,
+    "durationSec": 30,
+    "tags": [
+      "indoor",
+      "playful"
+    ],
+    "texts": {
+      "zh": "计时三十秒：轮流把花瓣抛向空中，接住一片数一声；数得少的人给对方一个花瓣吻。",
+      "en": "Thirty-second timer: take turns tossing petals in the air and catching them, calling out each catch; whoever catches fewer gives the other a petal kiss.",
+      "es": "Treinta segundos: por turnos lancen pétalos al aire y atrápenlos, contando cada uno; quien atrape menos da un beso de pétalo al otro.",
+      "fr": "Trente secondes : lancez les pétales en l'air à tour de rôle et rattrapez-les en comptant; celui qui en attrape le moins offre un baiser de pétale.",
+      "ja": "三十秒計測：交互に花びらを空中に投げて受け止め、捕まえるたびに数える。少なかった人は相手に花びらのキスをしてね。",
+      "ko": "30초 타이머: 번갈아 꽃잎을 공중에 던져 잡고, 잡을 때마다 세어요. 더 적게 잡은 사람은 상대에게 꽃잎 키스를 해줘.",
+      "pt": "Trinta segundos: por vez, joguem pétalas ao ar e peguem, contando cada uma; quem pegar menos dá um beijo de pétala no outro.",
+      "zh_tw": "計時三十秒：輪流把花瓣拋向空中，接住一片數一聲；數得少的人給對方一個花瓣吻。"
+    }
+  },
+  {
+    "id": "pq_rose_petals_08",
+    "propKey": "rose_petals",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "blindfold"
+    ],
+    "texts": {
+      "zh": "把几片花瓣放在掌心，蒙眼后由对方选出一片擦过你手腕；猜它是否沾了香水或花露，再互换。",
+      "en": "Place several petals in your palm; blindfolded, let your partner choose one and brush it across your wrist, then guess whether it carries perfume or floral water before swapping.",
+      "es": "Pon varias pétalos en tu palma; vendado, tu pareja elige una y la pasa por tu muñeca, y adivinas si huele a perfume o a agua floral antes de cambiar.",
+      "fr": "Posez plusieurs pétales dans votre paume; les yeux bandés, votre partenaire en choisit une et vous effleure le poignet, devinez s'il s'agit de parfum ou d'eau florale, puis échangez.",
+      "ja": "手のひらに花びらを数枚のせ、目隠しした状態で相手が一枚選んで手首に滑らせる。香水か花露か当ててから入れ替わってね。",
+      "ko": "손바닥에 꽃잎을 몇 장 올려 놓고, 눈을 가린 채 상대가 한 장 골라 손목을 스쳐요. 향수인지 꽃물인지 맞히고 자리를 바꿔요.",
+      "pt": "Coloque várias pétalas na palma; de olhos vendados, seu parceiro escolhe uma e passa no seu pulso, adivinhe se é perfume ou água floral antes de trocar.",
+      "zh_tw": "把幾片花瓣放在掌心，蒙眼後由對方選出一片擦過你手腕；猜它是否沾了香水或花露，再互換。"
+    }
+  },
+  {
+    "id": "pq_rose_petals_09",
+    "propKey": "rose_petals",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "blindfold",
+      "playful"
+    ],
+    "texts": {
+      "zh": "闭眼静听另一半揉搓干燥花瓣的沙沙声，只凭声音猜它落在左、右还是头顶；连对三次换你出声。",
+      "en": "Close your eyes and listen to your partner crinkle dry petals; from the sound alone, guess whether they're to your left, right, or overhead. Three in a row and you make the sound.",
+      "es": "Cierra los ojos y escucha a tu pareja arrugar pétalos secos; solo por el sonido, adivina si están a tu izquierda, derecha o arriba. Tres aciertos y tú haces el ruido.",
+      "fr": "Fermez les yeux et écoutez votre partenaire froisser des pétales secs; au seul son, devinez s'ils sont à gauche, à droite ou au-dessus. Trois réussites et c'est à vous.",
+      "ja": "目を閉じて、相手が乾燥した花びらを揉む音を聞く。音だけで左右か頭上かを当ててね。三回連続で当てたら、あなたが音を出して。",
+      "ko": "눈 감고 상대가 마른 꽃잎을 비비는 소리를 들어요. 소리만으로 왼쪽, 오른쪽, 머리 위인지 맞혀요. 세 번 연속 맞히면 네가 소리를 내줘.",
+      "pt": "Feche os olhos e ouça seu parceiro amassar pétalas secas; pelo som sozinho, adivinhe se estão à esquerda, à direita ou acima. Três acertos e você faz o barulho.",
+      "zh_tw": "閉眼靜聽另一半揉搓乾燥花瓣的沙沙聲，只憑聲音猜它落在左、右還是頭頂；連對三次換你出聲。"
+    }
+  },
+  {
+    "id": "pq_rose_petals_10",
+    "propKey": "rose_petals",
+    "tier": 2,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "physical_light",
+      "playful"
+    ],
+    "texts": {
+      "zh": "面对面，各自把花瓣放到对方手心，动作要一模一样；一放一接之间保持对视，十次后交换先后。",
+      "en": "Face to face, each place a petal into the other's palm with matching movements; keep eye contact between each give and take, and swap who leads after ten.",
+      "es": "Cara a cara, cada uno pone un pétalo en la palma del otro con movimientos iguales; mantengan la mirada entre dar y recibir, y cambien de guía a los diez.",
+      "fr": "Face à face, déposez chacun un pétale dans la paume de l'autre avec des gestes identiques; gardez le regard entre chaque don et réception, puis échangez après dix.",
+      "ja": "向かい合って、同じ動きで相手の手のひらに花びらを置く。置いたり受け取ったりする間、目を見つめ合って。十回で順番を入れ替えてね。",
+      "ko": "마주 보고, 같은 동작으로 상대 손바닥에 꽃잎을 놓아요. 주고받는 사이 계속 눈을 맞추고, 열 번 뒤 순서를 바꿔요.",
+      "pt": "Frente a frente, cada um coloca uma pétala na mão do outro com movimentos iguais; mantenham o olhar entre dar e receber, e troquem a vez após dez.",
+      "zh_tw": "面對面，各自把花瓣放到對方手心，動作要一模一樣；一放一接之間保持對視，十次後交換先後。"
+    }
+  },
+  {
+    "id": "pq_rose_petals_11",
+    "propKey": "rose_petals",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "blindfold",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "蒙住眼睛，让另一半用花瓣从你手腕缓缓拂到肩窝；只用声音描述那种痒与温度，直到他让你停下。",
+      "en": "Blindfolded, have your partner trail a petal slowly from your wrist to the hollow of your shoulder; describe the tickle and warmth aloud until they tell you to stop.",
+      "es": "Vendado, tu pareja desliza un pétalo despacio de tu muñeca al hueco del hombro; describe en voz alta la comezón y el calor hasta que te diga que pares.",
+      "fr": "Les yeux bandés, votre partenaire fait glisser un pétale du poignet au creux de l'épaule; décrivez à voix haute le chatouillis et la chaleur jusqu'à ce qu'il vous dise d'arrêter.",
+      "ja": "目隠しをして、相手が花びらを手首から肩のくぼみへゆっくり滑らせる。くすぐりと温もりを声に出して述べて、止められるまで続けてね。",
+      "ko": "눈을 가린 채, 상대가 꽃잎을 손목에서 어깨 움푹한 곳까지 천천히 미끄러뜨려요. 간질거림과 온기를 소리 내어 묘사하고, 멈추라고 할 때까지 해요.",
+      "pt": "De olhos vendados, seu parceiro desliza uma pétala do pulso ao vão do ombro; descreva em voz alta as cócegas e o calor até ele mandar parar.",
+      "zh_tw": "蒙住眼睛，讓另一半用花瓣從你手腕緩緩拂到肩窩；只用聲音描述那種癢與溫度，直到他讓你停下。"
+    }
+  },
+  {
+    "id": "pq_rose_petals_12",
+    "propKey": "rose_petals",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "blindfold"
+    ],
+    "texts": {
+      "zh": "用花瓣蒙眼，另一半喂你一片沾了蜂蜜的花瓣；先猜甜味里藏了什么，再喂他一片，由他来猜。",
+      "en": "Blindfolded with a petal, let your partner feed you one dipped in honey; guess what's hidden in the sweetness, then feed them one and let them guess.",
+      "es": "Vendado con un pétalo, tu pareja te da una mojada en miel; adivina qué se esconde en el dulzor, luego dale una a él para que adivine.",
+      "fr": "Les yeux bandés avec un pétale, votre partenaire vous en donne un trempé dans le miel; devinez ce qui se cache dans la douceur, puis offrez-lui en un à son tour.",
+      "ja": "花びらで目隠しされ、相手が蜂蜜を付け花びらを一口くれる。甘さの中に何が隠れているか当てて、次はあなたが相手にあげて当ててもらってね。",
+      "ko": "꽃잎으로 눈을 가린 채, 상대가 꿀을 묻힌 꽃잎을 한 입 먹여줘요. 단맛 속에 뭐가 숨었는지 맞히고, 이번엔 네가 상대에게 줘서 맞혀봐.",
+      "pt": "De olhos vendados com uma pétala, seu parceiro lhe dá uma mergulhada em mel; adivinhe o que se esconde na doçura, depois ofereça uma a ele para ele adivinhar.",
+      "zh_tw": "用花瓣蒙眼，另一半餵你一片沾了蜂蜜的花瓣；先猜甜味裡藏了什麼，再餵他一片，由他來猜。"
+    }
+  },
+  {
+    "id": "pq_rose_petals_13",
+    "propKey": "rose_petals",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "另一半把花瓣一片片放在你锁骨上，每放一片就落一个吻；你数着吻声，数到停下为止，再互换。",
+      "en": "Your partner lays petals one by one along your collarbone, placing a kiss with each; count the kisses until they stop, then trade places.",
+      "es": "Tu pareja pone pétalos uno por uno sobre tu clavícula y da un beso con cada uno; cuenta los besos hasta que pare y luego cambien de lugar.",
+      "fr": "Votre partenaire pose les pétales un à un sur votre clavicule en déposant un baiser à chaque fois; comptez les baisers jusqu'à ce qu'il s'arrête, puis échangez.",
+      "ja": "相手が花びらを一枚ずつ鎖骨にのせ、そのたびにキスをしてくれる。キスの数を数えて、止まるまで続け、それから役を入れ替えてね。",
+      "ko": "상대가 꽃잎을 하나씩 쇄골에 올리며 매번 키스를 해요. 키스 소리를 세고, 멈출 때까지 한 다음 자리를 바꿔요.",
+      "pt": "Seu parceiro coloca pétalas uma a uma na sua clavícula, dando um beijo a cada; conte os beijos até ele parar e depois troquem de lugar.",
+      "zh_tw": "另一半把花瓣一片片放在你鎖骨上，每放一片就落一個吻；你數著吻聲，數到停下為止，再互換。"
+    }
+  },
+  {
+    "id": "pq_rose_petals_14",
+    "propKey": "rose_petals",
+    "tier": 3,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "blindfold",
+      "playful"
+    ],
+    "texts": {
+      "zh": "蒙眼后，另一半把花瓣贴在你耳边低声许愿；你猜心愿的内容，猜中后换你悄悄说给他。",
+      "en": "Blindfolded, have your partner press a petal to your ear and whisper a wish; guess what they wished for, then whisper one back to them.",
+      "es": "Vendado, tu pareja pone un pétalo en tu oído y susurra un deseo; adivina qué pidió y luego tú le susurras uno a él.",
+      "fr": "Les yeux bandés, votre partenaire presse un pétale contre votre oreille et murmure un vœu; devinez ce qu'il a souhaité, puis murmurez-lui en un.",
+      "ja": "目隠しして、相手が花びらを耳に当てて小さく願いをささやく。その願いを当てて、次はあなたが相手にこっそりささやいてね。",
+      "ko": "눈을 가린 채, 상대가 꽃잎을 귀에 대고 조용히 소원을 속삭여요. 그 소원을 맞히고, 이번엔 네가 상대에게 살짝 속삭여줘.",
+      "pt": "De olhos vendados, seu parceiro encosta uma pétala no seu ouvido e sussurra um desejo; adivinhe o que ele pediu e depois sussurre um de volta.",
+      "zh_tw": "蒙眼後，另一半把花瓣貼在你耳邊低聲許願；你猜心願的內容，猜中後換你悄悄說給他。"
+    }
+  },
+  {
+    "id": "pq_rose_petals_15",
+    "propKey": "rose_petals",
+    "tier": 3,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "blindfold",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "把花瓣覆在唇上，另一半隔着它给你一个吻；你猜他落在哪一侧，再换你回敬同样轻的吻。",
+      "en": "Lay a petal over your lips and have your partner kiss you through it; guess which side of the petal they touched, then return an equally light kiss.",
+      "es": "Pon un pétalo sobre tus labios y tu pareja te besa a través de ella; adivina qué lado tocó y devuélvele un beso igual de leve.",
+      "fr": "Posez un pétale sur vos lèvres et faites-vous embrasser à travers lui; devinez quel côté il a touché, puis rendez un baiser tout aussi léger.",
+      "ja": "唇に花びらをのせ、相手がその上からキスをしてくれる。どちら側に触れたか当てて、次はあなたが同じくらい軽いキスを返してね。",
+      "ko": "입술에 꽃잎을 올리고, 상대가 그 위로 키스를 해요. 어느 쪽을 만졌는지 맞히고, 이번엔 네가 똑같이 가벼운 키스를 돌려줘.",
+      "pt": "Coloque uma pétala sobre os lábios e seu parceiro a beija através dela; adivinhe qual lado ele tocou e retribua com um beijo igualmente leve.",
+      "zh_tw": "把花瓣覆在唇上，另一半隔著它給你一個吻；你猜他落在哪一側，再換你回敬同樣輕的吻。"
+    }
+  },
+  {
+    "id": "pq_rose_petals_16",
+    "propKey": "rose_petals",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "physical_light",
+      "eye_contact"
+    ],
+    "texts": {
+      "zh": "面对面以最慢速度轮流把花瓣放到对方肩上，全程不语只看眼睛；十片后说出最柔软的感受。",
+      "en": "Face to face, take turns placing petals on each other's shoulders at the slowest pace, saying nothing, only watching each other's eyes; after ten, name the softest feeling.",
+      "es": "Cara a cara, por turnos pongan pétalos en el hombro del otro al ritmo más lento, sin hablar, solo mirándose; a los diez, digan la sensación más tierna.",
+      "fr": "Face à face, placez à tour de rôle des pétales sur l'épaule de l'autre au rythme le plus lent, sans rien dire, seulement vos regards; après dix, nommez le sentiment le plus doux.",
+      "ja": "向かい合って、最もゆっくりした速度で交互に相手の肩へ花びらを置く。言葉を交わさず目を見つめ合う。十枚置いたら、一番やさしい気持ちを言ってね。",
+      "ko": "마주 보고, 가장 느린 속도로 번갈아 상대 어깨에 꽃잎을 놓아요. 말 없이 눈만 맞추고, 열 장 뒤 가장 부드러운 마음을 말해요.",
+      "pt": "Frente a frente, coloque pétalas no ombro um do outro, alternando, no ritmo mais lento, sem falar, apenas olhando os olhos; após dez, digam o sentimento mais suave.",
+      "zh_tw": "面對面以最慢速度輪流把花瓣放到對方肩上，全程不語只看眼睛；十片後說出最柔軟的感受。"
+    }
+  },
+  {
+    "id": "pq_rose_petals_17",
+    "propKey": "rose_petals",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "playful"
+    ],
+    "texts": {
+      "zh": "同时抓起一把花瓣抛向空中，看它们一起落下；让落花引导呼吸，慢慢靠近到肩并肩。",
+      "en": "Simultaneously toss a handful of petals into the air and watch them fall together; let the falling petals guide your breathing as you draw closer, shoulder to shoulder.",
+      "es": "Al mismo tiempo lancen un puñado de pétalos al aire y mírenlos caer juntos; dejen que la caída guíe su respiración mientras se acercan hombro con hombro.",
+      "fr": "Lancez en même temps une poignée de pétales en l'air et regardez-les tomber ensemble; laissez leur chute guider votre souffle en vous rapprochant épaule contre épaule.",
+      "ja": "同時に一握りの花びらを空中へ投げ、一緒に降るのを見つめる。降る花びらに呼吸を合わせ、肩を並べるまでゆっくり近づいてね。",
+      "ko": "동시에 한 줌의 꽃잎을 공중에 던지고 함께 떨어지는 걸 바라봐요. 떨어지는 꽃잎이 호흡을 이끌게 하며 어깨를 나란히 할 때까지 가까워져요.",
+      "pt": "Joguem ao mesmo tempo um punhado de pétalas ao ar e vejam-nas cair juntas; deixem a queda guiar a respiração enquanto se aproximam, ombro a ombro.",
+      "zh_tw": "同時抓起一把花瓣拋向空中，看它們一起落下；讓落花引導呼吸，慢慢靠近到肩並肩。"
+    }
+  },
+  {
+    "id": "pq_rose_petals_18",
+    "propKey": "rose_petals",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "blindfold"
+    ],
+    "texts": {
+      "zh": "用花瓣蒙眼，让另一半牵你走过撒满花瓣的地面；猜脚下的位置，停下时轻轻靠进他怀里。",
+      "en": "Blindfolded with petals, let your partner lead you across a floor scattered with them; guess where you're stepping, and when you stop, lean gently into their arms.",
+      "es": "Vendado con pétalos, deja que tu pareja te guíe por un suelo lleno de ellos; adivina dónde pisas y, al parar, recuéstate suavemente en sus brazos.",
+      "fr": "Les yeux bandés avec des pétales, laissez votre partenaire vous guider sur un sol jonché de pétales; devinez où vous posez le pied et, à l'arrêt, blottissez-vous dans ses bras.",
+      "ja": "花びらで目隠しされ、相手に花びらを敷いた床を案内される。足元がどこかを当てて、止まったら優しく腕の中に寄り添ってね。",
+      "ko": "꽃잎으로 눈을 가린 채, 상대가 꽃잎 흩뿌린 바닥을 이끌어요. 발밑이 어디인지 맞히고, 멈추면 부드럽게 그 품에 기대요.",
+      "pt": "De olhos vendados com pétalas, deixe seu parceiro guiá-la por um chão coberto delas; adivinhe onde pisa e, ao parar, encoste-se de leve nos braços dele.",
+      "zh_tw": "用花瓣蒙眼，讓另一半牽你走過撒滿花瓣的地面；猜腳下的位置，停下時輕輕靠進他懷裡。"
+    }
+  },
+  {
+    "id": "pq_rose_petals_19",
+    "propKey": "rose_petals",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "blindfold",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "蒙眼坐着，另一半用花瓣从你眉心拂到下巴，沿途停两三次落下轻吻；你只用呼吸回应，掌控节奏。",
+      "en": "Sit blindfolded while your partner trails a petal from your brow to your chin, pausing two or three times for a soft kiss; answer only with your breath and set the pace.",
+      "es": "Siéntate vendado mientras tu pareja desliza un pétalo de tu frente a tu barbilla, parando dos o tres veces para un beso suave; responde solo con la respiración y marca el ritmo.",
+      "fr": "Asseyez-vous les yeux bandés pendant que votre partenaire fait glisser un pétale du front au menton, s'arrêtant deux ou trois fois pour un baiser doux; répondez par le souffle et donnez le tempo.",
+      "ja": "目隠しして座り、相手が花びらを眉間から顎へとゆっくり滑らせ、二、三回止まって優しいキスをする。息だけ返して、リズムを握ってね。",
+      "ko": "눈 가린 채 앉아 있으면, 상대가 꽃잎을 이마에서 턱까지 천천히 미끄러뜨리며 두세 번 멈춰 부드러운 키스를 해요. 숨결로만 반응하고 리듬을 쥐어요.",
+      "pt": "Sente-se de olhos vendados enquanto seu parceiro desliza uma pétala da testa ao queixo, parando duas ou três vezes para um beijo suave; responda só com a respiração e controle o ritmo.",
+      "zh_tw": "蒙眼坐著，另一半用花瓣從你眉心拂到下巴，沿途停兩三次落下輕吻；你只用呼吸回應，掌控節奏。"
+    }
+  },
+  {
+    "id": "pq_rose_petals_20",
+    "propKey": "rose_petals",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "eye_contact",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "花瓣放在两人交握的手心，静默只听呼吸；一分钟后，同时说出对方今天最让你心动的一刻。",
+      "en": "Place a petal in your joined palms and sit in silence, listening only to each other's breath; after a minute, name at once the moment today your heart raced for them.",
+      "es": "Pongan un pétalo en sus manos entrelazadas y guarden silencio, escuchando solo la respiración; tras un minuto, digan a la vez el momento de hoy que más les hizo latir el corazón.",
+      "fr": "Posez un pétale dans vos mains jointes et restez silencieux, écoutant seulement votre souffle; après une minute, dites en même temps le moment d'aujourd'hui qui vous a fait battre le cœur.",
+      "ja": "重ねた手のひらに花びらをのせ、言葉をやめて息の音だけを聴く。一分後、今日いちばん胸が高鳴った瞬間を二人同時に言ってね。",
+      "ko": "맞잡은 손바닥에 꽃잎을 올리고 말 없이 숨소리만 들어요. 1분 뒤, 오늘 가장 가슴이 뛴 순간을 둘이 동시에 말해요.",
+      "pt": "Coloque uma pétala nas mãos entrelaçadas e fique em silêncio, ouvindo apenas a respiração; após um minuto, digam ao mesmo tempo o momento de hoje que mais acelerou seu coração.",
+      "zh_tw": "花瓣放在兩人交握的手心，靜默只聽呼吸；一分鐘後，同時說出對方今天最讓你心動的一刻。"
+    }
+  }
+]

@@ -56,7 +56,7 @@
     },
     {
       "id": "act_lick",
-      "label": "laisser la chaleur effleur Doucement",
+      "label": "Baiser Doucement",
       "icon": "👅",
       "tier": 3,
       "tags": [
@@ -83,7 +83,7 @@
     },
     {
       "id": "act_lick_bite",
-      "label": "laisser la chaleur effleur & Mordiller",
+      "label": "Baiser & Mordiller",
       "icon": "⚡",
       "tier": 4,
       "tags": [
@@ -92,7 +92,7 @@
     },
     {
       "id": "act_spank",
-      "label": "taquinerie Ludique",
+      "label": "Taquinerie Ludique",
       "icon": "💥",
       "tier": 4,
       "tags": [
@@ -101,7 +101,7 @@
     },
     {
       "id": "act_suck_tease",
-      "label": "poser des baisers doux près de & Taquiner",
+      "label": "Baiser & Taquiner",
       "icon": "🍷",
       "tier": 4,
       "tags": [
@@ -137,7 +137,7 @@
     },
     {
       "id": "act_slow_lick",
-      "label": "laisser la chaleur effleur lentement et humide",
+      "label": "effleurer lentement de baisers humides",
       "icon": "👅",
       "tier": 2,
       "tags": [
@@ -146,7 +146,7 @@
     },
     {
       "id": "act_gentle_suck",
-      "label": "poser des baisers doux près de doucement",
+      "label": "déposer des baisers doux, tout doucement",
       "icon": "💋",
       "tier": 2,
       "tags": [
@@ -173,7 +173,7 @@
     },
     {
       "id": "act_deep_suck_mark",
-      "label": "poser des baisers doux près de fort (presque marquer)",
+      "label": "déposer des baisers doux et appuyés (presque une marque)",
       "icon": "❤️‍🔥",
       "tier": 3,
       "tags": [
@@ -209,7 +209,7 @@
     },
     {
       "id": "act_tongue_circle",
-      "label": "Cercles lents de la la chaleur du souffle",
+      "label": "Cercles lents de la chaleur du souffle",
       "icon": "🌀",
       "tier": 4,
       "tags": [
@@ -218,7 +218,7 @@
     },
     {
       "id": "act_bite_then_soothe",
-      "label": "baiser tendre puis apaiser de la la chaleur du souffle",
+      "label": "baiser tendre puis apaiser de la chaleur du souffle",
       "icon": "🔥",
       "tier": 4,
       "tags": [
@@ -405,7 +405,7 @@
     },
     {
       "id": "act_v2_t3_01",
-      "label": "Tracer lentement de la la chaleur du souffle",
+      "label": "Tracer lentement de la chaleur du souffle",
       "icon": "👅",
       "tier": 3,
       "tags": [
@@ -414,7 +414,7 @@
     },
     {
       "id": "act_v2_t3_02",
-      "label": "poser des baisers doux près de tendrement jusqu'au soupir",
+      "label": "baisers tendres jusqu'au soupir",
       "icon": "❤️‍🔥",
       "tier": 3,
       "tags": [
@@ -470,7 +470,7 @@
     },
     {
       "id": "act_v2_t4_01",
-      "label": "mains doucement croisées devant soi et poser des baisers doux près de-mordiller",
+      "label": "mains doucement croisées devant soi et baisers doux et mordillements",
       "icon": "🔥",
       "tier": 4,
       "tags": [
@@ -490,7 +490,7 @@
     },
     {
       "id": "act_v2_t4_03",
-      "label": "Deux petit défi douces puis baiser",
+      "label": "Deux petits défis doux puis baiser",
       "icon": "💥",
       "tier": 4,
       "tags": [
@@ -518,7 +518,7 @@
     },
     {
       "id": "act_v21_001",
-      "label": "Très lent Embrasser",
+      "label": "Embrasser très lentement",
       "icon": "✨",
       "tier": 1,
       "tags": [
@@ -527,7 +527,7 @@
     },
     {
       "id": "act_v21_002",
-      "label": "Très lent Caresser",
+      "label": "Caresser très lentement",
       "icon": "💋",
       "tier": 2,
       "tags": [
@@ -536,7 +536,7 @@
     },
     {
       "id": "act_v21_003",
-      "label": "Très lent Tracer",
+      "label": "Tracer très lentement",
       "icon": "🫶",
       "tier": 3,
       "tags": [
@@ -545,7 +545,7 @@
     },
     {
       "id": "act_v21_004",
-      "label": "Très lent Frôler",
+      "label": "Frôler très lentement",
       "icon": "🌹",
       "tier": 4,
       "tags": [
@@ -554,7 +554,7 @@
     },
     {
       "id": "act_v21_005",
-      "label": "Très lent Masser",
+      "label": "Masser très lentement",
       "icon": "💫",
       "tier": 1,
       "tags": [
@@ -563,7 +563,7 @@
     },
     {
       "id": "act_v21_006",
-      "label": "Très lent Glisser",
+      "label": "Glisser très lentement",
       "icon": "🕊️",
       "tier": 2,
       "tags": [
@@ -572,7 +572,7 @@
     },
     {
       "id": "act_v21_007",
-      "label": "Très lent Envelopper",
+      "label": "Envelopper très lentement",
       "icon": "💛",
       "tier": 3,
       "tags": [
@@ -581,7 +581,7 @@
     },
     {
       "id": "act_v21_008",
-      "label": "Très lent Réchauffer",
+      "label": "Réchauffer très lentement",
       "icon": "🌙",
       "tier": 4,
       "tags": [
@@ -590,7 +590,7 @@
     },
     {
       "id": "act_v21_009",
-      "label": "Très lent Effleurer",
+      "label": "Effleurer très lentement",
       "icon": "✨",
       "tier": 1,
       "tags": [
@@ -599,7 +599,7 @@
     },
     {
       "id": "act_v21_010",
-      "label": "Très lent Presser doux",
+      "label": "Presser tout doucement",
       "icon": "💋",
       "tier": 2,
       "tags": [
@@ -608,7 +608,7 @@
     },
     {
       "id": "act_v21_011",
-      "label": "Très lent Parcourir",
+      "label": "Parcourir très lentement",
       "icon": "🫶",
       "tier": 3,
       "tags": [
@@ -617,7 +617,7 @@
     },
     {
       "id": "act_v21_012",
-      "label": "Très lent Apaiser",
+      "label": "Apaiser très lentement",
       "icon": "🌹",
       "tier": 4,
       "tags": [
@@ -626,7 +626,7 @@
     },
     {
       "id": "act_v21_013",
-      "label": "Très lent Choyer",
+      "label": "Choyer très lentement",
       "icon": "💫",
       "tier": 1,
       "tags": [

@@ -1,0 +1,342 @@
+[
+  {
+    "id": "pq_mirror_01",
+    "propKey": "mirror",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": ["indoor", "eye_contact"],
+    "texts": {
+      "zh": "并肩站在镜子前，轮流说出你在玻璃里最先注意到的一件小事，比如发丝、光线或笑容，再问对方看到了什么。",
+      "en": "Stand side by side before the mirror and take turns naming one thing you notice first in the glass, a strand of hair, a glint of light, a smile; then ask what your partner saw.",
+      "es": "Pónganse lado a lado frente al espejo y por turnos nombren una cosa pequeña que notan primero en el cristal: un mechón, un brillo, una sonrisa; luego pregunten qué vio el otro.",
+      "fr": "Tenez-vous côte à côte devant le miroir et nommez chacun un détail que vous remarquez dans la glace : une mèche, une lueur, un sourire ; puis demandez ce que l'autre a vu.",
+      "ja": "鏡の前で並んで立ち、ガラスの中で最初に目についた小さなものを交代で言ってみて。髪の毛、光のきらめき、笑顔など。それから相手が何を見たか聞いてみて。",
+      "ko": "거울 앞에 나란히 서서 유리 속에서 가장 먼저 눈에 띈 작은 것을 번갈아 말해 보세요. 머리카락, 빛의 반짝임, 미소 같은 것요. 그다음 상대가 무엇을 봤는지 물어보세요.",
+      "pt": "Fiquem lado a lado diante do espelho e, um por vez, digam uma coisinha que vocês notam primeiro no vidro: um fio de cabelo, um brilho, um sorriso; depois perguntem o que o outro viu.",
+      "zh_tw": "並肩站在鏡子前，輪流說出你在玻璃裡最先注意到的一件小事，像是髮絲、光線或笑容，再問對方看到了什麼。"
+    }
+  },
+  {
+    "id": "pq_mirror_02",
+    "propKey": "mirror",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": ["indoor", "eye_contact"],
+    "texts": {
+      "zh": "站在镜子两侧，透过倒影看着对方的眼睛，谁先找到对方的目光就轻轻点一下头，保持几秒再笑开。",
+      "en": "Stand on opposite sides of the mirror and meet each other's eyes through the reflection; whoever finds the other's gaze first gives a tiny nod and holds it a few seconds before smiling.",
+      "es": "Pónganse a cada lado del espejo y encuéntrense con la mirada a través del reflejo; quien encuentre primero la mirada del otro asiente apenas y la sostenga unos segundos antes de sonreír.",
+      "fr": "Placez-vous de part et d'autre du miroir et croisez vos regards dans le reflet; celui qui voit le premier l'autre fait un signe de tête et le tient quelques secondes avant de sourire.",
+      "ja": "鏡をはさんで向かい合い、映った姿を通して目を見つめ合って。先に相手の目を見つけたら小さくうなずいて、数秒そのままにしてから笑って。",
+      "ko": "거울을 사이에 두고 마주 서서 비친 모습으로 눈을 맞추세요. 먼저 상대의 시선을 찾으면 살짝 고개를 끄덕이고 몇 초간 그대로 있다가 웃어 보세요.",
+      "pt": "Fiquem de lados opostos do espelho e encontrem o olhar um do outro através do reflexo; quem encontrar primeiro dá um pequeno aceno e segura o olhar por alguns segundos antes de sorrir.",
+      "zh_tw": "站在鏡子兩側，透過倒影看著對方的眼睛，誰先找到對方的目光就輕輕點一下頭，保持幾秒再笑開。"
+    }
+  },
+  {
+    "id": "pq_mirror_03",
+    "propKey": "mirror",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": ["indoor", "playful"],
+    "texts": {
+      "zh": "轮流讲一个和镜子有关的小回忆，比如第一次认真看自己，或在镜子前笑到停不下来，讲完让对方猜心情。",
+      "en": "Take turns telling a small memory connected to a mirror, like the first time you really looked at yourself or laughed uncontrollably in front of one; let your partner guess how you felt.",
+      "es": "Por turnos, cuenten un pequeño recuerdo ligado a un espejo, como la primera vez que se miraron de verdad o que se rieron sin parar frente a uno; dejen que el otro adivine qué sentían.",
+      "fr": "Racontez chacun un souvenir lié à un miroir : la première fois où vous vous êtes vraiment regardé, ou un fou rire devant la glace ; laissez l'autre deviner ce que vous ressentiez.",
+      "ja": "鏡にまつわる小さな思い出を交代で語って。初めて自分の顔をじっくり見たときや、鏡の前で笑いが止まらなかったときなど。語り終えたら相手に気持ちを当ててもらって。",
+      "ko": "거울과 관련된 작은 추억을 번갈아 말해 보세요. 처음으로 자신을 제대로 바라본 순간이나 거울 앞에서 웃음이 멈추지 않았던 일 등이요. 다 말하면 상대가 그때의 마음을 맞혀 보게 하세요.",
+      "pt": "Contem, um por vez, uma lembrança ligada ao espelho, como a primeira vez que se olharam de verdade ou que não conseguiam parar de rir diante de um; deixem o outro adivinhar o que sentiam.",
+      "zh_tw": "輪流講一個和鏡子有關的小回憶，比如第一次認真看自己，或在某面鏡子前笑到停不下來，講完讓對方猜當時的心情。"
+    }
+  },
+  {
+    "id": "pq_mirror_04",
+    "propKey": "mirror",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": ["indoor", "playful"],
+    "texts": {
+      "zh": "一起看镜子十秒，然后闭上眼，让对方说出你刚才在镜中盯着看的地方，你猜对方有没有说中，再换你来观察。",
+      "en": "Look into the mirror together for ten seconds, then close your eyes while your partner names the spot you were studying in the glass; guess whether they got it right, then switch observers.",
+      "es": "Miren el espejo juntos durante diez segundos y luego cierren los ojos mientras su pareja nombra el punto que ustedes miraban fijamente; adivinen si acertó y luego intercambien.",
+      "fr": "Regardez le miroir ensemble pendant dix secondes, puis fermez les yeux pendant que votre partenaire nomme l'endroit que vous fixiez dans la glace; devinez s'il a raison, puis échangez.",
+      "ja": "十秒間一緒に鏡を見て、それから目を閉じる。相手がさっきあなたが見つめていた場所を言い当てるので、合っているか当ててみて。それから役割を交代。",
+      "ko": "10초 동안 함께 거울을 보고 눈을 감아 보세요. 연인이 방금 당신이 똑바로 보던 곳을 말하면 맞는지 맞혀 보고, 관찰하는 역할을 바꿔 보세요.",
+      "pt": "Olhem o espelho juntos por dez segundos e depois fechem os olhos enquanto o parceiro diz o ponto que vocês encaravam no vidro; adivinhem se ele acertou e troquem os observadores.",
+      "zh_tw": "一起看鏡子十秒，然後閉上眼，讓對方說出你剛才在鏡中盯著看的地方，你猜對方有沒有說中，再換你來觀察。"
+    }
+  },
+  {
+    "id": "pq_mirror_05",
+    "propKey": "mirror",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": ["indoor", "playful"],
+    "texts": {
+      "zh": "各自看着镜中的对方，用三个词形容此刻的TA，然后把两个人的词放在一起，编成一句短短的话送给彼此。",
+      "en": "Each of you looks at the other in the mirror and names three words for them in this moment; put both sets together and weave them into one short sentence to offer each other.",
+      "es": "Cada uno mira al otro en el espejo y dice tres palabras para describirlo en este momento; junten ambas listas y tejan una frase corta para regalársela al otro.",
+      "fr": "Chacun regarde l'autre dans le miroir et donne trois mots pour le décrire à cet instant; réunissez les deux listes et composez une courte phrase à lui offrir.",
+      "ja": "鏡の中の相手をそれぞれ見て、今の相手を表す言葉を三つ挙げて。二人分の言葉を合わせて、短い一文にして贈り合ってみて。",
+      "ko": "거울 속 상대를 바라보며 지금의 상대를 표현하는 단어 세 개를 말해 보세요. 두 사람의 단어를 모아 짧은 한 문장으로 만들어 서로 선물해 보세요.",
+      "pt": "Cada um olha o outro no espelho e diz três palavras para descrevê-lo neste momento; juntem as duas listas e façam uma frase curta para oferecer um ao outro.",
+      "zh_tw": "各自看著鏡中的對方，用三個詞形容此刻的TA，然後把兩個人的詞放在一起，編成一句短短的話送給彼此。"
+    }
+  },
+  {
+    "id": "pq_mirror_06",
+    "propKey": "mirror",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": ["indoor", "playful"],
+    "texts": {
+      "zh": "面对面站在镜前，一人慢慢抬手、转身或歪头，另一人透过倒影尽量同步模仿，再交换带路的人，看谁跟得最像。",
+      "en": "Stand facing the mirror; one slowly raises a hand, turns or tilts their head while the other imitates through the reflection as closely as possible, then swap leaders and see who follows best.",
+      "es": "Pónganse frente al espejo; uno levanta despacio una mano, gira o inclina la cabeza mientras el otro imita a través del reflejo lo más parecido posible; luego cambien de guía y vean quién sigue mejor.",
+      "fr": "Tenez-vous face au miroir; l'un lève doucement une main, tourne ou incline la tête pendant que l'autre imite dans le reflet au plus près, puis inversez les rôles et voyez qui suit le mieux.",
+      "ja": "鏡の前で向かい合って。一人がゆっくり手を上げたり、回ったり、頭を傾げたりすると、もう一人が映った姿を見て同じように真似して。リード役を替えて、誰が一番似ているか競って。",
+      "ko": "거울 앞에서 마주 서세요. 한 사람이 천천히 손을 들거나 몸을 돌리거나 고개를 기울이면, 다른 사람이 비친 모습을 보고 똑같이 따라 하세요. 리더를 바꿔 가며 누가 더 잘 따라 하는지 겨뤄 보세요.",
+      "pt": "Fiquem diante do espelho; um levanta devagar a mão, gira ou inclina a cabeça enquanto o outro imita pelo reflexo o mais parecido possível, depois troquem de líder e vejam quem acompanha melhor.",
+      "zh_tw": "面對面站在鏡前，一人慢慢抬手、轉身或歪頭，另一人透過倒影盡量同步模仿，再交換帶路的人，看誰跟得最像。"
+    }
+  },
+  {
+    "id": "pq_mirror_07",
+    "propKey": "mirror",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": ["indoor", "eye_contact", "playful"],
+    "texts": {
+      "zh": "一人故意看向别处，另一人悄悄观察镜中对方的表情，然后小声形容那表情像什么，被说中的人再换去偷看。",
+      "en": "One deliberately looks away while the other quietly studies their expression in the mirror, then whispers what it resembles; once guessed, switch who sneaks the glance.",
+      "es": "Uno mira a propósito hacia otro lado mientras el otro observa en silencio su expresión en el espejo y susurra a qué se parece; cuando lo adivinen, cambien quién espía.",
+      "fr": "L'un regarde volontairement ailleurs pendant que l'autre étudie en silence son expression dans le miroir et murmure à quoi elle ressemble; une fois deviné, inversez les rôles.",
+      "ja": "一人がわざと別の方向を見ている間に、もう一人が鏡の中の表情をこっそり観察して、それが何に見えるかささやいて。当てられたら役割を交代してこっそり見てみて。",
+      "ko": "한 사람이 일부러 다른 곳을 보는 사이, 다른 사람이 거울 속 표정을 몰래 살펴보고 그것이 무엇 같게 보이는지 속삭여 주세요. 맞히면 몰래 보는 역할을 바꿔 보세요.",
+      "pt": "Um olha de propósito para outro lado enquanto o outro observa em silêncio a expressão no espelho e sussurra com o que ela se parece; quando adivinharem, troquem quem espiava.",
+      "zh_tw": "一人故意看向別處，另一人悄悄觀察鏡中對方的表情，然後小聲形容那表情像什麼，被說中的人再換去偷看。"
+    }
+  },
+  {
+    "id": "pq_mirror_08",
+    "propKey": "mirror",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": ["indoor", "playful"],
+    "texts": {
+      "zh": "你先看向别处，让对方在镜前做小动作，比如眨眼、撩头发或比个手势，然后你回头猜发生了什么，猜完换人。",
+      "en": "Look away while your partner makes a small move in front of the mirror, a blink, a hair toss, a little gesture; then turn back and guess what just happened before switching roles.",
+      "es": "Mira hacia otro lado mientras tu pareja hace un pequeño movimiento frente al espejo: un parpadeo, echarse el cabello, un gesto; luego vuelve y adivina qué pasó antes de cambiar.",
+      "fr": "Regardez ailleurs pendant que votre partenaire fait un petit geste devant le miroir : un clin d'œil, une mèche rejetée, une main levée ; puis retournez-vous et devinez ce qui vient de se passer.",
+      "ja": "相手が鏡の前で小さな仕草をする間、あなたは別の方向を見ていて。まばたき、髪をかき上げる、手のしぐさなど。終わったら振り返って何が起きたか当てて、役割を替えて。",
+      "ko": "연인이 거울 앞에서 작은 동작을 하는 동안 당신은 다른 곳을 보고 계세요. 눈깜빡임, 머리 넘기기, 손짓 같은 것요. 끝나면 돌아서서 방금 무슨 일이 있었는지 맞히고 역할을 바꿔 보세요.",
+      "pt": "Olhe para outro lado enquanto seu parceiro faz um pequeno movimento diante do espelho: um piscar, afastar o cabelo, um gesto com a mão; depois vire-se e adivinhe o que aconteceu antes de trocar.",
+      "zh_tw": "你先看向別處，讓對方在鏡前做個小動作，比如眨眼、撩頭髮或比個手勢，然後你回頭猜剛剛發生了什麼，猜完換人。"
+    }
+  },
+  {
+    "id": "pq_mirror_09",
+    "propKey": "mirror",
+    "tier": 2,
+    "durationSec": 30,
+    "tags": ["indoor", "eye_contact"],
+    "texts": {
+      "zh": "同时看向镜子，数到三时一起在倒影里寻找对方的目光，谁先对上眼就轻声说「找到」，看两人是不是同时开口。",
+      "en": "Both look into the mirror, and on the count of three search for each other's eyes in the reflection; whoever meets the other's gaze first says found, and see if you speak at once.",
+      "es": "Los dos miran el espejo y, al contar hasta tres, busquen la mirada del otro en el reflejo; quien cruce primero la mirada dice en voz baja encontrado, y vean si hablan a la vez.",
+      "fr": "Regardez tous deux le miroir et, à trois, cherchez le regard de l'autre dans le reflet; celui qui le croise en premier dit doucement trouvé, et voyez si vous parlez en même temps.",
+      "ja": "二人で鏡を見て、三つ数えたら映った姿の中で相手の目を探して。先に目が合ったら小さく「見つけた」と言って、同時に言ったか確かめて。",
+      "ko": "둘 다 거울을 보고 셋을 세면 비친 모습에서 상대의 눈을 찾으세요. 먼저 눈이 마주치면 작게 '찾았다'라고 말하고, 동시에 말했는지 확인해 보세요.",
+      "pt": "Olhem os dois o espelho e, ao contar até três, procurem o olhar um do outro no reflexo; quem o encontrar primeiro diz baixinho encontrei, e vejam se falam ao mesmo tempo.",
+      "zh_tw": "同時看向鏡子，數到三時一起在倒影裡尋找對方的目光，誰先對上眼就輕聲說「找到」，看兩人是不是同時開口。"
+    }
+  },
+  {
+    "id": "pq_mirror_10",
+    "propKey": "mirror",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": ["indoor", "eye_contact", "playful"],
+    "texts": {
+      "zh": "一人凑近对方耳边说句悄悄话，两人看着镜中的反应，再由说话的人猜对方是惊讶、害羞还是想笑，然后交换。",
+      "en": "One leans close and whispers something in the other's ear while you both watch the reaction in the mirror; the speaker guesses whether it was surprise, shyness or laughter, then swap.",
+      "es": "Uno se acerca al oído del otro y le susurra algo mientras ambos observan la reacción en el espejo; quien habla adivina si fue sorpresa, timidez o risa, y luego cambian.",
+      "fr": "L'un se penche à l'oreille de l'autre et lui murmure quelque chose pendant que vous regardez ensemble la réaction dans le miroir; celui qui parle devine si c'était surprise, gêne ou fou rire, puis échangez.",
+      "ja": "一人が相手の耳元でささやき、二人で鏡の中の反応を見てみて。話した人が、驚いたのか照れたのか笑いたくなったのか当ててみて。それから交代。",
+      "ko": "한 사람이 상대 귓가에 속삭이고, 둘 다 거울 속 반응을 함께 지켜보세요. 말한 사람이 놀람인지 부끄러움인지 웃음인지 맞혀 보고, 그다음 바꿔 보세요.",
+      "pt": "Um se aproxima do ouvido do outro e sussurra algo enquanto vocês observam juntos a reação no espelho; quem falou adivinha se foi surpresa, timidez ou riso, e depois troquem.",
+      "zh_tw": "一人湊近對方耳邊說句悄悄話，兩人一起看著鏡中的反應，再由說話的人猜對方是驚訝、害羞還是想笑，然後交換。"
+    }
+  },
+  {
+    "id": "pq_mirror_11",
+    "propKey": "mirror",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "physical_light", "eye_contact"],
+    "texts": {
+      "zh": "一人站到对方身后，轻轻把手放在TA肩上，两人透过镜子看着彼此，由身后的人先说一句此刻最想说的话。",
+      "en": "One stands behind the other, resting hands gently on their shoulders, and you look at each other through the mirror; the person behind speaks the first thing on their mind.",
+      "es": "Uno se coloca detrás del otro y apoya las manos con suavidad en sus hombros; se miran por el espejo y quien está detrás dice lo primero que le viene al corazón.",
+      "fr": "L'un se place derrière l'autre, posant doucement les mains sur ses épaules; vous vous regardez dans le miroir et celui qui est derrière dit la première chose qui lui vient au cœur.",
+      "ja": "一人が相手の後ろに立ち、そっと肩に手を置いて。鏡を通して見つめ合い、後ろにいる人から今一番言いたい言葉を言ってみて。",
+      "ko": "한 사람이 상대 뒤에 서서 어깨에 손을 살짝 얹으세요. 거울을 통해 서로를 바라보고, 뒤에 있는 사람이 지금 가장 하고 싶은 말을 먼저 해 보세요.",
+      "pt": "Um fica atrás do outro, apoiando as mãos suavemente nos ombros; vocês se olham pelo espelho e quem está atrás diz a primeira coisa que vem ao coração.",
+      "zh_tw": "一人站到對方身後，輕輕把手放在TA肩上，兩人透過鏡子看著彼此，由身後的人先說一句此刻最想說的話。"
+    }
+  },
+  {
+    "id": "pq_mirror_12",
+    "propKey": "mirror",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "bite_lick", "eye_contact"],
+    "texts": {
+      "zh": "两人看着镜中的彼此，一人轻轻亲一下对方的脸颊，再从镜子里看TA的表情，用一句话形容你看到的神情。",
+      "en": "As you look at each other in the mirror, one gently kisses the other's cheek, then watches their expression in the glass and describes in one sentence what you saw.",
+      "es": "Mientras se miran en el espejo, uno besa suavemente la mejilla del otro y luego observa su expresión en el cristal y describe en una frase lo que vio.",
+      "fr": "Pendant que vous vous regardez dans le miroir, l'un embrasse doucement la joue de l'autre, puis observe son expression dans la glace et décrit en une phrase ce qu'il a vu.",
+      "ja": "鏡の中で見つめ合いながら、一人が相手の頬にそっとキスをして。そのまま鏡の中の表情を見て、今の様子を一言で表してみて。",
+      "ko": "거울 속에서 서로를 보며 한 사람이 상대의 볼에 살짝 키스를 하세요. 그대로 거울 속 표정을 지켜보고, 지금의 모습을 한 문장으로 표현해 보세요.",
+      "pt": "Enquanto se olham no espelho, um beija suavemente a bochecha do outro e então observa a expressão no vidro e descreve numa frase o que viu.",
+      "zh_tw": "兩人看著鏡中的彼此，一人輕輕親一下對方的臉頰，再從鏡子裡看TA的表情，用一句話形容你看到的神情。"
+    }
+  },
+  {
+    "id": "pq_mirror_13",
+    "propKey": "mirror",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "eye_contact", "bite_lick"],
+    "texts": {
+      "zh": "面对镜子站好，一人对着镜中的自己慢慢靠近，像要亲吻倒影，却在最后一刻转向对方，把吻轻轻落在TA唇上。",
+      "en": "Stand before the mirror; one leans slowly toward their own reflection as if to kiss it, then at the last moment turns to the partner beside them and lands that kiss softly on their lips.",
+      "es": "Pónganse frente al espejo; uno se inclina despacio hacia su propio reflejo como para besarlo y, en el último momento, gira hacia la pareja a su lado y deposita ese beso en sus labios.",
+      "fr": "Placez-vous devant le miroir; l'un se penche lentement vers son propre reflet comme pour l'embrasser, puis au dernier moment se tourne vers son partenaire et pose ce baiser sur ses lèvres.",
+      "ja": "鏡の前で、一人が映った自分にゆっくり近づいてキスしそうになり、最後の瞬間に隣の相手へ振り向いて、そのキスをそっと唇に落としてみて。",
+      "ko": "거울 앞에서 한 사람이 비친 자신에게 천천히 다가가 키스하듯 하다가, 마지막 순간 옆의 연인에게 돌아서서 그 키스를 입술에 살짝 얹어 주세요.",
+      "pt": "Fiquem diante do espelho; um se inclina devagar para o próprio reflexo como para beijá-lo e, no último momento, vira-se para o parceiro ao lado e pousa esse beijo nos lábios dele.",
+      "zh_tw": "面對鏡子站好，一人對著鏡中的自己慢慢靠近，像要親吻倒影，卻在最後一刻轉向身旁的對方，把那個吻輕輕落在TA唇上。"
+    }
+  },
+  {
+    "id": "pq_mirror_14",
+    "propKey": "mirror",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "两人一起看着镜子，一人伸手把对方额前的碎发轻轻拨开，动作慢一点，让对方从镜里看着你的手，再换人来拨。",
+      "en": "Look into the mirror together while one reaches over and gently brushes a stray lock from the other's forehead, moving slowly so they can watch your hand in the glass, then swap.",
+      "es": "Miren juntos el espejo mientras uno acerca la mano y retira con suavidad un mechón de la frente del otro, despacio para que lo vea en el cristal; luego cambien.",
+      "fr": "Regardez le miroir ensemble pendant que l'un écarte doucement une mèche du front de l'autre, lentement pour qu'il voie votre main dans la glace, puis inversez.",
+      "ja": "二人で鏡を見ながら、一人が相手の額に垂れた髪をそっと払ってみて。鏡の中であなたの手が見えるようにゆっくり動いて。それから交代して。",
+      "ko": "함께 거울을 보며 한 사람이 상대의 이마에 내려온 머리카락을 살짝 걷어 주세요. 거울 속에서 당신의 손이 보이도록 천천히 움직이고, 그다음 바꿔 보세요.",
+      "pt": "Olhem o espelho juntos enquanto um afasta com carinho uma mecha da testa do outro, devagar para que ele veja sua mão no vidro, e depois troquem.",
+      "zh_tw": "兩人一起看著鏡子，一人伸手把對方額前的碎髮輕輕撥開，動作慢一點，讓對方從鏡裡看著你的手，再換人來撥。"
+    }
+  },
+  {
+    "id": "pq_mirror_15",
+    "propKey": "mirror",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "eye_contact", "physical_light"],
+    "texts": {
+      "zh": "站在对方面前，手轻轻环在TA腰间，两人从镜中看着彼此，你说出此刻最喜欢镜里对方的哪一个细节，再换对方说。",
+      "en": "Stand before your partner with your hands at their waist and look at each other in the mirror; name the detail you love most about them in the glass, then let them do the same.",
+      "es": "Póngase frente a su pareja con las manos apoyadas en su cintura y mírense en el espejo; nombre el detalle que más le gusta en el cristal y luego dejen que haga lo mismo.",
+      "fr": "Tenez-vous devant votre partenaire, les mains posées légèrement sur sa taille, et regardez-vous dans le miroir; nommez le détail que vous aimez le plus chez l'autre dans la glace, puis laissez-le faire de même.",
+      "ja": "相手の前に立って腰に手をそっと回し、鏡の中で見つめ合って。今いちばん好きな相手の細部を言ってみて。それから相手も言ってもらって。",
+      "ko": "상대 앞에 서서 허리에 손을 살짝 두르고 거울 속에서 서로를 바라보세요. 지금 가장 좋아하는 상대의 디테일을 말해 보고, 그다음 상대도 말해 보게 하세요.",
+      "pt": "Fique diante do parceiro com as mãos levemente na cintura dele e olhem-se no espelho; diga o detalhe que você mais ama nele no vidro e depois deixe que ele faça o mesmo.",
+      "zh_tw": "站在對方面前，手輕輕環在TA腰間，兩人從鏡中看著彼此，你說出此刻最喜歡鏡裡對方的哪一個細節，再換對方說。"
+    }
+  },
+  {
+    "id": "pq_mirror_16",
+    "propKey": "mirror",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "physical_light", "eye_contact"],
+    "texts": {
+      "zh": "放着舒缓的音乐，在镜前相拥慢慢转圈，目光一直留在倒影里对方的眼睛上，舞曲结束时谁先轻声说一句感谢。",
+      "en": "With slow music playing, hold each other and turn gently before the mirror, keeping your gaze on the other's eyes in the reflection; when the music ends, whoever first whispers a small thanks.",
+      "es": "Con música lenta de fondo, abrácense y giren despacio frente al espejo, manteniendo la mirada en los ojos del otro en el reflejo; al terminar, quien susurre primero un pequeño gracias.",
+      "fr": "Sur une musique lente, serrez-vous et tournez doucement devant le miroir, gardant votre regard sur les yeux de l'autre dans le reflet; à la fin, celui qui murmure en premier un petit merci.",
+      "ja": "ゆっくりな音楽を流しながら、鏡の前で抱き合って静かに回って。映った相手の目から目を離さずに。曲が終わったら、先に小さくありがとうと言った人の勝ち。",
+      "ko": "느린 음악을 틀어 놓고 거울 앞에서 안아 천천히 돌면서, 비친 상대의 눈에서 시선을 떼지 마세요. 음악이 끝나면 먼저 작게 고맙다고 말하는 사람이 이겨요.",
+      "pt": "Com música lenta tocando, abrace-se e gire devagar diante do espelho, mantendo o olhar nos olhos do outro no reflexo; quando a música acabar, quem sussurrar primeiro um pequeno obrigado.",
+      "zh_tw": "放著舒緩的音樂，在鏡前相擁慢慢轉圈，目光一直留在倒影裡對方的眼睛上，舞曲結束時誰先輕聲說一句感謝。"
+    }
+  },
+  {
+    "id": "pq_mirror_17",
+    "propKey": "mirror",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "一人用指尖描过镜中对方的轮廓，从眉到唇，再转身把轨迹落在对方的皮肤上，描完看着镜子里的两人。",
+      "en": "One traces the other's outline in the mirror, from brow to lips, then turns and lays the same path on their skin before looking at both of you in the glass.",
+      "es": "Uno recorre con la yema el contorno del otro en el espejo, de la ceja a los labios, y luego gira y traza el mismo camino en su piel; al terminar, mírense en el cristal.",
+      "fr": "L'un suit du bout du doigt le contour de l'autre dans le miroir, du sourcil aux lèvres, puis se tourne et dépose le même tracé sur sa peau; à la fin, regardez-vous dans la glace.",
+      "ja": "一人が鏡の中の相手の輪郭を眉から唇へ指先でなぞり、それから振り向いて同じ線を相手の肌にそっと描いて。終わったら鏡の中の二人を見つめてみて。",
+      "ko": "한 사람이 거울 속 상대의 윤곽을 눈썹에서 입술까지 손끝으로 따라 그리고, 돌아서서 같은 선을 상대의 피부에 살짝 그려 주세요. 끝나면 거울 속 두 사람을 바라보세요.",
+      "pt": "Um traça com a ponta do dedo o contorno do outro no espelho, da sobrancelha aos lábios, depois vira-se e reproduz o mesmo caminho na pele dele; ao fim, olhem os dois no vidro.",
+      "zh_tw": "一人用指尖輕輕描過鏡中對方的輪廓，從眉到唇，再轉身把同樣的軌跡落在對方的皮膚上，描完看著鏡子裡的兩人。"
+    }
+  },
+  {
+    "id": "pq_mirror_18",
+    "propKey": "mirror",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "bite_lick", "eye_contact"],
+    "texts": {
+      "zh": "在镜前轻轻吻住对方，过程中一直看着倒影里彼此闭眼或睁眼的模样，吻结束后先不说话，对着镜子笑一下。",
+      "en": "Kiss your partner gently before the mirror and, throughout, watch in the reflection how your eyes open or close; when you part, stay silent a moment and smile at the glass together.",
+      "es": "Besen al otro con suavidad frente al espejo y, todo el tiempo, observen en el reflejo cómo se abren o cierran los ojos; al separarse, guarden silencio y sonrían juntos al cristal.",
+      "fr": "Embrassez doucement votre partenaire devant le miroir et, tout du long, regardez dans le reflet vos yeux qui s'ouvrent ou se ferment; en vous écartant, gardez le silence et souriez ensemble à la glace.",
+      "ja": "鏡の前でそっとキスして、その間ずっと映った姿の目の開き方や閉じ方を見ていて。離れてもすぐには話さず、鏡に向かって二人で笑ってみて。",
+      "ko": "거울 앞에서 상대를 부드럽게 키스하면서, 내내 비친 모습의 눈이 뜨이고 감기는 모습을 지켜보세요. 떨어진 뒤 바로 말하지 말고 거울을 보며 함께 웃어 보세요.",
+      "pt": "Beije seu parceiro suavemente diante do espelho e, o tempo todo, observe no reflexo como os olhos se abrem ou se fecham; ao se afastarem, fiquem em silêncio e sorriam juntos para o vidro.",
+      "zh_tw": "在鏡前輕輕吻住對方，過程中一直看著倒影裡彼此閉眼或睜眼的模樣，吻結束後先不說話，對著鏡子笑一下。"
+    }
+  },
+  {
+    "id": "pq_mirror_19",
+    "propKey": "mirror",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "eye_contact", "physical_light"],
+    "texts": {
+      "zh": "看着镜中的对方说出一个小秘密，说完仍先看着倒影里TA的神情，然后转身把这份心情抱进一个紧紧的拥抱里。",
+      "en": "Tell a small secret to your partner's reflection, and after speaking keep watching their expression in the glass for a moment before turning and folding that feeling into a close embrace.",
+      "es": "Dile un pequeño secreto al reflejo de tu pareja y, después de hablar, sigue observando un instante su expresión en el cristal antes de girarte y envolver ese sentimiento en un abrazo cercano.",
+      "fr": "Confiez un petit secret au reflet de votre partenaire et, après avoir parlé, continuez d'observer un instant son expression dans la glace avant de vous tourner et de serrer ce sentiment dans une étreinte.",
+      "ja": "鏡の中の相手に小さな秘密を打ち明けて。言い終わっても少しの間、映った表情を見つめてから、振り向いてその気持ちを抱きしめて。",
+      "ko": "거울 속 상대에게 작은 비밀을 털어놓으세요. 말을 마친 뒤에도 잠시 비친 표정을 바라보다가, 돌아서서 그 마음을 꼭 안아 주세요.",
+      "pt": "Conte um pequeno segredo ao reflexo do parceiro e, depois de falar, continue observando por um instante a expressão no vidro antes de virar e envolver esse sentimento num abraço apertado.",
+      "zh_tw": "看著鏡中的對方說出一個小秘密，說完仍先看著倒影裡TA的神情，然後轉身把這份心情抱進一個緊緊的擁抱裡。"
+    }
+  },
+  {
+    "id": "pq_mirror_20",
+    "propKey": "mirror",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "eye_contact", "physical_light"],
+    "texts": {
+      "zh": "两人并肩站在镜前，慢慢靠近肩膀相贴，从镜中看着彼此，只用一词形容此刻，然后闭眼静静相拥片刻。",
+      "en": "Stand side by side before the mirror, leaning in until your shoulders touch, and look at each other in the glass; say one word for this moment, then close your eyes and hold each other.",
+      "es": "Pónganse lado a lado frente al espejo, acérquense hasta que los hombros se toquen y mírense en el cristal; digan una sola palabra para este momento y luego cierren los ojos y abrácense en silencio.",
+      "fr": "Tenez-vous côte à côte devant le miroir, penchez-vous jusqu'à ce que vos épaules se touchent et regardez-vous dans la glace; dites un seul mot pour cet instant, puis fermez les yeux et serrez-vous en silence.",
+      "ja": "鏡の前で並んで立ち、肩が触れ合うまでゆっくり寄り添って、映った姿で見つめ合って。今を一言で表してから、目を閉じて静かに抱き合って。",
+      "ko": "거울 앞에 나란히 서서 어깨가 닿을 때까지 천천히 가까이 가고, 비친 모습으로 서로를 바라보세요. 지금을 한 단어로 표현한 뒤 눈을 감고 조용히 안아 주세요.",
+      "pt": "Fiquem lado a lado diante do espelho, aproximem-se até os ombros se tocarem e olhem-se no vidro; digam uma única palavra para este momento e depois fechem os olhos e abracem-se em silêncio.",
+      "zh_tw": "兩人並肩站在鏡前，慢慢靠近肩膀相貼，從鏡中看著彼此，只用一詞形容此刻，然後閉眼靜靜相擁片刻。"
+    }
+  }
+]

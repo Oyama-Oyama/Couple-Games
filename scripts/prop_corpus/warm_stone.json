@@ -1,0 +1,408 @@
+[
+  {
+    "id": "pq_warm_stone_01",
+    "propKey": "warm_stone",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "把暖石握在掌心，闭眼感受温度从指缝慢慢漫开；用一句话形容这份暖，再让对方说说他握到的是什么感觉。",
+      "en": "Hold the warm stone in your palm, eyes closed, feeling its heat spread slowly between your fingers. Describe the warmth in one sentence, then hear what your partner feels holding it.",
+      "es": "Sostén la piedra caliente en la palma, cierra los ojos y siente cómo el calor se extiende entre tus dedos. Descríbelo en una frase y escucha qué siente tu pareja al tenerla.",
+      "fr": "Tenez la pierre chaude dans votre paume, yeux fermés, et sentez sa chaleur se répandre entre vos doigts. Décrivez-la en une phrase, puis écoutez ce que votre partenaire ressent.",
+      "ja": "温かい石を手のひらに握って、目を閉じて、熱が指の間からじわっと広がるのを感じて。その温もりを一言で表して、相手の感じ方も聞いて。",
+      "ko": "따뜻한 돌을 손바닥에 쥐고 눈을 감아, 열이 손가락 사이로 천천히 퍼지는 걸 느껴 봐. 그 온기를 한마디로 표현하고, 상대가 느끼는 것도 들어 봐.",
+      "pt": "Segure a pedra quente na palma, de olhos fechados, sentindo o calor se espalhar entre os dedos. Descreva esse calor numa frase e depois ouça o que seu parceiro sente ao segurá-la.",
+      "zh_tw": "把暖石握在掌心，閉眼感受溫度從指縫慢慢漫開；用一句話形容這份暖，再讓對方說說他握到的是什麼感覺。"
+    }
+  },
+  {
+    "id": "pq_warm_stone_02",
+    "propKey": "warm_stone",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": [
+      "indoor",
+      "blindfold",
+      "playful"
+    ],
+    "texts": {
+      "zh": "蒙上眼睛，面前放三颗石头，一颗刚焐热、一颗常温、一颗冰凉；只靠触摸找出最暖的那颗，再猜是谁悄悄焐热的。",
+      "en": "Blindfolded, three stones sit before you — one just warmed, one at room temperature, one cool. Find the warmest by touch alone, then guess who quietly warmed it for you.",
+      "es": "Con los ojos vendados, tienes tres piedras: una recién calentada, una a temperatura ambiente y otra fría. Encuentra la más cálida solo con el tacto y adivina quién la calentó para ti.",
+      "fr": "Les yeux bandés, trois pierres sont devant vous : une à peine réchauffée, une à température ambiante, une fraîche. Trouvez la plus chaude au toucher, puis devinez qui l'a réchauffée pour vous.",
+      "ja": "目隠しをして、目の前に三つの石。ひとつは温めたて、ひとつは常温、ひとつは冷たい。触っただけで一番暖かいのを見つけて、誰が温めてくれたか当てて。",
+      "ko": "안대를 하고 앞에 돌 세 개가 놓여 있어. 하나는 방금 데운 것, 하나는 상온, 하나는 차가운 것. 촉감만으로 가장 따뜻한 걸 찾고, 누가 데워 준 건지 맞혀 봐.",
+      "pt": "De olhos vendados, três pedras à sua frente: uma aquecida agora, uma em temperatura ambiente, uma fria. Encontre a mais quente só pelo tato e adivinhe quem a aqueceu para você.",
+      "zh_tw": "蒙上眼睛，面前放三顆石頭，一顆剛焐熱、一顆常溫、一顆冰涼；只靠觸摸找出最暖的那顆，再猜是誰悄悄焐熱的。"
+    }
+  },
+  {
+    "id": "pq_warm_stone_03",
+    "propKey": "warm_stone",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "把暖石放在两人手心，编一个它从河边被捡回来的故事：那天天气怎样、你为什么留下它？请对方接着讲下去。",
+      "en": "Place the warm stone in both palms and invent the story of how it was picked up by a river: what was the weather, why did you keep it? Let your partner carry it onward.",
+      "es": "Pon la piedra caliente en las palmas de los dos e inventa cómo la recogiste junto al río: ¿qué tiempo hacía, por qué la guardaste? Deja que tu pareja continúe la historia.",
+      "fr": "Posez la pierre chaude dans vos deux paumes et inventez l'histoire de sa découverte au bord d'une rivière : quel temps faisait-il, pourquoi l'avez-vous gardée ? Laissez votre partenaire poursuivre.",
+      "ja": "温かい石を二人の手のひらにのせて、川辺で拾ったときの話を作って。その日の天気は？なぜ手元に残した？相手に続きを話してもらって。",
+      "ko": "따뜻한 돌을 두 사람 손바닥에 올려놓고 강가에서 주웠을 때 이야기를 지어 봐. 그날 날씨는 어땠고, 왜 간직했을까? 상대가 이어서 말하게 해 줘.",
+      "pt": "Coloque a pedra quente nas palmas de vocês e invente a história de como ela foi achada à beira do rio: como estava o tempo, por que você a guardou? Deixe seu parceiro continuar.",
+      "zh_tw": "把暖石放在兩人手心，編一個它從河邊被撿回來的故事：那天天氣怎樣、你為什麼留下它？請對方接著講下去。"
+    }
+  },
+  {
+    "id": "pq_warm_stone_04",
+    "propKey": "warm_stone",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "把暖石从你手里传到对方手里，每传一次说一个小小的愿望；传三圈之后，看看哪一个愿望被你们同时说中了。",
+      "en": "Pass the warm stone from your hands to your partner's, and with each pass make a small wish. After three rounds, see which wish the two of you wished at the same moment.",
+      "es": "Pasa la piedra caliente de tus manos a las de tu pareja y, en cada paso, pide un pequeño deseo. Después de tres vueltas, mira cuál deseo pidieron los dos al mismo tiempo.",
+      "fr": "Faites passer la pierre chaude de vos mains à celles de votre partenaire et, à chaque fois, formulez un petit vœu. Après trois tours, voyez quel vœu vous avez fait en même temps.",
+      "ja": "温かい石を手から手へ渡して、渡すたびに小さな願いをひとつ込めて。三周したら、二人が同じ瞬間に願ったのはどれだったか見て。",
+      "ko": "따뜻한 돌을 손에서 손으로 건네며, 건넬 때마다 작은 소원을 하나 빌어. 세 바퀴 돌고 나서, 둘이 동시에 빈 소원이 뭐였는지 봐 줘.",
+      "pt": "Passe a pedra quente das suas mãos para as do seu parceiro e, a cada vez, faça um pequeno desejo. Depois de três voltas, veja qual desejo vocês fizeram ao mesmo tempo.",
+      "zh_tw": "把暖石從你手裡傳到對方手裡，每傳一次說一個小小的願望；傳三圈之後，看看哪一個願望被你們同時說中了。"
+    }
+  },
+  {
+    "id": "pq_warm_stone_05",
+    "propKey": "warm_stone",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "摸着暖石，说出一个和温暖有关的记忆；再听对方的，比较两块想象里的石头，在你们心中烘出了怎样不同的光。",
+      "en": "Feeling the warm stone, name a memory connected to warmth. Then hear your partner's and compare the two imagined stones — what different kind of light does each one glow with inside you?",
+      "es": "Palpa la piedra caliente y nombra un recuerdo ligado al calor. Luego escucha el de tu pareja y compara las dos piedras imaginadas: ¿qué luz distinta enciende cada una en tu pecho?",
+      "fr": "Palpez la pierre chaude et nommez un souvenir lié à la chaleur. Écoutez ensuite celui de votre partenaire : quelles lumières différentes les deux pierres imaginées allument-elles en vous ?",
+      "ja": "温かい石を触って、温もりにまつわる思い出を一つ挙げて。それから相手の話を聞いて、二つの想像の石が胸に灯す光の違いを比べて。",
+      "ko": "따뜻한 돌을 만지며 온기와 관련된 기억 하나를 말해 줘. 그다음 상대 이야기를 듣고, 상상 속의 두 돌이 가슴에 밝히는 빛이 어떻게 다른지 비교해 봐.",
+      "pt": "Apalpe a pedra quente e cite uma memória ligada ao calor. Depois ouça a do seu parceiro e compare as duas pedras imaginadas — que luz diferente cada uma acende em vocês?",
+      "zh_tw": "摸著暖石，說出一個和溫暖有關的記憶；再聽對方的，比較兩塊想像裡的石頭，在你們心中烘出了怎樣不同的光。"
+    }
+  },
+  {
+    "id": "pq_warm_stone_06",
+    "propKey": "warm_stone",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "把暖石夹在两人掌心之间来回轻转，像在搓一团温热的月光；转十圈后停住，让掌心记住这个温度。",
+      "en": "Roll the warm stone lightly back and forth between your two palms, like kneading a ball of warm moonlight. After ten turns, stop and let your palms memorize the temperature.",
+      "es": "Haz rodar la piedra caliente entre las palmas de los dos, como si amasaras una bola de luz lunar tibia. Tras diez vueltas, detente y deja que tus palmas recuerden esa temperatura.",
+      "fr": "Faites rouler la pierre chaude entre vos deux paumes, comme si vous malaxiez une boule de clair de lune tiède. Après dix tours, arrêtez-vous et laissez vos paumes mémoriser cette chaleur.",
+      "ja": "温かい石を二人の手のひらでくるくる転がして、温かい月光の塊をこねるみたいにして。十回回したら止めて、手のひらにこの温度を覚えさせて。",
+      "ko": "따뜻한 돌을 두 손바닥 사이에서 굴려 봐, 따뜻한 달빛 덩어리를 주무르는 것처럼. 열 번 돌린 뒤 멈추고, 손바닥이 이 온도를 기억하게 해 줘.",
+      "pt": "Role a pedra quente entre as palmas de vocês, como se amassasse uma bola de luar morno. Depois de dez voltas, pare e deixe as palmas guardarem essa temperatura.",
+      "zh_tw": "把暖石夾在兩人掌心之間來回輕轉，像在搓一團溫熱的月光；轉十圈後停住，讓掌心記住這個溫度。"
+    }
+  },
+  {
+    "id": "pq_warm_stone_07",
+    "propKey": "warm_stone",
+    "tier": 2,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "用暖石在对方肩膀慢慢打圈按摩，他闭眼告诉你力道轻重；每按到一个舒服的点，就在那里多待三秒。",
+      "en": "Massage your partner's shoulder in slow circles with the warm stone while they lie back, eyes closed, and tell you if the pressure is right. Where it feels best, stay three seconds longer.",
+      "es": "Masajea el hombro de tu pareja con la piedra caliente en círculos lentos; él, con los ojos cerrados, te dice si la presión es la correcta. Donde se sienta mejor, quédate tres segundos más.",
+      "fr": "Massez l'épaule de votre partenaire avec la pierre chaude en cercles lents ; lui, yeux fermés, vous dit si la pression est bonne. Là où c'est le plus agréable, restez trois secondes de plus.",
+      "ja": "温かい石で相手の肩をゆっくり円を描くようにマッサージして。目を閉じた相手が強さを教えてくれる。気持ちいいところを見つけたら、そこで三秒長くとどまって。",
+      "ko": "따뜻한 돌로 상대 어깨를 천천히 원을 그리며 마사지해 줘. 눈 감은 상대가 세기를 알려 줄 거야. 기분 좋은 지점을 찾으면 그곳에 3초 더 머물러 줘.",
+      "pt": "Massageie o ombro do seu parceiro com a pedra quente em círculos lentos, enquanto ele, de olhos fechados, diz se a pressão está boa. Onde parecer melhor, fique três segundos a mais.",
+      "zh_tw": "用暖石在對方肩膀慢慢打圈按摩，他閉眼告訴你力道輕重；每按到一個舒服的點，就在那裡多待三秒。"
+    }
+  },
+  {
+    "id": "pq_warm_stone_08",
+    "propKey": "warm_stone",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "physical_light",
+      "playful"
+    ],
+    "texts": {
+      "zh": "一颗暖石、一颗凉石，让对方闭眼，你轮流贴在他手背上；他猜中冷热的瞬间，你用另一颗贴上他的耳垂作为回应。",
+      "en": "One warm stone, one cool. With your partner's eyes closed, press them to the back of their hand in turn. The instant they guess right, answer with the other stone on their earlobe.",
+      "es": "Una piedra caliente y una fría. Con tu pareja de ojos cerrados, pégalas en su mano por turnos. En cuanto adivine cuál es cuál, responde con la otra piedra en su oreja.",
+      "fr": "Une pierre chaude, une fraîche. Yeux fermés, apposez-les à tour de rôle sur le dos de la main de votre partenaire. Dès qu'il devine, répondez en posant l'autre pierre sur son lobe d'oreille.",
+      "ja": "温かい石と冷たい石。相手に目を閉じてもらって、手の甲に交互に当てて。当てられた瞬間に、もう一方を耳たぶに寄せて返して。",
+      "ko": "따뜻한 돌과 차가운 돌. 상대가 눈 감은 사이 손등에 번갈아 대 줘. 맞힌 순간, 다른 돌을 귓불에 대 주며 화답해 줘.",
+      "pt": "Uma pedra quente e uma fria. Com seu parceiro de olhos fechados, encoste-as no dorso da mão dele. No instante em que ele acertar, responda com a outra pedra na orelha.",
+      "zh_tw": "一顆暖石、一顆涼石，讓對方閉眼，你輪流貼在他手背上；他猜中冷熱的瞬間，你用另一顆貼上他的耳垂作為回應。"
+    }
+  },
+  {
+    "id": "pq_warm_stone_09",
+    "propKey": "warm_stone",
+    "tier": 2,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "blindfold",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "蒙上眼睛，让对方用暖石在你手心画一个字；猜不出就请他沿着手腕再画一次，让温度替他把谜底再说一遍。",
+      "en": "Blindfolded, your partner writes a character on your palm with the warm stone. If you can't guess it, ask them to trace it again down your wrist — let the heat repeat the answer.",
+      "es": "Con los ojos vendados, tu pareja escribe una letra en tu palma con la piedra caliente. Si no la adivinas, pídele que la trace en tu muñeca: deja que el calor repita la respuesta.",
+      "fr": "Les yeux bandés, votre partenaire écrit un caractère dans votre paume avec la pierre chaude. Si vous ne trouvez pas, demandez-lui de le retracer au poignet — laissez la chaleur répéter la réponse.",
+      "ja": "目隠しをして、相手が温かい石で手のひらに一字書く。当てられなかったら、手首に沿ってもう一度書いてもらって。温もりが答えをもう一度教えてくれるよ。",
+      "ko": "안대를 하고 상대가 따뜻한 돌로 손바닥에 글자 하나를 써 줘. 못 맞히면 손목을 따라 한 번 더 써 달라고 해. 온기가 답을 다시 알려 주게 해 줘.",
+      "pt": "De olhos vendados, seu parceiro escreve uma letra na sua palma com a pedra quente. Se não adivinhar, peça para traçar de novo ao longo do pulso — deixe o calor repetir a resposta.",
+      "zh_tw": "蒙上眼睛，讓對方用暖石在你手心畫一個字；猜不出就請他沿著手腕再畫一次，讓溫度替他把謎底再說一遍。"
+    }
+  },
+  {
+    "id": "pq_warm_stone_10",
+    "propKey": "warm_stone",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "用暖石沿着对方的手指一根根轻轻划过，从指尖到指根；每划完一根，就把石头贴在他的掌心捂两秒再继续。",
+      "en": "Trace the warm stone slowly along each of your partner's fingers, from tip to base. After each one, press the stone into their palm for two seconds before moving on.",
+      "es": "Recorre con la piedra caliente cada dedo de tu pareja, de la yema a la base. Tras cada dedo, aprieta la piedra contra su palma dos segundos antes de seguir.",
+      "fr": "Suivez la pierre chaude le long de chaque doigt de votre partenaire, de la pulpe à la racine. Après chaque doigt, pressez la pierre dans sa paume deux secondes avant de continuer.",
+      "ja": "温かい石で相手の指を一本ずつ、先から付け根までなぞって。一本終わるたびに、石を手のひらに二秒ほど当てて温めてから次へ。",
+      "ko": "따뜻한 돌로 상대 손가락을 끝에서 뿌리까지 하나씩 쓸어 줘. 하나 끝날 때마다 돌을 손바닥에 2초쯤 대어 따뜻하게 하고 다음으로 넘어가.",
+      "pt": "Trace a pedra quente ao longo de cada dedo do seu parceiro, da ponta à base. Depois de cada um, encoste a pedra na palma dele por dois segundos antes de continuar.",
+      "zh_tw": "用暖石沿著對方的手指一根根輕輕劃過，從指尖到指根；每劃完一根，就把石頭貼在他的掌心捂兩秒再繼續。"
+    }
+  },
+  {
+    "id": "pq_warm_stone_11",
+    "propKey": "warm_stone",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "让对方俯卧，用暖石沿着脊柱两侧下滑，每到一节就停住画个小圈；他说哪里最舒服，你就在那里多停留一会。",
+      "en": "Have your partner lie face down and glide the warm stone down either side of their spine, pausing at each vertebra to draw a small circle. Where it feels best, linger a little longer.",
+      "es": "Pide a tu pareja que se tumbe boca abajo y desliza la piedra caliente a cada lado de la columna, deteniéndote en cada vértebra. Donde diga que se siente mejor, quédate un poco más.",
+      "fr": "Demandez à votre partenaire de s'allonger et faites glisser la pierre chaude de chaque côté de la colonne, en vous arrêtant à chaque vertèbre. Là où c'est le plus agréable, attardez-vous.",
+      "ja": "相手にうつ伏せになってもらって、温かい石を背骨の両側に沿ってゆっくり滑らせて、一節ごとに止まって小さな円を描く。気持ちいいと言った場所で、少し長くとどまって。",
+      "ko": "상대를 엎드리게 하고 따뜻한 돌로 척추 양쪽을 따라 천천히 미끄러뜨려, 마디마다 멈춰 작은 원을 그려 줘. 기분 좋다고 한 곳에서 조금 더 오래 머물러 줘.",
+      "pt": "Testas encostadas, segure a pedra quente entre as palmas sem falar. Conte até dez guiado pelo calor que irradia e pressione-a juntos contra o coração do seu parceiro.",
+      "zh_tw": "讓對方俯臥，用暖石沿著脊柱兩側下滑，每到一節就停住畫個小圈；他說哪裡最舒服，你就在那裡多停留一會。"
+    }
+  },
+  {
+    "id": "pq_warm_stone_12",
+    "propKey": "warm_stone",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "eye_contact",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "两人额头相抵，把暖石夹在掌心中间，谁也不说话；只靠石头的温度数到十，再一起把它按在对方心口。",
+      "en": "Foreheads touching, hold the warm stone between your joined palms without speaking. Count to ten using only the heat it gives off, then press it together against your partner's heart.",
+      "es": "Frente contra frente, sostén la piedra caliente entre las palmas unidas sin decir nada. Cuenta hasta diez guiado solo por el calor que irradia y luego presiónala sobre el corazón de tu pareja.",
+      "fr": "Front contre front, tenez la pierre chaude entre vos paumes jointes sans rien dire. Comptez jusqu'à dix en vous fiant seulement à sa chaleur, puis appuyez-la ensemble contre le cœur de l'autre.",
+      "ja": "額を合わせて、温かい石を重ねた手のひらで挟み、言葉を交わさずに。その温もりだけを頼りに十まで数えて、それから二人で相手の胸に石を当てて。",
+      "ko": "이마를 맞대고 따뜻한 돌을 겹친 손바닥 사이에 끼우고 아무 말도 하지 마. 그 온기만 믿고 열까지 세어 본 다음, 함께 상대 가슴에 돌을 대 줘.",
+      "pt": "Testas encostadas, segure a pedra quente entre as palmas unidas sem falar. Conte até dez guiado só pelo calor que ela irradia e depois pressione-a juntos contra o coração do seu parceiro.",
+      "zh_tw": "兩人額頭相抵，把暖石夾在掌心中間，誰也不說話；只靠石頭的溫度數到十，再一起把它按在對方心口。"
+    }
+  },
+  {
+    "id": "pq_warm_stone_13",
+    "propKey": "warm_stone",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "把暖石轻轻贴上对方的嘴唇，停两秒后移开，换成自己的吻落在同一处；石头留下一路温热，你把它送到他掌心。",
+      "en": "Press the warm stone softly to your partner's lips, hold two seconds, then move it away and let your kiss land in the same place. Place the warmed stone in their palm.",
+      "es": "Apoya suavemente la piedra caliente en los labios de tu pareja, manténla dos segundos y retírala; deja que tu beso caiga en el mismo sitio. La piedra deja su calor: colócala en su palma.",
+      "fr": "Posez doucement la pierre chaude sur les lèvres de votre partenaire, maintenez-la deux secondes, puis écartez-la pour que votre baiser tombe au même endroit. La pierre laisse sa chaleur — déposez-la dans sa paume.",
+      "ja": "温かい石を相手の唇にそっと当てて、二秒待ってから離し、同じ場所に自分のキスを落として。石が温もりを残してくれるから、それを相手の手のひらに置いて。",
+      "ko": "따뜻한 돌을 상대 입술에 살짝 대고 2초 뒤 떼어, 같은 자리에 네 입맞춤을 남겨 줘. 돌이 온기를 남겨 줄 테니, 그걸 상대 손바닥에 놓아 줘.",
+      "pt": "Encoste a pedra quente de leve nos lábios do seu parceiro, espere dois segundos, afaste-a e deixe seu beijo cair no mesmo lugar. A pedra deixa o calor — coloque-a na palma dele.",
+      "zh_tw": "把暖石輕輕貼上對方的嘴唇，停兩秒後移開，換成自己的吻落在同一處；石頭留下一路溫熱，你把它送到他掌心。"
+    }
+  },
+  {
+    "id": "pq_warm_stone_14",
+    "propKey": "warm_stone",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "把暖石握在手心，贴着对方耳边说一句你从没说过的话；说完把石头放到他手里，让他握着这份温度再回应你。",
+      "en": "Hold the warm stone in your palm and whisper something you've never said before close to your partner's ear. Then place the stone in their hand and let them answer you while holding its warmth.",
+      "es": "Sostén la piedra caliente en la palma y susurra al oído de tu pareja algo que nunca le has dicho. Luego pon la piedra en su mano y deja que te responda sosteniendo ese calor.",
+      "fr": "Tenez la pierre chaude dans votre paume et chuchotez à l'oreille de votre partenaire quelque chose que vous ne lui avez jamais dit. Puis déposez-la dans sa main et laissez-le répondre en serrant cette chaleur.",
+      "ja": "温かい石を手のひらに握って、相手の耳元で今まで言ったことのない言葉をささやいて。それから石を相手の手に渡して、その温もりを握ったまま返事をしてもらって。",
+      "ko": "따뜻한 돌을 손바닥에 쥐고 상대 귓가에 지금까지 하지 않았던 말을 속삭여 줘. 그다음 돌을 상대 손에 넣어 주고, 그 온기를 쥔 채 대답하게 해 줘.",
+      "pt": "Segure a pedra quente na palma e sussurre bem perto do ouvido do seu parceiro algo que você nunca disse. Depois coloque a pedra na mão dele e deixe que ele responda segurando esse calor.",
+      "zh_tw": "把暖石握在手心，貼著對方耳邊說一句你從沒說過的話；說完把石頭放到他手裡，讓他握著這份溫度再回應你。"
+    }
+  },
+  {
+    "id": "pq_warm_stone_15",
+    "propKey": "warm_stone",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "把暖石焐在胸口一会儿，再放到对方心口，让他把手盖在上面；两人的体温隔着石头叠在一起，谁也别先松手。",
+      "en": "Warm the stone against your chest for a moment, then lay it over your partner's heart and cover it with their hand. Two temperatures meet through the stone — neither lets go first.",
+      "es": "Calienta la piedra contra tu pecho un momento, ponla sobre el corazón de tu pareja y deja que su mano la cubra. Dos temperaturas se apilan a través de la piedra; ninguno suelta primero.",
+      "fr": "Réchauffez la pierre contre votre poitrine, posez-la sur le cœur de votre partenaire et laissez sa main la recouvrir. Deux chaleurs se superposent à travers la pierre — personne ne relâche en premier.",
+      "ja": "温かい石を胸にしばらく当てて温めてから、相手の胸に置いて手をかぶせてもらって。二人の体温が石を隔てて重なる。先に手を離さないで。",
+      "ko": "따뜻한 돌을 가슴에 잠시 대어 데운 다음 상대 가슴에 놓고 손을 덮게 해 줘. 두 사람 체온이 돌 사이에서 겹쳐져. 먼저 손을 놓지 마.",
+      "pt": "Aqueça a pedra contra o peito por um momento, coloque-a sobre o coração do seu parceiro e deixe a mão dele cobri-la. Duas temperaturas se somam através da pedra — ninguém solta primeiro.",
+      "zh_tw": "把暖石焐在胸口一會兒，再放到對方心口，讓他把手蓋在上面；兩人的體溫隔著石頭疊在一起，誰也別先鬆手。"
+    }
+  },
+  {
+    "id": "pq_warm_stone_16",
+    "propKey": "warm_stone",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "让对方躺好，用暖石从手心开始，沿着手臂、肩膀、颈侧一路轻滑；每到一个部位就停一下，用掌心把温热按进皮肤。",
+      "en": "Have your partner settle down as you glide the warm stone from palm up the arm, shoulder, and neck. Pause at each place and press the heat into their skin with your palm.",
+      "es": "Pide a tu pareja que se recueste mientras deslizas la piedra caliente de la palma al brazo, hombro y cuello. Detente en cada zona y presiona el calor con tu palma.",
+      "fr": "Installez votre partenaire et faites glisser la pierre chaude de la paume le long du bras, de l'épaule et du cou. Marquez une pause et appuyez la chaleur dans sa peau avec votre paume.",
+      "ja": "相手に横になってもらって、温かい石を手のひらから腕、肩、首筋へと滑らせていく。場所ごとに止まって、手のひらで温もりを肌に押し込んで。",
+      "ko": "상대가 편히 눕게 하고 따뜻한 돌을 손바닥에서 팔, 어깨, 목선으로 미끄러뜨려 줘. 부위마다 멈춰 손바닥으로 온기를 피부에 눌러 담아 줘.",
+      "pt": "Deite seu parceiro e deslize a pedra quente da palma pelo braço, ombro e lado do pescoço. Pare em cada ponto e pressione o calor na pele com a palma da mão.",
+      "zh_tw": "讓對方躺好，用暖石從手心開始，沿著手臂、肩膀、頸側一路輕滑；每到一個部位就停一下，用掌心把溫熱按進皮膚。"
+    }
+  },
+  {
+    "id": "pq_warm_stone_17",
+    "propKey": "warm_stone",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "暖石从对方的后颈一路滑到腰间，你跟着石头的轨迹一路落下轻吻；石头走到哪里，你的唇就追到哪里。",
+      "en": "Let the warm stone slide from the nape of your partner's neck down to their waist, and follow its trail with soft kisses. Wherever the stone goes, your lips chase close behind.",
+      "es": "Deja que la piedra caliente baje desde la nuca de tu pareja hasta su cintura y sigue su rastro con besos suaves. Donde llega la piedra, tus labios la persiguen de cerca.",
+      "fr": "Laissez la pierre chaude glisser de la nuque de votre partenaire jusqu'à sa taille et suivez sa trace de baisers légers. Là où va la pierre, vos lèvres la poursuivent de près.",
+      "ja": "温かい石を相手の首の後ろから腰へゆっくり滑らせて、その軌跡をキスで追っていく。石が行くところへ、唇がすぐ後を追って。",
+      "ko": "따뜻한 돌을 상대 목 뒤에서 허리까지 미끄러뜨리고, 그 자취를 따라 부드러운 키스를 이어 가. 돌이 가는 곳마다 입술이 바싹 뒤따라가.",
+      "pt": "Deixe a pedra quente deslizar da nuca do seu parceiro até a cintura e siga o rastro com beijos leves. Onde a pedra vai, seus lábios a perseguem de perto.",
+      "zh_tw": "暖石從對方的後頸一路滑到腰間，你跟著石頭的軌跡一路落下輕吻；石頭走到哪裡，你的唇就追到哪裡。"
+    }
+  },
+  {
+    "id": "pq_warm_stone_18",
+    "propKey": "warm_stone",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "physical_light",
+      "playful"
+    ],
+    "texts": {
+      "zh": "暖石和凉石轮流贴在你唇上，你猜是哪一颗；猜对就把那颗递到对方唇边，让他也尝尝这份忽冷忽热的惦记。",
+      "en": "A warm stone and a cool one touch your lips in turn, and you guess which is which. Guess right and pass that stone to your partner's lips, letting them taste this shifting care.",
+      "es": "Una piedra caliente y una fría tocan tus labios por turnos y adivinas cuál es cuál. Si aciertas, acerca esa piedra a los labios de tu pareja para que saboree el vaivén.",
+      "fr": "Une pierre chaude et une fraîche effleurent vos lèvres à tour de rôle ; devinez laquelle est laquelle. Si vous avez raison, approchez-la des lèvres de votre partenaire pour qu'il goûte ce jeu.",
+      "ja": "温かい石と冷たい石が唇に交互に触れて、どちらか当てて。当たったらその石を相手の唇へ運んで、冷たい暖かいの入り混じった気配りを味わってもらって。",
+      "ko": "따뜻한 돌과 차가운 돌이 입술에 번갈아 닿으면 어느 쪽인지 맞혀 봐. 맞추면 그 돌을 상대 입술에 대 주고, 오락가락하는 온기의 마음을 맛보게 해 줘.",
+      "pt": "Uma pedra quente e uma fria tocam seus lábios alternadamente, e você adivinha qual é qual. Se acertar, leve essa pedra aos lábios do seu parceiro para ele sentir esse vaivém de calor e frio.",
+      "zh_tw": "暖石和涼石輪流貼在你唇上，你猜是哪一顆；猜對就把那顆遞到對方唇邊，讓他也嚐嚐這份忽冷忽熱的惦記。"
+    }
+  },
+  {
+    "id": "pq_warm_stone_19",
+    "propKey": "warm_stone",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "把暖石放在两人相贴的胸口之间，紧紧相拥；石头被两颗心跳焐得越来越烫，就像把说出口的爱捂在怀里。",
+      "en": "Place the warm stone between your pressed chests and hold each other tightly. It grows hotter with every heartbeat, as if you were keeping your spoken love tucked close to your heart.",
+      "es": "Pon la piedra caliente entre sus pechos pegados y abrácense fuerte. Se calienta más con cada latido, como si guardaras contra tu pecho el amor que ya dijiste en voz alta.",
+      "fr": "Glissez la pierre chaude entre vos poitrines collées et serrez-vous fort. Elle devient plus brûlante à chaque battement, comme si vous gardiez contre vous l'amour que vous avez osé dire.",
+      "ja": "温かい石を重なる胸の間に置いて、ぎゅっと抱きしめて。二つの鼓動で石はどんどん熱くなる。口にした愛を胸に抱えて守るみたいに。",
+      "ko": "따뜻한 돌을 맞닿은 가슴 사이에 놓고 꽉 안아 줘. 두 심장이 뛸수록 돌은 더 뜨거워져. 입 밖에 낸 사랑을 품에 안아 지키는 것처럼.",
+      "pt": "Coloque a pedra quente entre os peitos encostados e abrace-se com força. Ela esquenta mais a cada batimento, como se você guardasse contra o peito o amor que já disse em voz alta.",
+      "zh_tw": "把暖石放在兩人相貼的胸口之間，緊緊相擁；石頭被兩顆心跳焐得越來越燙，就像把說出口的愛捂在懷裡。"
+    }
+  },
+  {
+    "id": "pq_warm_stone_20",
+    "propKey": "warm_stone",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "eye_contact",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "把暖石放在两人交握的手上，约定往后的冬天都用它先暖对方；看着他的眼睛，让这份温度成为你们的小仪式。",
+      "en": "Lay the warm stone over your joined hands and promise that every winter, it will be the first thing to warm each other. Look into their eyes and let this heat become your ritual.",
+      "es": "Pon la piedra caliente sobre sus manos entrelazadas y promete que en cada invierno futuro será lo primero con que calentar al otro. Míralo a los ojos y haz de ese calor su pequeño ritual.",
+      "fr": "Posez la pierre chaude sur vos mains jointes et promettez que chaque hiver à venir, ce sera la première chose pour réchauffer l'autre. Regardez-le dans les yeux et faites de cette chaleur votre petit rituel.",
+      "ja": "重ねた手の上に温かい石を置いて、これからの冬はいつもこれで先に相手を温めると約束して。目を見て、この温もりを二人だけの小さな習慣にして。",
+      "ko": "겹친 손 위에 따뜻한 돌을 놓고, 앞으로 모든 겨울에는 이것으로 먼저 상대를 데우겠다고 약속해. 눈을 보며 이 온기를 둘만의 작은 의식으로 만들어 줘.",
+      "pt": "Coloque a pedra quente sobre as mãos de vocês e prometa que, em todo inverno, ela será a primeira a aquecer o outro. Olhe nos olhos dele e faça desse calor um ritual de vocês.",
+      "zh_tw": "把暖石放在兩人交握的手上，約定往後的冬天都用它先暖對方；看著他的眼睛，讓這份溫度成為你們的小儀式。"
+    }
+  }
+]

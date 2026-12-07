@@ -25,7 +25,7 @@ CONTENT_FILES = ['decks.json', 'board_themes.json', 'draw_words.json',
                  'generator_templates.json', 'fate_cubes.json', 'scratch_cards.json',
                  'roleplay_scenarios.json', 'couple_quiz.json', 'party_duel.json',
                  'intimate_modes.json', 'extreme_modes.json', 'date_planner.json',
-                 'sealed_letter.json']
+                 'sealed_letter.json', 'depth_pack.json', 'growth_hub.json']
 
 errors = []
 def err(cat, msg): errors.append((cat, msg))
@@ -54,12 +54,30 @@ def collect_ids(node, out):
 # ---------- 2. ID 对齐（en 为基准，不允许缺 ID）----------
 for f in CONTENT_FILES:
     en_ids = set(); collect_ids(data.get(('en', f), {}), en_ids)
+    if f == 'depth_pack.json':
+        prefix = 'en_'
+        en_ids = {item[len(prefix):] if item.startswith(prefix) else item
+                  for item in en_ids}
     if not en_ids: continue
     for lang in LANGS[1:]:
         ids = set(); collect_ids(data.get((lang, f), {}), ids)
+        if f == 'depth_pack.json':
+            prefix = lang + '_'
+            for item in ids:
+                matched_lang = max(
+                    (other for other in LANGS if item.startswith(other + '_')),
+                    key=len,
+                    default=None,
+                )
+                if matched_lang is not None and matched_lang != lang:
+                    err('ID_PREFIX', f'{lang}/{f} ID 前缀不匹配: {item}')
+            ids = {item[len(prefix):] if item.startswith(prefix) else item for item in ids}
         missing = en_ids - ids
         if missing:
             err('ID_MISSING', f'{lang}/{f} 缺少 {len(missing)} 个 ID: {sorted(missing)[:5]}')
+        extra = ids - en_ids
+        if extra:
+            err('ID_EXTRA', f'{lang}/{f} 多出 {len(extra)} 个 ID: {sorted(extra)[:5]}')
 
 # ---------- 3/4. 占位符 ----------
 PLACEHOLDER = re.compile(r'\{([a-zA-Z0-9_]+)\}')

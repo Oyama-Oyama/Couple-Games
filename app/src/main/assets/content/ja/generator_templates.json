@@ -487,7 +487,7 @@
         "indoor"
       ],
       "durationSec": 50,
-      "pattern": "二人とも事前に同意している場合のみ、{garment_piece}を少しずらし、パートナーを「{intimate_pose}」へ導いて、{explore_end}を{duration}秒かけて{action_bold}。"
+      "pattern": "二人とも事前に同意している場合のみ、{tease_tool}を使いながら{garment_piece}を少しずらし、パートナーを「{intimate_pose}」へ導いて、{explore_end}を{duration}秒かけて{action_bold}。ここは二人だけ。言ってくれればいつでも止めるよ。"
     },
     {
       "id": "gen_explore_11",
@@ -500,7 +500,7 @@
         "indoor"
       ],
       "durationSec": 60,
-      "pattern": "二人とも事前に同意している場合のみ、感覚を楽しむラウンド（{duration}秒）を試そう。目隠しをして、{sensory_item}を使って{explore_start}から{explore_end}までゆっくりなぞって。{tempo_rule}を守り、いつでも止めていいよ。"
+      "pattern": "二人とも事前に同意している場合のみ、感覚を楽しむラウンド（{duration}秒）を試そう。目隠しをして、{sensory_item}を使って{explore_start}から{explore_end}までゆっくりなぞり、{explore_end}をやさしく{action_bold}。{tempo_rule}を守り、いつでも止めていいよ。"
     },
     {
       "id": "gen_explore_12",

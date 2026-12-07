@@ -16,12 +16,25 @@ public final class AftercareDialogHelper {
     private AftercareDialogHelper() {}
 
     public static void show(Fragment fragment) {
+        show(fragment, null);
+    }
+
+    /**
+     * Show the gentle wrap-up with an explicit finish action.
+     *
+     * @param onFinish invoked when the user confirms they are ready to leave the screen;
+     *                 may be null for games that simply dismiss the dialog.
+     */
+    public static void show(Fragment fragment, Runnable onFinish) {
         if (fragment == null || !fragment.isAdded() || !SHOWN_FRAGMENTS.add(fragment)) return;
         new MaterialAlertDialogBuilder(fragment.requireContext())
                 .setTitle(R.string.datenight_aftercare_title)
                 .setMessage(R.string.datenight_aftercare_body)
                 .setNegativeButton(android.R.string.cancel, null)
-                .setPositiveButton(R.string.datenight_aftercare_button, null)
+                .setPositiveButton(R.string.datenight_aftercare_button,
+                        (dialog, which) -> {
+                            if (onFinish != null) onFinish.run();
+                        })
                 .setNeutralButton(R.string.datenight_aftercare_note, (dialog, which) ->
                         TonightNoteDialogFragment.newInstance()
                                 .show(fragment.getChildFragmentManager(), TonightNoteDialogFragment.TAG))

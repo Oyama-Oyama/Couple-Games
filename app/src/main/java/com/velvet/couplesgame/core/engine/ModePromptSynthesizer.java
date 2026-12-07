@@ -1,8 +1,12 @@
 package com.velvet.couplesgame.core.engine;
 
+import com.velvet.couplesgame.core.dateplanner.DatePlannerEngine;
 import com.velvet.couplesgame.core.i18n.AssetContentLoader.AuctionContractDto;
 import com.velvet.couplesgame.core.i18n.AssetContentLoader.BlackjackStakeDto;
 import com.velvet.couplesgame.core.i18n.AssetContentLoader.Connect4ActionDto;
+import com.velvet.couplesgame.core.i18n.AssetContentLoader.CubeFaceDto;
+import com.velvet.couplesgame.core.i18n.AssetContentLoader.CubeModifierDto;
+import com.velvet.couplesgame.core.i18n.AssetContentLoader.FateCubesBundleDto;
 import com.velvet.couplesgame.core.i18n.AssetContentLoader.ForeplayStageDto;
 import com.velvet.couplesgame.core.i18n.AssetContentLoader.GeneratorBundleDto;
 import com.velvet.couplesgame.core.i18n.AssetContentLoader.LadderStepDto;
@@ -10,16 +14,23 @@ import com.velvet.couplesgame.core.i18n.AssetContentLoader.ModeTemplateDto;
 import com.velvet.couplesgame.core.i18n.AssetContentLoader.NhieCardDto;
 import com.velvet.couplesgame.core.i18n.AssetContentLoader.PositionDto;
 import com.velvet.couplesgame.core.i18n.AssetContentLoader.PropChallengeDto;
+import com.velvet.couplesgame.core.i18n.AssetContentLoader.QuizQuestionDto;
 import com.velvet.couplesgame.core.i18n.AssetContentLoader.RoleplayActDto;
 import com.velvet.couplesgame.core.i18n.AssetContentLoader.RoleplayScenarioDto;
 import com.velvet.couplesgame.core.i18n.AssetContentLoader.ScratchCardDto;
 import com.velvet.couplesgame.core.i18n.AssetContentLoader.SimplePromptDto;
+import com.velvet.couplesgame.core.i18n.AssetContentLoader.TemplateDto;
 import com.velvet.couplesgame.core.i18n.AssetContentLoader.WyrCardDto;
+import com.velvet.couplesgame.core.model.DrawWord;
 import com.velvet.couplesgame.core.model.TaskCard;
 import com.velvet.couplesgame.core.model.TaskType;
+import java.util.ArrayDeque;
 import java.util.ArrayList;
 import java.util.Collections;
+import java.util.Deque;
+import java.util.HashMap;
 import java.util.HashSet;
+import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.Random;
@@ -34,8 +45,10 @@ import java.util.regex.Pattern;
  */
 public class ModePromptSynthesizer {
     private static final Pattern SLOT_PATTERN = Pattern.compile("\\{([a-zA-Z0-9_]+)\\}");
+    private static final int SLOT_MEMORY_DEPTH = 6;
 
     private final Random random;
+    private final Map<String, Deque<String>> recentSlotValues = new HashMap<>();
 
     public ModePromptSynthesizer() {
         this(new Random());
@@ -218,7 +231,7 @@ public class ModePromptSynthesizer {
             Rendered labelR = render(t.title != null ? t.title : "", bundle.slots, 0, null);
             Connect4ActionDto dto = new Connect4ActionDto();
             dto.id = "syn_c4_" + t.id + "_" + Integer.toHexString(r.text.hashCode());
-            dto.shortLabel = trimLabel(labelR.text, 10);
+            dto.shortLabel = trimLabel(labelR.text, 16);
             dto.tier = t.tier;
             dto.tags = t.tags;
             dto.fullDare = r.text;
@@ -551,6 +564,242 @@ public class ModePromptSynthesizer {
         return lastCandidate;
     }
 
+    /** Generates fresh Couple Quiz questions with 4 distinct localized options. */
+    public List<QuizQuestionDto> synthesizeQuizQuestions(GeneratorBundleDto bundle,
+                                                         ConsentFilter filter,
+                                                         int maxTier,
+                                                         int targetCount) {
+        List<ModeTemplateDto> tpls = getModeTemplates(bundle, "quiz", filter, maxTier);
+        if (tpls.isEmpty() || targetCount <= 0) return Collections.emptyList();
+
+        List<QuizQuestionDto> out = new ArrayList<>();
+        Set<String> seenPrompts = new HashSet<>();
+        int maxAttempts = targetCount * 12;
+        for (int i = 0; i < maxAttempts && out.size() < targetCount; i++) {
+            ModeTemplateDto t = tpls.get(random.nextInt(tpls.size()));
+            if (t.secondaryPattern == null || t.secondaryPattern.isEmpty()) continue;
+
+            Set<String> usedInQuestion = new HashSet<>();
+            Rendered promptR = render(t.pattern, bundle.slots, 0, null, usedInQuestion);
+            if (promptR.text.isEmpty() || seenPrompts.contains(promptR.text)) continue;
+
+            String[] rawOpts = t.secondaryPattern.split("\\|\\|");
+            List<String> renderedOpts = new ArrayList<>();
+            Set<String> uniqueOpts = new LinkedHashSet<>();
+            for (String rawOpt : rawOpts) {
+                Rendered optR = render(rawOpt.trim(), bundle.slots, 0, null, usedInQuestion);
+                if (!optR.text.isEmpty() && uniqueOpts.add(optR.text)) {
+                    renderedOpts.add(optR.text);
+                }
+            }
+            if (renderedOpts.size() < 2) continue;
+
+            seenPrompts.add(promptR.text);
+            QuizQuestionDto dto = new QuizQuestionDto();
+            dto.id = "syn_qz_" + t.id + "_" + Integer.toHexString(promptR.text.hashCode());
+            dto.tier = t.tier;
+            dto.tags = t.tags;
+            dto.prompt = promptR.text;
+            dto.options = renderedOpts;
+            out.add(dto);
+        }
+        return out;
+    }
+
+    /** Generates fresh Fate Cubes actions, spots, and modifiers honoring ConsentFilter & maxTier. */
+    public FateCubesBundleDto synthesizeFateCubesBundle(GeneratorBundleDto bundle,
+                                                        ConsentFilter filter,
+                                                        int maxTier,
+                                                        int actionCount,
+                                                        int spotCount,
+                                                        int modifierCount) {
+        FateCubesBundleDto out = new FateCubesBundleDto();
+        out.actions = synthesizeCubeFaces(bundle, "fate_action", "✦", filter, maxTier, actionCount, "syn_fa_");
+        out.spots = synthesizeCubeFaces(bundle, "fate_spot", "♥", filter, maxTier, spotCount, "syn_fs_");
+        out.modifiers = synthesizeCubeModifiers(bundle, filter, maxTier, modifierCount);
+        return out;
+    }
+
+    private List<CubeFaceDto> synthesizeCubeFaces(GeneratorBundleDto bundle,
+                                                  String modeKey,
+                                                  String defaultIcon,
+                                                  ConsentFilter filter,
+                                                  int maxTier,
+                                                  int targetCount,
+                                                  String idPrefix) {
+        List<ModeTemplateDto> tpls = getModeTemplates(bundle, modeKey, filter, maxTier);
+        if (tpls.isEmpty() || targetCount <= 0) return Collections.emptyList();
+
+        List<CubeFaceDto> out = new ArrayList<>();
+        Set<String> seenLabels = new HashSet<>();
+        int maxAttempts = targetCount * 10;
+        for (int i = 0; i < maxAttempts && out.size() < targetCount; i++) {
+            ModeTemplateDto t = tpls.get(random.nextInt(tpls.size()));
+            Rendered r = render(t.pattern, bundle.slots, 0, null);
+            if (r.text.isEmpty() || !seenLabels.add(r.text)) continue;
+
+            CubeFaceDto dto = new CubeFaceDto();
+            dto.id = idPrefix + t.id + "_" + Integer.toHexString(r.text.hashCode());
+            dto.label = r.text;
+            dto.icon = (t.title != null && !t.title.trim().isEmpty()) ? t.title.trim() : defaultIcon;
+            dto.tier = t.tier;
+            dto.tags = t.tags;
+            out.add(dto);
+        }
+        return out;
+    }
+
+    private List<CubeModifierDto> synthesizeCubeModifiers(GeneratorBundleDto bundle,
+                                                          ConsentFilter filter,
+                                                          int maxTier,
+                                                          int targetCount) {
+        List<ModeTemplateDto> tpls = getModeTemplates(bundle, "fate_modifier", filter, maxTier);
+        if (tpls.isEmpty() || targetCount <= 0) return Collections.emptyList();
+
+        List<CubeModifierDto> out = new ArrayList<>();
+        Set<String> seenLabels = new HashSet<>();
+        int maxAttempts = targetCount * 10;
+        for (int i = 0; i < maxAttempts && out.size() < targetCount; i++) {
+            ModeTemplateDto t = tpls.get(random.nextInt(tpls.size()));
+            Rendered r = render(t.pattern, bundle.slots, t.durationSec > 0 ? t.durationSec : 25, null);
+            if (r.text.isEmpty() || !seenLabels.add(r.text)) continue;
+
+            CubeModifierDto dto = new CubeModifierDto();
+            dto.id = "syn_fm_" + t.id + "_" + Integer.toHexString(r.text.hashCode());
+            dto.label = r.text;
+            dto.durationSec = r.durationSec > 0 ? r.durationSec : 25;
+            dto.tier = t.tier;
+            dto.tags = t.tags;
+            out.add(dto);
+        }
+        return out;
+    }
+
+    /** Generates fresh drawable Draw & Guess phrases honoring ConsentFilter & maxTier. */
+    public List<DrawWord> synthesizeDrawWords(GeneratorBundleDto bundle,
+                                              ConsentFilter filter,
+                                              int maxTier,
+                                              int targetCount) {
+        List<ModeTemplateDto> tpls = getModeTemplates(bundle, "draw_guess", filter, maxTier);
+        if (tpls.isEmpty() || targetCount <= 0) return Collections.emptyList();
+
+        List<DrawWord> out = new ArrayList<>();
+        Set<String> seenWords = new HashSet<>();
+        int maxAttempts = targetCount * 10;
+        for (int i = 0; i < maxAttempts && out.size() < targetCount; i++) {
+            ModeTemplateDto t = tpls.get(random.nextInt(tpls.size()));
+            Rendered r = render(t.pattern, bundle.slots, 0, null);
+            if (r.text.isEmpty() || !seenWords.add(r.text)) continue;
+            out.add(new DrawWord(r.text, t.tier, t.tags));
+        }
+        return out;
+    }
+
+    /** Generates fresh tailored Date Planner activities across categories. */
+    public List<DatePlannerEngine.Activity> synthesizeDateActivities(GeneratorBundleDto bundle,
+                                                                     ConsentFilter filter,
+                                                                     int maxTier,
+                                                                     int targetCount) {
+        List<ModeTemplateDto> tpls = getModeTemplates(bundle, "date_planner", filter, maxTier);
+        if (tpls.isEmpty() || targetCount <= 0) return Collections.emptyList();
+
+        List<DatePlannerEngine.Activity> out = new ArrayList<>();
+        Set<String> seenDetails = new HashSet<>();
+        int maxAttempts = targetCount * 10;
+        for (int i = 0; i < maxAttempts && out.size() < targetCount; i++) {
+            ModeTemplateDto t = tpls.get(random.nextInt(tpls.size()));
+            Set<String> usedInCard = new HashSet<>();
+            Rendered titleR = render(t.title != null ? t.title : "", bundle.slots, 0, null, usedInCard);
+            Rendered detailR = render(t.pattern, bundle.slots, 0, null, usedInCard);
+            if (detailR.text.isEmpty() || titleR.text.isEmpty() || !seenDetails.add(detailR.text)) continue;
+
+            String category = (t.category != null && !t.category.isEmpty()) ? t.category : "intimate";
+            int durationMin = t.durationSec > 0 ? t.durationSec : 45;
+            String id = "syn_dp_" + t.id + "_" + Integer.toHexString(detailR.text.hashCode());
+            out.add(new DatePlannerEngine.Activity(
+                    id, category, t.tier, durationMin, t.tags, titleR.text, detailR.text
+            ));
+        }
+        return out;
+    }
+
+    /** Generates fresh mode-specific TaskCards for social modes (Most Likely To, Love Language, etc.). */
+    public List<TaskCard> synthesizeSocialCards(GeneratorBundleDto bundle,
+                                                String modeKey,
+                                                String preferredTag,
+                                                ConsentFilter filter,
+                                                int maxTier,
+                                                int targetCount) {
+        List<ModeTemplateDto> tpls = getModeTemplates(bundle, modeKey, filter, maxTier);
+        if (tpls.isEmpty() || targetCount <= 0) return Collections.emptyList();
+
+        List<TaskCard> out = new ArrayList<>();
+        Set<String> seenTexts = new HashSet<>();
+        int maxAttempts = targetCount * 10;
+        for (int i = 0; i < maxAttempts && out.size() < targetCount; i++) {
+            ModeTemplateDto t = tpls.get(random.nextInt(tpls.size()));
+            Rendered r = render(t.pattern, bundle.slots, t.durationSec, null);
+            if (r.text.isEmpty() || !seenTexts.add(r.text)) continue;
+
+            List<String> tags = new ArrayList<>();
+            if (t.tags != null) tags.addAll(t.tags);
+            if (preferredTag != null && !preferredTag.isEmpty() && !tags.contains(preferredTag)) {
+                tags.add(preferredTag);
+            }
+            String id = "syn_" + modeKey + "_" + t.id + "_" + Integer.toHexString(r.text.hashCode());
+            out.add(new TaskCard(id, modeKey, t.tier, TaskType.TRUTH, tags, r.durationSec, r.text, true, false));
+        }
+        return out;
+    }
+
+    /** Generates fresh TaskCards from general generator templates filtered by any required tag. */
+    public List<TaskCard> synthesizeTaskCardsForTags(GeneratorBundleDto bundle,
+                                                     ConsentFilter filter,
+                                                     int maxTier,
+                                                     List<String> anyPreferredTag,
+                                                     String requiredType,
+                                                     int targetCount) {
+        if (bundle == null || bundle.templates == null || bundle.templates.isEmpty() || targetCount <= 0) {
+            return Collections.emptyList();
+        }
+        List<TemplateDto> eligible = new ArrayList<>();
+        for (TemplateDto tpl : bundle.templates) {
+            if (tpl.tier > maxTier) continue;
+            if (requiredType != null && !requiredType.equals(tpl.type)) continue;
+            if (filter != null && !filter.isAllowed(tpl.tags)) continue;
+            if (anyPreferredTag != null && !anyPreferredTag.isEmpty()) {
+                boolean matched = false;
+                if (tpl.tags != null) {
+                    for (String tag : tpl.tags) {
+                        if (anyPreferredTag.contains(tag)) {
+                            matched = true;
+                            break;
+                        }
+                    }
+                }
+                if (!matched) continue;
+            }
+            eligible.add(tpl);
+        }
+        if (eligible.isEmpty()) return Collections.emptyList();
+
+        List<TaskCard> out = new ArrayList<>();
+        Set<String> seenTexts = new HashSet<>();
+        int maxAttempts = targetCount * 10;
+        for (int i = 0; i < maxAttempts && out.size() < targetCount; i++) {
+            TemplateDto tpl = eligible.get(random.nextInt(eligible.size()));
+            Rendered r = render(tpl.pattern, bundle.slots, tpl.durationSec, null);
+            if (r.text.isEmpty() || !seenTexts.add(r.text)) continue;
+
+            String id = "syn_tc_" + tpl.id + "_" + Integer.toHexString(r.text.hashCode());
+            out.add(new TaskCard(
+                    id, "procedural_spark", tpl.tier, tpl.type,
+                    tpl.tags, r.durationSec, r.text, true, false
+            ));
+        }
+        return out;
+    }
+
     private List<ModeTemplateDto> getModeTemplates(GeneratorBundleDto bundle,
                                                    String key,
                                                    ConsentFilter filter,
@@ -568,11 +817,18 @@ public class ModePromptSynthesizer {
     }
 
     private Rendered render(String pattern, Map<String, List<String>> slots, int fallbackDuration, String zoneOverride) {
+        return render(pattern, slots, fallbackDuration, zoneOverride, new HashSet<>());
+    }
+
+    private Rendered render(String pattern,
+                            Map<String, List<String>> slots,
+                            int fallbackDuration,
+                            String zoneOverride,
+                            Set<String> usedInPrompt) {
         if (pattern == null) return new Rendered("", fallbackDuration);
         Matcher matcher = SLOT_PATTERN.matcher(pattern);
         StringBuffer sb = new StringBuffer();
         int resolvedDuration = fallbackDuration;
-        Set<String> usedInPrompt = new HashSet<>();
 
         while (matcher.find()) {
             String key = matcher.group(1);
@@ -582,12 +838,7 @@ public class ModePromptSynthesizer {
             } else if (slots != null && slots.containsKey(key)) {
                 List<String> options = slots.get(key);
                 if (options != null && !options.isEmpty()) {
-                    List<String> fresh = new ArrayList<>();
-                    for (String opt : options) {
-                        if (!usedInPrompt.contains(opt)) fresh.add(opt);
-                    }
-                    List<String> source = fresh.isEmpty() ? options : fresh;
-                    replacement = source.get(random.nextInt(source.size()));
+                    replacement = pickFreshSlotValue(key, options, usedInPrompt);
                     usedInPrompt.add(replacement);
                     if ("duration".equals(key)) {
                         try {
@@ -600,7 +851,43 @@ public class ModePromptSynthesizer {
             matcher.appendReplacement(sb, Matcher.quoteReplacement(replacement));
         }
         matcher.appendTail(sb);
-        return new Rendered(sb.toString(), resolvedDuration);
+        return new Rendered(cleanRenderedText(sb.toString()), resolvedDuration);
+    }
+
+    private String pickFreshSlotValue(String slotKey, List<String> options, Set<String> usedInPrompt) {
+        Deque<String> history = recentSlotValues.get(slotKey);
+        List<String> fresh = new ArrayList<>();
+        for (String opt : options) {
+            if (!usedInPrompt.contains(opt) && (history == null || !history.contains(opt))) {
+                fresh.add(opt);
+            }
+        }
+        if (fresh.isEmpty()) {
+            for (String opt : options) {
+                if (!usedInPrompt.contains(opt)) {
+                    fresh.add(opt);
+                }
+            }
+        }
+        List<String> source = fresh.isEmpty() ? options : fresh;
+        String chosen = source.get(random.nextInt(source.size()));
+
+        if (history == null) {
+            history = new ArrayDeque<>();
+            recentSlotValues.put(slotKey, history);
+        }
+        history.remove(chosen);
+        history.addLast(chosen);
+        int maxDepth = Math.min(SLOT_MEMORY_DEPTH, Math.max(1, options.size() - 2));
+        while (history.size() > maxDepth) {
+            history.removeFirst();
+        }
+        return chosen;
+    }
+
+    private static String cleanRenderedText(String raw) {
+        if (raw == null) return "";
+        return raw.replaceAll(" {2,}", " ").trim();
     }
 
     private String canonicalPair(String a, String b) {
@@ -612,7 +899,12 @@ public class ModePromptSynthesizer {
     private String trimLabel(String text, int maxLen) {
         if (text == null) return "";
         String t = text.trim();
-        return t.length() <= maxLen ? t : t.substring(0, maxLen);
+        if (t.length() <= maxLen) return t;
+        int spaceCut = t.lastIndexOf(' ', maxLen);
+        if (spaceCut >= Math.max(4, maxLen / 2)) {
+            return t.substring(0, spaceCut).trim();
+        }
+        return t.substring(0, maxLen).trim();
     }
 
     private static class Rendered {

@@ -39,7 +39,7 @@
         "Beso lento y progresivo",
         "Beso sorpresa en el cuello",
         "Beso en la frente y luego profundo",
-        "beso suave suave en el labio"
+        "beso suave en el labio"
       ]
     },
     {
@@ -94,7 +94,7 @@
       "options": [
         "Atraerlo/a por la cintura de golpe",
         "Susurrar deseos explícitos al oído",
-        "beso suaves suaves en cuello y clavícula",
+        "beso suave en cuello y clavícula",
         "Sujetar sus muñecas suavemente arriba"
       ]
     },
@@ -2722,7 +2722,7 @@
       "tags": [
         "playful"
       ],
-      "prompt": "Si pudiéramos ir ya a el primer segundo al reencontrarse, ¿qué escogería {p1}?",
+      "prompt": "Si pudiéramos ir ya al primer segundo al reencontrarse, ¿qué escogería {p1}?",
       "options": [
         "Correr a un abrazo apretado",
         "Mirada fija y besos en frente",
@@ -2764,7 +2764,7 @@
       "tags": [
         "physical_light"
       ],
-      "prompt": "Bajo la luz cálida de el primer segundo al reencontrarse, ¿qué gesto sonroja a {p1}?",
+      "prompt": "Bajo la luz cálida del primer segundo al reencontrarse, ¿qué gesto sonroja a {p1}?",
       "options": [
         "Correr a un abrazo apretado",
         "Mirada fija y besos en frente",
@@ -3162,6 +3162,51 @@
         "Una vela que mencionó una vez",
         "Un recuerdo hecho a mano",
         "Sus dulces favoritos por sorpresa"
+      ]
+    },
+    {
+      "id": "ai_qz_001",
+      "tier": 2,
+      "tags": [
+        "deep_talk",
+        "indoor"
+      ],
+      "prompt": "Si esta noche solo pudiera quedar una luz encendida, ¿dónde la pondría {p1}?",
+      "options": [
+        "Junto a la cama, para verte la cara",
+        "En el pasillo, con penumbra justa",
+        "Todo apagado, solo el tacto",
+        "A tope, sin esconder nada"
+      ]
+    },
+    {
+      "id": "ai_qz_002",
+      "tier": 2,
+      "tags": [
+        "playful",
+        "deep_talk"
+      ],
+      "prompt": "En los momentos tranquilos, ¿cómo le gustaría de verdad a {p1} que le llamaras?",
+      "options": [
+        "Por su nombre completo, en serio",
+        "Solo una sílaba, bajito",
+        "Con un apodo que solo entendemos nosotros",
+        "Sin nombre, directo al oído"
+      ]
+    },
+    {
+      "id": "ai_qz_003",
+      "tier": 3,
+      "tags": [
+        "roleplay",
+        "playful"
+      ],
+      "prompt": "Si esta noche jugáramos a «conocernos por primera vez», ¿dónde empezaría {p1}?",
+      "options": [
+        "Con una frase en la barra",
+        "Fingiendo un encuentro en el ascensor",
+        "Con una excusa de paquete equivocado en la puerta",
+        "Sin rodeos, directo al beso"
       ]
     }
   ]

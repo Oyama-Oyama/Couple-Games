@@ -3,6 +3,10 @@
 -keep class com.velvet.couplesgame.core.i18n.** { *; }
 -keep class com.velvet.couplesgame.core.engine.ProceduralTaskGenerator$** { *; }
 
+# Keep the JSON keys used by existing local custom content across updates.
+-keep class com.velvet.couplesgame.core.custom.CustomContentStore$StoredDate { *; }
+-keep class com.velvet.couplesgame.core.custom.CustomContentStore$StoredScene { *; }
+
 # Keep Room entities
 -keep class com.velvet.couplesgame.data.local.entity.** { *; }
 

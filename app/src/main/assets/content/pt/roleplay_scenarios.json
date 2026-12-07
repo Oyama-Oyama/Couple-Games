@@ -215,19 +215,19 @@
         {
           "actTitle": "Ato 1 · Encurtando Distâncias",
           "durationSec": 45,
-          "direction": "{lead} acaricia de leve o rosto e o pulso de {partner} chegando mais perto sem desviar o olhar.",
+          "direction": "{partner} seca com carinho o cabelo e atrás das orelhas de {lead}, deixando os dedos demorarem mais dois batimentos.",
           "whisperLine": "«Fica mais pertinho… não vai embora hoje.»"
         },
         {
           "actTitle": "Ato 2 · Sopro Provocante",
           "durationSec": 50,
-          "direction": "{lead} sopra ar quente na orelha e pescoço de {partner}, parando a 1 cm dos lábios por 3s.",
+          "direction": "Enrolados sob a mesma manta no sofá, {lead} desliza as mãos frias nas palmas de {partner} com as testas bem próximas.",
           "whisperLine": "«Você já está corando… o que está passando pela sua cabeça?»"
         },
         {
           "actTitle": "Ato 3 · Entrega Doce",
           "durationSec": 55,
-          "direction": "{partner} puxa {lead} pelo pescoço derretendo em um beijo fundo e sem fôlego.",
+          "direction": "{partner} segura o rosto de {lead}, hesita a 1 cm por três batimentos e derrete num beijo lento.",
           "whisperLine": "«Hoje você não foge de mim…»"
         }
       ]
@@ -248,19 +248,19 @@
         {
           "actTitle": "Ato 1 · Encurtando Distâncias",
           "durationSec": 45,
-          "direction": "{lead} acaricia de leve o rosto e o pulso de {partner} chegando mais perto sem desviar o olhar.",
+          "direction": "{partner} desliza uma bebida pelo balcão e roça de propósito os nós dos dedos de {lead}, mantendo o olhar pelo tempo que for bom.",
           "whisperLine": "«Fica mais pertinho… não vai embora hoje.»"
         },
         {
           "actTitle": "Ato 2 · Sopro Provocante",
           "durationSec": 50,
-          "direction": "{lead} sopra ar quente na orelha e pescoço de {partner}, parando a 1 cm dos lábios por 3s.",
+          "direction": "{lead} se inclina depois de um gole; {partner} se aproxima para sussurrar bem ao lado da orelha.",
           "whisperLine": "«Você já está corando… o que está passando pela sua cabeça?»"
         },
         {
           "actTitle": "Ato 3 · Entrega Doce",
           "durationSec": 55,
-          "direction": "{partner} puxa {lead} pelo pescoço derretendo em um beijo fundo e sem fôlego.",
+          "direction": "Virem a placa para «Fechado»; {partner} puxa {lead} pela cintura para um beijo quente e demorado.",
           "whisperLine": "«Hoje você não foge de mim…»"
         }
       ]
@@ -281,19 +281,19 @@
         {
           "actTitle": "Ato 1 · Encurtando Distâncias",
           "durationSec": 45,
-          "direction": "{lead} acaricia de leve o rosto e o pulso de {partner} chegando mais perto sem desviar o olhar.",
+          "direction": "{lead} puxa {partner} pelo pulso até a porta do quarto e leva um dedo aos lábios.",
           "whisperLine": "«Fica mais pertinho… não vai embora hoje.»"
         },
         {
           "actTitle": "Ato 2 · Sopro Provocante",
           "durationSec": 50,
-          "direction": "{lead} sopra ar quente na orelha e pescoço de {partner}, parando a 1 cm dos lábios por 3s.",
+          "direction": "Fingindo que alguém pode ouvir, trocam beijos abafados pelo maxilar, lóbulos e lábios enquanto seguram a cintura um do outro.",
           "whisperLine": "«Você já está corando… o que está passando pela sua cabeça?»"
         },
         {
           "actTitle": "Ato 3 · Entrega Doce",
           "durationSec": 55,
-          "direction": "{partner} puxa {lead} pelo pescoço derretendo em um beijo fundo e sem fôlego.",
+          "direction": "{partner} beija de leve o lábio inferior de {lead} e sussurra uma promessa ousada para quando chegarem em casa.",
           "whisperLine": "«Hoje você não foge de mim…»"
         }
       ]
@@ -314,19 +314,19 @@
         {
           "actTitle": "Ato 1 · Encurtando Distâncias",
           "durationSec": 45,
-          "direction": "{lead} acaricia de leve o rosto e o pulso de {partner} chegando mais perto sem desviar o olhar.",
+          "direction": "{lead} inclina de leve o queixo de {partner} e ajusta um ombro, sustentando um olhar intenso e admirativo.",
           "whisperLine": "«Fica mais pertinho… não vai embora hoje.»"
         },
         {
           "actTitle": "Ato 2 · Sopro Provocante",
           "durationSec": 50,
-          "direction": "{lead} sopra ar quente na orelha e pescoço de {partner}, parando a 1 cm dos lábios por 3s.",
+          "direction": "{lead} percorre o maxilar, o pescoço e os ombros de {partner} com um dedo lento, sentindo cada arrepio.",
           "whisperLine": "«Você já está corando… o que está passando pela sua cabeça?»"
         },
         {
           "actTitle": "Ato 3 · Entrega Doce",
           "durationSec": 55,
-          "direction": "{partner} puxa {lead} pelo pescoço derretendo em um beijo fundo e sem fôlego.",
+          "direction": "{lead} beija cada linha que acabou de traçar e termina com um beijo lento e demorado nos lábios.",
           "whisperLine": "«Hoje você não foge de mim…»"
         }
       ]
@@ -339,7 +339,7 @@
         "clothing_dare",
         "indoor"
       ],
-      "title": "Atrás da Cortina de Veludo",
+      "title": "Provador de Veludo",
       "subtitle": "Cena guiada em 3 atos cheia de química e cumplicidade",
       "leadRole": "Guia",
       "partnerRole": "Cúmplice",
@@ -347,19 +347,19 @@
         {
           "actTitle": "Ato 1 · Encurtando Distâncias",
           "durationSec": 45,
-          "direction": "{lead} acaricia de leve o rosto e o pulso de {partner} chegando mais perto sem desviar o olhar.",
+          "direction": "{lead} fica atrás de {partner} diante do espelho, ajustando a gola enquanto sussurra bem perto.",
           "whisperLine": "«Fica mais pertinho… não vai embora hoje.»"
         },
         {
           "actTitle": "Ato 2 · Sopro Provocante",
           "durationSec": 50,
-          "direction": "{lead} sopra ar quente na orelha e pescoço de {partner}, parando a 1 cm dos lábios por 3s.",
+          "direction": "{lead} desabotoa devagar dois botões ou desliza uma alça, beijando cada centímetro de pele recém-exposta.",
           "whisperLine": "«Você já está corando… o que está passando pela sua cabeça?»"
         },
         {
           "actTitle": "Ato 3 · Entrega Doce",
           "durationSec": 55,
-          "direction": "{partner} puxa {lead} pelo pescoço derretendo em um beijo fundo e sem fôlego.",
+          "direction": "{partner} gira nos braços de {lead}, trava o olhar e derrete num beijo lento e demorado.",
           "whisperLine": "«Hoje você não foge de mim…»"
         }
       ]
@@ -380,19 +380,19 @@
         {
           "actTitle": "Ato 1 · Encurtando Distâncias",
           "durationSec": 45,
-          "direction": "{lead} acaricia de leve o rosto e o pulso de {partner} chegando mais perto sem desviar o olhar.",
+          "direction": "{lead} venda os olhos de {partner} com delicadeza e segura os dois pulsos, sussurrando a única regra: dizer «sim».",
           "whisperLine": "«Fica mais pertinho… não vai embora hoje.»"
         },
         {
           "actTitle": "Ato 2 · Sopro Provocante",
           "durationSec": 50,
-          "direction": "{lead} sopra ar quente na orelha e pescoço de {partner}, parando a 1 cm dos lábios por 3s.",
+          "direction": "{lead} alterna pontas dos dedos, hálito quente e beijos suaves e demorados na orelha, no pescoço e na cintura, parando 3 s a cada arrepio.",
           "whisperLine": "«Você já está corando… o que está passando pela sua cabeça?»"
         },
         {
           "actTitle": "Ato 3 · Entrega Doce",
           "durationSec": 55,
-          "direction": "{partner} puxa {lead} pelo pescoço derretendo em um beijo fundo e sem fôlego.",
+          "direction": "{lead} tira a venda, segura o rosto corado de {partner} e rouba um beijo profundo e derretido.",
           "whisperLine": "«Hoje você não foge de mim…»"
         }
       ]
@@ -412,19 +412,19 @@
         {
           "actTitle": "Ato I · A Faísca",
           "durationSec": 45,
-          "direction": "{lead} encontra {partner} em um monte de almofadas macias, mantendo deixa os lábios a 1 cm entre pausas enquanto fala sobre um pensamento safado que teve sobre ele hoje.",
+          "direction": "{lead} encontra {partner} em um monte de almofadas macias, deixando os lábios a 1 cm entre pausas enquanto fala sobre um pensamento safado que teve sobre ele hoje.",
           "whisperLine": "«A luz hoje está perfeita… posso chegar bem mais perto?»"
         },
         {
           "actTitle": "Ato II · Clima Quente",
           "durationSec": 55,
-          "direction": "{lead} provoca o o antebraço interno de {partner} com palmas mornas deslizando até um puxão colado sem pressa.",
+          "direction": "{lead} provoca o antebraço interno de {partner} com palmas mornas deslizando até um puxão colado sem pressa.",
           "whisperLine": "«deixe o olhar durar o quanto quiser — seu coração acelerou também?»"
         },
         {
           "actTitle": "Ato III · Final da Madrugada",
           "durationSec": 65,
-          "direction": "Abraçados em um monte de almofadas macias, {lead} encerra o ato com acaricie devagar em o antebraço interno.",
+          "direction": "Abraçados em um monte de almofadas macias, {lead} encerra o ato com acaricie devagar no antebraço interno.",
           "whisperLine": "«Queria parar o relógio exatamente neste segundo.»"
         }
       ]
@@ -456,7 +456,7 @@
         {
           "actTitle": "Ato III · Final da Madrugada",
           "durationSec": 65,
-          "direction": "Abraçados em atrás das cortinas leves, {lead} encerra o ato com deixe beijos de pluma em em atrás da orelha.",
+          "direction": "Abraçados em atrás das cortinas leves, {lead} encerra o ato com deixe beijos de pluma em atrás da orelha.",
           "whisperLine": "«Queria parar o relógio exatamente neste segundo.»"
         }
       ]
@@ -488,7 +488,7 @@
         {
           "actTitle": "Ato III · Final da Madrugada",
           "durationSec": 65,
-          "direction": "Abraçados em diante da penteadeira, {lead} encerra o ato com massageie com carinho em a ponta do queixo.",
+          "direction": "Abraçados em diante da penteadeira, {lead} encerra o ato com massageie com carinho na ponta do queixo.",
           "whisperLine": "«Queria parar o relógio exatamente neste segundo.»"
         }
       ]
@@ -508,7 +508,7 @@
         {
           "actTitle": "Ato I · A Faísca",
           "durationSec": 45,
-          "direction": "{lead} encontra {partner} em a parede do quarto, mantendo fica em silêncio absoluto enquanto fala sobre qual ponto exato quer beijar agora.",
+          "direction": "{lead} encontra {partner} na parede do quarto, ficando em silêncio absoluto enquanto fala sobre qual ponto exato quer beijar agora.",
           "whisperLine": "«A luz hoje está perfeita… posso chegar bem mais perto?»"
         },
         {
@@ -520,7 +520,7 @@
         {
           "actTitle": "Ato III · Final da Madrugada",
           "durationSec": 65,
-          "direction": "Abraçados em a parede do quarto, {lead} encerra o ato com sopre ar morno bem devagar em em a clavícula.",
+          "direction": "Abraçados na parede do quarto, {lead} encerra o ato com sopre ar morno bem devagar na clavícula.",
           "whisperLine": "«Queria parar o relógio exatamente neste segundo.»"
         }
       ]
@@ -540,7 +540,7 @@
         {
           "actTitle": "Ato I · A Faísca",
           "durationSec": 45,
-          "direction": "{lead} encontra {partner} em a beira da cama, mantendo deixa os lábios a 1 cm entre pausas enquanto fala sobre seu detalhe favorito do meu beijo.",
+          "direction": "{lead} encontra {partner} na beira da cama, deixando os lábios a 1 cm entre pausas enquanto fala sobre seu detalhe favorito do meu beijo.",
           "whisperLine": "«A luz hoje está perfeita… posso chegar bem mais perto?»"
         },
         {
@@ -552,7 +552,7 @@
         {
           "actTitle": "Ato III · Final da Madrugada",
           "durationSec": 65,
-          "direction": "Abraçados em a beira da cama, {lead} encerra o ato com sopre ar quente sobre em os dedos e polegar.",
+          "direction": "Abraçados na beira da cama, {lead} encerra o ato com sopre ar quente nos dedos e polegar.",
           "whisperLine": "«Queria parar o relógio exatamente neste segundo.»"
         }
       ]
@@ -572,19 +572,19 @@
         {
           "actTitle": "Ato I · A Faísca",
           "durationSec": 45,
-          "direction": "{lead} encontra {partner} em a frente do espelho, mantendo sussurrando seu apelido baixinho enquanto fala sobre em que segundo exato você perdeu a calma hoje.",
+          "direction": "{lead} encontra {partner} na frente do espelho, mantendo sussurrando seu apelido baixinho enquanto fala sobre em que segundo exato você perdeu a calma hoje.",
           "whisperLine": "«A luz hoje está perfeita… posso chegar bem mais perto?»"
         },
         {
           "actTitle": "Ato II · Clima Quente",
           "durationSec": 55,
-          "direction": "{lead} provoca o o pescoço de {partner} com um se quiser leve de dedos e um beijo terno sem pressa.",
+          "direction": "{lead} provoca o pescoço de {partner} com um se quiser leve de dedos e um beijo terno sem pressa.",
           "whisperLine": "«deixe o olhar durar o quanto quiser — seu coração acelerou também?»"
         },
         {
           "actTitle": "Ato III · Final da Madrugada",
           "durationSec": 65,
-          "direction": "Abraçados em a frente do espelho, {lead} encerra o ato com deslize suas palmas mornas por em o pescoço.",
+          "direction": "Abraçados na frente do espelho, {lead} encerra o ato com deslize suas palmas mornas por no pescoço.",
           "whisperLine": "«Queria parar o relógio exatamente neste segundo.»"
         }
       ]
@@ -604,7 +604,7 @@
         {
           "actTitle": "Ato I · A Faísca",
           "durationSec": 45,
-          "direction": "{lead} encontra {partner} em o canto do sofá, mantendo segurando um sorriso cúmplice enquanto fala sobre uma fantasia secreta para antes do sol nascer.",
+          "direction": "{lead} encontra {partner} no canto do sofá, mantendo segurando um sorriso cúmplice enquanto fala sobre uma fantasia secreta para antes do sol nascer.",
           "whisperLine": "«A luz hoje está perfeita… posso chegar bem mais perto?»"
         },
         {
@@ -616,7 +616,7 @@
         {
           "actTitle": "Ato III · Final da Madrugada",
           "durationSec": 65,
-          "direction": "Abraçados em o canto do sofá, {lead} encerra o ato com roce suavemente o nariz em em a têmpora e testa.",
+          "direction": "Abraçados no canto do sofá, {lead} encerra o ato com roce suavemente o nariz na têmpora e testa.",
           "whisperLine": "«Queria parar o relógio exatamente neste segundo.»"
         }
       ]
@@ -636,19 +636,19 @@
         {
           "actTitle": "Ato I · A Faísca",
           "durationSec": 45,
-          "direction": "{lead} encontra {partner} em a bancada da cozinha, mantendo fica em silêncio absoluto enquanto fala sobre o primeiro elogio que pensa ao me olhar.",
+          "direction": "{lead} encontra {partner} na bancada da cozinha, ficando em silêncio absoluto enquanto fala sobre o primeiro elogio que pensa ao me olhar.",
           "whisperLine": "«A luz hoje está perfeita… posso chegar bem mais perto?»"
         },
         {
           "actTitle": "Ato II · Clima Quente",
           "durationSec": 55,
-          "direction": "{lead} provoca o o canto dos lábios de {partner} com mordidinha provocante acalmada logo pela o calor do hálito lenta sem pressa.",
+          "direction": "{lead} provoca o canto dos lábios de {partner} com mordidinha provocante acalmada logo pela o calor do hálito lenta sem pressa.",
           "whisperLine": "«deixe o olhar durar o quanto quiser — seu coração acelerou também?»"
         },
         {
           "actTitle": "Ato III · Final da Madrugada",
           "durationSec": 65,
-          "direction": "Abraçados em a bancada da cozinha, {lead} encerra o ato com deixe beijos lentos em em o canto dos lábios.",
+          "direction": "Abraçados na bancada da cozinha, {lead} encerra o ato com deixe beijos lentos no canto dos lábios.",
           "whisperLine": "«Queria parar o relógio exatamente neste segundo.»"
         }
       ]
@@ -668,7 +668,7 @@
         {
           "actTitle": "Ato I · A Faísca",
           "durationSec": 45,
-          "direction": "{lead} encontra {partner} em o batente da porta na meia-luz, mantendo deixa os lábios a 1 cm entre pausas enquanto fala sobre um detalhe meu que ainda te faz corar.",
+          "direction": "{lead} encontra {partner} no batente da porta na meia-luz, deixando os lábios a 1 cm entre pausas enquanto fala sobre um detalhe meu que ainda te faz corar.",
           "whisperLine": "«A luz hoje está perfeita… posso chegar bem mais perto?»"
         },
         {
@@ -680,7 +680,7 @@
         {
           "actTitle": "Ato III · Final da Madrugada",
           "durationSec": 65,
-          "direction": "Abraçados em o batente da porta na meia-luz, {lead} encerra o ato com faça círculos mornos com os dedos em em os ombros e costas.",
+          "direction": "Abraçados no batente da porta na meia-luz, {lead} encerra o ato com faça círculos mornos com os dedos nos ombros e costas.",
           "whisperLine": "«Queria parar o relógio exatamente neste segundo.»"
         }
       ]
@@ -693,7 +693,7 @@
         "physical_light"
       ],
       "title": "Palco Íntimo · uma van de frente para o mar",
-      "subtitle": "Um jogo envolvente de check-in numa suíte de luxo com nomes falsos em a ponta da cama",
+      "subtitle": "Um jogo envolvente de check-in numa suíte de luxo com nomes falsos na ponta da cama",
       "leadRole": "Protagonista",
       "partnerRole": "Parceiro(a)",
       "acts": [
@@ -712,7 +712,7 @@
         {
           "actTitle": "Ato III · Final da Madrugada",
           "durationSec": 65,
-          "direction": "{partner} vira o jogo em a ponta da cama e eleva o calor com um se quiser leve de dedos e um beijo terno.",
+          "direction": "{partner} vira o jogo na ponta da cama e eleva o calor com um se quiser leve de dedos e um beijo terno.",
           "whisperLine": "«Minha vez — agora siga o meu ritmo.»"
         }
       ]
@@ -725,7 +725,7 @@
         "physical_light"
       ],
       "title": "Palco Íntimo · um rooftop à luz de velas",
-      "subtitle": "Um jogo envolvente de check-in numa suíte de luxo com nomes falsos em a entrada na meia-luz",
+      "subtitle": "Um jogo envolvente de check-in numa suíte de luxo com nomes falsos na entrada na meia-luz",
       "leadRole": "Protagonista",
       "partnerRole": "Parceiro(a)",
       "acts": [
@@ -738,13 +738,13 @@
         {
           "actTitle": "Ato II · Clima Quente",
           "durationSec": 55,
-          "direction": "{lead} segue 'sussurre o nome dele antes de cada nova zona' e desliza roce suavemente o nariz em de as costelas até o pulso interno.",
+          "direction": "{lead} segue 'sussurre o nome dele antes de cada nova zona' e desliza roce suavemente o nariz nas costelas até o pulso interno.",
           "whisperLine": "«Quanto mais você tenta se segurar, mais vontade dá de provocar.»"
         },
         {
           "actTitle": "Ato III · Final da Madrugada",
           "durationSec": 65,
-          "direction": "{partner} vira o jogo em a entrada na meia-luz e eleva o calor com ar morno seguido na hora de lábios macios.",
+          "direction": "{partner} vira o jogo na entrada na meia-luz e eleva o calor com ar morno seguido na hora de lábios macios.",
           "whisperLine": "«Minha vez — agora siga o meu ritmo.»"
         }
       ]
@@ -770,7 +770,7 @@
         {
           "actTitle": "Ato II · Clima Quente",
           "durationSec": 55,
-          "direction": "{lead} segue 'alterne toques de pena com pegada firme' e desliza deixe beijos lentos em de a base da garganta até a palma e os dedos.",
+          "direction": "{lead} segue 'alterne toques de pena com pegada firme' e desliza deixe beijos lentos na base da garganta até a palma e os dedos.",
           "whisperLine": "«Quanto mais você tenta se segurar, mais vontade dá de provocar.»"
         },
         {
@@ -802,7 +802,7 @@
         {
           "actTitle": "Ato II · Clima Quente",
           "durationSec": 55,
-          "direction": "{lead} segue 'sussurre o nome dele antes de cada nova zona' e desliza faça círculos mornos com os dedos em de a lombar até o antebraço interno.",
+          "direction": "{lead} segue 'sussurre o nome dele antes de cada nova zona' e desliza faça círculos mornos com os dedos na lombar até o antebraço interno.",
           "whisperLine": "«Quanto mais você tenta se segurar, mais vontade dá de provocar.»"
         },
         {
@@ -834,7 +834,7 @@
         {
           "actTitle": "Ato II · Clima Quente",
           "durationSec": 55,
-          "direction": "{lead} segue 'alterne toques de pena com pegada firme' e desliza passe a ponta dos dedos em de a clavícula até atrás da orelha.",
+          "direction": "{lead} segue 'alterne toques de pena com pegada firme' e desliza passe a ponta dos dedos na clavícula até atrás da orelha.",
           "whisperLine": "«Quanto mais você tenta se segurar, mais vontade dá de provocar.»"
         },
         {
@@ -866,7 +866,7 @@
         {
           "actTitle": "Ato II · Clima Quente",
           "durationSec": 55,
-          "direction": "{lead} segue 'sussurre o nome dele antes de cada nova zona' e desliza roce timidamente os lábios em de o pulso interno até a ponta do queixo.",
+          "direction": "{lead} segue 'sussurre o nome dele antes de cada nova zona' e desliza roce timidamente os lábios no pulso interno até a ponta do queixo.",
           "whisperLine": "«Quanto mais você tenta se segurar, mais vontade dá de provocar.»"
         },
         {
@@ -885,7 +885,7 @@
         "physical_light"
       ],
       "title": "Palco Íntimo · uma varanda de frente para o mar à noite",
-      "subtitle": "Um jogo envolvente de check-in numa suíte de luxo com nomes falsos em a parede do quarto",
+      "subtitle": "Um jogo envolvente de check-in numa suíte de luxo com nomes falsos na parede do quarto",
       "leadRole": "Protagonista",
       "partnerRole": "Parceiro(a)",
       "acts": [
@@ -898,13 +898,13 @@
         {
           "actTitle": "Ato II · Clima Quente",
           "durationSec": 55,
-          "direction": "{lead} segue 'alterne toques de pena com pegada firme' e desliza roce devagar os lábios em de os ombros até a clavícula.",
+          "direction": "{lead} segue 'alterne toques de pena com pegada firme' e desliza roce devagar os lábios nos ombros até a clavícula.",
           "whisperLine": "«Quanto mais você tenta se segurar, mais vontade dá de provocar.»"
         },
         {
           "actTitle": "Ato III · Final da Madrugada",
           "durationSec": 65,
-          "direction": "{partner} vira o jogo em a parede do quarto e eleva o calor com dedos no cabelo puxando para perto.",
+          "direction": "{partner} vira o jogo na parede do quarto e eleva o calor com dedos no cabelo puxando para perto.",
           "whisperLine": "«Minha vez — agora siga o meu ritmo.»"
         }
       ]
@@ -917,7 +917,7 @@
         "physical_light"
       ],
       "title": "Palco Íntimo · um clube secreto de jazz",
-      "subtitle": "Um jogo envolvente de check-in numa suíte de luxo com nomes falsos em a beira da cama",
+      "subtitle": "Um jogo envolvente de check-in numa suíte de luxo com nomes falsos na beira da cama",
       "leadRole": "Protagonista",
       "partnerRole": "Parceiro(a)",
       "acts": [
@@ -930,13 +930,13 @@
         {
           "actTitle": "Ato II · Clima Quente",
           "durationSec": 55,
-          "direction": "{lead} segue 'sussurre o nome dele antes de cada nova zona' e desliza acaricie devagar de a nuca até os dedos e polegar.",
+          "direction": "{lead} segue 'sussurre o nome dele antes de cada nova zona' e desliza acaricie devagar da nuca até os dedos e polegar.",
           "whisperLine": "«Quanto mais você tenta se segurar, mais vontade dá de provocar.»"
         },
         {
           "actTitle": "Ato III · Final da Madrugada",
           "durationSec": 65,
-          "direction": "{partner} vira o jogo em a beira da cama e eleva o calor com palmas mornas deslizando até um puxão colado.",
+          "direction": "{partner} vira o jogo na beira da cama e eleva o calor com palmas mornas deslizando até um puxão colado.",
           "whisperLine": "«Minha vez — agora siga o meu ritmo.»"
         }
       ]
@@ -949,7 +949,7 @@
         "physical_light"
       ],
       "title": "Palco Íntimo · um pátio secreto sob as estrelas",
-      "subtitle": "Um jogo envolvente de check-in numa suíte de luxo com nomes falsos em a frente do espelho",
+      "subtitle": "Um jogo envolvente de check-in numa suíte de luxo com nomes falsos na frente do espelho",
       "leadRole": "Protagonista",
       "partnerRole": "Parceiro(a)",
       "acts": [
@@ -968,7 +968,7 @@
         {
           "actTitle": "Ato III · Final da Madrugada",
           "durationSec": 65,
-          "direction": "{partner} vira o jogo em a frente do espelho e eleva o calor com palmas mornas sobre a roupa deslizando para a pele.",
+          "direction": "{partner} vira o jogo na frente do espelho e eleva o calor com palmas mornas sobre a roupa deslizando para a pele.",
           "whisperLine": "«Minha vez — agora siga o meu ritmo.»"
         }
       ]
@@ -988,19 +988,19 @@
         {
           "actTitle": "Ato I · A Faísca",
           "durationSec": 45,
-          "direction": "{lead} puxa {partner} em ao lado da cama sob luz baixa, sussurrando sobre o que mais deseja ao apagar a luz bem no ouvido.",
+          "direction": "{lead} puxa {partner} ao lado da cama sob luz baixa, sussurrando sobre o que mais deseja ao apagar a luz bem no ouvido.",
           "whisperLine": "«Não adianta fingir calma, sua respiração já entregou tudo.»"
         },
         {
           "actTitle": "Ato II · Clima Quente",
           "durationSec": 55,
-          "direction": "{lead} alterna sopro quente e deixe beijos abertos e ardentes em em a coluna, obedecendo 'sussurre o nome dele antes de cada nova zona'.",
+          "direction": "{lead} alterna sopro quente e deixe beijos abertos e ardentes na coluna, obedecendo 'sussurre o nome dele antes de cada nova zona'.",
           "whisperLine": "«Confessa: este ponto aqui tira todo o seu controle.»"
         },
         {
           "actTitle": "Ato III · Final da Madrugada",
           "durationSec": 65,
-          "direction": "Colados em ao lado da cama sob luz baixa, {lead} conduz deixe beijos abertos e ardentes em entre o pulso interno e a coluna.",
+          "direction": "Colados ao lado da cama sob luz baixa, {lead} conduz deixe beijos abertos e ardentes em entre o pulso interno e a coluna.",
           "whisperLine": "«Sem freio hoje — só se entregue.»"
         }
       ]
@@ -1020,19 +1020,19 @@
         {
           "actTitle": "Ato I · A Faísca",
           "durationSec": 45,
-          "direction": "{lead} puxa {partner} em o canto da janela com abajur, sussurrando sobre qual carinho meu te derrete na hora bem no ouvido.",
+          "direction": "{lead} puxa {partner} no canto da janela com abajur, sussurrando sobre qual carinho meu te derrete na hora bem no ouvido.",
           "whisperLine": "«Não adianta fingir calma, sua respiração já entregou tudo.»"
         },
         {
           "actTitle": "Ato II · Clima Quente",
           "durationSec": 55,
-          "direction": "{lead} alterna sopro quente e cubra de beijos quentes em a nuca, obedecendo 'alterne toques de pena com pegada firme'.",
+          "direction": "{lead} alterna sopro quente e cubra de beijos quentes na nuca, obedecendo 'alterne toques de pena com pegada firme'.",
           "whisperLine": "«Confessa: este ponto aqui tira todo o seu controle.»"
         },
         {
           "actTitle": "Ato III · Final da Madrugada",
           "durationSec": 65,
-          "direction": "Colados em o canto da janela com abajur, {lead} conduz cubra de beijos quentes entre os ombros e a nuca.",
+          "direction": "Colados no canto da janela com abajur, {lead} conduz cubra de beijos quentes entre os ombros e a nuca.",
           "whisperLine": "«Sem freio hoje — só se entregue.»"
         }
       ]
@@ -1052,19 +1052,19 @@
         {
           "actTitle": "Ato I · A Faísca",
           "durationSec": 45,
-          "direction": "{lead} puxa {partner} em o braço do sofá, sussurrando sobre o lugar mais arriscado onde quer roubar um beijo bem no ouvido.",
+          "direction": "{lead} puxa {partner} no braço do sofá, sussurrando sobre o lugar mais arriscado onde quer roubar um beijo bem no ouvido.",
           "whisperLine": "«Não adianta fingir calma, sua respiração já entregou tudo.»"
         },
         {
           "actTitle": "Ato II · Clima Quente",
           "durationSec": 55,
-          "direction": "{lead} alterna sopro quente e faça trilhas úmidas o calor do hálito em o pescoço, obedecendo 'sussurre o nome dele antes de cada nova zona'.",
+          "direction": "{lead} alterna sopro quente e faça trilhas úmidas o calor do hálito no pescoço, obedecendo 'sussurre o nome dele antes de cada nova zona'.",
           "whisperLine": "«Confessa: este ponto aqui tira todo o seu controle.»"
         },
         {
           "actTitle": "Ato III · Final da Madrugada",
           "durationSec": 65,
-          "direction": "Colados em o braço do sofá, {lead} conduz faça trilhas úmidas o calor do hálito entre a nuca e o pescoço.",
+          "direction": "Colados no braço do sofá, {lead} conduz faça trilhas úmidas o calor do hálito entre a nuca e o pescoço.",
           "whisperLine": "«Sem freio hoje — só se entregue.»"
         }
       ]
@@ -1084,19 +1084,19 @@
         {
           "actTitle": "Ato I · A Faísca",
           "durationSec": 45,
-          "direction": "{lead} puxa {partner} em a ponta da cama, sussurrando sobre o abraço que nunca quis soltar bem no ouvido.",
+          "direction": "{lead} puxa {partner} na ponta da cama, sussurrando sobre o abraço que nunca quis soltar bem no ouvido.",
           "whisperLine": "«Não adianta fingir calma, sua respiração já entregou tudo.»"
         },
         {
           "actTitle": "Ato II · Clima Quente",
           "durationSec": 55,
-          "direction": "{lead} alterna sopro quente e mordisque suavemente em a parte interna da coxa, obedecendo 'alterne toques de pena com pegada firme'.",
+          "direction": "{lead} alterna sopro quente e mordisque suavemente na parte interna da coxa, obedecendo 'alterne toques de pena com pegada firme'.",
           "whisperLine": "«Confessa: este ponto aqui tira todo o seu controle.»"
         },
         {
           "actTitle": "Ato III · Final da Madrugada",
           "durationSec": 65,
-          "direction": "Colados em a ponta da cama, {lead} conduz mordisque suavemente entre atrás da orelha e a parte interna da coxa.",
+          "direction": "Colados na ponta da cama, {lead} conduz mordisque suavemente entre atrás da orelha e a parte interna da coxa.",
           "whisperLine": "«Sem freio hoje — só se entregue.»"
         }
       ]
@@ -1116,19 +1116,19 @@
         {
           "actTitle": "Ato I · A Faísca",
           "durationSec": 45,
-          "direction": "{lead} puxa {partner} em a entrada na meia-luz, sussurrando sobre como você ama ser abraçado(a) antes de dormir bem no ouvido.",
+          "direction": "{lead} puxa {partner} na entrada na meia-luz, sussurrando sobre como você ama ser abraçado(a) antes de dormir bem no ouvido.",
           "whisperLine": "«Não adianta fingir calma, sua respiração já entregou tudo.»"
         },
         {
           "actTitle": "Ato II · Clima Quente",
           "durationSec": 55,
-          "direction": "{lead} alterna sopro quente e provoque com lábios e dedos em a linha do quadril, obedecendo 'sussurre o nome dele antes de cada nova zona'.",
+          "direction": "{lead} alterna sopro quente e provoque com lábios e dedos na linha do quadril, obedecendo 'sussurre o nome dele antes de cada nova zona'.",
           "whisperLine": "«Confessa: este ponto aqui tira todo o seu controle.»"
         },
         {
           "actTitle": "Ato III · Final da Madrugada",
           "durationSec": 65,
-          "direction": "Colados em a entrada na meia-luz, {lead} conduz provoque com lábios e dedos entre as costelas e a linha do quadril.",
+          "direction": "Colados na entrada na meia-luz, {lead} conduz provoque com lábios e dedos entre as costelas e a linha do quadril.",
           "whisperLine": "«Sem freio hoje — só se entregue.»"
         }
       ]
@@ -1154,7 +1154,7 @@
         {
           "actTitle": "Ato II · Clima Quente",
           "durationSec": 55,
-          "direction": "{lead} alterna sopro quente e morda suave e acalme com beijos em o lóbulo da orelha, obedecendo 'alterne toques de pena com pegada firme'.",
+          "direction": "{lead} alterna sopro quente e morda suave e acalme com beijos no lóbulo da orelha, obedecendo 'alterne toques de pena com pegada firme'.",
           "whisperLine": "«Confessa: este ponto aqui tira todo o seu controle.»"
         },
         {
@@ -1186,7 +1186,7 @@
         {
           "actTitle": "Ato II · Clima Quente",
           "durationSec": 55,
-          "direction": "{lead} alterna sopro quente e lamba bem devagar em a cintura, obedecendo 'sussurre o nome dele antes de cada nova zona'.",
+          "direction": "{lead} alterna sopro quente e lamba bem devagar na cintura, obedecendo 'sussurre o nome dele antes de cada nova zona'.",
           "whisperLine": "«Confessa: este ponto aqui tira todo o seu controle.»"
         },
         {
@@ -1218,13 +1218,13 @@
         {
           "actTitle": "Ato II · Clima Quente",
           "durationSec": 55,
-          "direction": "{lead} alterna sopro quente e sugue de leve e pode beijar em o baixo ventre, obedecendo 'alterne toques de pena com pegada firme'.",
+          "direction": "{lead} alterna sopro quente e chupe de leve e beije o baixo ventre, obedecendo 'alterne toques de pena com pegada firme'.",
           "whisperLine": "«Confessa: este ponto aqui tira todo o seu controle.»"
         },
         {
           "actTitle": "Ato III · Final da Madrugada",
           "durationSec": 65,
-          "direction": "Colados em atrás das cortinas leves, {lead} conduz sugue de leve e pode beijar entre a clavícula e o baixo ventre.",
+          "direction": "Colados em atrás das cortinas leves, {lead} conduz chupe de leve e beije entre a clavícula e o baixo ventre.",
           "whisperLine": "«Sem freio hoje — só se entregue.»"
         }
       ]
@@ -1250,7 +1250,7 @@
         {
           "actTitle": "Ato II · Clima Quente",
           "durationSec": 55,
-          "direction": "{lead} alterna sopro quente e deixe beijos abertos e ardentes em em o peito e costelas, obedecendo 'sussurre o nome dele antes de cada nova zona'.",
+          "direction": "{lead} alterna sopro quente e deixe beijos abertos e ardentes no peito e costelas, obedecendo 'sussurre o nome dele antes de cada nova zona'.",
           "whisperLine": "«Confessa: este ponto aqui tira todo o seu controle.»"
         },
         {
@@ -1277,7 +1277,7 @@
         {
           "actTitle": "Ato I · A Faísca",
           "durationSec": 45,
-          "direction": "{lead} anuncia check-in numa suíte de luxo com nomes falsos em a bancada da cozinha e guia {partner} em Encoste-o suavemente na parede pelos quadris.",
+          "direction": "{lead} anuncia check-in numa suíte de luxo com nomes falsos na bancada da cozinha e guia {partner} em Encoste-o suavemente na parede pelos quadris.",
           "whisperLine": "«Daqui em diante, feche os olhos e deixe tudo comigo.»"
         },
         {
@@ -1310,7 +1310,7 @@
         {
           "actTitle": "Ato I · A Faísca",
           "durationSec": 45,
-          "direction": "{lead} anuncia check-in numa suíte de luxo com nomes falsos em o batente da porta na meia-luz e guia {partner} em Segure as mãos dele atrás das costas.",
+          "direction": "{lead} anuncia check-in numa suíte de luxo com nomes falsos no batente da porta na meia-luz e guia {partner} em Segure as mãos dele atrás das costas.",
           "whisperLine": "«Daqui em diante, feche os olhos e deixe tudo comigo.»"
         },
         {
@@ -1343,7 +1343,7 @@
         {
           "actTitle": "Ato I · A Faísca",
           "durationSec": 45,
-          "direction": "{lead} anuncia check-in numa suíte de luxo com nomes falsos em o tapete à luz de velas e guia {partner} em Prenda os dois pulsos acima da cabeça com uma mão.",
+          "direction": "{lead} anuncia check-in numa suíte de luxo com nomes falsos no tapete à luz de velas e guia {partner} em Prenda os dois pulsos acima da cabeça com uma mão.",
           "whisperLine": "«Daqui em diante, feche os olhos e deixe tudo comigo.»"
         },
         {
@@ -1355,7 +1355,7 @@
         {
           "actTitle": "Ato III · Final da Madrugada",
           "durationSec": 65,
-          "direction": "Entrando em 'sentado(a) no seu colo de frente', {lead} foca sugue de leve e pode beijar no o baixo ventre de {partner}.",
+          "direction": "Entrando em 'sentado(a) no seu colo de frente', {lead} chupe de leve e beije o baixo ventre de {partner}.",
           "whisperLine": "«Era exatamente isso que você queria a noite toda, né?»"
         }
       ]
@@ -1376,7 +1376,7 @@
         {
           "actTitle": "Ato I · A Faísca",
           "durationSec": 45,
-          "direction": "{lead} anuncia check-in numa suíte de luxo com nomes falsos em ao lado da cama sob luz baixa e guia {partner} em Erga o queixo dele de leve para que só olhe para você.",
+          "direction": "{lead} anuncia check-in numa suíte de luxo com nomes falsos ao lado da cama sob luz baixa e guia {partner} em Erga o queixo dele de leve para que só olhe para você.",
           "whisperLine": "«Daqui em diante, feche os olhos e deixe tudo comigo.»"
         },
         {
@@ -1409,7 +1409,7 @@
         {
           "actTitle": "Ato I · A Faísca",
           "durationSec": 45,
-          "direction": "{lead} anuncia check-in numa suíte de luxo com nomes falsos em o canto da janela com abajur e guia {partner} em Entrelace os dedos dele atrás da nuca sem defesa.",
+          "direction": "{lead} anuncia check-in numa suíte de luxo com nomes falsos no canto da janela com abajur e guia {partner} em Entrelace os dedos dele atrás da nuca sem defesa.",
           "whisperLine": "«Daqui em diante, feche os olhos e deixe tudo comigo.»"
         },
         {
@@ -1442,7 +1442,7 @@
         {
           "actTitle": "Ato I · A Faísca",
           "durationSec": 45,
-          "direction": "{lead} anuncia check-in numa suíte de luxo com nomes falsos em o braço do sofá e guia {partner} em as mãos livres em uma posição confortável, escolhida pelos dois.",
+          "direction": "{lead} anuncia check-in numa suíte de luxo com nomes falsos no braço do sofá e guia {partner} nas mãos livres em uma posição confortável, escolhida pelos dois.",
           "whisperLine": "«Daqui em diante, feche os olhos e deixe tudo comigo.»"
         },
         {
@@ -1475,7 +1475,7 @@
         {
           "actTitle": "Ato I · A Faísca",
           "durationSec": 45,
-          "direction": "{lead} anuncia check-in numa suíte de luxo com nomes falsos em a ponta da cama e guia {partner} em Encoste-o suavemente na parede pelos quadris.",
+          "direction": "{lead} anuncia check-in numa suíte de luxo com nomes falsos na ponta da cama e guia {partner} em Encoste-o suavemente na parede pelos quadris.",
           "whisperLine": "«Daqui em diante, feche os olhos e deixe tudo comigo.»"
         },
         {
@@ -1508,7 +1508,7 @@
         {
           "actTitle": "Ato I · A Faísca",
           "durationSec": 45,
-          "direction": "{lead} anuncia check-in numa suíte de luxo com nomes falsos em a entrada na meia-luz e guia {partner} em Segure as mãos dele atrás das costas.",
+          "direction": "{lead} anuncia check-in numa suíte de luxo com nomes falsos na entrada na meia-luz e guia {partner} em Segure as mãos dele atrás das costas.",
           "whisperLine": "«Daqui em diante, feche os olhos e deixe tudo comigo.»"
         },
         {
@@ -1561,7 +1561,10 @@
     {
       "id": "rp_v22_01",
       "tier": 2,
-      "tags": ["roleplay", "deep_talk"],
+      "tags": [
+        "roleplay",
+        "deep_talk"
+      ],
       "title": "A última livraria",
       "subtitle": "Um encontro tranquilo depois do expediente, entre olhares e histórias compartilhadas.",
       "leadRole": "A pessoa livreira",
@@ -1590,7 +1593,11 @@
     {
       "id": "rp_v22_02",
       "tier": 2,
-      "tags": ["roleplay", "deep_talk", "physical_light"],
+      "tags": [
+        "roleplay",
+        "deep_talk",
+        "physical_light"
+      ],
       "title": "Encontro adiado no terraço",
       "subtitle": "Uma reserva atrasada vira um encontro imaginário à luz de velas, sem pressa.",
       "leadRole": "Quem recebe",
@@ -1613,6 +1620,38 @@
           "durationSec": 60,
           "direction": "Compartilhem uma ideia simples para outro encontro. Escolham juntos terminar com um beijo, um abraço ou um elogio; qualquer um pode passar.",
           "whisperLine": "Vamos guardar um pouco de expectativa para a próxima vez."
+        }
+      ]
+    },
+    {
+      "id": "ai_rp_hand",
+      "title": "O último trem para casa",
+      "subtitle": "Um vagão silencioso, uma fileira vazia e uma frase que você guarda desde hoje cedo",
+      "leadRole": "Quem se inclina",
+      "partnerRole": "Quem escuta",
+      "tier": 2,
+      "tags": [
+        "roleplay",
+        "public_space"
+      ],
+      "acts": [
+        {
+          "actTitle": "Ato I · A fileira vazia",
+          "durationSec": 45,
+          "direction": "{lead} senta perto o bastante para os joelhos se tocarem e pede que {partner} adivinhe onde você beijaria primeiro.",
+          "whisperLine": "Ninguém desce nesta parada."
+        },
+        {
+          "actTitle": "Ato II · Entre estações",
+          "durationSec": 60,
+          "direction": "{lead} mantém uma mão no joelho de {partner} e sussurra a resposta, devagar.",
+          "whisperLine": "Até a próxima estação, você ainda pode voltar atrás."
+        },
+        {
+          "actTitle": "Ato III · Parada final",
+          "durationSec": 60,
+          "direction": "{lead} se levanta, estende a mão e leva {partner} para a noite tranquila.",
+          "whisperLine": "Hoje a gente ainda não vai para casa."
         }
       ]
     }

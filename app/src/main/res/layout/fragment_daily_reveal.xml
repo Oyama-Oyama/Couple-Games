@@ -112,7 +112,7 @@
                 android:id="@+id/tv_reveal_answer_b"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="10dp"
+                android:layout_marginTop="12dp"
                 android:background="@drawable/bg_card_velvet"
                 android:padding="14dp"
                 android:textColor="?attr/velvetTextPrimary"

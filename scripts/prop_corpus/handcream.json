@@ -1,0 +1,414 @@
+[
+  {
+    "id": "pq_handcream_01",
+    "propKey": "handcream",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": [
+      "indoor",
+      "playful"
+    ],
+    "texts": {
+      "zh": "闭上眼睛，让我把一点点护手霜点在指尖。猜猜我选了哪根手指？猜对了就换你来考我，看谁更懂彼此的手。",
+      "en": "Close your eyes and let me dab a little hand cream on one fingertip. Guess which finger I picked — get it right and the game flips to you.",
+      "es": "Cierra los ojos y déjame poner un poquito de crema en una yema. Adivina qué dedo elegí; si aciertas, te toca a ti.",
+      "fr": "Ferme les yeux, laisse-moi poser une goutte de crème sur un doigt. Devine lequel — si tu trouves, c'est ton tour de me tester.",
+      "ja": "目を閉じてね。指先にクリームをちょっと塗らせて。どの指だと思う？当てたら今度はあなたが出題して。",
+      "ko": "눈 감아줘. 손끝에 크림을 살짝 발라줄게. 어느 손가락일까? 맞히면 이제 네가 나를 테스트해 봐.",
+      "pt": "Feche os olhos e deixe-me colocar um pouquinho de creme numa ponta de dedo. Adivinhe qual eu escolhi — se acertar, a vez é sua.",
+      "zh_tw": "閉上眼睛，讓我把一點點護手霜點在指尖。猜猜我選了哪根手指？猜對了就換你來考我，看看誰更懂彼此的手。"
+    }
+  },
+  {
+    "id": "pq_handcream_02",
+    "propKey": "handcream",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "eye_contact"
+    ],
+    "texts": {
+      "zh": "把护手霜在掌心搓暖，看着我的眼睛，说说我们第一次牵手是什么时候。细节越清楚，掌心的温度就越特别。",
+      "en": "Warm the cream between your palms and, looking into my eyes, tell me when we first held hands. The more detail you remember, the more special this warmth feels.",
+      "es": "Calienta la crema entre tus palmas y, mirándome a los ojos, cuéntame cuándo tomamos la mano la primera vez. Cuantos más detalles, más especial se siente este calor.",
+      "fr": "Réchauffe la crème entre tes paumes et, les yeux dans les miens, raconte-moi notre première fois main dans la main. Plus tu te souviens de détails, plus cette chaleur est précieuse.",
+      "ja": "手のひらでクリームを温めながら、私の目を見てね。初めて手を繋いだのはいつだった？思い出すほど、この温もりが特別になるよ。",
+      "ko": "손바닥으로 크림을 따뜻하게 하면서 내 눈을 보며 말해줘. 처음 손을 잡았던 게 언제였는지. 기억이 선명할수록 이 온기가 더 특별해.",
+      "pt": "Esquente o creme entre as palmas e, olhando nos meus olhos, conte quando pegamos na mão um do outro pela primeira vez. Quanto mais detalhes, mais especial fica esse calor.",
+      "zh_tw": "把護手霜在掌心搓暖，看著我的眼睛，說說我們第一次牽手是什麼時候。細節越清楚，掌心的溫度就越特別。"
+    }
+  },
+  {
+    "id": "pq_handcream_03",
+    "propKey": "handcream",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "playful"
+    ],
+    "texts": {
+      "zh": "我们各自用护手霜涂一只手，然后说说“柔软”让你想到什么。答案最接近的那个人，今晚可以点一首歌。",
+      "en": "We each cream one hand, then say what the word “soft” makes you think of. Whoever's answer is closest gets to pick tonight's song.",
+      "es": "Cada uno crema una mano y decimos en qué nos hace pensar la palabra “suave”. Quien acierte más, elige la canción de la noche.",
+      "fr": "On met de la crème sur une main chacun, puis on dit ce que le mot “douceur” nous évoque. Celui dont la réponse colle le plus choisit la chanson du soir.",
+      "ja": "それぞれ片手にクリームを塗って、「柔らかい」と言ったら何を思い浮かべるか言い合おう。近かったほうが今夜の曲を選んでね。",
+      "ko": "각자 한 손에 크림을 바르고, ‘부드럽다’ 하면 무엇이 떠오르는지 말해봐. 더 비슷한 답을 한 사람이 오늘 밤 노래를 골라.",
+      "pt": "Cada um passa creme numa mão e diz o que a palavra “macio” faz você pensar. Quem chegar mais perto escolhe a música da noite.",
+      "zh_tw": "我們各自用護手霜塗一隻手，然後說說「柔軟」讓你想到什麼。答案最接近的人，今晚可以點一首歌。"
+    }
+  },
+  {
+    "id": "pq_handcream_04",
+    "propKey": "handcream",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": [
+      "indoor",
+      "playful"
+    ],
+    "texts": {
+      "zh": "我从五数到一，一边慢慢把护手霜挤进掌心。数到零的时候，我们就同时把手伸向对方——准备好了吗？",
+      "en": "I'll count from five to one while slowly pumping cream into my palm. At zero, we reach for each other at the same time — ready?",
+      "es": "Contaré del cinco al uno mientras echo crema despacio en la palma. Al llegar a cero, los dos estiramos la mano a la vez. ¿Listo?",
+      "fr": "Je compte de cinq à un en versant doucement la crème dans ma paume. À zéro, on tend la main en même temps — prêt ?",
+      "ja": "五から一まで数えながら、ゆっくり手のひらにクリームを出していく。ゼロで同時に手を伸ばそう——準備できてる？",
+      "ko": "다섯부터 하나까지 세면서 천천히 손바닥에 크림을 짜줄게. 제로가 되면 동시에 손을 내밀어 — 준비됐어?",
+      "pt": "Vou contar de cinco a um enquanto coloco creme devagar na palma. No zero, estendemos a mão ao mesmo tempo — pronto?",
+      "zh_tw": "我從五數到一，一邊慢慢把護手霜擠進掌心。數到零的時候，我們就同時把手伸向對方——準備好了嗎？"
+    }
+  },
+  {
+    "id": "pq_handcream_05",
+    "propKey": "handcream",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": [
+      "indoor",
+      "eye_contact"
+    ],
+    "texts": {
+      "zh": "先别急着涂。告诉我，你喜欢慢画圈，还是长长地抹过去？我们按彼此的答案来，今晚的手只按你说的节奏。",
+      "en": "Before we start, tell me: slow little circles, or long smooth strokes? We'll follow your answer — tonight your hand sets the rhythm.",
+      "es": "Antes de empezar, dime: ¿pequeños círculos lentos o caricias largas y suaves? Seguiremos tu respuesta; tu mano marca el ritmo.",
+      "fr": "Avant de commencer, dis-moi : de petits cercles lents ou de longs gestes doux ? On suivra ta réponse — ce soir, c'est ta main qui donne le rythme.",
+      "ja": "始める前に聞くね。ゆっくり円を描くのが好き？それとも長くすーっと伸ばすのが？答えに合わせるから、あなたのペースでいこう。",
+      "ko": "시작하기 전에 물어볼게. 천천히 원을 그리는 게 좋아, 아니면 길게 쓸어주는 게 좋아? 네 대답대로 할게 — 오늘은 네 손이 리듬을 정해.",
+      "pt": "Antes de começar, me diga: círculos lentos ou carícias longas e suaves? Seguiremos sua resposta — hoje, sua mão dita o ritmo.",
+      "zh_tw": "先別急著塗。告訴我，你喜歡慢畫圈，還是長長地抹過去？我們按彼此的答案來，今晚的手只照你說的節奏。"
+    }
+  },
+  {
+    "id": "pq_handcream_06",
+    "propKey": "handcream",
+    "tier": 2,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "现在，我从拇指开始，一根一根地涂上护手霜。每涂一根，你就说一个你喜欢的自己的地方。",
+      "en": "Now I'll cream your fingers one at a time, starting with your thumb. With each finger, name one thing you love about yourself.",
+      "es": "Ahora te pondré crema dedo por dedo, empezando por el pulgar. En cada dedo, dime algo que te encante de ti.",
+      "fr": "Je vais maintenant mettre de la crème sur tes doigts un à un, en commençant par le pouce. À chaque doigt, dis-moi une chose que tu aimes chez toi.",
+      "ja": "ここからは親指から順に、一本ずつクリームを塗っていくね。一本ごとに、自分の好きなところを一つずつ言って。",
+      "ko": "이제 엄지부터 시작해서 손가락을 하나씩 발라줄게. 하나할 때마다 네가 좋아하는 네 모습 하나씩 말해줘.",
+      "pt": "Agora vou passar creme dedo por dedo, começando pelo polegar. Em cada dedo, fale algo que você ama em você.",
+      "zh_tw": "現在，我從拇指開始，一根一根地塗上護手霜。每塗一根，你就說一個你喜歡自己的地方。"
+    }
+  },
+  {
+    "id": "pq_handcream_07",
+    "propKey": "handcream",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "physical_light",
+      "playful"
+    ],
+    "texts": {
+      "zh": "我们把护手霜搓热，然后掌心贴掌心。谁先忍不住把手拿开，谁就输了——不过输了的人可以得到一个吻。",
+      "en": "Let's warm the cream and press palms together. First to pull away loses — but the loser gets a kiss as a prize.",
+      "es": "Calentemos la crema y juntemos las palmas. Quien retire la mano primero pierde, pero el perdedor gana un beso.",
+      "fr": "Réchauffons la crème et collons nos paumes. Le premier qui retire sa main perd — mais le perdant gagne un baiser.",
+      "ja": "クリームを温めて、手のひらを合わせよう。先に離したほうが負け——でも負けた子にはキスをあげるね。",
+      "ko": "크림을 따뜻하게 하고 손바닥을 맞대자. 먼저 떼는 사람이 지는 거야 — 하지만 지면 키스 상금을 얻어.",
+      "pt": "Vamos aquecer o creme e encostar as palmas. Quem tirar a mão primeiro perde — mas quem perde ganha um beijo.",
+      "zh_tw": "我們把護手霜搓熱，然後掌心貼掌心。誰先忍不住把手拿開，誰就輸了——不過輸的人可以得到一個吻。"
+    }
+  },
+  {
+    "id": "pq_handcream_08",
+    "propKey": "handcream",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "playful"
+    ],
+    "texts": {
+      "zh": "把涂了护手霜的手背凑近闻一闻。这个味道让你想起谁？把那个人的名字和一段回忆，悄悄说给我听。",
+      "en": "Bring your cream-scented wrist close and take a sniff. Who does this scent remind you of? Whisper that person's name and a memory to me.",
+      "es": "Acerca la muñeca con crema y huele. ¿Quién te recuerda este aroma? Susurrame el nombre y un recuerdo de esa persona.",
+      "fr": "Approche ton poignet parfumé de crème et respire. Qui ce parfum te rappelle-t-il ? Chuchote-moi son nom et un souvenir.",
+      "ja": "クリームを塗った手首を鼻に近づけて匂いを嗅いで。この香り、誰を思い出す？その人の名前と記憶を、こっそり教えて。",
+      "ko": "크림 바른 손목을 코에 대고 맡아봐. 이 향기가 누구를 떠올리게 해? 그 사람 이름과 추억을 속삭여줘.",
+      "pt": "Cheire o pulso com creme. Quem esse cheiro faz você lembrar? Sussurre para mim o nome e uma lembrança dessa pessoa.",
+      "zh_tw": "把塗了護手霜的手背湊近聞一聞。這個味道讓你想起誰？把那個人的名字和一段回憶，悄悄說給我聽。"
+    }
+  },
+  {
+    "id": "pq_handcream_09",
+    "propKey": "handcream",
+    "tier": 2,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "physical_light",
+      "eye_contact"
+    ],
+    "texts": {
+      "zh": "我们面对面，同时给对方涂护手霜。动作要一模一样——我慢你就慢，我停你就停。看看我们能同步多久。",
+      "en": "Face to face, we cream each other at the same time. Copy each move exactly — slow when I'm slow, stop when I stop. See how long we stay in sync.",
+      "es": "Cara a cara, nos ponemos crema al mismo tiempo. Imita cada movimiento: lento si yo voy lento, para si paro. Veamos cuánto duramos sincronizados.",
+      "fr": "Face à face, on se met de la crème en même temps. Copie chaque geste : lent si je suis lent, arrête-toi si je m'arrête. Voyons combien de temps on reste synchronisés.",
+      "ja": "向き合って、同時にクリームを塗り合おう。動作はぴったり合わせて——私が遅ければ遅く、止まれば止めて。どれくらいシンクロできる？",
+      "ko": "마주 보고 동시에 서로에게 크림을 발라줘. 움직임을 똑같이 맞춰 — 내가 느리면 느리게, 멈추면 멈춰. 얼마나 오래 싱크가 맞는지 보자.",
+      "pt": "Frente a frente, passamos creme um no outro ao mesmo tempo. Copie cada gesto: devagar se eu estiver devagar, pare se eu parar. Veja quanto tempo ficamos sincronizados.",
+      "zh_tw": "我們面對面，同時替對方塗護手霜。動作要一模一樣——我慢你就慢，我停你就停。看看我們能同步多久。"
+    }
+  },
+  {
+    "id": "pq_handcream_10",
+    "propKey": "handcream",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "physical_light",
+      "playful"
+    ],
+    "texts": {
+      "zh": "我用沾了护手霜的指尖在你掌心轻轻画圈，你不出声，让我猜你几秒会笑出来。安静地忍着，但随时可以喊停。",
+      "en": "I'll trace slow circles on your palm with a creamy fingertip. Stay quiet and let me guess how many seconds until you laugh — hold it if you like, but say stop anytime.",
+      "es": "Te dibujaré círculos lentos en la palma con un dedo con crema. Quédate callado y deja que adivine cuántos segundos tardas en reír. Aguanta si quieres, pero di «para» cuando quieras.",
+      "fr": "Je tracerai de lents cercles dans ta paume avec un doigt crémé. Reste silencieux et laisse-moi deviner combien de secondes avant que tu rîes. Tiens bon si tu veux, mais dis stop quand tu veux.",
+      "ja": "クリームをつけた指先で手のひらにゆっくり円を描くね。声を出さずに、何秒で笑うか当てさせて。我慢してもいいけど、いつでも「やめて」って言ってね。",
+      "ko": "크림 묻힌 손끝으로 손바닥에 천천히 원을 그릴게. 소리 내지 말고, 몇 초 만에 웃을지 내가 맞혀볼게. 참아도 되지만, 언제든 '멈춰'라고 해.",
+      "pt": "Vou desenhar círculos lentos na sua palma com um dedo com creme. Fique quieto e deixe eu adivinhar quantos segundos até você rir. Aguente se quiser, mas diga pare quando quiser.",
+      "zh_tw": "我用沾了護手霜的指尖在你掌心輕輕畫圈，你不出聲，讓我猜你幾秒會笑出來。安靜地忍著，但隨時可以喊停。"
+    }
+  },
+  {
+    "id": "pq_handcream_11",
+    "propKey": "handcream",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "physical_light",
+      "eye_contact"
+    ],
+    "texts": {
+      "zh": "我慢慢按摩你的手，从掌心到每根手指。按摩完，我会一个一个吻你的指尖——你只要闭上眼，感受就好。",
+      "en": "I'll massage your hand slowly, from palm to each finger. When I finish, I'll kiss every fingertip — just close your eyes and feel it.",
+      "es": "Te masajearé la mano despacio, de la palma a cada dedo. Al terminar, besaré cada yema — cierra los ojos y siéntelo.",
+      "fr": "Je vais te masser la main doucement, de la paume à chaque doigt. À la fin, j'embrasserai chaque bout de doigt — ferme les yeux et laisse-toi faire.",
+      "ja": "手のひらから指先まで、ゆっくりマッサージするね。終わったら、一本ずつ指先にキスをするから——目を閉じて、感じていて。",
+      "ko": "손바닥부터 손가락 끝까지 천천히 마사지할게. 끝나면 손끝마다 하나씩 키스할 거야 — 눈 감고 느껴줘.",
+      "pt": "Vou massagear sua mão devagar, da palma até cada dedo. Quando terminar, beijarei cada ponta de dedo — feche os olhos e só sinta.",
+      "zh_tw": "我慢慢按摩你的手，從掌心到每根手指。按摩完，我會一個一個吻你的指尖——你只要閉上眼，感受就好。"
+    }
+  },
+  {
+    "id": "pq_handcream_12",
+    "propKey": "handcream",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "blindfold",
+      "playful"
+    ],
+    "texts": {
+      "zh": "用丝巾轻轻蒙住你的眼睛（随时可以摘下）。我涂好护手霜，握住你的手——你只靠触感，猜猜哪只手是我的。",
+      "en": "I'll softly cover your eyes with a scarf — take it off anytime. With cream-slick hands, I'll touch yours; guess which of my hands it is.",
+      "es": "Te cubriré los ojos con un pañuelo suave (quítalo cuando quieras). Con las manos cremosas, tocaré las tuyas: adivina qué mano mía es.",
+      "fr": "Je te banderai doucement les yeux avec un foulard — enlève-le quand tu veux. Avec mes mains crémées, je toucherai les tiennes : devine quelle main est la mienne.",
+      "ja": "スカーフで目をやさしく隠すね（いつでも外していいよ）。クリームを塗った手であなたの手に触れるから、どちらの手か当ててみて。",
+      "ko": "스카프로 눈을 부드럽게 가려줄게 (언제든 빼도 돼). 크림 바른 손으로 네 손을 만질게 — 내 어느 손인지 맞혀봐.",
+      "pt": "Vou cobrir seus olhos com um lenço macio (tire quando quiser). Com as mãos com creme, tocarei as suas — adivinhe qual das minhas mãos é.",
+      "zh_tw": "用絲巾輕輕矇住你的眼睛（隨時可以摘下）。我塗好護手霜，握住你的手——你只靠觸感，猜猜哪隻手是我的。"
+    }
+  },
+  {
+    "id": "pq_handcream_13",
+    "propKey": "handcream",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "physical_light",
+      "eye_contact"
+    ],
+    "texts": {
+      "zh": "我用涂了护手霜的手，沿着你的手背长长地抹过去。每一道，就说一件我今天喜欢你的小事。你听着，别动。",
+      "en": "With a creamy hand, I'll stroke the length of your hand in long, slow lines. With each stroke, I'll tell you one small thing I loved about you today. Listen and stay still.",
+      "es": "Con la mano cremosa, te recorreré el dorso de la mano en líneas largas y lentas. En cada pasada, te diré algo pequeño que me encantó de ti hoy. Escucha y no te muevas.",
+      "fr": "Avec ma main crémée, je longerai doucement le dos de ta main. À chaque geste, je te dirai une petite chose que j'ai aimée chez toi aujourd'hui. Écoute et ne bouge pas.",
+      "ja": "クリームを塗った手で、手の甲をゆっくり長く撫でていくよ。一なぞるごとに、今日のあなたの好きなところをひとつ言うから——動かずに聞いていて。",
+      "ko": "크림 바른 손으로 손등을 길고 천천히 쓸어줄게. 한 번 쓸 때마다 오늘 네가 좋았던 작은 일 하나를 말해줄 거야. 가만히 듣고 있어.",
+      "pt": "Com a mão com creme, vou passar longamente no dorso da sua mão. A cada carícia, direi uma coisinha que amei em você hoje. Escute e fique parado.",
+      "zh_tw": "我用塗了護手霜的手，沿著你的手背長長地抹過去。每一道，就說一件今天我喜歡你的小事。你聽著，別動。"
+    }
+  },
+  {
+    "id": "pq_handcream_14",
+    "propKey": "handcream",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "physical_light",
+      "playful"
+    ],
+    "texts": {
+      "zh": "我把护手霜点在掌心中央，像看手相一样，沿着你的生命线慢慢描。然后给你“算”一个只属于我们的浪漫预言。",
+      "en": "I'll dot cream at the center of your palm and, as if reading it, trace your life line slowly. Then I'll “predict” a romantic future that belongs only to us.",
+      "es": "Pondré un punto de crema en el centro de tu palma y, como si leyera el futuro, seguiré tu línea de vida despacio. Luego te «predeciré» un futuro romántico que solo nos pertenece.",
+      "fr": "Je poserai un peu de crème au centre de ta paume et, comme pour lire l'avenir, suivrai lentement ta ligne de vie. Puis je te « prédirai » un avenir romantique qui n'appartient qu'à nous.",
+      "ja": "手のひらの真ん中にクリームを置いて、手相を見るみたいに生命線をなぞるよ。そして、私たちだけのロマンチックな未来を「占って」あげる。",
+      "ko": "손바닥 가운데에 크림을 찍고, 손금 보듯 생명선을 천천히 따라 그릴게. 그리고 우리만의 로맨틱한 미래를 '점쳐'줄게.",
+      "pt": "Vou colocar um ponto de creme no centro da sua palma e, como se lesse a sorte, seguir sua linha da vida devagar. Depois “preverei” um futuro romântico que só pertence a nós.",
+      "zh_tw": "我把護手霜點在掌心中央，像看手相一樣，沿著你的生命線慢慢描。然後給你「算」一個只屬於我們的浪漫預言。"
+    }
+  },
+  {
+    "id": "pq_handcream_15",
+    "propKey": "handcream",
+    "tier": 3,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "我把护手霜搓热捂在你手背上，再换另一只微凉的手贴上来。一热一凉，你更喜欢哪一种？用表情告诉我，不用说。",
+      "en": "I'll warm the cream and press it to your hand, then switch to a cooler palm. Warm or cool, which do you love more? Show me with your expression — no words needed.",
+      "es": "Calentaré la crema y la pondré en el dorso de tu mano, luego cambiaré a una palma más fría. ¿Cuál te gusta más, calor o frío? Dímelo con la mirada, sin palabras.",
+      "fr": "Je réchaufferai la crème sur le dos de ta main, puis je poserai une paume plus fraîche. Chaud ou frais, lequel préfères-tu ? Dis-le-moi sans mots, par ton regard.",
+      "ja": "温めたクリームを手の甲に押さえて、次は少し冷たい手のひらに替えるね。温かいのと冷たいの、どっちが好き？言葉じゃなくて表情で教えて。",
+      "ko": "따뜻한 크림을 손등에 대고, 그다음엔 조금 서늘한 손바닥으로 바꿀게. 따뜻한 게 더 좋아, 서늘한 게 더 좋아? 말 말고 표정으로 알려줘.",
+      "pt": "Vou aquecer o creme e pressionar no dorso da sua mão, depois trocar por uma palma mais fria. Quente ou frio, o que você gosta mais? Mostre sem palavras, só com o olhar.",
+      "zh_tw": "我把護手霜搓熱捂在你手背上，再換另一隻微涼的手貼上來。一熱一涼，你更喜歡哪一種？用表情告訴我，不用說。"
+    }
+  },
+  {
+    "id": "pq_handcream_16",
+    "propKey": "handcream",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "physical_light",
+      "eye_contact"
+    ],
+    "texts": {
+      "zh": "从手腕到指尖，慢慢地、用力适中地按摩你的整只手。全程看着你的眼睛，让我在这段时间里，只属于你。",
+      "en": "From wrist to fingertip, I'll massage your whole hand slowly with gentle pressure. Throughout, I'll hold your gaze — for these moments, I'm yours alone.",
+      "es": "De la muñeca a la yema, te masajearé toda la mano despacio, con presión suave. Todo el tiempo miraré tus ojos: en estos momentos, soy solo tuyo.",
+      "fr": "Du poignet au bout des doigts, je masserai toute ta main lentement, avec une douce pression. Je garderai tes yeux dans les miens : pendant ce temps, je suis rien qu'à toi.",
+      "ja": "手首から指先まで、ゆっくりと適度な力で手全体をマッサージするよ。ずっと目を見つめているから——この間、私はあなただけのもの。",
+      "ko": "손목에서 손끝까지, 천천히 적당한 힘으로 손 전체를 마사지할게. 내내 눈을 맞출게 — 이 순간만큼 난 네 사람이야.",
+      "pt": "Do pulso à ponta dos dedos, vou massagear sua mão inteira devagar, com pressão suave. O tempo todo, olharei seus olhos — neste momento, sou só seu.",
+      "zh_tw": "從手腕到指尖，慢慢地、用力適中地按摩你的整隻手。全程看著你的眼睛，讓這段時間裡，我只屬於你。"
+    }
+  },
+  {
+    "id": "pq_handcream_17",
+    "propKey": "handcream",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "physical_light",
+      "eye_contact"
+    ],
+    "texts": {
+      "zh": "我沿着你涂过护手霜的手，从手腕开始，一指一指地落下一个个吻。停在哪里、停多久，都由你的呼吸告诉我。",
+      "en": "Along your cream-scented hand, from wrist upward, I'll place a kiss on each finger in turn. Where I pause and how long, your breath will tell me.",
+      "es": "Sobre tu mano con crema, desde la muñeca, iré dejando un beso en cada dedo. Dónde me detengo y cuánto, lo dirá tu respiración.",
+      "fr": "Sur ta main parfumée de crème, du poignet vers le haut, je poserai un baiser sur chaque doigt. Où je m'arrête et combien de temps, ton souffle me le dira.",
+      "ja": "クリームをつけた手に、手首から指先へ、一本ずつキスを落としていくよ。どこで止まるか、どれだけ留まるかは、あなたの息が教えてくれる。",
+      "ko": "크림 바른 손에, 손목에서 손끝까지, 손가락마다 하나씩 키스를 남길게. 어디서 멈추고 얼마나 있을지는 네 숨이 알려줘.",
+      "pt": "Na sua mão com creme, do pulso para cima, deixarei um beijo em cada dedo. Onde paro e por quanto tempo, sua respiração me dirá.",
+      "zh_tw": "我沿著你塗過護手霜的手，從手腕開始，一指一指地落下一個個吻。停在哪裡、停多久，都由你的呼吸告訴我。"
+    }
+  },
+  {
+    "id": "pq_handcream_18",
+    "propKey": "handcream",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "physical_light",
+      "eye_contact"
+    ],
+    "texts": {
+      "zh": "接下来九十秒，我们互相涂护手霜，不说话，只让呼吸慢慢同步。手在同一节拍上时，就停下来，看着对方。",
+      "en": "For the next ninety seconds, we'll cream each other in silence, letting our breaths slowly sync. When our hands move to the same beat, we'll stop there and just look at each other.",
+      "es": "Durante los próximos noventa segundos, nos pondremos crema en silencio, dejando que la respiración se sincronice. Cuando nuestras manos marquen el mismo ritmo, nos detendremos y nos miraremos.",
+      "fr": "Pendant quatre-vingt-dix secondes, on se mettra de la crème en silence, laissant nos souffles se synchroniser. Quand nos mains suivront le même rythme, on s'arrêtera là, rien que pour se regarder.",
+      "ja": "これから九十秒、黙ってクリームを塗り合って、息をゆっくり合わせていこう。手の動きが同じリズムになったら、そこで止まって、ただ見つめ合おう。",
+      "ko": "앞으로 90초 동안 말 없이 서로 크림을 바르고, 숨을 천천히 맞춰가자. 손의 움직임이 같은 박자가 되면 거기서 멈춰서 서로만 바라보자.",
+      "pt": "Pelos próximos noventa segundos, vamos passar creme um no outro em silêncio, deixando a respiração sincronizar. Quando as mãos estiverem no mesmo ritmo, pararemos e olharemos um para o outro.",
+      "zh_tw": "接下來九十秒，我們互相塗護手霜，不說話，只讓呼吸慢慢同步。手在同一節拍時，就停下來，看著對方。"
+    }
+  },
+  {
+    "id": "pq_handcream_19",
+    "propKey": "handcream",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "physical_light",
+      "eye_contact"
+    ],
+    "texts": {
+      "zh": "你把手交给我，我一边抹开护手霜，一边贴着你耳边说一句只今晚有效的话。说完再抹一遍，让它留久一点。",
+      "en": "Place your hand in mine. As I slowly spread the cream, I'll whisper one line in your ear that's valid only tonight. When I finish, I'll spread it once more so it lingers.",
+      "es": "Pon tu mano en la mía. Mientras extiendo la crema despacio, te susurraré al oído una frase que solo vale esta noche. Al terminar, la extenderé otra vez para que dure más.",
+      "fr": "Pose ta main dans la mienne. Pendant que j'étale doucement la crème, je te chuchoterai à l'oreille une phrase valable ce soir seulement. Puis j'étalerai une deuxième fois pour que ça dure.",
+      "ja": "手を私に預けて。クリームをゆっくり伸ばしながら、今夜だけ効く一言を耳元で囁くね。終わったら、もう一度伸ばして、少し長く残しておこう。",
+      "ko": "손을 내게 맡겨줘. 크림을 천천히 펴 바르면서, 오늘 밤만 유효한 한마디를 귓가에 속삭일게. 끝나면 한 번 더 발라서 조금 더 오래 남게 할게.",
+      "pt": "Coloque sua mão na minha. Enquanto espalho o creme devagar, sussurrarei no seu ouvido uma frase que só vale hoje. Quando terminar, espalharei de novo para durar mais.",
+      "zh_tw": "你把手交給我，我一邊抹開護手霜，一邊貼著你耳邊說一句只今晚有效的話。說完再抹一遍，讓它留久一點。"
+    }
+  },
+  {
+    "id": "pq_handcream_20",
+    "propKey": "handcream",
+    "tier": 4,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "physical_light",
+      "eye_contact"
+    ],
+    "texts": {
+      "zh": "最后，我们交握着涂满护手霜的手指，紧紧地、温柔地。我从十数到一，数完就吻你——这一整晚，都藏在这个握手里。",
+      "en": "Finally, we interlace our cream-slick fingers, holding tight but gentle. I'll count from ten to one, and when I finish, I'll kiss you — this whole night held inside one clasp.",
+      "es": "Al final, entrelazamos los dedos cremosos, con fuerza pero con cuidado. Contaré del diez al uno y, al terminar, te besaré: toda la noche guardada en ese apretón.",
+      "fr": "Enfin, on entrelace nos doigts crémés, fermement mais doucement. Je compterai de dix à un et, à la fin, je t'embrasserai — toute la nuit tenue dans cette étreinte.",
+      "ja": "最後に、クリームだらけの指を絡み合わせるよ。強くじゃなく、やさしく。十から一まで数えて、終わったらキスをする——今夜全部がこの握手の中に。",
+      "ko": "마지막으로, 크림 묻은 손가락을 서로 끼워 쥐자. 세게 말고 부드럽게. 열부터 하나까지 센 다음, 다 세면 키스할게 — 오늘 밤 전부가 이 악수 안에.",
+      "pt": "Por fim, entrelaçamos os dedos com creme, com firmeza e carinho. Vou contar de dez a um e, ao terminar, beijarei você — a noite inteira guardada nesse aperto.",
+      "zh_tw": "最後，我們交握著塗滿護手霜的手指，緊緊地、溫柔地。我從十數到一，數完就吻你——這一整晚，都藏在這個握手裡。"
+    }
+  }
+]

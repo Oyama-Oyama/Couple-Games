@@ -53,7 +53,7 @@ public class RoleplayContentTest {
         for (String lang : LANGS) {
             Root root = load(lang);
             assertNotNull("empty root for " + lang, root);
-            assertEquals("unexpected scenario count in " + lang, 50, root.scenarios.size());
+            assertEquals("unexpected scenario count in " + lang, 51, root.scenarios.size());
             Set<String> ids = new LinkedHashSet<>();
             for (Scenario scenario : root.scenarios) {
                 ids.add(scenario.id);

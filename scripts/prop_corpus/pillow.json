@@ -1,0 +1,342 @@
+[
+  {
+    "id": "pq_pillow_01",
+    "propKey": "pillow",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": ["indoor", "eye_contact"],
+    "texts": {
+      "zh": "把枕头放在两人中间，隔着它认真对视，轮流说一个你看到它时最先想到的词，再猜对方会选择哪一个。",
+      "en": "Set a pillow between you and meet each other's eyes over it. Take turns saying the first word it brings to mind, then guess which word your partner would choose.",
+      "es": "Coloquen una almohada entre los dos y mírense a los ojos por encima. Por turnos, digan la primera palabra que les viene a la mente y adivinen cuál eligió el otro.",
+      "fr": "Posez un oreiller entre vous et regardez-vous par-dessus. À tour de rôle, dites le premier mot qui vous vient, puis devinez lequel votre partenaire aurait choisi.",
+      "ja": "枕を二人の間に置き、それ越しに目を合わせる。最初に思い浮かんだ言葉を順に言ってから、相手がどれを選ぶか当ててみよう。",
+      "ko": "베개를 두 사람 사이에 놓고 그 너머로 눈을 맞춰요. 떠오르는 첫 단어를 번갈아 말한 뒤, 상대가 어떤 말을 골랐을지 맞혀 보세요.",
+      "pt": "Coloquem um travesseiro entre vocês e olhem um para o outro por cima dele. Alternem a primeira palavra que vem à mente e adivinhem qual o parceiro escolheria.",
+      "zh_tw": "把枕頭放在兩人之間，隔著它認真對視，輪流說一個你看到它時最先想到的詞，再猜對方會選擇哪一個。"
+    }
+  },
+  {
+    "id": "pq_pillow_02",
+    "propKey": "pillow",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "各自把脸颊贴在枕头上，闭眼感受那阵柔软，然后同时睁开眼说出形容它的第一个词，看看会不会撞词。",
+      "en": "Press your cheek against the pillow and close your eyes to feel its softness. Open them together and say the first word that describes it — see if you pick the same.",
+      "es": "Apoya la mejilla en la almohada y cierra los ojos para sentir su suavidad. Ábrelos a la vez y di la primera palabra que la describa: ¿coinciden?",
+      "fr": "Pose ta joue contre l'oreiller et ferme les yeux pour sentir sa douceur. Ouvrez-les en même temps et dites le premier mot qui le décrit — verrez-vous le même ?",
+      "ja": "頬を枕に押し当てて目を閉じ、やわらかさを感じる。同時に目を開けて一番最初に浮かんだ形容詞を言い、同じか確かめよう。",
+      "ko": "볼을 베개에 대고 눈을 감아 부드러움을 느껴요. 동시에 눈을 뜨고 떠오르는 첫 형용사를 말해 봐요. 같은 단어가 나올까요?",
+      "pt": "Aperte a face contra o travesseiro e feche os olhos para sentir a maciez. Abram ao mesmo tempo e digam a primeira palavra que descreve — vocês escolheram a mesma?",
+      "zh_tw": "各自把臉頰貼在枕頭上，閉眼感受那陣柔軟，然後同時睜眼說出形容它的第一個詞，看會不會撞詞。"
+    }
+  },
+  {
+    "id": "pq_pillow_03",
+    "propKey": "pillow",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": ["indoor", "eye_contact"],
+    "texts": {
+      "zh": "抱着枕头相对而坐，轮流讲一个和它有关的小时候：第一次把枕头垒成城堡，或偷偷抱着它入睡的夜晚。",
+      "en": "Sit facing each other with the pillow in your arms and take turns telling a childhood story about it — the first pillow fort you built, or a night you hugged it to fall asleep.",
+      "es": "Siéntense frente a frente con la almohada en brazos y cuenten por turnos un recuerdo infantil: el primer castillo de almohadas o una noche en que la abrazaron para dormir.",
+      "fr": "Asseyez-vous face à face avec l'oreiller dans les bras et racontez un souvenir d'enfance : le premier château d'oreillers, ou une nuit où vous l'avez serré pour dormir.",
+      "ja": "枕を抱えて向かい合い、子どもの頃の話を順にしよう。初めて枕で城を作ったこと、こっそり抱いて眠った夜のこと。",
+      "ko": "베개를 안고 마주 앉아 어릴 적 이야기를 번갈아 해요. 처음 베개로 성을 쌓았던 기억, 몰래 안고 잠들었던 밤.",
+      "pt": "Sentem-se frente a frente com o travesseiro no colo e contem, cada um, uma lembrança de infância: o primeiro castelo de travesseiros ou a noite em que o abraçaram para dormir.",
+      "zh_tw": "抱著枕頭相對而坐，輪流講一個和它有關的小時候：第一次把枕頭疊成城堡，或偷偷抱著它入睡的夜晚。"
+    }
+  },
+  {
+    "id": "pq_pillow_04",
+    "propKey": "pillow",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "背靠着背坐稳，在中间夹一个枕头，通过它感受对方的呼吸起伏，猜猜TA此刻是放松还是有点紧张。",
+      "en": "Sit back to back with a pillow wedged between you. Feel the other's breathing rise and fall through it, and guess whether they're relaxed or a little tense.",
+      "es": "Siéntense espalda contra espalda con una almohada entre medio. Sientan la respiración del otro subir y bajar a través de ella y adivinen si está relajado o algo tenso.",
+      "fr": "Asseyez-vous dos à dos avec un oreiller coincé entre vous. Sentez la respiration de l'autre monter et descendre à travers, et devinez s'il est détendu ou un peu tendu.",
+      "ja": "背中合わせに座り、間に枕をはさむ。それを通して相手の呼吸の上下を感じ、リラックスしているか少し緊張しているか当ててみよう。",
+      "ko": "등받이를 맞대고 앉아 사이에 베개를 끼워요. 베개를 통해 상대의 숨결이 오르내리는 걸 느끼고, 편안한지 조금 긴장했는지 맞혀 보세요.",
+      "pt": "Sentem-se costas contra costas com um travesseiro entre vocês. Sintam a respiração do outro subir e descer através dele e adivinhem se ele está relaxado ou um pouco tenso.",
+      "zh_tw": "背靠著背坐穩，在中間夾一個枕頭，透過它感受對方的呼吸起伏，猜猜對方此刻是放鬆還是有點緊張。"
+    }
+  },
+  {
+    "id": "pq_pillow_05",
+    "propKey": "pillow",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": ["indoor", "eye_contact", "playful"],
+    "texts": {
+      "zh": "轮流说一个形容枕头的词，但不能说软和舒服，从云朵开始，接不上的一方对着枕头做个鬼脸。",
+      "en": "Take turns naming a word for the pillow without saying 'soft' or 'comfy.' Start with 'cloud' — whoever stalls has to pull a silly face at it.",
+      "es": "Por turnos, digan una palabra para la almohada sin decir «blanda» ni «cómoda». Empiecen con «nube»: quien se quede sin palabra, que le haga una mueca.",
+      "fr": "À tour de rôle, trouvez un mot pour l'oreiller sans dire « mou » ni « confortable ». Commencez par « nuage » : celui qui bloque fait une grimace.",
+      "ja": "枕を表す言葉を「やわらかい」「気持ちいい」以外で順に言う。「雲」から始めて、詰まったほうは枕に向かって変顔をして.",
+      "ko": "베개를 표현하는 말을 '부드럽다'와 '편하다' 빼고 번갈아 말해요. '구름'으로 시작하고, 막힌 사람은 베개를 향해 엉뚱한 표정을 지어요.",
+      "pt": "Alternem uma palavra para o travesseiro sem dizer 'macio' nem 'confortável'. Comecem com 'nuvem' — quem travar, faz uma careta para ele.",
+      "zh_tw": "輪流說一個形容枕頭的詞，但不能說軟和舒服，從雲朵開始，接不上的一方對著枕頭做個鬼臉。"
+    }
+  },
+  {
+    "id": "pq_pillow_06",
+    "propKey": "pillow",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": ["indoor", "playful"],
+    "texts": {
+      "zh": "两人对坐，把枕头轻轻抛给对方，接住后立刻抛回，一起数能连续传多少次不掉，每次加速一点点。",
+      "en": "Sit opposite each other and gently toss the pillow back and forth. Count how many passes you can make without dropping it, speeding up a little each round.",
+      "es": "Siéntense frente a frente y láncense la almohada con suavidad. Cuenten cuántos pases logran sin dejarla caer, acelerando un poco en cada ronda.",
+      "fr": "Asseyez-vous face à face et lancez-vous l'oreiller doucement. Comptez combien de passes vous réussissez sans le laisser tomber, en accélérant un peu à chaque tour.",
+      "ja": "向かい合って座り、枕をやさしく投げ合う。落とさずに何回往復できるか数え、だんだん速くしていこう。",
+      "ko": "마주 앉아 베개를 살짝 주고받아요. 떨어뜨리지 않고 몇 번이나 오갈 수 있는지 세고, 조금씩 속도를 높여 보세요.",
+      "pt": "Sentem-se um diante do outro e joguem o travesseiro um para o outro com cuidado. Contem quantas trocas conseguem sem derrubar, acelerando um pouco a cada rodada.",
+      "zh_tw": "兩人對坐，把枕頭輕輕拋給對方，接住後立刻拋回，一起數能連續傳多少次不掉，每次加速一點點。"
+    }
+  },
+  {
+    "id": "pq_pillow_07",
+    "propKey": "pillow",
+    "tier": 2,
+    "durationSec": 30,
+    "tags": ["indoor", "blindfold"],
+    "texts": {
+      "zh": "蒙上眼，让TA把枕头和一块布料依次放进你手里，只靠触摸分辨哪个是枕头，猜布料是棉还是缎。",
+      "en": "Blindfolded, let your partner place the pillow and a piece of fabric in your hands one at a time. Tell which is the pillow by touch, and guess whether the fabric is cotton or satin.",
+      "es": "Vendado, deja que tu pareja ponga en tus manos la almohada y un trozo de tela por turnos. Distingue cuál es la almohada solo al tacto y adivina si la tela es algodón o satén.",
+      "fr": "Yeux bandés, laisse ton partenaire mettre dans tes mains l'oreiller et un morceau de tissu l'un après l'autre. Devine lequel est l'oreiller au toucher, puis coton ou satin ?",
+      "ja": "目隠しをして、枕と布切れを順に手渡してもらう。触感だけでどちらが枕か見分け、布が綿かサテンか当ててみよう。",
+      "ko": "눈을 가리고 파트너가 베개와 천 조각을 번갈아 쥐여 주게 하세요. 만지는 느낌만으로 어떤 게 베개인지 구분하고, 천이 면인지 새틴인지 맞혀요.",
+      "pt": "Vendado, deixe seu parceiro colocar o travesseiro e um pedaço de tecido nas suas mãos, um de cada vez. Diga qual é o travesseiro só pelo toque e adivinhe algodão ou cetim.",
+      "zh_tw": "矇上眼，讓對方把枕頭和一塊布料依次放進你手裡，只靠觸摸分辨哪個是枕頭，猜布料是棉還是緞。"
+    }
+  },
+  {
+    "id": "pq_pillow_08",
+    "propKey": "pillow",
+    "tier": 2,
+    "durationSec": 30,
+    "tags": ["indoor", "playful"],
+    "texts": {
+      "zh": "用枕头挡住半张脸，只露出眼睛看着TA，让TA从你的眼神猜你是在笑、在害羞还是想撒娇，再换人来。",
+      "en": "Hide half your face behind the pillow, leaving only your eyes visible. Let your partner read your gaze and guess if you're laughing, shy, or playfully pouting — then switch.",
+      "es": "Esconde media cara detrás de la almohada y deja solo los ojos a la vista. Tu pareja adivinará por tu mirada si te ríes, te sonrojas o haces pucheros; luego cambien.",
+      "fr": "Cache la moitié de ton visage derrière l'oreiller, ne laissant que tes yeux. Ton partenaire devine à ton regard si tu ris, si tu es gêné ou si tu boudes — puis échangez.",
+      "ja": "枕で顔の半分を隠し、目だけを見せる。その目つきから笑っているのか照れているのか甘えているのか当ててもらい、交代しよう。",
+      "ko": "베개로 얼굴 반쪽을 가리고 눈만 내보여요. 그 눈빛으로 웃는지 부끄러운지 애교인지 맞혀 보게 한 뒤 역할을 바꿔요.",
+      "pt": "Esconda metade do rosto atrás do travesseiro, deixando só os olhos à mostra. Seu parceiro adivinha pelo olhar se você está rindo, corada ou fazendo biquinho — depois troquem.",
+      "zh_tw": "用枕頭擋住半張臉，只露出眼睛看著對方，讓對方從你的眼神猜你是在笑、在害羞還是想撒嬌，再換人來。"
+    }
+  },
+  {
+    "id": "pq_pillow_09",
+    "propKey": "pillow",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": ["indoor", "playful"],
+    "texts": {
+      "zh": "把枕头竖在两人之间，对着它小声说一个秘密，让TA把耳朵贴到枕面另一侧听，猜你说了什么，再交换。",
+      "en": "Stand the pillow upright between you and whisper a secret into it. Let your partner press an ear to the other side and guess what you said, then trade places.",
+      "es": "Coloca la almohada de pie entre los dos y susúrrale un secreto. Tu pareja apoyará una oreja al otro lado para adivinar qué dijiste; luego intercambien.",
+      "fr": "Redresse l'oreiller entre vous et murmure-lui un secret. Ton partenaire colle une oreille de l'autre côté pour deviner ce que tu as dit, puis vous échangez.",
+      "ja": "枕を縦に立てて間に置き、それに向かって小さな秘密を囁く。相手は反対側に耳を当てて内容を当て、役を交代しよう。",
+      "ko": "베개를 세워 사이에 두고 그곳에 작은 비밀을 속삭여요. 파트너가 반대쪽에 귀를 대고 무엇을 말했는지 맞히게 한 뒤 바꿔 해요.",
+      "pt": "Coloque o travesseiro em pé entre vocês e sussurre um segredo nele. Seu parceiro encosta o ouvido do outro lado para adivinhar o que você disse, depois troquem.",
+      "zh_tw": "把枕頭直立在兩人之間，對著它小聲說一個秘密，讓對方把耳朵貼到枕面另一側聽，猜你說了什麼，再交換。"
+    }
+  },
+  {
+    "id": "pq_pillow_10",
+    "propKey": "pillow",
+    "tier": 2,
+    "durationSec": 30,
+    "tags": ["indoor", "playful", "physical_light"],
+    "texts": {
+      "zh": "轻轻把枕头抛向对方怀里，接住后抱三秒再说出一个形容此刻心情的词，来回几次看各自的词怎么变。",
+      "en": "Gently toss the pillow into your partner's arms. They hold it for three seconds, then name a word for their mood — toss it back a few times and hear how the words change.",
+      "es": "Lanza suavemente la almohada a los brazos de tu pareja. Que la abrace tres segundos y diga una palabra para su ánimo; repitan y vean cómo cambian las palabras.",
+      "fr": "Lance doucement l'oreiller dans les bras de ton partenaire. Il le serre trois secondes puis dit un mot pour son humeur — relancez plusieurs fois et voyez changer les mots.",
+      "ja": "枕を相手の腕へやさしく投げる。受け取ったら三秒抱いて、今の気分を一言で言う。何度も往復して言葉の変化を楽しもう。",
+      "ko": "베개를 파트너 품에 살짝 던져요. 받으면 3초간 안고 지금 기분을 한 단어로 말해요. 몇 번 주고받으며 단어가 어떻게 바뀌는지 봐요.",
+      "pt": "Jogue o travesseiro suavemente nos braços do seu parceiro. Ele segura por três segundos e diz uma palavra para o humor — repita e veja como as palavras mudam.",
+      "zh_tw": "輕輕把枕頭拋向對方懷裡，接住後抱三秒再說出一個形容此刻心情的詞，來回幾次看各自的詞怎麼變。"
+    }
+  },
+  {
+    "id": "pq_pillow_11",
+    "propKey": "pillow",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "两人一起抱住同一个枕头，你从上方环住对方的肩，脸贴着枕面，慢慢把距离缩到只剩一块布。",
+      "en": "Embrace the same pillow together, then reach over it to wrap your arms around your partner's shoulders. Keep your cheek on the pillow as the space between you shrinks to one layer of cloth.",
+      "es": "Abrasen la misma almohada y, por encima, rodeen los hombros del otro. Mantengan la mejilla en la almohada mientras la distancia se reduce a una sola tela.",
+      "fr": "Serrez le même oreiller à deux, puis enjambiez-le pour enlacer les épaules de ton partenaire. Garde ta joue sur l'oreiller tandis qu'il ne reste qu'une étoffe entre vous.",
+      "ja": "二人で同じ枕を抱き、その上から相手の肩へ腕を回す。頬を枕に押し当てたまま、二人の距離を布一枚分まで縮めて。",
+      "ko": "두 사람이 같은 베개를 안고, 그 위로 파트너의 어깨에 팔을 감아요. 볼을 베개에 댄 채 둘 사이의 거리를 천 한 겹까지 좁혀 보세요.",
+      "pt": "Abracem o mesmo travesseiro e, por cima dele, envolva os ombros do seu parceiro. Mantenha a face no travesseiro enquanto a distância encolhe a uma camada de tecido.",
+      "zh_tw": "兩人一起抱住同一個枕頭，你從上方環住對方的肩，臉貼著枕面，慢慢把距離縮到只剩一塊布。"
+    }
+  },
+  {
+    "id": "pq_pillow_12",
+    "propKey": "pillow",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "背靠背坐着，中间夹着枕头，一起慢慢往后靠，让枕头把你们轻轻撑住，闭眼感受这份安心的重量。",
+      "en": "Sit back to back with the pillow between you, then lean back together slowly. Let the pillow hold you both gently and close your eyes to feel its reassuring weight.",
+      "es": "Siéntense espalda contra espalda con la almohada en medio y recuéstense juntos despacio. Dejen que la almohada los sostenga y cierren los ojos para sentir su peso reconfortante.",
+      "fr": "Asseyez-vous dos à dos avec l'oreiller entre vous, puis penchez-vous en arrière ensemble. Laissez l'oreiller vous porter et fermez les yeux pour sentir son poids rassurant.",
+      "ja": "背中合わせに座り枕を挟み、一緒にゆっくり後ろへ寄りかかる。枕が二人をやさしく支えてくれる感覚を、目を閉じて味わう。",
+      "ko": "등받이를 맞대고 베개를 끼운 채 함께 천천히 뒤로 기대요. 베개가 두 사람을 부드럽게 받쳐 주는 안정감을 눈 감고 느껴 보세요.",
+      "pt": "Sentem-se costas contra costas com o travesseiro entre vocês e inclinem-se para trás juntos. Deixem que ele sustente os dois e fechem os olhos para sentir esse peso reconfortante.",
+      "zh_tw": "背靠背坐著，中間夾著枕頭，一起慢慢往後靠，讓枕頭把你們輕輕撐住，閉眼感受這份安心的重量。"
+    }
+  },
+  {
+    "id": "pq_pillow_13",
+    "propKey": "pillow",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "blindfold", "physical_light"],
+    "texts": {
+      "zh": "蒙住眼，让TA把两个枕头分别塞进你怀里，只靠气味认出哪个是你的，再把脸埋进去。",
+      "en": "Blindfolded, let your partner place two pillows in your arms one by one. Recognize which one is yours by scent alone, then bury your face in it.",
+      "es": "Vendado, deja que tu pareja te ponga dos almohadas en brazos, una por una. Reconoce cuál es la tuya solo por el aroma y esconde la cara en ella.",
+      "fr": "Yeux bandés, laisse ton partenaire te mettre deux oreillers dans les bras, l'un après l'autre. Reconnais le tien à l'odeur seule, puis enfouis ton visage dedans.",
+      "ja": "目隠しをして、二つの枕を順に腕に渡してもらう。匂いだけで自分の枕を見分け、顔を埋めてみよう。",
+      "ko": "눈을 가리고 파트너가 베개 두 개를 번갈아 품에 넣어 주게 하세요. 향만으로 자신의 베개를 알아낸 뒤 얼굴을 파묻어 보세요.",
+      "pt": "Vendado, deixe seu parceiro colocar dois travesseiros nos seus braços, um de cada vez. Reconheça qual é o seu só pelo cheiro e enterre o rosto nele.",
+      "zh_tw": "矇住眼，讓對方把兩個枕頭分別塞進你懷裡，只靠氣味認出哪個是你的，再把臉埋進去。"
+    }
+  },
+  {
+    "id": "pq_pillow_14",
+    "propKey": "pillow",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "把枕头垫在脸下侧躺，让TA用指尖顺着你的鬓角往下描，你闭眼猜TA描到耳朵还是下巴。",
+      "en": "Lie on your side with the pillow under your cheek. Let your partner trace a fingertip down from your temple, and with your eyes closed, guess whether they reach your ear or your chin.",
+      "es": "Aquéstate de lado con la almohada bajo la mejilla. Deja que tu pareja baje un dedo desde tu sien y, con los ojos cerrados, adivina si llega a tu oreja o a tu barbilla.",
+      "fr": "Allonge-toi sur le côté, l'oreiller sous la joue. Laisse ton partenaire descendre un doigt depuis ta tempe et, les yeux fermés, devine s'il atteint ton oreille ou ton menton.",
+      "ja": "枕を頬の下に敷いて横になる。相手に指先でこめかみから下へなぞらせ、目を閉じて耳かあごかのどちらに達したか当てる。",
+      "ko": "베개를 볼 아래에 깔고 옆으로 누워요. 파트너가 손끝으로 관자놀이부터 아래로 그리게 하고, 눈 감고 귀인지 턱인지 맞혀 보세요.",
+      "pt": "Deite-se de lado com o travesseiro sob a face. Deixe seu parceiro descer um dedo da têmpora e, de olhos fechados, adivinhe se chegou à orelha ou ao queixo.",
+      "zh_tw": "把枕頭墊在臉下側躺，讓對方用指尖順著你的鬢角往下描，你閉眼猜對方描到耳朵還是下巴。"
+    }
+  },
+  {
+    "id": "pq_pillow_15",
+    "propKey": "pillow",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "playful", "physical_light"],
+    "texts": {
+      "zh": "用枕头把脸整个藏起来，让TA慢慢把枕头往旁边挪开，直到露出你的眼睛和唇，然后送上一个轻轻的吻。",
+      "en": "Hide your whole face behind the pillow and let your partner slowly move it aside. When your eyes and lips appear, they seal the reveal with a soft kiss.",
+      "es": "Esconde toda la cara detrás de la almohada y deja que tu pareja la aparte despacio. Cuando aparezcan tus ojos y labios, que selle el descubrimiento con un beso suave.",
+      "fr": "Cache tout ton visage derrière l'oreiller et laisse ton partenaire l'écarter doucement. Quand tes yeux et tes lèvres apparaissent, il clôt la révélation par un doux baiser.",
+      "ja": "枕で顔全体を隠し、相手にゆっくり横へずらしてもらう。目と唇が現れたところで、やさしいキスをひとつ。",
+      "ko": "베개로 얼굴 전체를 가리고 파트너가 천천히 옆으로 치우게 하세요. 눈과 입술이 드러나면 다정한 입맞춤으로 마무리해요.",
+      "pt": "Esconda todo o rosto atrás do travesseiro e deixe seu parceiro afastá-lo devagar. Quando seus olhos e lábios aparecerem, ele finaliza com um beijo suave.",
+      "zh_tw": "用枕頭把臉整個藏起來，讓對方慢慢把枕頭往旁邊挪開，直到露出你的眼睛和唇，然後送上一個輕輕的吻。"
+    }
+  },
+  {
+    "id": "pq_pillow_16",
+    "propKey": "pillow",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "把枕头压在两人胸口之间，从上方环抱住对方，隔着柔软的枕面慢慢亲吻对方的额头与鼻尖，一吻一停。",
+      "en": "Press the pillow between your chests and embrace your partner from above. Kiss their forehead and nose through the soft surface, slowly, pausing between each kiss.",
+      "es": "Prensa la almohada entre ambos pechos y abraza a tu pareja desde arriba. Besa su frente y su nariz a través de la suave superficie, despacio, haciendo una pausa entre cada beso.",
+      "fr": "Presse l'oreiller entre vos poitrines et enlace ton partenaire par-dessus. Embrasse son front et son nez à travers la douce surface, lentement, en marquant une pause entre chaque baiser.",
+      "ja": "枕を二人の胸の間に押し、上から相手を抱きしめる。やわらかい枕ごとに額と鼻先へゆっくりキスを重ね、ひとつずつ間を置く。",
+      "ko": "베개를 두 사람 가슴 사이에 누르고 위에서 파트너를 안아요. 부드러운 베개 너머로 이마와 코끝에 천천히 입맞추고, 한 번씩 쉬어 가요.",
+      "pt": "Pressione o travesseiro entre os peitos e abrace seu parceiro por cima. Beije a testa e o nariz através da superfície macia, devagar, pausando entre cada beijo.",
+      "zh_tw": "把枕頭壓在兩人胸口之間，從上方環抱住對方，隔著柔軟的枕面慢慢親吻對方的額頭與鼻尖，一吻一停。"
+    }
+  },
+  {
+    "id": "pq_pillow_17",
+    "propKey": "pillow",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "playful", "physical_light"],
+    "texts": {
+      "zh": "把几个枕头堆成一个小窝，两人一起躺进去，肩膀贴着肩膀，轮流贴着耳边说一句只有对方听得见的话。",
+      "en": "Stack a few pillows into a little nest and lie down together inside it, shoulder to shoulder. Take turns whispering one line into each other's ear that only the other can hear.",
+      "es": "Apila unas almohadas formando un pequeño nido y acuéstense juntos dentro, hombro con hombro. Por turnos, susúrrense al oído una frase que solo el otro pueda oír.",
+      "fr": "Empilez quelques oreillers pour faire un petit nid et allongez-vous dedans, épaule contre épaule. À tour de rôle, murmurez à l'oreille une phrase que seul l'autre entendra.",
+      "ja": "枕をいくつか重ねて小さな巣を作り、肩を寄せて二人でその中へ横になる。順に、相手だけに聞こえる一言を耳元で囁く。",
+      "ko": "베개 몇 개를 쌓아 작은 둥지를 만들고 어깨를 맞대고 함께 누워요. 번갈아 상대만 들을 수 있는 한마디를 귓가에 속삭여 주세요.",
+      "pt": "Empilhe alguns travesseiros formando um ninho e deitem-se juntos ali, ombro com ombro. Alternem sussurrando no ouvido uma frase que só o outro possa ouvir.",
+      "zh_tw": "把幾個枕頭堆成一個小窩，兩人一起躺進去，肩膀貼著肩膀，輪流貼著耳邊說一句只有對方聽得見的話。"
+    }
+  },
+  {
+    "id": "pq_pillow_18",
+    "propKey": "pillow",
+    "tier": 4,
+    "durationSec": 60,
+    "tags": ["indoor", "playful"],
+    "texts": {
+      "zh": "把枕头抱在胸前，先对着它小声说出一件想让对方知道的小事，再把枕头放下来，看着TA的眼睛说一遍。",
+      "en": "Hug the pillow to your chest and quietly tell it one small thing you'd like your partner to know. Then lower the pillow and say it again, looking into their eyes.",
+      "es": "Abraza la almohada contra el pecho y susúrrale algo pequeño que quieras que tu pareja sepa. Luego baja la almohada y repítelo mirándole a los ojos.",
+      "fr": "Serre l'oreiller contre ta poitrine et murmure-lui une petite chose que tu aimerais dire à ton partenaire. Puis pose l'oreiller et répète en le regardant dans les yeux.",
+      "ja": "枕を胸に抱えて、相手に伝えたい小さなことをそっと囁く。それから枕を下ろし、目を見て同じ言葉をもう一度言う。",
+      "ko": "베개를 가슴에 안고 상대에게 전하고 싶은 작은 일을 조용히 속삭여요. 그리고 베개를 내려놓고 눈을 보며 그 말을 다시 한번 해요.",
+      "pt": "Abrace o travesseiro contra o peito e sussurre algo pequeno que você gostaria que seu parceiro soubesse. Depois abaixe o travesseiro e repita olhando nos olhos dele.",
+      "zh_tw": "把枕頭抱在胸前，先對著它小聲說出一件想讓對方知道的小事，再把枕頭放下來，看著對方的眼睛說一遍。"
+    }
+  },
+  {
+    "id": "pq_pillow_19",
+    "propKey": "pillow",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "你趴着把脸埋进枕头，让TA拨开你后颈的碎发，沿肩线落下一串很轻的吻，你尽管闭眼感受。",
+      "en": "Lie face-down with your face in the pillow while your partner brushes the hair from your nape and places a trail of very light kisses along your shoulder. Just close your eyes and feel it.",
+      "es": "Boca abajo, esconde la cara en la almohada mientras tu pareja aparta el cabello de tu nuca y deja un rastro de besos muy leves por tu hombro. Cierra los ojos y siente.",
+      "fr": "Allonge-toi sur le ventre, le visage dans l'oreiller, pendant que ton partenaire écarte tes cheveux de la nuque et pose une traînée de baisers très légers sur ton épaule. Ferme les yeux et sens.",
+      "ja": "うつ伏せで顔を枕に埋め、相手が首すじの髪をかき分け、肩のラインに沿ってとても軽いキスを連ねる。目を閉じて感じていて.",
+      "ko": "엎드려 얼굴을 베개에 묻은 채, 파트너가 목 뒤의 머리카락을 걷어 내고 어깨선을 따라 아주 가벼운 키스를 이어가요. 눈 감고 느껴 보세요.",
+      "pt": "Deite-se de bruços com o rosto no travesseiro enquanto seu parceiro afasta os cabelos da nuca e deixa um rastro de beijos bem leves ao longo do ombro. Feche os olhos e sinta.",
+      "zh_tw": "你趴著把臉埋進枕頭，讓對方撥開你後頸的碎髮，沿肩線落下一串很輕的吻，你盡管閉眼感受。"
+    }
+  },
+  {
+    "id": "pq_pillow_20",
+    "propKey": "pillow",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "最后把枕头垫在头下并肩躺好，手握着手，给彼此一个长长的吻，再轮流说从哪一刻开始觉得困了。",
+      "en": "For the finale, tuck the pillow under your head and lie side by side, hand in hand. Share one long kiss, then take turns saying the moment you began to feel sleepy.",
+      "es": "Para el final, acomoda la almohada bajo la cabeza y acuéstense lado a lado, tomados de la mano. Den un beso largo y digan por turnos cuándo empezó a darles sueño.",
+      "fr": "Pour finir, glisse l'oreiller sous ta tête et allongez-vous côte à côte, main dans la main. Partagez un long baiser, puis dites à tour de rôle quand la somnolence vous a pris.",
+      "ja": "最後に枕を頭の下に敷き、手を繋いで並んで横になる。長いキスを交わしたあと、眠気が始まった瞬間を順に言い合う。",
+      "ko": "마지막으로 베개를 머리 아래에 받치고 손을 잡은 채 나란히 누워요. 긴 입맞춤을 나눈 뒤, 졸음이 시작된 순간을 번갈아 말해요.",
+      "pt": "Para o final, ajeite o travesseiro sob a cabeça e deitem-se lado a lado, de mãos dadas. Dividam um beijo longo e digam por turnos quando o sono começou.",
+      "zh_tw": "最後把枕頭墊在頭下並肩躺好，手握著手，給彼此一個長長的吻，再輪流說從哪一刻開始覺得睏了。"
+    }
+  }
+]

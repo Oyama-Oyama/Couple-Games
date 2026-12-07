@@ -39,12 +39,13 @@ public class MoodCheckinManager {
 
     /** Save today's check-in. Empty gratitude notes are allowed. */
     public void checkIn(int moodScore, String gratitudeA, String gratitudeB) {
-        String day = prefix();
+        LocalDate today = LocalDate.now();
+        String day = prefix(today);
         prefs.edit()
                 .putInt(day + KEY_MOOD, clampMood(moodScore))
                 .putString(day + KEY_GRATITUDE_A, clean(gratitudeA))
                 .putString(day + KEY_GRATITUDE_B, clean(gratitudeB))
-                .putString(KEY_LAST_DAY, LocalDate.now().format(DateTimeFormatter.ISO_LOCAL_DATE))
+                .putString(KEY_LAST_DAY, today.format(DateTimeFormatter.ISO_LOCAL_DATE))
                 .apply();
         refresh();
     }
@@ -72,7 +73,7 @@ public class MoodCheckinManager {
         long gap = ChronoUnit.DAYS.between(cursor, today);
         if (gap < 0 || gap > 1) return 0; // streak broken if last check-in older than yesterday
         int streak = 0;
-        while (prefs.contains("day_" + cursor.format(DateTimeFormatter.ISO_LOCAL_DATE) + KEY_MOOD)) {
+        while (prefs.contains(prefix(cursor) + KEY_MOOD)) {
             streak++;
             cursor = cursor.minusDays(1);
         }
@@ -80,7 +81,11 @@ public class MoodCheckinManager {
     }
 
     private String prefix() {
-        return "day_" + LocalDate.now().format(DateTimeFormatter.ISO_LOCAL_DATE) + "_";
+        return prefix(LocalDate.now());
+    }
+
+    private static String prefix(LocalDate date) {
+        return "day_" + date.format(DateTimeFormatter.ISO_LOCAL_DATE) + "_";
     }
 
     /** Total number of calendar days the couple has checked in on. */

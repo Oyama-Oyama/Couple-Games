@@ -215,19 +215,19 @@
         {
           "actTitle": "Acto 1 · Acortar Distancias",
           "durationSec": 45,
-          "direction": "{lead} acaricia suavemente la mejilla y muñeca de {partner} acercándose sin romper el contacto visual.",
+          "direction": "{partner} seca con suavidad el pelo y la nuca de {lead}, dejando que sus dedos se demoren dos latidos de más.",
           "whisperLine": "«Quédate un poco más cerca… no te vayas hoy.»"
         },
         {
           "actTitle": "Acto 2 · Tensión al Oído",
           "durationSec": 50,
-          "direction": "{lead} desliza su aliento caliente por la oreja y cuello de {partner}, deteniéndose a 1 cm de sus labios.",
+          "direction": "Se acurrucan bajo la misma manta en el sofá; {lead} desliza sus manos frías entre las palmas de {partner} con las frentes muy cerca.",
           "whisperLine": "«Te estás sonrojando… dime qué estás pensando ahora.»"
         },
         {
           "actTitle": "Acto 3 · Rendición Dulce",
           "durationSec": 55,
-          "direction": "{partner} atrae a {lead} por el cuello fundiéndose en un beso pausado y tierno y sin aliento.",
+          "direction": "{partner} le sostiene la cara a {lead}, se detiene a 1 cm durante tres latidos y se funde en un beso lento.",
           "whisperLine": "«Esta noche ya no te escapas de mí…»"
         }
       ]
@@ -248,19 +248,19 @@
         {
           "actTitle": "Acto 1 · Acortar Distancias",
           "durationSec": 45,
-          "direction": "{lead} acaricia suavemente la mejilla y muñeca de {partner} acercándose sin romper el contacto visual.",
+          "direction": "{partner} desliza una copa por la barra y roza a propósito los nudillos de {lead}, manteniendo el contacto visual todo lo que apetezca.",
           "whisperLine": "«Quédate un poco más cerca… no te vayas hoy.»"
         },
         {
           "actTitle": "Acto 2 · Tensión al Oído",
           "durationSec": 50,
-          "direction": "{lead} desliza su aliento caliente por la oreja y cuello de {partner}, deteniéndose a 1 cm de sus labios.",
+          "direction": "{lead} se inclina tras un sorbo; {partner} se acerca para susurrarle al oído.",
           "whisperLine": "«Te estás sonrojando… dime qué estás pensando ahora.»"
         },
         {
           "actTitle": "Acto 3 · Rendición Dulce",
           "durationSec": 55,
-          "direction": "{partner} atrae a {lead} por el cuello fundiéndose en un beso pausado y tierno y sin aliento.",
+          "direction": "Giran el cartel a «Cerrado»; {partner} atrae a {lead} por la cintura para un beso cálido y pausado.",
           "whisperLine": "«Esta noche ya no te escapas de mí…»"
         }
       ]
@@ -281,19 +281,19 @@
         {
           "actTitle": "Acto 1 · Acortar Distancias",
           "durationSec": 45,
-          "direction": "{lead} acaricia suavemente la mejilla y muñeca de {partner} acercándose sin romper el contacto visual.",
+          "direction": "{lead} lleva a {partner} de la muñeca hasta la puerta del dormitorio y se lleva un dedo a los labios.",
           "whisperLine": "«Quédate un poco más cerca… no te vayas hoy.»"
         },
         {
           "actTitle": "Acto 2 · Tensión al Oído",
           "durationSec": 50,
-          "direction": "{lead} desliza su aliento caliente por la oreja y cuello de {partner}, deteniéndose a 1 cm de sus labios.",
+          "direction": "Fingiendo que alguien podría oírlos, intercambian besos mudos por la mandíbula, los lóbulos y los labios mientras se agarran de la cintura.",
           "whisperLine": "«Te estás sonrojando… dime qué estás pensando ahora.»"
         },
         {
           "actTitle": "Acto 3 · Rendición Dulce",
           "durationSec": 55,
-          "direction": "{partner} atrae a {lead} por el cuello fundiéndose en un beso pausado y tierno y sin aliento.",
+          "direction": "{partner} besa suavemente el labio inferior de {lead} y le susurra una promesa atrevida para el momento de llegar a casa.",
           "whisperLine": "«Esta noche ya no te escapas de mí…»"
         }
       ]
@@ -314,19 +314,19 @@
         {
           "actTitle": "Acto 1 · Acortar Distancias",
           "durationSec": 45,
-          "direction": "{lead} acaricia suavemente la mejilla y muñeca de {partner} acercándose sin romper el contacto visual.",
+          "direction": "{lead} inclina suavemente la barbilla de {partner} y le ajusta un hombro, sosteniéndole una mirada intensa y admirativa.",
           "whisperLine": "«Quédate un poco más cerca… no te vayas hoy.»"
         },
         {
           "actTitle": "Acto 2 · Tensión al Oído",
           "durationSec": 50,
-          "direction": "{lead} desliza su aliento caliente por la oreja y cuello de {partner}, deteniéndose a 1 cm de sus labios.",
+          "direction": "{lead} recorre la mandíbula, el cuello y los hombros de {partner} con un dedo lento, sintiendo cada escalofrío.",
           "whisperLine": "«Te estás sonrojando… dime qué estás pensando ahora.»"
         },
         {
           "actTitle": "Acto 3 · Rendición Dulce",
           "durationSec": 55,
-          "direction": "{partner} atrae a {lead} por el cuello fundiéndose en un beso pausado y tierno y sin aliento.",
+          "direction": "{lead} besa cada línea que acaba de trazar y termina con un beso lento y pausado en los labios.",
           "whisperLine": "«Esta noche ya no te escapas de mí…»"
         }
       ]
@@ -339,7 +339,7 @@
         "clothing_dare",
         "indoor"
       ],
-      "title": "Cortina de Terciopelo",
+      "title": "Probador de Terciopelo",
       "subtitle": "Escena guiada en 3 actos llena de química y complicidad",
       "leadRole": "Guía",
       "partnerRole": "Cómplice",
@@ -347,19 +347,19 @@
         {
           "actTitle": "Acto 1 · Acortar Distancias",
           "durationSec": 45,
-          "direction": "{lead} acaricia suavemente la mejilla y muñeca de {partner} acercándose sin romper el contacto visual.",
+          "direction": "{lead} se coloca detrás de {partner} frente al espejo, ajustándole el cuello mientras le susurra muy cerca.",
           "whisperLine": "«Quédate un poco más cerca… no te vayas hoy.»"
         },
         {
           "actTitle": "Acto 2 · Tensión al Oído",
           "durationSec": 50,
-          "direction": "{lead} desliza su aliento caliente por la oreja y cuello de {partner}, deteniéndose a 1 cm de sus labios.",
+          "direction": "{lead} desabrocha despacio dos botones o baja un tirante, besando cada centímetro de piel recién expuesta.",
           "whisperLine": "«Te estás sonrojando… dime qué estás pensando ahora.»"
         },
         {
           "actTitle": "Acto 3 · Rendición Dulce",
           "durationSec": 55,
-          "direction": "{partner} atrae a {lead} por el cuello fundiéndose en un beso pausado y tierno y sin aliento.",
+          "direction": "{partner} gira dentro de los brazos de {lead}, se miran a los ojos y se funden en un beso lento y pausado.",
           "whisperLine": "«Esta noche ya no te escapas de mí…»"
         }
       ]
@@ -380,19 +380,19 @@
         {
           "actTitle": "Acto 1 · Acortar Distancias",
           "durationSec": 45,
-          "direction": "{lead} acaricia suavemente la mejilla y muñeca de {partner} acercándose sin romper el contacto visual.",
+          "direction": "{lead} venda suavemente los ojos de {partner} y le sostiene las muñecas, susurrando la única regla: decir «sí».",
           "whisperLine": "«Quédate un poco más cerca… no te vayas hoy.»"
         },
         {
           "actTitle": "Acto 2 · Tensión al Oído",
           "durationSec": 50,
-          "direction": "{lead} desliza su aliento caliente por la oreja y cuello de {partner}, deteniéndose a 1 cm de sus labios.",
+          "direction": "{lead} alterna la yema de los dedos, el aliento cálido y besos suaves y pausados por la oreja, el cuello y la cintura, deteniéndose 3 s en cada escalofrío.",
           "whisperLine": "«Te estás sonrojando… dime qué estás pensando ahora.»"
         },
         {
           "actTitle": "Acto 3 · Rendición Dulce",
           "durationSec": 55,
-          "direction": "{partner} atrae a {lead} por el cuello fundiéndose en un beso pausado y tierno y sin aliento.",
+          "direction": "{lead} le quita la venda, le sostiene la cara encendida a {partner} y le roba un beso profundo y derretido.",
           "whisperLine": "«Esta noche ya no te escapas de mí…»"
         }
       ]
@@ -412,13 +412,13 @@
         {
           "actTitle": "Acto I · La Chispa",
           "durationSec": 45,
-          "direction": "{lead} se acerca a {partner} en un rincón lleno de cojines, manteniendo dejas tus labios a 1 cm entre pausas mientras habla de un pensamiento travieso que tuviste hoy sobre ella.",
+          "direction": "{lead} se acerca a {partner} en un rincón lleno de cojines, dejando tus labios a 1 cm entre pausas mientras habla de un pensamiento travieso que tuviste hoy sobre ella.",
           "whisperLine": "«La luz de esta noche es mágica… ¿puedo acercarme un poco más?»"
         },
         {
           "actTitle": "Acto II · Tensión Creciente",
           "durationSec": 55,
-          "direction": "{lead} recorre el el antebrazo interior de {partner} usando palmas tibias deslizándose hasta un tirón cercano sin ninguna prisa.",
+          "direction": "{lead} recorre el antebrazo interior de {partner} usando palmas tibias deslizándose hasta un tirón cercano sin ninguna prisa.",
           "whisperLine": "«deja que la mirada dure lo que quieras; dime si ya te late más fuerte.»"
         },
         {
@@ -456,7 +456,7 @@
         {
           "actTitle": "Acto III · Final de Medianoche",
           "durationSec": 65,
-          "direction": "Abrazados en detrás de las cortinas, {lead} cierra el acto con deja besos como pluma en en detrás de la oreja.",
+          "direction": "Abrazados en detrás de las cortinas, {lead} cierra el acto con deja besos como pluma en detrás de la oreja.",
           "whisperLine": "«Ojalá el reloj se detuviera justo aquí.»"
         }
       ]
@@ -476,7 +476,7 @@
         {
           "actTitle": "Acto I · La Chispa",
           "durationSec": 45,
-          "direction": "{lead} se acerca a {partner} frente al tocador tenue, manteniendo guardando una sonrisa cómplice mientras habla de cómo deseas que te toque al apagar la luz.",
+          "direction": "{lead} se acerca a {partner} frente al tocador tenue, guardando una sonrisa cómplice mientras habla de cómo deseas que te toque al apagar la luz.",
           "whisperLine": "«La luz de esta noche es mágica… ¿puedo acercarme un poco más?»"
         },
         {
@@ -508,7 +508,7 @@
         {
           "actTitle": "Acto I · La Chispa",
           "durationSec": 45,
-          "direction": "{lead} se acerca a {partner} en la pared del dormitorio, manteniendo guardas silencio absoluto mientras habla de qué zona exacta quieres besar ahora.",
+          "direction": "{lead} se acerca a {partner} en la pared del dormitorio, guardando silencio absoluto mientras habla de qué zona exacta quieres besar ahora.",
           "whisperLine": "«La luz de esta noche es mágica… ¿puedo acercarme un poco más?»"
         },
         {
@@ -540,7 +540,7 @@
         {
           "actTitle": "Acto I · La Chispa",
           "durationSec": 45,
-          "direction": "{lead} se acerca a {partner} en el borde de la cama, manteniendo dejas tus labios a 1 cm entre pausas mientras habla de tu detalle favorito de cómo te beso.",
+          "direction": "{lead} se acerca a {partner} en el borde de la cama, dejando tus labios a 1 cm entre pausas mientras habla de tu detalle favorito de cómo te beso.",
           "whisperLine": "«La luz de esta noche es mágica… ¿puedo acercarme un poco más?»"
         },
         {
@@ -578,7 +578,7 @@
         {
           "actTitle": "Acto II · Tensión Creciente",
           "durationSec": 55,
-          "direction": "{lead} recorre el el cuello de {partner} usando uñas suaves seguidas de labios blandos sin ninguna prisa.",
+          "direction": "{lead} recorre el cuello de {partner} usando uñas suaves seguidas de labios blandos sin ninguna prisa.",
           "whisperLine": "«deja que la mirada dure lo que quieras; dime si ya te late más fuerte.»"
         },
         {
@@ -604,7 +604,7 @@
         {
           "actTitle": "Acto I · La Chispa",
           "durationSec": 45,
-          "direction": "{lead} se acerca a {partner} en el rincón del sofá, manteniendo guardando una sonrisa cómplice mientras habla de una fantasía secreta para antes del amanecer.",
+          "direction": "{lead} se acerca a {partner} en el rincón del sofá, guardando una sonrisa cómplice mientras habla de una fantasía secreta para antes del amanecer.",
           "whisperLine": "«La luz de esta noche es mágica… ¿puedo acercarme un poco más?»"
         },
         {
@@ -636,7 +636,7 @@
         {
           "actTitle": "Acto I · La Chispa",
           "durationSec": 45,
-          "direction": "{lead} se acerca a {partner} en la encimera de la cocina, manteniendo guardas silencio absoluto mientras habla de el primer halago que piensas al mirarme.",
+          "direction": "{lead} se acerca a {partner} en la encimera de la cocina, guardando silencio absoluto mientras habla del primer halago que piensas al mirarme.",
           "whisperLine": "«La luz de esta noche es mágica… ¿puedo acercarme un poco más?»"
         },
         {
@@ -648,7 +648,7 @@
         {
           "actTitle": "Acto III · Final de Medianoche",
           "durationSec": 65,
-          "direction": "Abrazados en la encimera de la cocina, {lead} cierra el acto con deja besos lentos en en la comisura de los labios.",
+          "direction": "Abrazados en la encimera de la cocina, {lead} cierra el acto con deja besos lentos en la comisura de los labios.",
           "whisperLine": "«Ojalá el reloj se detuviera justo aquí.»"
         }
       ]
@@ -668,7 +668,7 @@
         {
           "actTitle": "Acto I · La Chispa",
           "durationSec": 45,
-          "direction": "{lead} se acerca a {partner} en el umbral en penumbra, manteniendo dejas tus labios a 1 cm entre pausas mientras habla de un detalle pequeño mío que aún te sonroja.",
+          "direction": "{lead} se acerca a {partner} en el umbral en penumbra, dejando tus labios a 1 cm entre pausas mientras habla de un detalle pequeño mío que aún te sonroja.",
           "whisperLine": "«La luz de esta noche es mágica… ¿puedo acercarme un poco más?»"
         },
         {
@@ -680,7 +680,7 @@
         {
           "actTitle": "Acto III · Final de Medianoche",
           "durationSec": 65,
-          "direction": "Abrazados en el umbral en penumbra, {lead} cierra el acto con traza círculos tibios con tus dedos en en los omóplatos.",
+          "direction": "Abrazados en el umbral en penumbra, {lead} cierra el acto con traza círculos tibios con tus dedos en los omóplatos.",
           "whisperLine": "«Ojalá el reloj se detuviera justo aquí.»"
         }
       ]
@@ -1561,7 +1561,10 @@
     {
       "id": "rp_v22_01",
       "tier": 2,
-      "tags": ["roleplay", "deep_talk"],
+      "tags": [
+        "roleplay",
+        "deep_talk"
+      ],
       "title": "La última librería",
       "subtitle": "Un encuentro tranquilo al cerrar, entre miradas e historias compartidas.",
       "leadRole": "La persona librera",
@@ -1590,7 +1593,11 @@
     {
       "id": "rp_v22_02",
       "tier": 2,
-      "tags": ["roleplay", "deep_talk", "physical_light"],
+      "tags": [
+        "roleplay",
+        "deep_talk",
+        "physical_light"
+      ],
       "title": "Cita aplazada en la azotea",
       "subtitle": "Una reserva retrasada se convierte en una cita imaginaria a la luz de las velas, sin prisas.",
       "leadRole": "Quien recibe",
@@ -1613,6 +1620,38 @@
           "durationSec": 60,
           "direction": "Compartan una idea sencilla para otra cita. Elijan terminar con un beso, un abrazo o un cumplido; cualquiera puede pasar.",
           "whisperLine": "Guardemos un poco de ilusión para la próxima vez."
+        }
+      ]
+    },
+    {
+      "id": "ai_rp_hand",
+      "title": "El último tren a casa",
+      "subtitle": "Un vagón tranquilo, una fila vacía y algo que llevas todo el día callando",
+      "leadRole": "Quien se acerca",
+      "partnerRole": "Quien escucha",
+      "tier": 2,
+      "tags": [
+        "roleplay",
+        "public_space"
+      ],
+      "acts": [
+        {
+          "actTitle": "Acto I · La fila vacía",
+          "durationSec": 45,
+          "direction": "{lead} se sienta tan cerca que vuestras rodillas se tocan y le pide a {partner} que adivine dónde besarías primero.",
+          "whisperLine": "En esta parada no baja nadie."
+        },
+        {
+          "actTitle": "Acto II · Entre estaciones",
+          "durationSec": 60,
+          "direction": "{lead} deja una mano en la rodilla de {partner} y le susurra la respuesta, despacio.",
+          "whisperLine": "Hasta la próxima estación, aún puedes echarte atrás."
+        },
+        {
+          "actTitle": "Acto III · Última parada",
+          "durationSec": 60,
+          "direction": "{lead} se levanta, tiende la mano y lleva a {partner} a la noche tranquila.",
+          "whisperLine": "Esta noche no volvemos todavía."
         }
       ]
     }

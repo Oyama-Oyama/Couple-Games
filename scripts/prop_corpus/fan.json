@@ -1,0 +1,342 @@
+[
+  {
+    "id": "pq_fan_01",
+    "propKey": "fan",
+    "tier": 1,
+    "durationSec": 60,
+    "tags": ["indoor", "eye_contact", "playful"],
+    "texts": {
+      "zh": "用折扇慢慢为对方扇风，眼神一直不离开，让对方从风的轻重缓急里猜你现在的心情，猜到了就笑着换个节奏。",
+      "en": "Fan your partner slowly with a folding fan, never breaking eye contact. Let them guess your mood from the rhythm of the breeze, and when they're right, change the pace with a smile.",
+      "es": "Abanica despacio a tu pareja sin dejar de mirarla. Deja que adivine tu ánimo por el ritmo de la brisa y, si acierta, cambia el compás con una sonrisa.",
+      "fr": "Évente lentement ton partenaire avec un éventail pliant, sans quitter son regard. Laisse-lui deviner ton humeur au rythme de la brise ; s'il a raison, change le tempo en souriant.",
+      "ja": "扇子で相手にゆっくり風を送りながら、目を離さずにいます。風の強さや間で今の気持ちを当てさせ、当たったら笑ってリズムを変えましょう。",
+      "ko": "접은 부채로 상대에게 천천히 바람을 보내며 눈을 떼지 마세요. 바람의 리듬으로 지금 기분을 맞히게 하고, 맞히면 웃으며 속도를 바꿔요.",
+      "pt": "Abaneque seu parceiro devagar com um leque, sem tirar os olhos. Deixe que ele adivinhe seu humor pelo ritmo da brisa e, se acertar, mude o compasso sorrindo.",
+      "zh_tw": "用折扇慢慢為對方扇風，眼神一直不離開，讓對方從風的輕重緩急裡猜你現在的心情，猜到了就笑著換個節奏。"
+    }
+  },
+  {
+    "id": "pq_fan_02",
+    "propKey": "fan",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": ["indoor", "playful"],
+    "texts": {
+      "zh": "用折扇遮住半张脸，只露出眼睛，停几秒再慢慢放下，让对方说说刚才看到的那个笑容是什么模样。",
+      "en": "Hide half your face behind the fan, showing only your eyes. Hold for a few seconds, then lower it slowly and have your partner describe the smile they just glimpsed.",
+      "es": "Esconde medio rostro tras el abanico, dejando ver solo los ojos. Espera unos segundos y bájalo despacio para que tu pareja describa la sonrisa que apenas vio.",
+      "fr": "Cache la moitié de ton visage derrière l'éventail, ne laissant que tes yeux. Attends quelques secondes, puis baisse-le lentement et fais décrire à ton partenaire le sourire qu'il a entraperçu.",
+      "ja": "扇子で顔の半分を隠し、目だけを見せます。数秒待ってからゆっくり下ろし、さっき見えた笑顔を相手に言葉にしてもらいましょう。",
+      "ko": "부채로 얼굴 절반을 가리고 눈만 보이게 하세요. 몇 초 기다렸다가 천천히 내리며, 방금 본 미소를 상대가 묘사해 보게 해요.",
+      "pt": "Esconda metade do rosto atrás do leque, deixando só os olhos. Espere alguns segundos, baixe devagar e peça que seu parceiro descreva o sorriso que entreviu.",
+      "zh_tw": "用折扇遮住半張臉，只露出眼睛，停幾秒再慢慢放下，讓對方說說剛才看到的那個笑容是什麼模樣。"
+    }
+  },
+  {
+    "id": "pq_fan_03",
+    "propKey": "fan",
+    "tier": 1,
+    "durationSec": 60,
+    "tags": ["indoor", "playful"],
+    "texts": {
+      "zh": "一边轻轻摇扇，一边讲起你们某个温暖的夜晚，从第一阵风讲到最后的拥抱，让对方接着补上你忘记的细节。",
+      "en": "As you gently flutter the fan, tell the story of a warm evening you shared, from the first breeze to the final embrace, and let your partner fill in the details you forgot.",
+      "es": "Mientras agitas suavemente el abanico, cuenta una cálida noche que compartieron, desde la primera brisa hasta el último abrazo, y deja que tu pareja complete los detalles que olvidaste.",
+      "fr": "En agitant doucement l'éventail, raconte une soirée chaleureuse partagée, de la première brise au dernier câlin, et laisse ton partenaire compléter les détails que tu as oubliés.",
+      "ja": "扇子を軽く揺らしながら、初めての風から最後の抱擁まで、二人の温かい夜の記憶を語ります。忘れた細部は相手に補ってもらいましょう。",
+      "ko": "부채를 살랑이며 함께 보낸 따뜻한 밤 이야기를 해 주세요. 첫 바람부터 마지막 포옹까지, 잊어버린 디테일은 상대가 채워 주게 하세요.",
+      "pt": "Enquanto agita suavemente o leque, conte uma noite quente que viveram juntos, da primeira brisa ao último abraço, e deixe seu parceiro completar os detalhes que você esqueceu.",
+      "zh_tw": "一邊輕輕搖扇，一邊講起你們某個溫暖的夜晚，從第一陣風講到最後的擁抱，讓對方接著補上你忘記的細節。"
+    }
+  },
+  {
+    "id": "pq_fan_04",
+    "propKey": "fan",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": ["indoor", "eye_contact", "playful"],
+    "texts": {
+      "zh": "两人各拿一把折扇，不用说话，看着对方的动作把开合的节奏慢慢同步，看你们多久能像照镜子一样一致。",
+      "en": "Each of you holds a fan. Without speaking, watch each other and slowly sync the rhythm of opening and closing, seeing how long until you move like a mirror.",
+      "es": "Cada uno sostiene un abanico. Sin hablar, obsérvense y sincronicen despacio el ritmo de abrir y cerrar; vean cuándo se mueven como un espejo.",
+      "fr": "Chacun tient un éventail. Sans parler, regardez-vous et synchronisez lentement le rythme de l'ouverture et de la fermeture, jusqu'à bouger comme un miroir.",
+      "ja": "二人とも扇子を持ち、言葉を交わさず相手の動きを見て、開けたり閉じたりするリズムをゆっくり合わせます。鏡のように揃うまで試しましょう。",
+      "ko": "각자 부채를 들고 말 없이 상대 동작을 보며 펼치고 접는 리듬을 천천히 맞춰 보세요. 거울처럼 움직일 때까지 얼마나 걸리는지 봐요.",
+      "pt": "Cada um segura um leque. Sem falar, observem-se e sincronizem devagar o ritmo de abrir e fechar, até se moverem como um espelho.",
+      "zh_tw": "兩人各拿一把折扇，不用說話，看著對方的動作把開合的節奏慢慢同步，看你們多久能像照鏡子一樣一致。"
+    }
+  },
+  {
+    "id": "pq_fan_05",
+    "propKey": "fan",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": ["indoor", "eye_contact"],
+    "texts": {
+      "zh": "在对方眼前把折扇开合几次，动作轻而稳，让对方数出你一共扇了几下，数对了就用扇尖轻轻点一下对方的手背。",
+      "en": "Open and close the fan a few times before your partner's eyes, smooth and light. Have them count the strokes, and if they're right, tap the back of their hand gently with the fan's tip.",
+      "es": "Abre y cierra el abanico unas veces ante los ojos de tu pareja, con movimientos suaves. Pídele que cuente los movimientos y, si acierta, toca suavemente el dorso de su mano con la punta.",
+      "fr": "Ouvre et ferme l'éventail quelques fois devant ton partenaire, d'un geste léger et sûr. Fais-lui compter les mouvements et, s'il a raison, touche doucement le dos de sa main avec la pointe.",
+      "ja": "相手の目の前で扇子を軽やかに数回開閉します。何回動かしたか当てさせ、正解なら扇の先で手の甲をそっとつまんでください。",
+      "ko": "상대 눈앞에서 부채를 가볍고 안정되게 몇 번 펼쳤다 접어요. 몇 번인지 세게 하고, 맞히면 부채 끝으로 손등을 살짝 톡 해 주세요.",
+      "pt": "Abra e feche o leque algumas vezes diante dos olhos do seu parceiro, com movimentos leves. Peça que ele conte e, se acertar, toque suavemente o dorso da mão com a ponta.",
+      "zh_tw": "在對方眼前把折扇開合幾次，動作輕而穩，讓對方數出你一共扇了幾下，數對了就用扇尖輕輕點一下對方的手背。"
+    }
+  },
+  {
+    "id": "pq_fan_06",
+    "propKey": "fan",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": ["indoor", "blindfold", "playful"],
+    "texts": {
+      "zh": "蒙住对方的眼睛，站在不同方向轻轻摇扇，让对方指出风从哪边来，每指对一次就换个方向再来，看能连续猜对几次。",
+      "en": "Blindfold your partner and stand in different spots, fluttering the fan gently. Have them point to where the breeze comes from, changing direction with each right answer to see how far the streak goes.",
+      "es": "Venda los ojos a tu pareja y colócate en distintos lugares agitando suavemente el abanico. Pídele que señale de dónde viene la brisa y cambia de sitio con cada acierto.",
+      "fr": "Bande les yeux de ton partenaire et place-toi à différents endroits en agitant doucement l'éventail. Fais-lui indiquer d'où vient la brise et change de place à chaque bonne réponse.",
+      "ja": "相手の目を隠し、場所を変えながら扇子でそっと風を送ります。風がどこから来るか指させ、当たるたびに方向を変えて記録を伸ばしましょう。",
+      "ko": "상대의 눈을 가리고 위치를 바꿔 가며 부채로 살짝 바람을 보내요. 바람이 어디서 오는지 가리키게 하고, 맞힐 때마다 방향을 바꿔 연속 기록에 도전해요.",
+      "pt": "Vende os olhos do seu parceiro e fique em lugares diferentes agitando o leque. Peça que ele aponte de onde vem a brisa e mude de lugar a cada acerto.",
+      "zh_tw": "矇住對方的眼睛，站在不同方向輕輕搖扇，讓對方指出風從哪邊來，每指對一次就換個方向再來，看能連續猜對幾次。"
+    }
+  },
+  {
+    "id": "pq_fan_07",
+    "propKey": "fan",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": ["indoor", "playful"],
+    "texts": {
+      "zh": "用扇子半遮着脸，只在缝隙里露出眼睛看对方，慢慢移动扇子，让对方一次只看到你的眉眼、鼻尖或唇角，猜你此刻在想什么。",
+      "en": "Half-hide behind the fan, letting only your eyes show through the gap. Move it slowly so your partner sees just your brows, the tip of your nose, or a corner of your lips, guessing what you're thinking.",
+      "es": "Escóndete a medias tras el abanico, dejando ver solo los ojos por la rendija. Muévelo despacio para que tu pareja vea solo tus cejas, la punta de la nariz o una comisura, y adivine qué piensas.",
+      "fr": "Cache-toi à moitié derrière l'éventail, ne laissant que tes yeux apparaître. Déplace-le lentement pour que ton partenaire ne voie que tes sourcils, le bout de ton nez ou un coin de ta bouche, et devine à quoi tu penses.",
+      "ja": "扇子で半分顔を隠し、隙間から目だけを見せます。ゆっくり動かして、眉元や鼻先、唇の端だけを見せ、今何を考えているか当てさせましょう。",
+      "ko": "부채로 얼굴을 반쯤 가리고 틈새로 눈만 보이게 하세요. 천천히 움직여 눈썹, 코끝, 입가만 보여 주며 지금 무슨 생각을 하는지 맞혀 보게 해요.",
+      "pt": "Esconda-se pela metade atrás do leque, deixando só os olhos aparecerem. Mova devagar para que seu parceiro veja só as sobrancelhas, a ponta do nariz ou um canto da boca, e adivinhe o que você pensa.",
+      "zh_tw": "用扇子半遮著臉，只在縫隙裡露出眼睛看對方，慢慢移動扇子，讓對方一次只看到你的眉眼、鼻尖或唇角，猜你此刻在想什麼。"
+    }
+  },
+  {
+    "id": "pq_fan_08",
+    "propKey": "fan",
+    "tier": 2,
+    "durationSec": 60,
+    "tags": ["indoor", "playful"],
+    "texts": {
+      "zh": "用摇扇的快慢当暗号，慢摇代表靠近一点，快摇代表就待在那里，让对方照着做，看你们能不能读懂彼此无声的邀请。",
+      "en": "Use the speed of your fanning as a secret signal, slow meaning come a little closer and fast meaning stay right there. Have your partner follow along and see if you can read each other's silent invitations.",
+      "es": "Usa la velocidad del abanico como señal: despacio significa acércate un poco, rápido significa quédate ahí. Que tu pareja obedezca y vean si se entienden sin palabras.",
+      "fr": "Utilise la vitesse de ton éventail comme signal : lent veut dire approche-toi un peu, rapide veut dire reste là. Fais suivre ton partenaire et voyez si vous vous comprenez sans mots.",
+      "ja": "扇ぐ速さを合図にします。ゆっくりなら少し近づいて、速くならそこにいて。相手に合わせてもらい、言葉のない招待が通じるか試しましょう。",
+      "ko": "부채질 속도를 신호로 써요. 느리게는 조금 가까이 와, 빠르게는 거기 그대로 있어. 상대가 따라 하게 하고 말 없는 초대가 통하는지 봐요.",
+      "pt": "Use a velocidade do leque como sinal, devagar quer dizer chegue um pouco mais perto e rápido quer dizer fique aí. Peça que seu parceiro siga e vejam se se entendem sem palavras.",
+      "zh_tw": "用搖扇的快慢當暗號，慢搖代表靠近一點，快搖代表就待在那裡，讓對方照著做，看你們能不能讀懂彼此無聲的邀請。"
+    }
+  },
+  {
+    "id": "pq_fan_09",
+    "propKey": "fan",
+    "tier": 2,
+    "durationSec": 60,
+    "tags": ["indoor", "blindfold", "playful"],
+    "texts": {
+      "zh": "在扇面上轻轻洒一点你喜欢的香水，蒙住对方的眼睛缓缓摇扇，让对方猜这是花香、果香还是木香，猜对了就再靠近一点摇。",
+      "en": "Sprinkle a little of your favorite perfume on the fan and, with your partner blindfolded, flutter it slowly. Have them guess floral, fruity, or woody, and if they're right, fan them from a little closer.",
+      "es": "Rocía un poco de tu perfume favorito en el abanico y, con tu pareja vendada, agítalo despacio. Que adivine si es floral, frutal o amaderado; si acierta, abanícalo desde más cerca.",
+      "fr": "Vaporise un peu de ton parfum préféré sur l'éventail et, les yeux de ton partenaire bandés, agite-le lentement. Fais-lui deviner : floral, fruité ou boisé ? S'il a raison, évente-le de plus près.",
+      "ja": "扇子に好きな香水を少しつけ、目隠しした相手にゆっくり風を送ります。花か果物か木か当てさせ、正解なら少し近づいて扇ぎましょう。",
+      "ko": "부채에 좋아하는 향수를 살짝 뿌리고, 눈을 가린 상대에게 천천히 바람을 보내요. 꽃·과일·나무 향 중 어느 것인지 맞히면 조금 더 가까이에서 부채질해요.",
+      "pt": "Borrife um pouco do seu perfume favorito no leque e, com seu parceiro vendado, agite devagar. Peça que adivinhe se é floral, frutado ou amadeirado; se acertar, abaneque mais perto.",
+      "zh_tw": "在扇面上輕輕灑一點你喜歡的香水，矇住對方的眼睛緩緩搖扇，讓對方猜這是花香、果香還是木香，猜對了就再靠近一點搖。"
+    }
+  },
+  {
+    "id": "pq_fan_10",
+    "propKey": "fan",
+    "tier": 2,
+    "durationSec": 60,
+    "tags": ["indoor", "playful"],
+    "texts": {
+      "zh": "用扇子把一缕发丝轻轻吹到一边，露出对方的侧脸，然后喂对方一颗莓果，让扇起的风和果实的甜一起留在这个动作里。",
+      "en": "Use the fan to gently blow a stray lock of hair aside, revealing your partner's profile, then feed them a berry, letting the breeze and the sweetness live in the same moment.",
+      "es": "Usa el abanico para apartar suavemente un mechón de cabello y descubrir el perfil de tu pareja; luego dale una baya para que la brisa y la dulzura compartan el instante.",
+      "fr": "Utilise l'éventail pour écarter doucement une mèche de cheveux et dévoiler le profil de ton partenaire, puis donne-lui une baie, pour que la brise et la douceur habitent le même geste.",
+      "ja": "扇子で髪の毛をそっと払い、相手の横顔を覗かせてから、ベリーを一口食べさせます。風と甘さが同じ瞬間に宿るように。",
+      "ko": "부채로 머리카락 한 올을 살짝 넘겨 상대의 옆모습을 드러내고, 베리를 먹여 주세요. 바람과 달콤함이 같은 순간에 머물게 해요.",
+      "pt": "Use o leque para afastar suavemente uma mecha de cabelo, revelando o perfil do seu parceiro, e então dê-lhe uma frutinha, deixando a brisa e a doçura viverem no mesmo gesto.",
+      "zh_tw": "用扇子把一縷髮絲輕輕吹到一邊，露出對方的側臉，然後餵對方一顆莓果，讓扇起的風和果實的甜一起留在這個動作裡。"
+    }
+  },
+  {
+    "id": "pq_fan_11",
+    "propKey": "fan",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "用扇子轻轻为对方扇着后颈，另一只手沿着肩膀缓缓落下，在皮肤微凉的地方印上一个吻，让风的温度停在唇边。",
+      "en": "Fan the back of your partner's neck gently while your other hand trails slowly down their shoulder, pressing a kiss where the skin has cooled, letting the breeze's temperature linger on your lips.",
+      "es": "Abanica suavemente la nuca de tu pareja mientras tu otra mano baja despacio por su hombro y deja un beso donde la piel se ha enfriado, guardando la frescura de la brisa en tus labios.",
+      "fr": "Évente doucement la nuque de ton partenaire pendant que ton autre main descend lentement le long de son épaule, pour poser un baiser là où la peau s'est rafraîchie, gardant la fraîcheur de la brise sur tes lèvres.",
+      "ja": "扇子で相手の首筋にそっと風を送りながら、もう片方の手を肩からゆっくり滑らせ、冷たい肌にキスをします。風の冷たさを唇に残して。",
+      "ko": "부채로 상대 목덜미에 살짝 바람을 보내며, 다른 손은 어깨를 따라 천천히 내려가 시원해진 피부에 입맞춤을 남겨요. 바람의 온도를 입술에 간직하세요.",
+      "pt": "Abaneque suavemente a nuca do seu parceiro enquanto a outra mão desce devagar pelo ombro, deixando um beijo onde a pele esfriou, guardando a frescura da brisa nos lábios.",
+      "zh_tw": "用扇子輕輕為對方扇著後頸，另一隻手沿著肩膀緩緩落下，在皮膚微涼的地方印上一個吻，讓風的溫度停在唇邊。"
+    }
+  },
+  {
+    "id": "pq_fan_12",
+    "propKey": "fan",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "physical_light", "playful"],
+    "texts": {
+      "zh": "用扇子遮住脸，只从扇骨间偷看，让对方慢慢凑近，从缝隙里寻找你的目光，等两张脸快贴上时才把扇子缓缓合上。",
+      "en": "Hide behind the fan and peek through the ribs, letting your partner lean closer and search for your gaze in the gaps. Only when your faces are nearly touching do you slowly close the fan.",
+      "es": "Escóndete tras el abanico y mira a hurtadillas entre las varillas; deja que tu pareja se acerque y busque tu mirada en los huecos. Cierra el abanico despacio solo cuando sus rostros casi se toquen.",
+      "fr": "Cache-toi derrière l'éventail et épie entre les montants, laisse ton partenaire se rapprocher et chercher ton regard dans les intervalles. Ne referme l'éventail que lorsque vos visages se frôlent presque.",
+      "ja": "扇子で顔を隠し、骨の間からそっと覗きます。相手が近づいて隙間から目を探すのを任せ、顔が触れそうになってからゆっくり扇を閉じましょう。",
+      "ko": "부채 뒤에 숨고 살대 사이로 훔쳐보며, 상대가 가까이 다가와 틈에서 눈빛을 찾게 하세요. 얼굴이 거의 닿을 때쯤에야 천천히 부채를 접어요.",
+      "pt": "Esconda-se atrás do leque e espreite entre as varetas, deixando seu parceiro chegar mais perto e procurar seu olhar nas frestas. Feche o leque devagar só quando os rostos quase se tocarem.",
+      "zh_tw": "用扇子遮住臉，只從扇骨間偷看，讓對方慢慢湊近，從縫隙裡尋找你的目光，等兩張臉快貼上時才把扇子緩緩合上。"
+    }
+  },
+  {
+    "id": "pq_fan_13",
+    "propKey": "fan",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "用扇骨沿着对方的小臂内侧轻轻划过，从手腕一路描到手肘，再在扇骨停下的地方落一个吻，问对方那条线是不是有点发烫。",
+      "en": "Trace the fan's rib along the inside of your partner's forearm, from wrist to elbow, then press a kiss where it stopped, asking if that line has grown warm beneath your touch.",
+      "es": "Desliza una varilla del abanico por el interior del antebrazo de tu pareja, de la muñeca al codo, y deja un beso donde se detuvo, preguntando si esa línea se ha calentado.",
+      "fr": "Fais glisser une monture de l'éventail sur l'intérieur de l'avant-bras de ton partenaire, du poignet au coude, puis dépose un baiser là où elle s'est arrêtée, en demandant si cette ligne est devenue chaude.",
+      "ja": "扇の骨を相手の腕の内側に沿って手首から肘までそっと滑らせ、止まった場所にキスをします。その線が熱くなっていないか尋ねてみましょう。",
+      "ko": "부채 살대를 상대 팔 안쪽에 대고 손목에서 팔꿈치까지 살짝 그은 뒤, 멈춘 자리에 입맞춤을 남겨요. 그 선이 뜨거워졌는지 물어보세요.",
+      "pt": "Deslize a vareta do leque pela parte interna do antebraço do seu parceiro, do pulso ao cotovelo, e deixe um beijo onde ela parou, perguntando se essa linha ficou quente.",
+      "zh_tw": "用扇骨沿著對方的小臂內側輕輕劃過，從手腕一路描到手肘，再在扇骨停下的地方落一個吻，問對方那條線是不是有點發燙。"
+    }
+  },
+  {
+    "id": "pq_fan_14",
+    "propKey": "fan",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "eye_contact", "physical_light"],
+    "texts": {
+      "zh": "把折扇完全打开，横在你们两张脸之间，近得能从扇面的缝隙里看见对方的眼睛，谁也不说话，就这样数着呼吸慢慢靠近。",
+      "en": "Open the fan fully and hold it between your two faces, close enough to see each other's eyes through the paper's sheen. Say nothing, just count each other's breaths and slowly draw nearer.",
+      "es": "Abre el abanico por completo y sostenlo entre sus dos rostros, tan cerca que puedan verse los ojos a través del papel. No digan nada: solo cuenten las respiraciones y acérquense despacio.",
+      "fr": "Ouvre entièrement l'éventail et tiens-le entre vos deux visages, assez près pour voir vos yeux à travers le papier. Ne dites rien : comptez vos respirations et rapprochez-vous lentement.",
+      "ja": "扇子を大きく開いて二人の顔の間にかざします。紙越しに目が見えるほど近づき、言葉を交わさず呼吸を数えながらゆっくり寄り添いましょう。",
+      "ko": "부채를 완전히 펼쳐 두 얼굴 사이에 세워요. 종이 너머로 눈이 보일 만큼 가까이에서, 말 없이 서로의 숨을 세며 천천히 가까워지세요.",
+      "pt": "Abra o leque por completo e segure-o entre os dois rostos, perto o bastante para ver os olhos através do papel. Não digam nada, apenas contem as respirações e aproxime-se devagar.",
+      "zh_tw": "把折扇完全打開，橫在你們兩張臉之間，近得能從扇面的縫隙裡看見對方的眼睛，誰也不說話，就這樣數著呼吸慢慢靠近。"
+    }
+  },
+  {
+    "id": "pq_fan_15",
+    "propKey": "fan",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "想起这把折扇是何时送的，一边讲当时的情景，一边用扇沿轻轻扫过对方裸露的手腕，讲到动情处停下，把手指覆上去。",
+      "en": "Remember when you gave this fan, and tell the story as the fan's edge lightly sweeps your partner's bare wrist. When the memory turns tender, stop and lay your fingers over that spot.",
+      "es": "Recuerda cuándo regalaste este abanico y cuéntalo mientras su borde roza suavemente la muñeca desnuda de tu pareja. Cuando el recuerdo se vuelva tierno, detente y cubre ese lugar con tus dedos.",
+      "fr": "Souviens-toi du moment où tu as offert cet éventail et raconte-le pendant que son bord effleure le poignet nu de ton partenaire. Quand le souvenir devient tendre, arrête-toi et pose tes doigts à cet endroit.",
+      "ja": "この扇子を贈った頃を思い出し、その時の様子を話しながら、扇の縁で相手の素の手首をそっと撫でます。話が佳境になったら止め、指を重ねましょう。",
+      "ko": "이 부채를 선물했던 때를 떠올려 이야기하며, 부채 끝으로 상대의 드러난 손목을 살짝 쓸어요. 추억이 다정해지면 멈추고 그 자리에 손가락을 포개 주세요.",
+      "pt": "Lembre-se de quando deu este leque e conte a história enquanto a borda roça de leve o pulso nu do seu parceiro. Quando a lembrança ficar terna, pare e cubra o lugar com os dedos.",
+      "zh_tw": "想起這把折扇是何時送的，一邊講當時的情景，一邊用扇沿輕輕掃過對方裸露的手腕，講到動情處停下，把手指覆上去。"
+    }
+  },
+  {
+    "id": "pq_fan_16",
+    "propKey": "fan",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "用扇子缓缓扇着，凑在对方耳边说一句只属于今晚的话，说完把扇子合上，就着这个动作把唇贴过去，让那句话落成一个吻。",
+      "en": "Fan slowly, then lean close and whisper a line meant only for tonight. As you close the fan, let your lips follow and turn that sentence into a kiss.",
+      "es": "Abanica despacio, acércate al oído y susurra una frase que solo sea de esta noche. Al cerrar el abanico, deja que tus labios la sigan y conviertan esa frase en un beso.",
+      "fr": "Évente lentement, puis penche-toi à l'oreille et murmure une phrase réservée à ce soir. En refermant l'éventail, laisse tes lèvres la suivre et transformer cette phrase en baiser.",
+      "ja": "ゆっくり扇ぎながら、相手の耳元で今夜だけの一言をささやきます。扇を閉じるその動きに唇を重ね、その言葉をキスに変えましょう。",
+      "ko": "천천히 부채질하다가 상대 귓가에 오늘 밤만의 한마디를 속삭여요. 부채를 접는 그 순간 입술을 포개어 그 말을 입맞춤으로 바꿔 주세요.",
+      "pt": "Abaneque devagar, chegue perto do ouvido e sussurre uma frase só desta noite. Ao fechar o leque, deixe seus lábios acompanharem e transformarem essa frase em um beijo.",
+      "zh_tw": "用扇子緩緩扇著，湊在對方耳邊說一句只屬於今晚的話，說完把扇子合上，就著這個動作把唇貼過去，讓那句話落成一個吻。"
+    }
+  },
+  {
+    "id": "pq_fan_17",
+    "propKey": "fan",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "physical_light", "playful"],
+    "texts": {
+      "zh": "轻轻摇着扇子拉对方转一个小小的圈，停下时扇子正对着彼此，在扇面落下的节拍里交换一个吻，再接着转下一圈。",
+      "en": "Fluttering the fan, draw your partner into a small turn. When you stop, the fan faces you both, and on the beat of its lowering you trade a kiss before turning again.",
+      "es": "Agitando el abanico, haz girar a tu pareja en un pequeño círculo. Al deteneros, el abanico os mira a ambos y, al compás de su caída, intercambien un beso antes de girar otra vez.",
+      "fr": "En agitant l'éventail, fais tourner ton partenaire dans un petit cercle. Quand vous vous arrêtez, l'éventail fait face à vous deux et, au rythme de sa retombée, échangez un baiser avant de tourner encore.",
+      "ja": "扇子を揺らしながら相手を小さく回します。止まったとき扇が二人を向き、扇が下がる拍子にキスを交わして、また次の輪へ。",
+      "ko": "부채를 살랑이며 상대를 작게 한 바퀴 돌려요. 멈추면 부채가 두 사람을 마주 보고, 부채가 내려오는 박자에 입맞춤을 나눈 뒤 다시 돌아요.",
+      "pt": "Agitando o leque, gire seu parceiro num pequeno círculo. Ao parar, o leque olha para os dois e, no compasso de sua queda, troquem um beijo antes de girar de novo.",
+      "zh_tw": "輕輕搖著扇子拉對方轉一個小小的圈，停下時扇子正對著彼此，在扇面落下的節拍裡交換一個吻，再接著轉下一圈。"
+    }
+  },
+  {
+    "id": "pq_fan_18",
+    "propKey": "fan",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "blindfold", "physical_light"],
+    "texts": {
+      "zh": "蒙住眼睛，让对方在你耳边不定时地轻轻摇扇，你猜风什么时候停下；每猜中一次，就得到对方一个落在唇上的吻当作奖励。",
+      "en": "Blindfolded, have your partner flutter the fan near your ear at random moments and guess when the breeze stops. Each right guess earns a kiss on your lips as a reward.",
+      "es": "Con los ojos vendados, deja que tu pareja agite el abanico junto a tu oído cuando quiera y adivina cuándo cesa la brisa. Cada acierto merece un beso en los labios como recompensa.",
+      "fr": "Les yeux bandés, fais agiter l'éventail près de ton oreille à des moments imprévisibles et devine quand la brise s'arrête. Chaque bonne réponse mérite un baiser sur les lèvres.",
+      "ja": "目隠しをして、相手が耳元で不定期に扇ぐ風がいつ止まるか当てます。正中したら唇にキスのご褒美を。",
+      "ko": "눈을 가리고 상대가 귓가에서 불규칙하게 부채질하는 바람이 언제 멈추는지 맞혀 보세요. 맞힐 때마다 입술에 입맞춤을 선물해요.",
+      "pt": "De olhos vendados, peça que seu parceiro agite o leque perto do seu ouvido em momentos aleatórios e adivinhe quando a brisa para. Cada acerto ganha um beijo nos lábios como recompensa.",
+      "zh_tw": "矇住眼睛，讓對方在你耳邊不定時地輕輕搖扇，你猜風什麼時候停下；每猜中一次，就得到對方一個落在唇上的吻當作獎勵。"
+    }
+  },
+  {
+    "id": "pq_fan_19",
+    "propKey": "fan",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "用扇沿从对方的肩膀一路轻轻描到手腕，像画出一条看不见的小路，然后放下扇子，用嘴唇沿着同一条路慢慢走一遍。",
+      "en": "Trace the fan's edge from your partner's shoulder down to the wrist, drawing an invisible little path. Then set the fan aside and let your lips travel the same route, slowly.",
+      "es": "Desliza el borde del abanico desde el hombro de tu pareja hasta la muñeca, dibujando un sendero invisible. Luego deja el abanico y deja que tus labios recorran la misma ruta, despacio.",
+      "fr": "Fais glisser le bord de l'éventail de l'épaule de ton partenaire jusqu'au poignet, traçant un petit chemin invisible. Puis pose l'éventail et laisse tes lèvres suivre le même trajet, lentement.",
+      "ja": "扇の縁で相手の肩から手首へと見えない小道を描きます。そして扇を置き、唇で同じ道をゆっくり辿っていきましょう。",
+      "ko": "부채 끝으로 상대 어깨에서 손목까지 보이지 않는 작은 길을 그려요. 그리고 부채를 내려놓고 입술로 같은 길을 천천히 따라가 주세요.",
+      "pt": "Deslize a borda do leque do ombro do seu parceiro até o pulso, desenhando um caminho invisível. Depois deixe o leque de lado e deixe seus lábios percorrerem o mesmo trajeto, devagar.",
+      "zh_tw": "用扇沿從對方的肩膀一路輕輕描到手腕，像畫出一條看不見的小路，然後放下扇子，用嘴唇沿著同一條路慢慢走一遍。"
+    }
+  },
+  {
+    "id": "pq_fan_20",
+    "propKey": "fan",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "physical_light", "eye_contact"],
+    "texts": {
+      "zh": "合上折扇，把它轻轻放在一边，在温暖夜色的余韵里看着对方的眼睛，用一个长长的吻，替今晚所有的风和停顿画上句点。",
+      "en": "Close the fan and set it gently aside. In the afterglow of the warm night, look into your partner's eyes and let one long kiss put a period to all the breezes and pauses of this evening.",
+      "es": "Cierra el abanico y déjalo suavemente a un lado. En el resplandor de la cálida noche, mira a los ojos a tu pareja y deja que un beso largo ponga punto a todas las brisas y pausas de la velada.",
+      "fr": "Referme l'éventail et pose-le doucement sur le côté. Dans la lueur de cette soirée chaleureuse, regarde ton partenaire dans les yeux et laisse un long baiser ponctuer toutes les brises et les silences du soir.",
+      "ja": "扇子を閉じてそっと脇に置きます。温かい夜の名残の中、相手の目を見つめ、長いキスで今夜の風と間すべてに句点を打ちましょう。",
+      "ko": "부채를 접어 살짝 옆에 놓아요. 따뜻한 밤의 여운 속에서 상대 눈을 마주 보고, 긴 입맞춤으로 오늘 밤의 모든 바람과 멈춤에 마침표를 찍어 주세요.",
+      "pt": "Feche o leque e coloque-o suavemente de lado. No brilho da noite quente, olhe nos olhos do seu parceiro e deixe um beijo longo pontuar todas as brisas e pausas desta noite.",
+      "zh_tw": "合上折扇，把它輕輕放在一邊，在溫暖夜色的餘韻裡看著對方的眼睛，用一個長長的吻，替今晚所有的風和停頓畫上句點。"
+    }
+  }
+]

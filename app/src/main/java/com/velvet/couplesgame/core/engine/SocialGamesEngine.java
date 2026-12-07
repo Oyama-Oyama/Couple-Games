@@ -141,9 +141,14 @@ public class SocialGamesEngine {
         }
         int cap = Math.min(config.tierCap, Math.max(1, playerMaxTier));
         for (TaskCard card : allCards) {
-            if (card == null || card.tier > cap) continue;
+            if (card == null) continue;
+            // User-authored cards are not tied to this mode's heat/preference profile,
+            // otherwise they would never surface in the social games.
+            if (!card.isCustom) {
+                if (card.tier > cap) continue;
+                if (!matchesPreference(card)) continue;
+            }
             if (consentFilter != null && !consentFilter.isAllowed(card.tags)) continue;
-            if (!matchesPreference(card)) continue;
             result.add(card);
         }
         this.eligible = result;

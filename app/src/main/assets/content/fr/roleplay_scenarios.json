@@ -215,19 +215,19 @@
         {
           "actTitle": "Acte 1 · Se Rapprocher",
           "durationSec": 45,
-          "direction": "{lead} effleure doucement la joue et le poignet de {partner} sans jamais quitter son regard.",
+          "direction": "{partner} sèche doucement les cheveux et la nuque de {lead}, laissant ses doigts s'attarder deux battements de plus.",
           "whisperLine": "« Reste encore un peu plus près… ne pars pas ce soir. »"
         },
         {
           "actTitle": "Acte 2 · Souffle Taquin",
           "durationSec": 50,
-          "direction": "{lead} fait courir son souffle chaud sur l'oreille et le cou de {partner}, figé à 1 cm des lèvres.",
+          "direction": "Blottis sous le même plaid sur le canapé, {lead} glisse ses mains froides dans celles de {partner}, fronts presque collés.",
           "whisperLine": "« Tu rougis déjà… dis-moi à quoi tu penses. »"
         },
         {
           "actTitle": "Acte 3 · Doux Abandon",
           "durationSec": 55,
-          "direction": "{partner} attire {lead} contre soi pour un baiser lent et tendre à en perdre le souffle.",
+          "direction": "{partner} prend le visage de {lead} entre ses mains, hésite à un centimètre pendant trois battements, puis fond dans un baiser lent.",
           "whisperLine": "« Ce soir, tu ne m'échappes plus… »"
         }
       ]
@@ -248,19 +248,19 @@
         {
           "actTitle": "Acte 1 · Se Rapprocher",
           "durationSec": 45,
-          "direction": "{lead} effleure doucement la joue et le poignet de {partner} sans jamais quitter son regard.",
+          "direction": "{partner} fait glisser un verre sur le comptoir et effleure volontairement les doigts de {lead}, en soutenant son regard aussi longtemps que possible.",
           "whisperLine": "« Reste encore un peu plus près… ne pars pas ce soir. »"
         },
         {
           "actTitle": "Acte 2 · Souffle Taquin",
           "durationSec": 50,
-          "direction": "{lead} fait courir son souffle chaud sur l'oreille et le cou de {partner}, figé à 1 cm des lèvres.",
+          "direction": "{lead} se penche après une gorgée ; {partner} s'approche pour murmurer tout contre son oreille.",
           "whisperLine": "« Tu rougis déjà… dis-moi à quoi tu penses. »"
         },
         {
           "actTitle": "Acte 3 · Doux Abandon",
           "durationSec": 55,
-          "direction": "{partner} attire {lead} contre soi pour un baiser lent et tendre à en perdre le souffle.",
+          "direction": "On retourne l'enseigne sur « Fermé » ; {partner} attire {lead} par la taille pour un baiser chaud et interminable.",
           "whisperLine": "« Ce soir, tu ne m'échappes plus… »"
         }
       ]
@@ -281,19 +281,19 @@
         {
           "actTitle": "Acte 1 · Se Rapprocher",
           "durationSec": 45,
-          "direction": "{lead} effleure doucement la joue et le poignet de {partner} sans jamais quitter son regard.",
+          "direction": "{lead} tire {partner} par le poignet jusqu'à la porte de la chambre et pose un doigt sur ses lèvres.",
           "whisperLine": "« Reste encore un peu plus près… ne pars pas ce soir. »"
         },
         {
           "actTitle": "Acte 2 · Souffle Taquin",
           "durationSec": 50,
-          "direction": "{lead} fait courir son souffle chaud sur l'oreille et le cou de {partner}, figé à 1 cm des lèvres.",
+          "direction": "Comme si quelqu'un pouvait les entendre, ils échangent des baisers silencieux sur la mâchoire, les lobes et les lèvres en se tenant par la taille.",
           "whisperLine": "« Tu rougis déjà… dis-moi à quoi tu penses. »"
         },
         {
           "actTitle": "Acte 3 · Doux Abandon",
           "durationSec": 55,
-          "direction": "{partner} attire {lead} contre soi pour un baiser lent et tendre à en perdre le souffle.",
+          "direction": "{partner} embrasse doucement la lèvre inférieure de {lead} et lui murmure une promesse audacieuse pour le retour à la maison.",
           "whisperLine": "« Ce soir, tu ne m'échappes plus… »"
         }
       ]
@@ -314,19 +314,19 @@
         {
           "actTitle": "Acte 1 · Se Rapprocher",
           "durationSec": 45,
-          "direction": "{lead} effleure doucement la joue et le poignet de {partner} sans jamais quitter son regard.",
+          "direction": "{lead} incline doucement le menton de {partner} et ajuste une épaule, le regard intense et admiratif.",
           "whisperLine": "« Reste encore un peu plus près… ne pars pas ce soir. »"
         },
         {
           "actTitle": "Acte 2 · Souffle Taquin",
           "durationSec": 50,
-          "direction": "{lead} fait courir son souffle chaud sur l'oreille et le cou de {partner}, figé à 1 cm des lèvres.",
+          "direction": "{lead} suit la mâchoire, le cou et les épaules de {partner} du bout d'un doigt lent, sentant chaque frisson.",
           "whisperLine": "« Tu rougis déjà… dis-moi à quoi tu penses. »"
         },
         {
           "actTitle": "Acte 3 · Doux Abandon",
           "durationSec": 55,
-          "direction": "{partner} attire {lead} contre soi pour un baiser lent et tendre à en perdre le souffle.",
+          "direction": "{lead} embrasse chaque ligne qu'il vient de tracer, pour finir par un baiser lent et interminable sur les lèvres.",
           "whisperLine": "« Ce soir, tu ne m'échappes plus… »"
         }
       ]
@@ -339,7 +339,7 @@
         "clothing_dare",
         "indoor"
       ],
-      "title": "Derrière le Rideau de Velours",
+      "title": "Cabine d'Essayage en Velours",
       "subtitle": "Scénario guidé en 3 actes mêlant audace et tendresse",
       "leadRole": "Meneur",
       "partnerRole": "Complice",
@@ -347,19 +347,19 @@
         {
           "actTitle": "Acte 1 · Se Rapprocher",
           "durationSec": 45,
-          "direction": "{lead} effleure doucement la joue et le poignet de {partner} sans jamais quitter son regard.",
+          "direction": "{lead} se place derrière {partner} face au miroir, ajuste le col tout en murmurant tout près.",
           "whisperLine": "« Reste encore un peu plus près… ne pars pas ce soir. »"
         },
         {
           "actTitle": "Acte 2 · Souffle Taquin",
           "durationSec": 50,
-          "direction": "{lead} fait courir son souffle chaud sur l'oreille et le cou de {partner}, figé à 1 cm des lèvres.",
+          "direction": "{lead} défait lentement deux boutons ou fait glisser une bretelle, embrassant chaque centimètre de peau offerte.",
           "whisperLine": "« Tu rougis déjà… dis-moi à quoi tu penses. »"
         },
         {
           "actTitle": "Acte 3 · Doux Abandon",
           "durationSec": 55,
-          "direction": "{partner} attire {lead} contre soi pour un baiser lent et tendre à en perdre le souffle.",
+          "direction": "{partner} pivote dans les bras de {lead}, se perd dans son regard puis fond dans un baiser lent et interminable.",
           "whisperLine": "« Ce soir, tu ne m'échappes plus… »"
         }
       ]
@@ -380,19 +380,19 @@
         {
           "actTitle": "Acte 1 · Se Rapprocher",
           "durationSec": 45,
-          "direction": "{lead} effleure doucement la joue et le poignet de {partner} sans jamais quitter son regard.",
+          "direction": "{lead} bande doucement les yeux de {partner} et retient ses deux poignets, en murmurant la seule règle : dire « oui ».",
           "whisperLine": "« Reste encore un peu plus près… ne pars pas ce soir. »"
         },
         {
           "actTitle": "Acte 2 · Souffle Taquin",
           "durationSec": 50,
-          "direction": "{lead} fait courir son souffle chaud sur l'oreille et le cou de {partner}, figé à 1 cm des lèvres.",
+          "direction": "{lead} alterne le bout des doigts, un souffle chaud et des baisers doux et interminables sur l'oreille, le cou et la taille, en marquant 3 s à chaque frisson.",
           "whisperLine": "« Tu rougis déjà… dis-moi à quoi tu penses. »"
         },
         {
           "actTitle": "Acte 3 · Doux Abandon",
           "durationSec": 55,
-          "direction": "{partner} attire {lead} contre soi pour un baiser lent et tendre à en perdre le souffle.",
+          "direction": "{lead} retire le bandeau, prend le visage empourpré de {partner} entre ses mains et réclame un baiser profond et fondant.",
           "whisperLine": "« Ce soir, tu ne m'échappes plus… »"
         }
       ]
@@ -412,19 +412,19 @@
         {
           "actTitle": "Acte I · L'Étincelle",
           "durationSec": 45,
-          "direction": "{lead} rejoint {partner} à un tas de coussins moelleux, garde laissant tes lèvres à 1 cm entre chaque geste et murmure sur une pensée très coquine que tu as eue aujourd'hui.",
+          "direction": "{lead} rejoint {partner} à un tas de coussins moelleux, laissant tes lèvres à 1 cm entre chaque geste et murmure sur une pensée très coquine que tu as eue aujourd'hui.",
           "whisperLine": "« La lumière est si douce ce soir… laisse-moi m'approcher. »"
         },
         {
           "actTitle": "Acte II · Montée du Désir",
           "durationSec": 55,
-          "direction": "{lead} effleure le l'intérieur de l'avant-bras de {partner} avec des paumes chaudes glissant vers une étreinte soudaine tout doucement.",
+          "direction": "{lead} effleure l'intérieur de l'avant-bras de {partner} avec des paumes chaudes glissant vers une étreinte soudaine tout doucement.",
           "whisperLine": "« Ne détourne pas les yeux, sens-tu ton cœur accélérer ? »"
         },
         {
           "actTitle": "Acte III · Final de Minuit",
           "durationSec": 65,
-          "direction": "Enlacés à un tas de coussins moelleux, {lead} clôt la scène par caresse doucement sur l'intérieur de l'avant-bras.",
+          "direction": "Enlacés à un tas de coussins moelleux, {lead} clôt la scène en caressant doucement sur l'intérieur de l'avant-bras.",
           "whisperLine": "« J'aimerais suspendre le temps juste ici. »"
         }
       ]
@@ -444,7 +444,7 @@
         {
           "actTitle": "Acte I · L'Étincelle",
           "durationSec": 45,
-          "direction": "{lead} rejoint {partner} à derrière les rideaux légers, garde murmurant son surnom tout bas et murmure sur une pensée timide quand nos mains se frôlent.",
+          "direction": "{lead} rejoint {partner} derrière les rideaux légers, murmurant son surnom tout bas et murmure sur une pensée timide quand nos mains se frôlent.",
           "whisperLine": "« La lumière est si douce ce soir… laisse-moi m'approcher. »"
         },
         {
@@ -456,7 +456,7 @@
         {
           "actTitle": "Acte III · Final de Minuit",
           "durationSec": 65,
-          "direction": "Enlacés à derrière les rideaux légers, {lead} clôt la scène par sème des baisers plumes sur sur derrière l'oreille.",
+          "direction": "Enlacés derrière les rideaux légers, {lead} clôt la scène en semant des baisers plumes sur derrière l'oreille.",
           "whisperLine": "« J'aimerais suspendre le temps juste ici. »"
         }
       ]
@@ -476,19 +476,19 @@
         {
           "actTitle": "Acte I · L'Étincelle",
           "durationSec": 45,
-          "direction": "{lead} rejoint {partner} à devant la coiffeuse tamisée, garde gardant un sourire complice et murmure sur comment tu veux être touché(e) lumière éteinte.",
+          "direction": "{lead} rejoint {partner} devant la coiffeuse tamisée, gardant un sourire complice et murmure sur comment tu veux être touché(e) lumière éteinte.",
           "whisperLine": "« La lumière est si douce ce soir… laisse-moi m'approcher. »"
         },
         {
           "actTitle": "Acte II · Montée du Désir",
           "durationSec": 55,
-          "direction": "{lead} effleure le le bout du menton de {partner} avec une prise ferme sur les hanches suivie de doigts plumes tout doucement.",
+          "direction": "{lead} effleure le bout du menton de {partner} avec une prise ferme sur les hanches suivie de doigts plumes tout doucement.",
           "whisperLine": "« Ne détourne pas les yeux, sens-tu ton cœur accélérer ? »"
         },
         {
           "actTitle": "Acte III · Final de Minuit",
           "durationSec": 65,
-          "direction": "Enlacés à devant la coiffeuse tamisée, {lead} clôt la scène par masse chaudement sur le bout du menton.",
+          "direction": "Enlacés devant la coiffeuse tamisée, {lead} clôt la scène en massant chaudement sur le bout du menton.",
           "whisperLine": "« J'aimerais suspendre le temps juste ici. »"
         }
       ]
@@ -508,19 +508,19 @@
         {
           "actTitle": "Acte I · L'Étincelle",
           "durationSec": 45,
-          "direction": "{lead} rejoint {partner} à le mur de la chambre, garde restant dans un silence absolu et murmure sur l'endroit précis que tu brûles d'embrasser maintenant.",
+          "direction": "{lead} rejoint {partner} au mur de la chambre, restant dans un silence absolu et murmure sur l'endroit précis que tu brûles d'embrasser maintenant.",
           "whisperLine": "« La lumière est si douce ce soir… laisse-moi m'approcher. »"
         },
         {
           "actTitle": "Acte II · Montée du Désir",
           "durationSec": 55,
-          "direction": "{lead} effleure le la clavicule de {partner} avec un frôlement de nez suivi d'un baiser fondant tout doucement.",
+          "direction": "{lead} effleure la clavicule de {partner} avec un frôlement de nez suivi d'un baiser fondant tout doucement.",
           "whisperLine": "« Ne détourne pas les yeux, sens-tu ton cœur accélérer ? »"
         },
         {
           "actTitle": "Acte III · Final de Minuit",
           "durationSec": 65,
-          "direction": "Enlacés à le mur de la chambre, {lead} clôt la scène par fais courir un souffle tiède sur sur la clavicule.",
+          "direction": "Enlacés au mur de la chambre, {lead} clôt la scène en faisant courir un souffle tiède sur la clavicule.",
           "whisperLine": "« J'aimerais suspendre le temps juste ici. »"
         }
       ]
@@ -540,7 +540,7 @@
         {
           "actTitle": "Acte I · L'Étincelle",
           "durationSec": 45,
-          "direction": "{lead} rejoint {partner} à le bord du lit, garde laissant tes lèvres à 1 cm entre chaque geste et murmure sur ton détail préféré quand je t'embrasse.",
+          "direction": "{lead} rejoint {partner} au bord du lit, laissant tes lèvres à 1 cm entre chaque geste et murmure sur ton détail préféré quand je t'embrasse.",
           "whisperLine": "« La lumière est si douce ce soir… laisse-moi m'approcher. »"
         },
         {
@@ -552,7 +552,7 @@
         {
           "actTitle": "Acte III · Final de Minuit",
           "durationSec": 65,
-          "direction": "Enlacés à le bord du lit, {lead} clôt la scène par fais courir un souffle chaud sur sur les phalanges et le pouce.",
+          "direction": "Enlacés au bord du lit, {lead} clôt la scène en faisant courir un souffle chaud sur les phalanges et le pouce.",
           "whisperLine": "« J'aimerais suspendre le temps juste ici. »"
         }
       ]
@@ -572,19 +572,19 @@
         {
           "actTitle": "Acte I · L'Étincelle",
           "durationSec": 45,
-          "direction": "{lead} rejoint {partner} à devant le miroir, garde murmurant son surnom tout bas et murmure sur la seconde précise où tu as perdu tout calme ce soir.",
+          "direction": "{lead} rejoint {partner} devant le miroir, murmurant son surnom tout bas et murmure sur la seconde précise où tu as perdu tout calme ce soir.",
           "whisperLine": "« La lumière est si douce ce soir… laisse-moi m'approcher. »"
         },
         {
           "actTitle": "Acte II · Montée du Désir",
           "durationSec": 55,
-          "direction": "{lead} effleure le le cou de {partner} avec de légères griffures suivies de lèvres douces tout doucement.",
+          "direction": "{lead} effleure le cou de {partner} avec de légères griffures suivies de lèvres douces tout doucement.",
           "whisperLine": "« Ne détourne pas les yeux, sens-tu ton cœur accélérer ? »"
         },
         {
           "actTitle": "Acte III · Final de Minuit",
           "durationSec": 65,
-          "direction": "Enlacés à devant le miroir, {lead} clôt la scène par glisse tes paumes chaudes sur sur le cou.",
+          "direction": "Enlacés devant le miroir, {lead} clôt la scène en glissant tes paumes chaudes sur le cou.",
           "whisperLine": "« J'aimerais suspendre le temps juste ici. »"
         }
       ]
@@ -604,19 +604,19 @@
         {
           "actTitle": "Acte I · L'Étincelle",
           "durationSec": 45,
-          "direction": "{lead} rejoint {partner} à le coin du canapé, garde gardant un sourire complice et murmure sur un fantasme secret à réaliser avant l'aube.",
+          "direction": "{lead} rejoint {partner} au coin du canapé, gardant un sourire complice et murmure sur un fantasme secret à réaliser avant l'aube.",
           "whisperLine": "« La lumière est si douce ce soir… laisse-moi m'approcher. »"
         },
         {
           "actTitle": "Acte II · Montée du Désir",
           "durationSec": 55,
-          "direction": "{lead} effleure le la tempe et le front de {partner} avec souffle tiède aussitôt suivi de lèvres douces tout doucement.",
+          "direction": "{lead} effleure la tempe et le front de {partner} avec souffle tiède aussitôt suivi de lèvres douces tout doucement.",
           "whisperLine": "« Ne détourne pas les yeux, sens-tu ton cœur accélérer ? »"
         },
         {
           "actTitle": "Acte III · Final de Minuit",
           "durationSec": 65,
-          "direction": "Enlacés à le coin du canapé, {lead} clôt la scène par effleure du bout du nez sur la tempe et le front.",
+          "direction": "Enlacés au coin du canapé, {lead} clôt la scène en effleurant du bout du nez sur la tempe et le front.",
           "whisperLine": "« J'aimerais suspendre le temps juste ici. »"
         }
       ]
@@ -636,19 +636,19 @@
         {
           "actTitle": "Acte I · L'Étincelle",
           "durationSec": 45,
-          "direction": "{lead} rejoint {partner} à le comptoir de la cuisine, garde restant dans un silence absolu et murmure sur le premier compliment en me regardant maintenant.",
+          "direction": "{lead} rejoint {partner} au comptoir de la cuisine, restant dans un silence absolu et murmure sur le premier compliment en me regardant maintenant.",
           "whisperLine": "« La lumière est si douce ce soir… laisse-moi m'approcher. »"
         },
         {
           "actTitle": "Acte II · Montée du Désir",
           "durationSec": 55,
-          "direction": "{lead} effleure le le coin des lèvres de {partner} avec un mordillement taquin aussitôt apaisé par une la chaleur du souffle lente tout doucement.",
+          "direction": "{lead} effleure le coin des lèvres de {partner} avec un mordillement taquin aussitôt apaisé par une chaleur de souffle lente tout doucement.",
           "whisperLine": "« Ne détourne pas les yeux, sens-tu ton cœur accélérer ? »"
         },
         {
           "actTitle": "Acte III · Final de Minuit",
           "durationSec": 65,
-          "direction": "Enlacés à le comptoir de la cuisine, {lead} clôt la scène par dépose des baisers lents sur sur le coin des lèvres.",
+          "direction": "Enlacés au comptoir de la cuisine, {lead} clôt la scène en déposant des baisers lents sur le coin des lèvres.",
           "whisperLine": "« J'aimerais suspendre le temps juste ici. »"
         }
       ]
@@ -668,7 +668,7 @@
         {
           "actTitle": "Acte I · L'Étincelle",
           "durationSec": 45,
-          "direction": "{lead} rejoint {partner} à l'encadrement d'une porte sombre, garde laissant tes lèvres à 1 cm entre chaque geste et murmure sur un petit détail chez moi qui te fait encore rougir.",
+          "direction": "{lead} rejoint {partner} à l'encadrement d'une porte sombre, laissant tes lèvres à 1 cm entre chaque geste et murmure sur un petit détail chez moi qui te fait encore rougir.",
           "whisperLine": "« La lumière est si douce ce soir… laisse-moi m'approcher. »"
         },
         {
@@ -680,7 +680,7 @@
         {
           "actTitle": "Acte III · Final de Minuit",
           "durationSec": 65,
-          "direction": "Enlacés à l'encadrement d'une porte sombre, {lead} clôt la scène par trace de lents cercles chauds sur sur les omoplates.",
+          "direction": "Enlacés à l'encadrement d'une porte sombre, {lead} clôt la scène en traçant de lents cercles chauds sur les omoplates.",
           "whisperLine": "« J'aimerais suspendre le temps juste ici. »"
         }
       ]
@@ -693,7 +693,7 @@
         "physical_light"
       ],
       "title": "Scène Privée · un van face à la mer la nuit",
-      "subtitle": "Un jeu complice autour de réserver une suite penthouse sous de faux noms à le pied du lit",
+      "subtitle": "Un jeu complice autour de réserver une suite penthouse sous de faux noms au pied du lit",
       "leadRole": "Meneur",
       "partnerRole": "Partenaire",
       "acts": [
@@ -706,13 +706,13 @@
         {
           "actTitle": "Acte II · Montée du Désir",
           "durationSec": 55,
-          "direction": "{lead} suit « alterne caresses de plume et pression ferme », glissant en glisse tes paumes chaudes sur de derrière l'oreille à le contour de l'oreille.",
+          "direction": "{lead} suit « alterne caresses de plume et pression ferme », glissant en glisse tes paumes chaudes sur derrière l'oreille au contour de l'oreille.",
           "whisperLine": "« Plus tu restes sage, plus j'ai envie de te taquiner. »"
         },
         {
           "actTitle": "Acte III · Final de Minuit",
           "durationSec": 65,
-          "direction": "{partner} reprend l'avantage à le pied du lit et fait monter la fièvre avec de légères griffures suivies de lèvres douces.",
+          "direction": "{partner} reprend l'avantage au pied du lit et fait monter la fièvre avec de légères griffures suivies de lèvres douces.",
           "whisperLine": "« À mon tour : laisse-toi guider par mon souffle. »"
         }
       ]
@@ -738,7 +738,7 @@
         {
           "actTitle": "Acte II · Montée du Désir",
           "durationSec": 55,
-          "direction": "{lead} suit « murmure son prénom avant chaque nouvelle zone », glissant en effleure du bout du nez de les côtes à le poignet intérieur.",
+          "direction": "{lead} suit « murmure son prénom avant chaque nouvelle zone », glissant en effleure du bout du nez des côtes au poignet intérieur.",
           "whisperLine": "« Plus tu restes sage, plus j'ai envie de te taquiner. »"
         },
         {
@@ -757,7 +757,7 @@
         "physical_light"
       ],
       "title": "Scène Privée · un bar d'hôtel feutré",
-      "subtitle": "Un jeu complice autour de réserver une suite penthouse sous de faux noms à devant le miroir du dressing",
+      "subtitle": "Un jeu complice autour de réserver une suite penthouse sous de faux noms devant le miroir du dressing",
       "leadRole": "Meneur",
       "partnerRole": "Partenaire",
       "acts": [
@@ -770,13 +770,13 @@
         {
           "actTitle": "Acte II · Montée du Désir",
           "durationSec": 55,
-          "direction": "{lead} suit « alterne caresses de plume et pression ferme », glissant en dépose des baisers lents sur de le creux de la gorge à la paume et les doigts.",
+          "direction": "{lead} suit « alterne caresses de plume et pression ferme », glissant en dépose des baisers lents sur du creux de la gorge à la paume et les doigts.",
           "whisperLine": "« Plus tu restes sage, plus j'ai envie de te taquiner. »"
         },
         {
           "actTitle": "Acte III · Final de Minuit",
           "durationSec": 65,
-          "direction": "{partner} reprend l'avantage à devant le miroir du dressing et fait monter la fièvre avec un mordillement taquin aussitôt apaisé par une la chaleur du souffle lente.",
+          "direction": "{partner} reprend l'avantage devant le miroir du dressing et fait monter la fièvre avec un mordillement taquin aussitôt apaisé par une chaleur de souffle lente.",
           "whisperLine": "« À mon tour : laisse-toi guider par mon souffle. »"
         }
       ]
@@ -802,7 +802,7 @@
         {
           "actTitle": "Acte II · Montée du Désir",
           "durationSec": 55,
-          "direction": "{lead} suit « murmure son prénom avant chaque nouvelle zone », glissant en trace de lents cercles chauds sur de le bas du dos à l'intérieur de l'avant-bras.",
+          "direction": "{lead} suit « murmure son prénom avant chaque nouvelle zone », glissant en trace de lents cercles chauds sur du bas du dos à l'intérieur de l'avant-bras.",
           "whisperLine": "« Plus tu restes sage, plus j'ai envie de te taquiner. »"
         },
         {
@@ -821,7 +821,7 @@
         "physical_light"
       ],
       "title": "Scène Privée · un bain chaud aux bougies",
-      "subtitle": "Un jeu complice autour de réserver une suite penthouse sous de faux noms à derrière les rideaux légers",
+      "subtitle": "Un jeu complice autour de réserver une suite penthouse sous de faux noms derrière les rideaux légers",
       "leadRole": "Meneur",
       "partnerRole": "Partenaire",
       "acts": [
@@ -834,13 +834,13 @@
         {
           "actTitle": "Acte II · Montée du Désir",
           "durationSec": 55,
-          "direction": "{lead} suit « alterne caresses de plume et pression ferme », glissant en effleure du bout des doigts de la clavicule à derrière l'oreille.",
+          "direction": "{lead} suit « alterne caresses de plume et pression ferme », glissant en effleure du bout des doigts de la clavicule derrière l'oreille.",
           "whisperLine": "« Plus tu restes sage, plus j'ai envie de te taquiner. »"
         },
         {
           "actTitle": "Acte III · Final de Minuit",
           "durationSec": 65,
-          "direction": "{partner} reprend l'avantage à derrière les rideaux légers et fait monter la fièvre avec un souffle frais suivi aussitôt de baisers humides et brûlants.",
+          "direction": "{partner} reprend l'avantage derrière les rideaux légers et fait monter la fièvre avec un souffle frais suivi aussitôt de baisers humides et brûlants.",
           "whisperLine": "« À mon tour : laisse-toi guider par mon souffle. »"
         }
       ]
@@ -853,7 +853,7 @@
         "physical_light"
       ],
       "title": "Scène Privée · un lit sous les toits sous la pluie",
-      "subtitle": "Un jeu complice autour de réserver une suite penthouse sous de faux noms à devant la coiffeuse tamisée",
+      "subtitle": "Un jeu complice autour de réserver une suite penthouse sous de faux noms devant la coiffeuse tamisée",
       "leadRole": "Meneur",
       "partnerRole": "Partenaire",
       "acts": [
@@ -866,13 +866,13 @@
         {
           "actTitle": "Acte II · Montée du Désir",
           "durationSec": 55,
-          "direction": "{lead} suit « murmure son prénom avant chaque nouvelle zone », glissant en frôle timidement des lèvres de le pouls du poignet à le bout du menton.",
+          "direction": "{lead} suit « murmure son prénom avant chaque nouvelle zone », glissant en frôle timidement des lèvres du pouls du poignet au bout du menton.",
           "whisperLine": "« Plus tu restes sage, plus j'ai envie de te taquiner. »"
         },
         {
           "actTitle": "Acte III · Final de Minuit",
           "durationSec": 65,
-          "direction": "{partner} reprend l'avantage à devant la coiffeuse tamisée et fait monter la fièvre avec deux petit défi légères suivies de baisers longs et profonds.",
+          "direction": "{partner} reprend l'avantage devant la coiffeuse tamisée et fait monter la fièvre avec deux petits défis légers suivies de baisers longs et profonds.",
           "whisperLine": "« À mon tour : laisse-toi guider par mon souffle. »"
         }
       ]
@@ -885,7 +885,7 @@
         "physical_light"
       ],
       "title": "Scène Privée · un balcon face à la mer la nuit",
-      "subtitle": "Un jeu complice autour de réserver une suite penthouse sous de faux noms à le mur de la chambre",
+      "subtitle": "Un jeu complice autour de réserver une suite penthouse sous de faux noms au mur de la chambre",
       "leadRole": "Meneur",
       "partnerRole": "Partenaire",
       "acts": [
@@ -898,13 +898,13 @@
         {
           "actTitle": "Acte II · Montée du Désir",
           "durationSec": 55,
-          "direction": "{lead} suit « alterne caresses de plume et pression ferme », glissant en frôle longuement des lèvres de les omoplates à la clavicule.",
+          "direction": "{lead} suit « alterne caresses de plume et pression ferme », glissant en frôle longuement des lèvres des omoplates à la clavicule.",
           "whisperLine": "« Plus tu restes sage, plus j'ai envie de te taquiner. »"
         },
         {
           "actTitle": "Acte III · Final de Minuit",
           "durationSec": 65,
-          "direction": "{partner} reprend l'avantage à le mur de la chambre et fait monter la fièvre avec doigts dans les cheveux t'attirant tout près.",
+          "direction": "{partner} reprend l'avantage au mur de la chambre et fait monter la fièvre avec doigts dans les cheveux t'attirant tout près.",
           "whisperLine": "« À mon tour : laisse-toi guider par mon souffle. »"
         }
       ]
@@ -917,7 +917,7 @@
         "physical_light"
       ],
       "title": "Scène Privée · un club de jazz secret",
-      "subtitle": "Un jeu complice autour de réserver une suite penthouse sous de faux noms à le bord du lit",
+      "subtitle": "Un jeu complice autour de réserver une suite penthouse sous de faux noms au bord du lit",
       "leadRole": "Meneur",
       "partnerRole": "Partenaire",
       "acts": [
@@ -930,13 +930,13 @@
         {
           "actTitle": "Acte II · Montée du Désir",
           "durationSec": 55,
-          "direction": "{lead} suit « murmure son prénom avant chaque nouvelle zone », glissant en caresse doucement de la nuque à les phalanges et le pouce.",
+          "direction": "{lead} suit « murmure son prénom avant chaque nouvelle zone », glissant en caresse doucement de la nuque aux phalanges et le pouce.",
           "whisperLine": "« Plus tu restes sage, plus j'ai envie de te taquiner. »"
         },
         {
           "actTitle": "Acte III · Final de Minuit",
           "durationSec": 65,
-          "direction": "{partner} reprend l'avantage à le bord du lit et fait monter la fièvre avec des paumes chaudes glissant vers une étreinte soudaine.",
+          "direction": "{partner} reprend l'avantage au bord du lit et fait monter la fièvre avec des paumes chaudes glissant vers une étreinte soudaine.",
           "whisperLine": "« À mon tour : laisse-toi guider par mon souffle. »"
         }
       ]
@@ -949,7 +949,7 @@
         "physical_light"
       ],
       "title": "Scène Privée · une cour secrète sous les étoiles",
-      "subtitle": "Un jeu complice autour de réserver une suite penthouse sous de faux noms à devant le miroir",
+      "subtitle": "Un jeu complice autour de réserver une suite penthouse sous de faux noms devant le miroir",
       "leadRole": "Meneur",
       "partnerRole": "Partenaire",
       "acts": [
@@ -962,13 +962,13 @@
         {
           "actTitle": "Acte II · Montée du Désir",
           "durationSec": 55,
-          "direction": "{lead} suit « alterne caresses de plume et pression ferme », glissant en sème des baisers plumes sur de derrière l'oreille à le cou.",
+          "direction": "{lead} suit « alterne caresses de plume et pression ferme », glissant en sème des baisers plumes sur derrière l'oreille au cou.",
           "whisperLine": "« Plus tu restes sage, plus j'ai envie de te taquiner. »"
         },
         {
           "actTitle": "Acte III · Final de Minuit",
           "durationSec": 65,
-          "direction": "{partner} reprend l'avantage à devant le miroir et fait monter la fièvre avec paumes chaudes sur le tissu glissant vers la peau.",
+          "direction": "{partner} reprend l'avantage devant le miroir et fait monter la fièvre avec paumes chaudes sur le tissu glissant vers la peau.",
           "whisperLine": "« À mon tour : laisse-toi guider par mon souffle. »"
         }
       ]
@@ -988,19 +988,19 @@
         {
           "actTitle": "Acte I · L'Étincelle",
           "durationSec": 45,
-          "direction": "{lead} attire {partner} à le chevet sous lampe tamisée en chuchotant sur ce que tu désires dès qu'on éteint la lumière au creux de l'oreille.",
+          "direction": "{lead} attire {partner} au chevet sous lampe tamisée en chuchotant sur ce que tu désires dès qu'on éteint la lumière au creux de l'oreille.",
           "whisperLine": "« Inutile de jouer l'indifférence, ton souffle te trahit déjà. »"
         },
         {
           "actTitle": "Acte II · Montée du Désir",
           "durationSec": 55,
-          "direction": "{lead} alterne air brûlant et dépose des baisers ouverts et brûlants sur sur la colonne vertébrale selon « murmure son prénom avant chaque nouvelle zone ».",
+          "direction": "{lead} alterne air brûlant et dépose des baisers ouverts et brûlants sur la colonne vertébrale selon « murmure son prénom avant chaque nouvelle zone ».",
           "whisperLine": "« Avoue que cet endroit précis te fait craquer. »"
         },
         {
           "actTitle": "Acte III · Final de Minuit",
           "durationSec": 65,
-          "direction": "Collés à le chevet sous lampe tamisée, {lead} mène dépose des baisers ouverts et brûlants sur entre le pouls du poignet et la colonne vertébrale.",
+          "direction": "Collés au chevet sous lampe tamisée, {lead} mène dépose des baisers ouverts et brûlants sur entre le pouls du poignet et la colonne vertébrale.",
           "whisperLine": "« Ce soir on ne se retient plus, abandonne-toi. »"
         }
       ]
@@ -1058,13 +1058,13 @@
         {
           "actTitle": "Acte II · Montée du Désir",
           "durationSec": 55,
-          "direction": "{lead} alterne air brûlant et trace des sillons humides de ta la chaleur du souffle sur le cou selon « murmure son prénom avant chaque nouvelle zone ».",
+          "direction": "{lead} alterne air brûlant et trace des sillons humides avec ta chaleur de souffle sur le cou selon « murmure son prénom avant chaque nouvelle zone ».",
           "whisperLine": "« Avoue que cet endroit précis te fait craquer. »"
         },
         {
           "actTitle": "Acte III · Final de Minuit",
           "durationSec": 65,
-          "direction": "Collés à l'accoudoir du canapé, {lead} mène trace des sillons humides de ta la chaleur du souffle entre la nuque et le cou.",
+          "direction": "Collés à l'accoudoir du canapé, {lead} mène trace des sillons humides avec ta chaleur de souffle entre la nuque et le cou.",
           "whisperLine": "« Ce soir on ne se retient plus, abandonne-toi. »"
         }
       ]
@@ -1084,7 +1084,7 @@
         {
           "actTitle": "Acte I · L'Étincelle",
           "durationSec": 45,
-          "direction": "{lead} attire {partner} à le pied du lit en chuchotant sur l'étreinte que tu n'as jamais voulu lâcher au creux de l'oreille.",
+          "direction": "{lead} attire {partner} au pied du lit en chuchotant sur l'étreinte que tu n'as jamais voulu lâcher au creux de l'oreille.",
           "whisperLine": "« Inutile de jouer l'indifférence, ton souffle te trahit déjà. »"
         },
         {
@@ -1096,7 +1096,7 @@
         {
           "actTitle": "Acte III · Final de Minuit",
           "durationSec": 65,
-          "direction": "Collés à le pied du lit, {lead} mène mordille doucement entre derrière l'oreille et l'intérieur de la cuisse.",
+          "direction": "Collés au pied du lit, {lead} mène mordille doucement entre derrière l'oreille et l'intérieur de la cuisse.",
           "whisperLine": "« Ce soir on ne se retient plus, abandonne-toi. »"
         }
       ]
@@ -1148,7 +1148,7 @@
         {
           "actTitle": "Acte I · L'Étincelle",
           "durationSec": 45,
-          "direction": "{lead} attire {partner} à devant le miroir du dressing en chuchotant sur ce que tu veux qu'il porte — ou retire — ce soir au creux de l'oreille.",
+          "direction": "{lead} attire {partner} devant le miroir du dressing en chuchotant sur ce que tu veux qu'il porte — ou retire — ce soir au creux de l'oreille.",
           "whisperLine": "« Inutile de jouer l'indifférence, ton souffle te trahit déjà. »"
         },
         {
@@ -1160,7 +1160,7 @@
         {
           "actTitle": "Acte III · Final de Minuit",
           "durationSec": 65,
-          "direction": "Collés à devant le miroir du dressing, {lead} mène mordille puis apaise d'un long baiser entre le creux de la gorge et le lobe d'oreille.",
+          "direction": "Collés devant le miroir du dressing, {lead} mène mordille puis apaise d'un long baiser entre le creux de la gorge et le lobe d'oreille.",
           "whisperLine": "« Ce soir on ne se retient plus, abandonne-toi. »"
         }
       ]
@@ -1212,7 +1212,7 @@
         {
           "actTitle": "Acte I · L'Étincelle",
           "durationSec": 45,
-          "direction": "{lead} attire {partner} à derrière les rideaux légers en chuchotant sur une pensée timide quand nos mains se frôlent au creux de l'oreille.",
+          "direction": "{lead} attire {partner} derrière les rideaux légers en chuchotant sur une pensée timide quand nos mains se frôlent au creux de l'oreille.",
           "whisperLine": "« Inutile de jouer l'indifférence, ton souffle te trahit déjà. »"
         },
         {
@@ -1224,7 +1224,7 @@
         {
           "actTitle": "Acte III · Final de Minuit",
           "durationSec": 65,
-          "direction": "Collés à derrière les rideaux légers, {lead} mène suce doucement puis embrasse entre la clavicule et le bas-ventre.",
+          "direction": "Collés derrière les rideaux légers, {lead} mène suce doucement puis embrasse entre la clavicule et le bas-ventre.",
           "whisperLine": "« Ce soir on ne se retient plus, abandonne-toi. »"
         }
       ]
@@ -1244,19 +1244,19 @@
         {
           "actTitle": "Acte I · L'Étincelle",
           "durationSec": 45,
-          "direction": "{lead} attire {partner} à devant la coiffeuse tamisée en chuchotant sur comment tu veux être touché(e) lumière éteinte au creux de l'oreille.",
+          "direction": "{lead} attire {partner} devant la coiffeuse tamisée en chuchotant sur comment tu veux être touché(e) lumière éteinte au creux de l'oreille.",
           "whisperLine": "« Inutile de jouer l'indifférence, ton souffle te trahit déjà. »"
         },
         {
           "actTitle": "Acte II · Montée du Désir",
           "durationSec": 55,
-          "direction": "{lead} alterne air brûlant et dépose des baisers ouverts et brûlants sur sur la poitrine et les côtes selon « murmure son prénom avant chaque nouvelle zone ».",
+          "direction": "{lead} alterne air brûlant et dépose des baisers ouverts et brûlants sur la poitrine et les côtes selon « murmure son prénom avant chaque nouvelle zone ».",
           "whisperLine": "« Avoue que cet endroit précis te fait craquer. »"
         },
         {
           "actTitle": "Acte III · Final de Minuit",
           "durationSec": 65,
-          "direction": "Collés à devant la coiffeuse tamisée, {lead} mène dépose des baisers ouverts et brûlants sur entre le pouls du poignet et la poitrine et les côtes.",
+          "direction": "Collés devant la coiffeuse tamisée, {lead} mène dépose des baisers ouverts et brûlants sur entre le pouls du poignet et la poitrine et les côtes.",
           "whisperLine": "« Ce soir on ne se retient plus, abandonne-toi. »"
         }
       ]
@@ -1277,7 +1277,7 @@
         {
           "actTitle": "Acte I · L'Étincelle",
           "durationSec": 45,
-          "direction": "{lead} ouvre réserver une suite penthouse sous de faux noms à le comptoir de la cuisine et place {partner} en Plaque-le doucement contre le mur par les hanches.",
+          "direction": "{lead} ouvre réserver une suite penthouse sous de faux noms au comptoir de la cuisine et place {partner} en Plaque-le doucement contre le mur par les hanches.",
           "whisperLine": "« Ferme les yeux maintenant et remets-toi entièrement à moi. »"
         },
         {
@@ -1289,7 +1289,7 @@
         {
           "actTitle": "Acte III · Final de Minuit",
           "durationSec": 65,
-          "direction": "Passant en « à genoux face à face sur le lit », {lead} concentre mordille puis apaise d'un long baiser sur le le bas de la colonne de {partner}.",
+          "direction": "Passant en « à genoux face à face sur le lit », {lead} mordille puis apaise d'un long baiser sur le bas de la colonne de {partner}.",
           "whisperLine": "« C'est exactement ce que tu espérais toute la soirée, n'est-ce pas ? »"
         }
       ]
@@ -1322,7 +1322,7 @@
         {
           "actTitle": "Acte III · Final de Minuit",
           "durationSec": 65,
-          "direction": "Passant en « plaqué(e) doucement contre le mur », {lead} concentre lèche très lentement sur le le creux des reins de {partner}.",
+          "direction": "Passant en « plaqué(e) doucement contre le mur », {lead} lèche très lentement sur le creux des reins de {partner}.",
           "whisperLine": "« C'est exactement ce que tu espérais toute la soirée, n'est-ce pas ? »"
         }
       ]
@@ -1343,7 +1343,7 @@
         {
           "actTitle": "Acte I · L'Étincelle",
           "durationSec": 45,
-          "direction": "{lead} ouvre réserver une suite penthouse sous de faux noms à le tapis à la lueur d'une bougie et place {partner} en Maintiens ses deux poignets au-dessus de sa tête d'une main.",
+          "direction": "{lead} ouvre réserver une suite penthouse sous de faux noms au tapis à la lueur d'une bougie et place {partner} en Maintiens ses deux poignets au-dessus de sa tête d'une main.",
           "whisperLine": "« Ferme les yeux maintenant et remets-toi entièrement à moi. »"
         },
         {
@@ -1355,7 +1355,7 @@
         {
           "actTitle": "Acte III · Final de Minuit",
           "durationSec": 65,
-          "direction": "Passant en « assis(e) assis très près, face à face face à toi », {lead} concentre suce doucement puis embrasse sur le le bas-ventre de {partner}.",
+          "direction": "Passant en « assis(e) tout près, face à face avec toi », {lead} suce doucement puis embrasse sur le bas-ventre de {partner}.",
           "whisperLine": "« C'est exactement ce que tu espérais toute la soirée, n'est-ce pas ? »"
         }
       ]
@@ -1376,7 +1376,7 @@
         {
           "actTitle": "Acte I · L'Étincelle",
           "durationSec": 45,
-          "direction": "{lead} ouvre réserver une suite penthouse sous de faux noms à le chevet sous lampe tamisée et place {partner} en Relève doucement son menton pour capter tout son regard.",
+          "direction": "{lead} ouvre réserver une suite penthouse sous de faux noms au chevet sous lampe tamisée et place {partner} en Relève doucement son menton pour capter tout son regard.",
           "whisperLine": "« Ferme les yeux maintenant et remets-toi entièrement à moi. »"
         },
         {
@@ -1388,7 +1388,7 @@
         {
           "actTitle": "Acte III · Final de Minuit",
           "durationSec": 65,
-          "direction": "Passant en « cambré(e) doucement sur un oreiller », {lead} concentre dépose des baisers ouverts et brûlants sur sur le la courbe de la hanche de {partner}.",
+          "direction": "Passant en « cambré(e) doucement sur un oreiller », {lead} dépose des baisers ouverts et brûlants sur la courbe de la hanche de {partner}.",
           "whisperLine": "« C'est exactement ce que tu espérais toute la soirée, n'est-ce pas ? »"
         }
       ]
@@ -1415,13 +1415,13 @@
         {
           "actTitle": "Acte II · Montée du Désir",
           "durationSec": 55,
-          "direction": "{lead} glisse la propre main de ton partenaire guidée par toi sous l'ourlet de son haut, taquinant l'intérieur de la cuisse avec un mordillement taquin aussitôt apaisé par une la chaleur du souffle lente.",
+          "direction": "{lead} glisse la propre main de ton partenaire guidée par toi sous l'ourlet de son haut, taquinant l'intérieur de la cuisse avec un mordillement taquin aussitôt apaisé par une chaleur de souffle lente.",
           "whisperLine": "« Chut… te retenir rend chaque frisson plus fort. »"
         },
         {
           "actTitle": "Acte III · Final de Minuit",
           "durationSec": 65,
-          "direction": "Passant en « allongé(e) yeux bandés en total abandon », {lead} concentre couvre de baisers fiévreux sur le l'intérieur des cuisses de {partner}.",
+          "direction": "Passant en « allongé(e) yeux bandés en total abandon », {lead} couvre de baisers fiévreux sur l'intérieur des cuisses de {partner}.",
           "whisperLine": "« C'est exactement ce que tu espérais toute la soirée, n'est-ce pas ? »"
         }
       ]
@@ -1454,7 +1454,7 @@
         {
           "actTitle": "Acte III · Final de Minuit",
           "durationSec": 65,
-          "direction": "Passant en « allongé(e) au bord du lit », {lead} concentre trace des sillons humides de ta la chaleur du souffle sur le sous la clavicule de {partner}.",
+          "direction": "Passant en « allongé(e) au bord du lit », {lead} trace des sillons humides avec ta chaleur de souffle sur le sous la clavicule de {partner}.",
           "whisperLine": "« C'est exactement ce que tu espérais toute la soirée, n'est-ce pas ? »"
         }
       ]
@@ -1475,7 +1475,7 @@
         {
           "actTitle": "Acte I · L'Étincelle",
           "durationSec": 45,
-          "direction": "{lead} ouvre réserver une suite penthouse sous de faux noms à le pied du lit et place {partner} en Plaque-le doucement contre le mur par les hanches.",
+          "direction": "{lead} ouvre réserver une suite penthouse sous de faux noms au pied du lit et place {partner} en Plaque-le doucement contre le mur par les hanches.",
           "whisperLine": "« Ferme les yeux maintenant et remets-toi entièrement à moi. »"
         },
         {
@@ -1487,7 +1487,7 @@
         {
           "actTitle": "Acte III · Final de Minuit",
           "durationSec": 65,
-          "direction": "Passant en « debout collés devant un miroir », {lead} concentre mordille doucement sur le la poitrine et les côtes de {partner}.",
+          "direction": "Passant en « debout collés devant un miroir », {lead} mordille doucement sur la poitrine et les côtes de {partner}.",
           "whisperLine": "« C'est exactement ce que tu espérais toute la soirée, n'est-ce pas ? »"
         }
       ]
@@ -1514,13 +1514,13 @@
         {
           "actTitle": "Acte II · Montée du Désir",
           "durationSec": 55,
-          "direction": "{lead} glisse uniquement tes lèvres et dents sous une bretelle ou une couche extérieure, taquinant la taille avec deux petit défi légères suivies de baisers longs et profonds.",
+          "direction": "{lead} glisse uniquement tes lèvres et dents sous une bretelle ou une couche extérieure, taquinant la taille avec deux petits défis légers suivies de baisers longs et profonds.",
           "whisperLine": "« Chut… te retenir rend chaque frisson plus fort. »"
         },
         {
           "actTitle": "Acte III · Final de Minuit",
           "durationSec": 65,
-          "direction": "Passant en « à genoux face à face sur le lit », {lead} concentre taquine des lèvres et des doigts sur le la ligne des hanches de {partner}.",
+          "direction": "Passant en « à genoux face à face sur le lit », {lead} taquine des lèvres et des doigts sur la ligne des hanches de {partner}.",
           "whisperLine": "« C'est exactement ce que tu espérais toute la soirée, n'est-ce pas ? »"
         }
       ]
@@ -1561,7 +1561,10 @@
     {
       "id": "rp_v22_01",
       "tier": 2,
-      "tags": ["roleplay", "deep_talk"],
+      "tags": [
+        "roleplay",
+        "deep_talk"
+      ],
       "title": "La dernière librairie",
       "subtitle": "Une rencontre après la fermeture, faite de regards et d’histoires partagées.",
       "leadRole": "La personne libraire",
@@ -1590,7 +1593,11 @@
     {
       "id": "rp_v22_02",
       "tier": 2,
-      "tags": ["roleplay", "deep_talk", "physical_light"],
+      "tags": [
+        "roleplay",
+        "deep_talk",
+        "physical_light"
+      ],
       "title": "Rendez-vous reporté sur le toit",
       "subtitle": "Une réservation retardée devient un rendez-vous imaginaire aux chandelles, à votre rythme.",
       "leadRole": "La personne qui reçoit",
@@ -1613,6 +1620,38 @@
           "durationSec": 60,
           "direction": "Partagez une petite idée pour un prochain rendez-vous. Choisissez ensemble un baiser, une étreinte ou un compliment pour conclure ; chacun peut passer.",
           "whisperLine": "Gardons un peu d’impatience pour la prochaine fois."
+        }
+      ]
+    },
+    {
+      "id": "ai_rp_hand",
+      "title": "Le dernier train",
+      "subtitle": "Un wagon calme, une rangée vide et une phrase que tu gardes depuis ce matin",
+      "leadRole": "Celui qui se penche",
+      "partnerRole": "Celui qui écoute",
+      "tier": 2,
+      "tags": [
+        "roleplay",
+        "public_space"
+      ],
+      "acts": [
+        {
+          "actTitle": "Acte I · La rangée vide",
+          "durationSec": 45,
+          "direction": "{lead} s'assoit assez près pour que vos genoux se touchent, puis demande à {partner} de deviner où tu l'embrasserais en premier.",
+          "whisperLine": "Personne ne descend à cet arrêt."
+        },
+        {
+          "actTitle": "Acte II · Entre deux stations",
+          "durationSec": 60,
+          "direction": "{lead} garde une main sur le genou de {partner} et lui murmure la réponse, lentement.",
+          "whisperLine": "Jusqu'à la prochaine station, tu peux encore te raviser."
+        },
+        {
+          "actTitle": "Acte III · Terminus",
+          "durationSec": 60,
+          "direction": "{lead} se lève, tend la main et entraîne {partner} dans la nuit calme.",
+          "whisperLine": "On ne rentre pas encore ce soir."
         }
       ]
     }

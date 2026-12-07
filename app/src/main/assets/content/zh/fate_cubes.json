@@ -56,7 +56,7 @@
     },
     {
       "id": "act_lick",
-      "label": "舌尖气息轻轻拂过",
+      "label": "轻柔亲吻",
       "icon": "👅",
       "tier": 3,
       "tags": [
@@ -83,7 +83,7 @@
     },
     {
       "id": "act_lick_bite",
-      "label": "气息轻轻拂过并微咬",
+      "label": "轻吻并微咬",
       "icon": "⚡",
       "tier": 4,
       "tags": [

@@ -126,7 +126,7 @@ _A1 = {
     "en": [r"\bteens?\b", r"\bteenage[rs]?\b", r"\bunderage\b", r"\bschoolgirl\b",
            r"\bschoolboy\b", r"\byoung girl\b", r"\byoung boy\b",
            r"\blooks? (?:young|younger)\b", r"\bbarely legal\b",
-           r"\bunder 1[0-8]\b", r"\bchild(?:ren)?\b", r"\blittle girl\b"],
+           r"\bunder 1[0-8]\b", r"(?<!as a )\bchild(?:ren)?\b", r"\blittle girl\b"],
 }
 for _lang, _pats in _A1.items():
     for _p in _pats:
@@ -166,7 +166,7 @@ _A2 = {
               r"脫光", r"褪(?:去|下)衣(?:服)?", r"插入", r"性交"],
     "ja": [r"舐め", r"舐める", r"乳首", r"陰茎", r"膣", r"性器", r"射精", r"絶頂",
            r"全裸", r"脱衣(?:せ|して)", r"入れ(?:る|た)"],
-    "ko": [r"핥", r"젖꼬지", r"음경", r"질(?!타)", r"성기", r"사정", r"/orgasm",
+    "ko": [r"핥", r"젖꼬지", r"음경", r"질(?!타|문)", r"성기", r"사정", r"/orgasm",
            r"벌거벗", r"벗(?:겨|기)", r"삽입"],
     "es": [r"\b(?:lamer|lambe|chupar|succionar|tragarse)\b",
            r"\b(?:pene|vagina|genitales|clítoris|clitoris)\b",

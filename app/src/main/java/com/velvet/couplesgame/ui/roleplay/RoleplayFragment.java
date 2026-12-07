@@ -1,9 +1,12 @@
 package com.velvet.couplesgame.ui.roleplay;
 
+import android.content.Intent;
 import android.os.Bundle;
+import android.text.TextUtils;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.widget.EditText;
 import android.widget.Toast;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
@@ -95,6 +98,9 @@ public class RoleplayFragment extends Fragment {
             }
         });
 
+        binding.btnRpCustom.setOnClickListener(v -> showCustomScenarioDialog());
+        binding.btnRpShare.setOnClickListener(v -> shareCurrentAct());
+
         binding.btnRpBackList.setOnClickListener(v -> {
             sceneTimer.cancel();
             HapticHelper.tick(v);
@@ -105,6 +111,7 @@ public class RoleplayFragment extends Fragment {
         int maxTier = container.getEffectiveMaxTier();
         container.contentRepository.loadRoleplayAsync(bundle -> {
             List<RoleplayScenarioDto> combined = new ArrayList<>();
+            combined.addAll(container.customContentStore.getCustomScenarios());
             if (bundle.scenarios != null) combined.addAll(bundle.scenarios);
             combined.addAll(container.modeSynthesizer.synthesizeRoleplayScenarios(
                     container.assetLoader.loadGeneratorBundle(), container.consentFilter, maxTier, 90
@@ -119,6 +126,89 @@ public class RoleplayFragment extends Fragment {
                 renderStage();
             });
         });
+    }
+
+    private void showCustomScenarioDialog() {
+        if (!isAdded()) return;
+        android.widget.LinearLayout form = new android.widget.LinearLayout(requireContext());
+        form.setOrientation(android.widget.LinearLayout.VERTICAL);
+        int pad = (int) (16 * getResources().getDisplayMetrics().density);
+        form.setPadding(pad, pad / 2, pad, 0);
+        EditText title = field(R.string.custom_roleplay_title_hint);
+        EditText premise = field(R.string.custom_roleplay_premise_hint);
+        EditText lead = field(R.string.custom_roleplay_lead_hint);
+        EditText partner = field(R.string.custom_roleplay_partner_hint);
+        EditText act1 = field(R.string.custom_roleplay_act1_hint);
+        EditText act2 = field(R.string.custom_roleplay_act2_hint);
+        EditText act3 = field(R.string.custom_roleplay_act3_hint);
+        form.addView(title);
+        form.addView(premise);
+        form.addView(lead);
+        form.addView(partner);
+        form.addView(act1);
+        form.addView(act2);
+        form.addView(act3);
+        android.widget.ScrollView scroll = new android.widget.ScrollView(requireContext());
+        scroll.addView(form);
+        new com.google.android.material.dialog.MaterialAlertDialogBuilder(requireContext())
+                .setTitle(R.string.custom_roleplay_add)
+                .setView(scroll)
+                .setNegativeButton(android.R.string.cancel, null)
+                .setPositiveButton(R.string.custom_save, (d, w) -> {
+                    boolean ok = container.customContentStore.addScenario(
+                            textOf(title), textOf(premise), textOf(lead), textOf(partner),
+                            textOf(act1), textOf(act2), textOf(act3));
+                    Toast.makeText(requireContext(),
+                            ok ? R.string.custom_saved : R.string.custom_roleplay_incomplete,
+                            Toast.LENGTH_SHORT).show();
+                    if (ok) reloadScenarios();
+                })
+                .show();
+    }
+
+    private EditText field(int hintRes) {
+        EditText edit = new EditText(requireContext());
+        edit.setHint(hintRes);
+        return edit;
+    }
+
+    private static String textOf(EditText edit) {
+        return edit.getText() == null ? "" : edit.getText().toString();
+    }
+
+    private void reloadScenarios() {
+        int maxTier = container.getEffectiveMaxTier();
+        container.contentRepository.loadRoleplayAsync(bundle -> {
+            List<RoleplayScenarioDto> combined = new ArrayList<>();
+            combined.addAll(container.customContentStore.getCustomScenarios());
+            if (bundle.scenarios != null) combined.addAll(bundle.scenarios);
+            combined.addAll(container.modeSynthesizer.synthesizeRoleplayScenarios(
+                    container.assetLoader.loadGeneratorBundle(), container.consentFilter, maxTier, 90
+            ));
+            if (!isAdded()) return;
+            requireActivity().runOnUiThread(() -> {
+                if (binding == null) return;
+                localizeGeneratedScenarios(combined);
+                engine.loadScenarios(combined, container.consentFilter, maxTier);
+                adapter.submitList(engine.getAvailableScenarios());
+                binding.tvRpEmpty.setVisibility(engine.getAvailableScenarios().isEmpty() ? View.VISIBLE : View.GONE);
+            });
+        });
+    }
+
+    /** Offline share card. Android opens Messenger if it is installed; nothing is sent by this app. */
+    private void shareCurrentAct() {
+        RoleplayScenarioDto scenario = engine.getActiveScenario();
+        RoleplayActDto act = engine.getCurrentAct();
+        if (scenario == null || act == null) return;
+        String direction = binding.tvRpDirection.getText() != null
+                ? binding.tvRpDirection.getText().toString() : "";
+        if (TextUtils.isEmpty(direction)) direction = act.direction;
+        String body = getString(R.string.share_task_body, scenario.title, act.actTitle, direction);
+        Intent send = new Intent(Intent.ACTION_SEND);
+        send.setType("text/plain");
+        send.putExtra(Intent.EXTRA_TEXT, body);
+        startActivity(Intent.createChooser(send, getString(R.string.share_task_chooser)));
     }
 
     private void localizeGeneratedScenarios(List<RoleplayScenarioDto> scenarios) {

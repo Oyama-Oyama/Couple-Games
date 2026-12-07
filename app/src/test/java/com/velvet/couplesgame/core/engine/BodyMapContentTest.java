@@ -53,7 +53,7 @@ public class BodyMapContentTest {
         for (String lang : LANGS) {
             Root root = load(lang);
             assertNotNull("empty root for " + lang, root);
-            assertEquals("unexpected zone count in " + lang, 16, root.bodyMapZones.size());
+            assertEquals("unexpected zone count in " + lang, 25, root.bodyMapZones.size());
             Set<String> ids = new LinkedHashSet<>();
             for (Zone zone : root.bodyMapZones) {
                 ids.add(zone.id);
@@ -63,7 +63,7 @@ public class BodyMapContentTest {
                 assertTrue("x coordinate outside the view for " + zone.id, zone.nx >= 0f && zone.nx <= 1f);
                 assertTrue("y coordinate outside the view for " + zone.id, zone.ny >= 0f && zone.ny <= 1f);
             }
-            assertEquals("duplicate zone ids in " + lang, 16, ids.size());
+            assertEquals("duplicate zone ids in " + lang, 25, ids.size());
             assertTrue(ids.containsAll(ADDED_ZONE_IDS));
             if (baseline == null) baseline = ids;
             else assertEquals("zone ids differ in " + lang, baseline, ids);

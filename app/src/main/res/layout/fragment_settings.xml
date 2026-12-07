@@ -88,6 +88,14 @@
                     android:text="@string/settings_together_date_edit"
                     android:textColor="?attr/velvetAccent" />
             </LinearLayout>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_pin_anniversary_widget"
+                style="@style/Widget.Material3.Button.TextButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/widget_pin_button"
+                android:textColor="?attr/velvetAccent" />
         </LinearLayout>
 
         <!-- Language Switcher (cleanly relocated from Home) -->
@@ -296,6 +304,25 @@
             android:textSize="12sp" />
 
         <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_disguise_icon"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/settings_disguise_icon"
+            android:textColor="?attr/velvetTextPrimary" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:labelFor="@id/btn_disguise_icon"
+            android:text="@string/settings_disguise_icon_desc"
+            android:textColor="?attr/velvetTextMuted"
+            android:textSize="12sp" />
+
+        <com.google.android.material.button.MaterialButton
             android:id="@+id/btn_privacy_promise"
             style="@style/Widget.Material3.Button.OutlinedButton"
             android:layout_width="match_parent"
@@ -331,6 +358,83 @@
                 android:textColor="?attr/velvetTextMuted"
                 android:textSize="12sp" />
         </LinearLayout>
+
+        <!-- Backup & Restore -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:letterSpacing="0.12"
+            android:text="@string/settings_section_backup"
+            android:textAllCaps="true"
+            android:textColor="?attr/velvetAccent"
+            android:textSize="11sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/bg_card_velvet"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_backup_export"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/settings_backup_export"
+                android:textColor="?attr/velvetTextPrimary" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_backup_import"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="@string/settings_backup_import"
+                android:textColor="?attr/velvetTextPrimary" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="@string/settings_backup_desc"
+                android:textColor="?attr/velvetTextMuted"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <!-- Reminders -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:letterSpacing="0.12"
+            android:text="@string/settings_section_reminders"
+            android:textAllCaps="true"
+            android:textColor="?attr/velvetAccent"
+            android:textSize="11sp"
+            android:textStyle="bold" />
+
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/switch_daily_reminder"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:minHeight="48dp"
+            android:text="@string/settings_daily_reminder"
+            android:textColor="?attr/velvetTextPrimary" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:labelFor="@id/switch_daily_reminder"
+            android:text="@string/settings_daily_reminder_desc"
+            android:textColor="?attr/velvetTextMuted"
+            android:textSize="12sp" />
 
         <!-- Couple Session History -->
         <TextView

@@ -27,6 +27,15 @@
             android:textColor="?attr/velvetTextMuted"
             android:textSize="12sp" />
 
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_dp_custom"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="@string/custom_date_add"
+            android:textColor="?attr/velvetAccent" />
+
         <!-- Stage banner: whose turn / result -->
         <TextView
             android:id="@+id/tv_dp_stage"
@@ -251,6 +260,26 @@
                     android:maxLines="3"
                     android:inputType="textMultiLine" />
             </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/switch_dp_remind"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:checked="false"
+                android:minHeight="48dp"
+                android:text="@string/date_planner_remind_label"
+                android:textColor="?attr/velvetTextPrimary" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_marginEnd="16dp"
+                android:labelFor="@id/switch_dp_remind"
+                android:text="@string/date_planner_remind_desc"
+                android:textColor="?attr/velvetTextMuted"
+                android:textSize="12sp" />
 
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/btn_dp_save"

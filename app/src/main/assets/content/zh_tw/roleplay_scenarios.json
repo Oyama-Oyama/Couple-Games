@@ -58,10 +58,10 @@
           "whisperLine": "「告訴我，哪裡最舒服？你說停，我就停。」"
         },
         {
-          "actTitle": "第三幕 · 隱藏項目",
+          "actTitle": "第三幕 · 隱藏專案",
           "durationSec": 30,
           "direction": "若 {partner} 願意，{lead} 可以輕輕托起對方下巴，在下頷線旁落下一吻。",
-          "whisperLine": "「想試試菜單以外的小驚喜嗎？由你決定。」"
+          "whisperLine": "「想試試選單以外的小驚喜嗎？由你決定。」"
         }
       ]
     },
@@ -75,7 +75,7 @@
       ],
       "title": "深夜總裁只有我們兩個人的地方",
       "subtitle": "整棟樓都下班了，只剩你們兩人的加班時間",
-      "leadRole": "冷面總監",
+      "leadRole": "冷麵總監",
       "partnerRole": "大膽助理",
       "acts": [
         {
@@ -107,16 +107,16 @@
         "bite_lick",
         "indoor"
       ],
-      "title": "午夜蒙眼品鑑室",
+      "title": "午夜矇眼品鑑室",
       "subtitle": "剝奪視覺後，用呼吸、觸碰與輕吻放大感官",
       "leadRole": "午夜侍酒師",
-      "partnerRole": "蒙眼品鑑官",
+      "partnerRole": "矇眼品鑑官",
       "acts": [
         {
           "actTitle": "第一幕 · 交出視線",
           "durationSec": 30,
           "direction": "{partner} 徹底閉上眼睛，{lead} 輕柔安放好對方的雙手。",
-          "whisperLine": "「不准偷看——今晚你只需要用皮膚和呼吸去感受。」"
+          "whisperLine": "「不準偷看——今晚你只需要用皮膚和呼吸去感受。」"
         },
         {
           "actTitle": "第二幕 · 唇齒試探",
@@ -148,7 +148,7 @@
         {
           "actTitle": "第一幕 · 貼身量體",
           "durationSec": 40,
-          "direction": "{lead} 貼近 {partner}，指腹沿著肩線與腰線緩慢游走，假裝核對尺寸。",
+          "direction": "{lead} 貼近 {partner}，指腹沿著肩線與腰線緩慢遊走，假裝核對尺寸。",
           "whisperLine": "「站好別動——我得確認它是不是足夠貼合你的曲線。」"
         },
         {
@@ -183,7 +183,7 @@
           "actTitle": "第一幕 · 發出指令",
           "durationSec": 35,
           "direction": "{lead} 要求 {partner} 雙手輕輕交握放在身前，抬頭鎖住自己的眼睛。",
-          "whisperLine": "「接下來三分鐘，沒有我的允許，你不准主動動一下。」"
+          "whisperLine": "「接下來三分鐘，沒有我的允許，你不準主動動一下。」"
         },
         {
           "actTitle": "第二幕 · 耐心考驗",
@@ -194,7 +194,7 @@
         {
           "actTitle": "第三幕 · 失控獎賞",
           "durationSec": 30,
-          "direction": "{lead} 俏皮輕拍一下作為釋放信號，一把拉近 {partner} 獻上窒息般的綿長的吻。",
+          "direction": "{lead} 俏皮輕拍一下作為釋放訊號，一把拉近 {partner} 獻上窒息般的綿長的吻。",
           "whisperLine": "「表現滿分——現在告訴我，剛才有多想要這個吻。」"
         }
       ]
@@ -210,12 +210,12 @@
       "title": "雨夜留宿的害羞心動",
       "subtitle": "外面暴雨傾盆，借著擦幹頭髮悄悄拉近距離",
       "leadRole": "留宿客人",
-      "partnerRole": "溫柔房东",
+      "partnerRole": "溫柔房東",
       "acts": [
         {
-          "actTitle": "第一幕 · 递上熱毛巾",
+          "actTitle": "第一幕 · 遞上熱毛巾",
           "durationSec": 45,
-          "direction": "{lead} 假装剛淋濕進門，{partner} 递上毛巾輕輕替對方擦拭發梢與耳後，指尖故意多停兩秒。",
+          "direction": "{lead} 假裝剛淋濕進門，{partner} 遞上毛巾輕輕替對方擦拭發梢與耳後，指尖故意多停兩秒。",
           "whisperLine": "「雨下得太大了…今晚先別走，好不好？」"
         },
         {
@@ -227,7 +227,7 @@
         {
           "actTitle": "第三幕 · 試探初吻",
           "durationSec": 45,
-          "direction": "{partner} 輕捧起 {lead} 的臉頰，唇瓣懸在 1 厘米處停顿三秒，在害羞的呼吸裡落下綿長慢吻。",
+          "direction": "{partner} 輕捧起 {lead} 的臉頰，唇瓣懸在 1 釐米處停頓三秒，在害羞的呼吸裡落下綿長慢吻。",
           "whisperLine": "「剛才擦頭髮的時候…我就一直想親你了。」"
         }
       ]
@@ -241,26 +241,26 @@
         "indoor"
       ],
       "title": "深夜爵士吧的微醺偶遇",
-      "subtitle": "一杯特調雞尾酒，兩句試探的眼神交锋",
+      "subtitle": "一杯特調雞尾酒，兩句試探的眼神交鋒",
       "leadRole": "微醺常客",
-      "partnerRole": "魅力調酒师",
+      "partnerRole": "魅力調酒師",
       "acts": [
         {
           "actTitle": "第一幕 · 專屬特調",
           "durationSec": 40,
-          "direction": "{partner} 递上一杯虚拟或真實的微醺飲品，順手用指尖輕觸 {lead} 的手背並鎖住視線。",
+          "direction": "{partner} 遞上一杯虛擬或真實的微醺飲品，順手用指尖輕觸 {lead} 的手背並鎖住視線。",
           "whisperLine": "「這杯不在酒單上，是我特意為你調的。」"
         },
         {
-          "actTitle": "第二幕 · 吧台耳語",
+          "actTitle": "第二幕 · 吧檯耳語",
           "durationSec": 45,
-          "direction": "{lead} 抿一口微醺後微微前傾，{partner} 俯身繞過吧台湊到耳邊壓低聲線聊天，唇几乎擦過耳廓。",
+          "direction": "{lead} 抿一口微醺後微微前傾，{partner} 俯身繞過吧檯湊到耳邊壓低聲線聊天，唇幾乎擦過耳廓。",
           "whisperLine": "「你一進來，我就沒法專心調下一杯酒了。」"
         },
         {
           "actTitle": "第三幕 · 打烊後的慢吻",
           "durationSec": 45,
-          "direction": "假装挂上「已打烊」牌子，{partner} 牽住 {lead} 的手拉進懷裡，交換一個帶著酒香的纏綿慢吻。",
+          "direction": "假裝掛上「已打烊」牌子，{partner} 牽住 {lead} 的手拉進懷裡，交換一個帶著酒香的纏綿慢吻。",
           "whisperLine": "「現在店裡只有我們兩個人了…」"
         }
       ]
@@ -281,20 +281,20 @@
         {
           "actTitle": "第一幕 · 牽手逃離",
           "durationSec": 40,
-          "direction": "{lead} 悄悄拉起 {partner} 的手腕躲到門邊，回頭比出「嘘」的手勢，将人輕抵在門背上。",
-          "whisperLine": "「嘘，外面太吵了…我只想和你單獨待五分鐘。」"
+          "direction": "{lead} 悄悄拉起 {partner} 的手腕躲到門邊，回頭比出「噓」的手勢，將人輕抵在門背上。",
+          "whisperLine": "「噓，外面太吵了…我只想和你單獨待五分鐘。」"
         },
         {
           "actTitle": "第二幕 · 壓低呼吸的吻",
           "durationSec": 45,
-          "direction": "假装怕門外聽见，兩人用最輕的呼吸貼近吻過嘴角、下頜與耳垂，手掌緊緊扣住腰線。",
+          "direction": "假裝怕門外聽見，兩人用最輕的呼吸貼近吻過嘴角、下頜與耳垂，手掌緊緊扣住腰線。",
           "whisperLine": "「別發出聲音哦…不然他們會發現我們躲在這裡。」"
         },
         {
           "actTitle": "第三幕 · 臉紅的約定",
           "durationSec": 45,
-          "direction": "{partner} 紅著臉輕吻 {lead} 的下唇，貼耳定下散場後回家立刻要兑現的秘密願望。",
-          "whisperLine": "「等會一回家，可就不只是親這麼简單了…」"
+          "direction": "{partner} 紅著臉輕吻 {lead} 的下唇，貼耳定下散場後回家立刻要兌現的秘密願望。",
+          "whisperLine": "「等會一回家，可就不只是親這麼簡單了…」"
         }
       ]
     },
@@ -308,20 +308,20 @@
       ],
       "title": "私密畫室的人體肖像",
       "subtitle": "一筆一畫全是指尖的溫柔遊走",
-      "leadRole": "專注畫师",
+      "leadRole": "專注畫師",
       "partnerRole": "害羞模特",
       "acts": [
         {
           "actTitle": "第一幕 · 調整姿勢",
           "durationSec": 45,
-          "direction": "{lead} 扮演畫师，輕捏 {partner} 的下巴和肩膀調整角度，眼神專注得讓人耳朵發燙。",
+          "direction": "{lead} 扮演畫師，輕捏 {partner} 的下巴和肩膀調整角度，眼神專注得讓人耳朵發燙。",
           "whisperLine": "「別動，下巴再抬高一點…你的鎖骨線條太好看了。」"
         },
         {
           "actTitle": "第二幕 · 指尖代筆",
           "durationSec": 45,
           "direction": "{lead} 放下畫筆，改用指腹沿著 {partner} 的下頜、頸側和肩頭極慢描摹，感受對方輕顫。",
-          "whisperLine": "「光用畫筆不够…我想用指尖記住你的溫度。」"
+          "whisperLine": "「光用畫筆不夠…我想用指尖記住你的溫度。」"
         },
         {
           "actTitle": "第三幕 · 落款之吻",
@@ -339,21 +339,21 @@
         "clothing_dare",
         "indoor"
       ],
-      "title": "絲絨試衣間的秘密試装",
+      "title": "絲絨試衣間的秘密試裝",
       "subtitle": "拉上簾子，一件件慢動作驗收",
-      "leadRole": "專屬造型师",
-      "partnerRole": "試装嘉宾",
+      "leadRole": "專屬造型師",
+      "partnerRole": "試裝嘉賓",
       "acts": [
         {
           "actTitle": "第一幕 · 拉上絲絨簾",
           "durationSec": 45,
-          "direction": "{lead} 帮 {partner} 整理衣領或拉鏈，從背後站在鏡子前貼緊耳後低聲點评。",
-          "whisperLine": "「這件很襯你…不過拉鏈好像卡住了，我帮你。」"
+          "direction": "{lead} 幫 {partner} 整理衣領或拉鏈，從背後站在鏡子前貼緊耳後低聲點評。",
+          "whisperLine": "「這件很襯你…不過拉鏈好像卡住了，我幫你。」"
         },
         {
           "actTitle": "第二幕 · 慢動作褪去",
           "durationSec": 50,
-          "direction": "{lead} 單手緩緩鬆開兩顆扣子或滑下一側肩帶，唇瓣順勢貼上露出的肩頸與鎖骨輕輕停住，留下一個吻。",
+          "direction": "{lead} 單手緩緩鬆開兩顆釦子或滑下一側肩帶，唇瓣順勢貼上露出的肩頸與鎖骨輕輕停住，留下一個吻。",
           "whisperLine": "「別急著換下一件…先讓我多看兩眼。」"
         },
         {
@@ -378,16 +378,16 @@
       "partnerRole": "乖巧赴約者",
       "acts": [
         {
-          "actTitle": "第一幕 · 签订聽話令",
+          "actTitle": "第一幕 · 簽訂聽話令",
           "durationSec": 50,
-          "direction": "{lead} 輕柔蒙住 {partner} 的雙眼並扣住手腕，用低沉溫柔的嗓音定下規則：只準回答「好的」。",
-          "whisperLine": "「今晚不用想任何事，閉上眼，把心跳交願意的話就。」"
+          "direction": "{lead} 輕柔矇住 {partner} 的雙眼並扣住手腕，用低沉溫柔的嗓音定下規則：只準回答「好的」。",
+          "whisperLine": "「今晚什麼都不用想，閉上眼，把心跳交給我就好。」"
         },
         {
           "actTitle": "第二幕 · 感官寸止",
           "durationSec": 55,
-          "direction": "{lead} 交替用指尖、熱氣和濕吻遊走於 {partner} 的耳垂、頸側與腰窩，每當對方輕顫就故意停顿三秒。",
-          "whisperLine": "「抖得這麼厉害…是怕癢，還是太想要我了？」"
+          "direction": "{lead} 交替用指尖、熱氣和濕吻遊走於 {partner} 的耳垂、頸側與腰窩，每當對方輕顫就故意停頓三秒。",
+          "whisperLine": "「抖得這麼厲害…是怕癢，還是太想要我了？」"
         },
         {
           "actTitle": "第三幕 · 摘下眼罩綿長的吻",
@@ -404,27 +404,27 @@
         "roleplay",
         "deep_talk"
       ],
-      "title": "拉上紗簾的午後落地窗 · 铺滿抱枕的榻榻米奇遇",
-      "subtitle": "在拉上紗簾的午後落地窗的柔光下，兩人假装初次心動彼此靠近",
-      "leadRole": "主導演绎者",
-      "partnerRole": "心動搭档",
+      "title": "拉上紗簾的午後落地窗 · 鋪滿抱枕的榻榻米奇遇",
+      "subtitle": "在拉上紗簾的午後落地窗的柔光下，兩人假裝初次心動彼此靠近",
+      "leadRole": "主導演繹者",
+      "partnerRole": "心動搭檔",
       "acts": [
         {
           "actTitle": "第一幕 · 微光試探",
           "durationSec": 45,
-          "direction": "{lead}輕輕走近铺滿抱枕的榻榻米，保持每次停顿都把唇懸在 1 厘米外並向{partner}聊起「今天在心裡偷偷想過的一個壞念頭」。",
+          "direction": "{lead}輕輕走近鋪滿抱枕的榻榻米，保持每次停頓都把唇懸在 1 釐米外並向{partner}聊起「今天在心裡偷偷想過的一個壞念頭」。",
           "whisperLine": "「今晚的燈光很溫柔，我可以離你再近一點嗎？」"
         },
         {
           "actTitle": "第二幕 · 呼吸升溫",
           "durationSec": 55,
           "direction": "{lead}用「先溫熱掌心慢滑再突然拉進懷裡綿長的吻」輕觸{partner}的前臂內側，節奏放慢。",
-          "whisperLine": "「別移開視線，告诉我你現在的心跳快了嗎？」"
+          "whisperLine": "「別移開視線，告訴我你現在的心跳快了嗎？」"
         },
         {
           "actTitle": "第三幕 · 沉淪終章",
           "durationSec": 65,
-          "direction": "兩人在铺滿抱枕的榻榻米相擁，{lead}溫柔指尖輕柔撫過{partner}的前臂內側收尾。",
+          "direction": "兩人在鋪滿抱枕的榻榻米相擁，{lead}溫柔指尖輕柔撫過{partner}的前臂內側收尾。",
           "whisperLine": "「這一刻，我只想時間停在只有我們的世界。」"
         }
       ]
@@ -436,10 +436,10 @@
         "roleplay",
         "deep_talk"
       ],
-      "title": "微風吹過的海邊露营车 · 落地窗簾後奇遇",
-      "subtitle": "在微風吹過的海邊露营车的柔光下，兩人假装初次心動彼此靠近",
-      "leadRole": "主導演绎者",
-      "partnerRole": "心動搭档",
+      "title": "微風吹過的海邊露營車 · 落地窗簾後奇遇",
+      "subtitle": "在微風吹過的海邊露營車的柔光下，兩人假裝初次心動彼此靠近",
+      "leadRole": "主導演繹者",
+      "partnerRole": "心動搭檔",
       "acts": [
         {
           "actTitle": "第一幕 · 微光試探",
@@ -451,7 +451,7 @@
           "actTitle": "第二幕 · 呼吸升溫",
           "durationSec": 55,
           "direction": "{lead}用「隔著衣料先暖暖地貼一會兒，再輕輕牽住手」輕觸{partner}的耳後敏感處，節奏放慢。",
-          "whisperLine": "「別移開視線，告诉我你現在的心跳快了嗎？」"
+          "whisperLine": "「別移開視線，告訴我你現在的心跳快了嗎？」"
         },
         {
           "actTitle": "第三幕 · 沉淪終章",
@@ -468,27 +468,27 @@
         "roleplay",
         "deep_talk"
       ],
-      "title": "燭光搖曳的露台 · 暖光梳妝台前奇遇",
-      "subtitle": "在燭光搖曳的露台的柔光下，兩人假装初次心動彼此靠近",
-      "leadRole": "主導演绎者",
-      "partnerRole": "心動搭档",
+      "title": "燭光搖曳的露臺 · 暖光梳妝臺前奇遇",
+      "subtitle": "在燭光搖曳的露臺的柔光下，兩人假裝初次心動彼此靠近",
+      "leadRole": "主導演繹者",
+      "partnerRole": "心動搭檔",
       "acts": [
         {
           "actTitle": "第一幕 · 微光試探",
           "durationSec": 45,
-          "direction": "{lead}輕輕走近暖光梳妝台前，保持唇角始終藏著一點壞笑並向{partner}聊起「關燈之後你最渴望被觸碰的方式」。",
+          "direction": "{lead}輕輕走近暖光梳妝臺前，保持唇角始終藏著一點壞笑並向{partner}聊起「關燈之後你最渴望被觸碰的方式」。",
           "whisperLine": "「今晚的燈光很溫柔，我可以離你再近一點嗎？」"
         },
         {
           "actTitle": "第二幕 · 呼吸升溫",
           "durationSec": 55,
           "direction": "{lead}用「先穩穩牽住手，再換成羽毛般輕的觸碰」輕觸{partner}的下巴尖，節奏放慢。",
-          "whisperLine": "「別移開視線，告诉我你現在的心跳快了嗎？」"
+          "whisperLine": "「別移開視線，告訴我你現在的心跳快了嗎？」"
         },
         {
           "actTitle": "第三幕 · 沉淪終章",
           "durationSec": 65,
-          "direction": "兩人在暖光梳妝台前相擁，{lead}溫柔用溫熱掌心慢慢揉捏{partner}的下巴尖收尾。",
+          "direction": "兩人在暖光梳妝臺前相擁，{lead}溫柔用溫熱掌心慢慢揉捏{partner}的下巴尖收尾。",
           "whisperLine": "「這一刻，我只想時間停在只有我們的世界。」"
         }
       ]
@@ -501,21 +501,21 @@
         "deep_talk"
       ],
       "title": "燈光昏暗的精品飯店酒吧 · 臥室牆邊奇遇",
-      "subtitle": "在燈光昏暗的精品飯店酒吧的柔光下，兩人假装初次心動彼此靠近",
-      "leadRole": "主導演绎者",
-      "partnerRole": "心動搭档",
+      "subtitle": "在燈光昏暗的精品飯店酒吧的柔光下，兩人假裝初次心動彼此靠近",
+      "leadRole": "主導演繹者",
+      "partnerRole": "心動搭檔",
       "acts": [
         {
           "actTitle": "第一幕 · 微光試探",
           "durationSec": 45,
-          "direction": "{lead}輕輕走近臥室牆邊，保持保持彻底安靜只聽呼吸並向{partner}聊起「接下來最想吻遍的那個身體角落」。",
+          "direction": "{lead}輕輕走近臥室牆邊，保持保持徹底安靜只聽呼吸並向{partner}聊起「接下來最想吻遍的那個身體角落」。",
           "whisperLine": "「今晚的燈光很溫柔，我可以離你再近一點嗎？」"
         },
         {
           "actTitle": "第二幕 · 呼吸升溫",
           "durationSec": 55,
           "direction": "{lead}用「先輕蹭鼻尖再突然落下一記慢吻」輕觸{partner}的鎖骨窩，節奏放慢。",
-          "whisperLine": "「別移開視線，告诉我你現在的心跳快了嗎？」"
+          "whisperLine": "「別移開視線，告訴我你現在的心跳快了嗎？」"
         },
         {
           "actTitle": "第三幕 · 沉淪終章",
@@ -532,22 +532,22 @@
         "roleplay",
         "deep_talk"
       ],
-      "title": "私密溫泉露台 · 床沿邊上奇遇",
-      "subtitle": "在私密溫泉露台的柔光下，兩人假装初次心動彼此靠近",
-      "leadRole": "主導演绎者",
-      "partnerRole": "心動搭档",
+      "title": "私密溫泉露臺 · 床沿邊上奇遇",
+      "subtitle": "在私密溫泉露臺的柔光下，兩人假裝初次心動彼此靠近",
+      "leadRole": "主導演繹者",
+      "partnerRole": "心動搭檔",
       "acts": [
         {
           "actTitle": "第一幕 · 微光試探",
           "durationSec": 45,
-          "direction": "{lead}輕輕走近床沿邊上，保持每次停顿都把唇懸在 1 厘米外並向{partner}聊起「你最迷戀我吻你時的哪一個小習惯」。",
+          "direction": "{lead}輕輕走近床沿邊上，保持每次停頓都把唇懸在 1 釐米外並向{partner}聊起「你最迷戀我吻你時的哪一個小習慣」。",
           "whisperLine": "「今晚的燈光很溫柔，我可以離你再近一點嗎？」"
         },
         {
           "actTitle": "第二幕 · 呼吸升溫",
           "durationSec": 55,
           "direction": "{lead}用「先在呼吸可及處停住，再溫柔地靠近」輕觸{partner}的指節與虎口，節奏放慢。",
-          "whisperLine": "「別移開視線，告诉我你現在的心跳快了嗎？」"
+          "whisperLine": "「別移開視線，告訴我你現在的心跳快了嗎？」"
         },
         {
           "actTitle": "第三幕 · 沉淪終章",
@@ -565,21 +565,21 @@
         "deep_talk"
       ],
       "title": "飄著香薰的溫水浴缸旁 · 全身鏡前奇遇",
-      "subtitle": "在飄著香薰的溫水浴缸旁的柔光下，兩人假装初次心動彼此靠近",
-      "leadRole": "主導演绎者",
-      "partnerRole": "心動搭档",
+      "subtitle": "在飄著香薰的溫水浴缸旁的柔光下，兩人假裝初次心動彼此靠近",
+      "leadRole": "主導演繹者",
+      "partnerRole": "心動搭檔",
       "acts": [
         {
           "actTitle": "第一幕 · 微光試探",
           "durationSec": 45,
-          "direction": "{lead}輕輕走近全身鏡前，保持只用氣音在耳邊喚對方名字並向{partner}聊起「今晚究竟是哪一秒讓你彻底沒法冷靜」。",
+          "direction": "{lead}輕輕走近全身鏡前，保持只用氣音在耳邊喚對方名字並向{partner}聊起「今晚究竟是哪一秒讓你徹底沒法冷靜」。",
           "whisperLine": "「今晚的燈光很溫柔，我可以離你再近一點嗎？」"
         },
         {
           "actTitle": "第二幕 · 呼吸升溫",
           "durationSec": 55,
           "direction": "{lead}用「指尖輕輕劃過，再落下一個軟軟的吻」輕觸{partner}的頸側線條，節奏放慢。",
-          "whisperLine": "「別移開視線，告诉我你現在的心跳快了嗎？」"
+          "whisperLine": "「別移開視線，告訴我你現在的心跳快了嗎？」"
         },
         {
           "actTitle": "第三幕 · 沉淪終章",
@@ -596,10 +596,10 @@
         "roleplay",
         "deep_talk"
       ],
-      "title": "只有雨聲的阁楼小床 · 沙發角落奇遇",
-      "subtitle": "在只有雨聲的阁楼小床的柔光下，兩人假装初次心動彼此靠近",
-      "leadRole": "主導演绎者",
-      "partnerRole": "心動搭档",
+      "title": "只有雨聲的閣樓小床 · 沙發角落奇遇",
+      "subtitle": "在只有雨聲的閣樓小床的柔光下，兩人假裝初次心動彼此靠近",
+      "leadRole": "主導演繹者",
+      "partnerRole": "心動搭檔",
       "acts": [
         {
           "actTitle": "第一幕 · 微光試探",
@@ -611,7 +611,7 @@
           "actTitle": "第二幕 · 呼吸升溫",
           "durationSec": 55,
           "direction": "{lead}用「先輕吹一口暖氣再極慢吻上去」輕觸{partner}的眉心與眼角，節奏放慢。",
-          "whisperLine": "「別移開視線，告诉我你現在的心跳快了嗎？」"
+          "whisperLine": "「別移開視線，告訴我你現在的心跳快了嗎？」"
         },
         {
           "actTitle": "第三幕 · 沉淪終章",
@@ -628,27 +628,27 @@
         "roleplay",
         "deep_talk"
       ],
-      "title": "午夜聽海的陽台 · 廚房吧台邊奇遇",
-      "subtitle": "在午夜聽海的陽台的柔光下，兩人假装初次心動彼此靠近",
-      "leadRole": "主導演绎者",
-      "partnerRole": "心動搭档",
+      "title": "午夜聽海的陽臺 · 廚房吧檯邊奇遇",
+      "subtitle": "在午夜聽海的陽臺的柔光下，兩人假裝初次心動彼此靠近",
+      "leadRole": "主導演繹者",
+      "partnerRole": "心動搭檔",
       "acts": [
         {
           "actTitle": "第一幕 · 微光試探",
           "durationSec": 45,
-          "direction": "{lead}輕輕走近廚房吧台邊，保持保持彻底安靜只聽呼吸並向{partner}聊起「此刻看著我的眼睛心裡冒出的第一句話」。",
+          "direction": "{lead}輕輕走近廚房吧檯邊，保持保持徹底安靜只聽呼吸並向{partner}聊起「此刻看著我的眼睛心裡冒出的第一句話」。",
           "whisperLine": "「今晚的燈光很溫柔，我可以離你再近一點嗎？」"
         },
         {
           "actTitle": "第二幕 · 呼吸升溫",
           "durationSec": 55,
           "direction": "{lead}用「先俏皮輕吻一口再立刻用呼吸沿著溫柔安撫」輕觸{partner}的鼻尖與唇角，節奏放慢。",
-          "whisperLine": "「別移開視線，告诉我你現在的心跳快了嗎？」"
+          "whisperLine": "「別移開視線，告訴我你現在的心跳快了嗎？」"
         },
         {
           "actTitle": "第三幕 · 沉淪終章",
           "durationSec": 65,
-          "direction": "兩人在廚房吧台邊相擁，{lead}溫柔落下綿長濕潤的慢吻於{partner}的鼻尖與唇角收尾。",
+          "direction": "兩人在廚房吧檯邊相擁，{lead}溫柔落下綿長濕潤的慢吻於{partner}的鼻尖與唇角收尾。",
           "whisperLine": "「這一刻，我只想時間停在只有我們的世界。」"
         }
       ]
@@ -661,21 +661,21 @@
         "deep_talk"
       ],
       "title": "隱秘的深夜爵士吧 · 昏暗的門框旁奇遇",
-      "subtitle": "在隱秘的深夜爵士吧的柔光下，兩人假装初次心動彼此靠近",
-      "leadRole": "主導演绎者",
-      "partnerRole": "心動搭档",
+      "subtitle": "在隱秘的深夜爵士吧的柔光下，兩人假裝初次心動彼此靠近",
+      "leadRole": "主導演繹者",
+      "partnerRole": "心動搭檔",
       "acts": [
         {
           "actTitle": "第一幕 · 微光試探",
           "durationSec": 45,
-          "direction": "{lead}輕輕走近昏暗的門框旁，保持每次停顿都把唇懸在 1 厘米外並向{partner}聊起「第一次见我就讓你臉紅的小細節」。",
+          "direction": "{lead}輕輕走近昏暗的門框旁，保持每次停頓都把唇懸在 1 釐米外並向{partner}聊起「第一次見我就讓你臉紅的小細節」。",
           "whisperLine": "「今晚的燈光很溫柔，我可以離你再近一點嗎？」"
         },
         {
           "actTitle": "第二幕 · 呼吸升溫",
           "durationSec": 55,
           "direction": "{lead}用「指腹輕輕劃過手心，再慢慢握緊十指」輕觸{partner}的上背肩胛，節奏放慢。",
-          "whisperLine": "「別移開視線，告诉我你現在的心跳快了嗎？」"
+          "whisperLine": "「別移開視線，告訴我你現在的心跳快了嗎？」"
         },
         {
           "actTitle": "第三幕 · 沉淪終章",
@@ -692,15 +692,15 @@
         "roleplay",
         "physical_light"
       ],
-      "title": "私密劇場 · 微風吹過的海邊露营车",
-      "subtitle": "围繞「用假名溜進頂層套房的秘密私奔」在軟軟的床尾展開的心跳對戲",
-      "leadRole": "主導演绎者",
-      "partnerRole": "心動搭档",
+      "title": "私密劇場 · 微風吹過的海邊露營車",
+      "subtitle": "圍繞「用假名溜進頂層套房的秘密私奔」在軟軟的床尾展開的心跳對戲",
+      "leadRole": "主導演繹者",
+      "partnerRole": "心動搭檔",
       "acts": [
         {
           "actTitle": "第一幕 · 微光試探",
           "durationSec": 45,
-          "direction": "{lead}将{partner}引向軟軟的床尾，借「用假名溜進頂層套房的秘密私奔」開啟試探對白。",
+          "direction": "{lead}將{partner}引向軟軟的床尾，借「用假名溜進頂層套房的秘密私奔」開啟試探對白。",
           "whisperLine": "「既然門已經關上了，今晚的規則由我們重新定。」"
         },
         {
@@ -712,7 +712,7 @@
         {
           "actTitle": "第三幕 · 沉淪終章",
           "durationSec": 65,
-          "direction": "{partner}順勢反客為主，兩人在軟軟的床尾用「指尖輕輕劃過，再落下一個軟軟的吻」将氛围推向頂點。",
+          "direction": "{partner}順勢反客為主，兩人在軟軟的床尾用「指尖輕輕劃過，再落下一個軟軟的吻」將氛圍推向頂點。",
           "whisperLine": "「現在輪到你聽我的呼吸節奏了。」"
         }
       ]
@@ -724,15 +724,15 @@
         "roleplay",
         "physical_light"
       ],
-      "title": "私密劇場 · 燭光搖曳的露台",
-      "subtitle": "围繞「用假名溜進頂層套房的秘密私奔」在柔和燈光下的玄關展開的心跳對戲",
-      "leadRole": "主導演绎者",
-      "partnerRole": "心動搭档",
+      "title": "私密劇場 · 燭光搖曳的露臺",
+      "subtitle": "圍繞「用假名溜進頂層套房的秘密私奔」在柔和燈光下的玄關展開的心跳對戲",
+      "leadRole": "主導演繹者",
+      "partnerRole": "心動搭檔",
       "acts": [
         {
           "actTitle": "第一幕 · 微光試探",
           "durationSec": 45,
-          "direction": "{lead}将{partner}引向柔和燈光下的玄關，借「用假名溜進頂層套房的秘密私奔」開啟試探對白。",
+          "direction": "{lead}將{partner}引向柔和燈光下的玄關，借「用假名溜進頂層套房的秘密私奔」開啟試探對白。",
           "whisperLine": "「既然門已經關上了，今晚的規則由我們重新定。」"
         },
         {
@@ -744,7 +744,7 @@
         {
           "actTitle": "第三幕 · 沉淪終章",
           "durationSec": 65,
-          "direction": "{partner}順勢反客為主，兩人在柔和燈光下的玄關用「先輕吹一口暖氣再極慢吻上去」将氛围推向頂點。",
+          "direction": "{partner}順勢反客為主，兩人在柔和燈光下的玄關用「先輕吹一口暖氣再極慢吻上去」將氛圍推向頂點。",
           "whisperLine": "「現在輪到你聽我的呼吸節奏了。」"
         }
       ]
@@ -757,14 +757,14 @@
         "physical_light"
       ],
       "title": "私密劇場 · 燈光昏暗的精品飯店酒吧",
-      "subtitle": "围繞「用假名溜進頂層套房的秘密私奔」在微暗的衣帽間門旁展開的心跳對戲",
-      "leadRole": "主導演绎者",
-      "partnerRole": "心動搭档",
+      "subtitle": "圍繞「用假名溜進頂層套房的秘密私奔」在微暗的衣帽間門旁展開的心跳對戲",
+      "leadRole": "主導演繹者",
+      "partnerRole": "心動搭檔",
       "acts": [
         {
           "actTitle": "第一幕 · 微光試探",
           "durationSec": 45,
-          "direction": "{lead}将{partner}引向微暗的衣帽間門旁，借「用假名溜進頂層套房的秘密私奔」開啟試探對白。",
+          "direction": "{lead}將{partner}引向微暗的衣帽間門旁，借「用假名溜進頂層套房的秘密私奔」開啟試探對白。",
           "whisperLine": "「既然門已經關上了，今晚的規則由我們重新定。」"
         },
         {
@@ -776,7 +776,7 @@
         {
           "actTitle": "第三幕 · 沉淪終章",
           "durationSec": 65,
-          "direction": "{partner}順勢反客為主，兩人在微暗的衣帽間門旁用「先俏皮輕吻一口再立刻用呼吸沿著溫柔安撫」将氛围推向頂點。",
+          "direction": "{partner}順勢反客為主，兩人在微暗的衣帽間門旁用「先俏皮輕吻一口再立刻用呼吸沿著溫柔安撫」將氛圍推向頂點。",
           "whisperLine": "「現在輪到你聽我的呼吸節奏了。」"
         }
       ]
@@ -788,15 +788,15 @@
         "roleplay",
         "physical_light"
       ],
-      "title": "私密劇場 · 私密溫泉露台",
-      "subtitle": "围繞「用假名溜進頂層套房的秘密私奔」在铺滿抱枕的榻榻米展開的心跳對戲",
-      "leadRole": "主導演绎者",
-      "partnerRole": "心動搭档",
+      "title": "私密劇場 · 私密溫泉露臺",
+      "subtitle": "圍繞「用假名溜進頂層套房的秘密私奔」在鋪滿抱枕的榻榻米展開的心跳對戲",
+      "leadRole": "主導演繹者",
+      "partnerRole": "心動搭檔",
       "acts": [
         {
           "actTitle": "第一幕 · 微光試探",
           "durationSec": 45,
-          "direction": "{lead}将{partner}引向铺滿抱枕的榻榻米，借「用假名溜進頂層套房的秘密私奔」開啟試探對白。",
+          "direction": "{lead}將{partner}引向鋪滿抱枕的榻榻米，借「用假名溜進頂層套房的秘密私奔」開啟試探對白。",
           "whisperLine": "「既然門已經關上了，今晚的規則由我們重新定。」"
         },
         {
@@ -808,7 +808,7 @@
         {
           "actTitle": "第三幕 · 沉淪終章",
           "durationSec": 65,
-          "direction": "{partner}順勢反客為主，兩人在铺滿抱枕的榻榻米用「指腹輕輕劃過手心，再慢慢握緊十指」将氛围推向頂點。",
+          "direction": "{partner}順勢反客為主，兩人在鋪滿抱枕的榻榻米用「指腹輕輕劃過手心，再慢慢握緊十指」將氛圍推向頂點。",
           "whisperLine": "「現在輪到你聽我的呼吸節奏了。」"
         }
       ]
@@ -821,14 +821,14 @@
         "physical_light"
       ],
       "title": "私密劇場 · 飄著香薰的溫水浴缸旁",
-      "subtitle": "围繞「用假名溜進頂層套房的秘密私奔」在落地窗簾後展開的心跳對戲",
-      "leadRole": "主導演绎者",
-      "partnerRole": "心動搭档",
+      "subtitle": "圍繞「用假名溜進頂層套房的秘密私奔」在落地窗簾後展開的心跳對戲",
+      "leadRole": "主導演繹者",
+      "partnerRole": "心動搭檔",
       "acts": [
         {
           "actTitle": "第一幕 · 微光試探",
           "durationSec": 45,
-          "direction": "{lead}将{partner}引向落地窗簾後，借「用假名溜進頂層套房的秘密私奔」開啟試探對白。",
+          "direction": "{lead}將{partner}引向落地窗簾後，借「用假名溜進頂層套房的秘密私奔」開啟試探對白。",
           "whisperLine": "「既然門已經關上了，今晚的規則由我們重新定。」"
         },
         {
@@ -840,7 +840,7 @@
         {
           "actTitle": "第三幕 · 沉淪終章",
           "durationSec": 65,
-          "direction": "{partner}順勢反客為主，兩人在落地窗簾後用「先輕吹微涼氣息再立刻覆上滾燙濕吻」将氛围推向頂點。",
+          "direction": "{partner}順勢反客為主，兩人在落地窗簾後用「先輕吹微涼氣息再立刻覆上滾燙濕吻」將氛圍推向頂點。",
           "whisperLine": "「現在輪到你聽我的呼吸節奏了。」"
         }
       ]
@@ -852,27 +852,27 @@
         "roleplay",
         "physical_light"
       ],
-      "title": "私密劇場 · 只有雨聲的阁楼小床",
-      "subtitle": "围繞「用假名溜進頂層套房的秘密私奔」在暖光梳妝台前展開的心跳對戲",
-      "leadRole": "主導演绎者",
-      "partnerRole": "心動搭档",
+      "title": "私密劇場 · 只有雨聲的閣樓小床",
+      "subtitle": "圍繞「用假名溜進頂層套房的秘密私奔」在暖光梳妝臺前展開的心跳對戲",
+      "leadRole": "主導演繹者",
+      "partnerRole": "心動搭檔",
       "acts": [
         {
           "actTitle": "第一幕 · 微光試探",
           "durationSec": 45,
-          "direction": "{lead}将{partner}引向暖光梳妝台前，借「用假名溜進頂層套房的秘密私奔」開啟試探對白。",
+          "direction": "{lead}將{partner}引向暖光梳妝臺前，借「用假名溜進頂層套房的秘密私奔」開啟試探對白。",
           "whisperLine": "「既然門已經關上了，今晚的規則由我們重新定。」"
         },
         {
           "actTitle": "第二幕 · 呼吸升溫",
           "durationSec": 55,
-          "direction": "{lead}遵守「每換一個部位前先低聲喚對方名字」，從手腕脈搏處緩緩用唇瓣極輕地厮磨至下巴尖。",
+          "direction": "{lead}遵守「每換一個部位前先低聲喚對方名字」，從手腕脈搏處緩緩用唇瓣極輕地廝磨至下巴尖。",
           "whisperLine": "「你越是忍住不動，我就越想繼續試探你。」"
         },
         {
           "actTitle": "第三幕 · 沉淪終章",
           "durationSec": 65,
-          "direction": "{partner}順勢反客為主，兩人在暖光梳妝台前用「先輕輕握住手，再慢慢落下一個溫柔的吻」将氛围推向頂點。",
+          "direction": "{partner}順勢反客為主，兩人在暖光梳妝臺前用「先輕輕握住手，再慢慢落下一個溫柔的吻」將氛圍推向頂點。",
           "whisperLine": "「現在輪到你聽我的呼吸節奏了。」"
         }
       ]
@@ -884,15 +884,15 @@
         "roleplay",
         "physical_light"
       ],
-      "title": "私密劇場 · 午夜聽海的陽台",
-      "subtitle": "围繞「用假名溜進頂層套房的秘密私奔」在臥室牆邊展開的心跳對戲",
-      "leadRole": "主導演绎者",
-      "partnerRole": "心動搭档",
+      "title": "私密劇場 · 午夜聽海的陽臺",
+      "subtitle": "圍繞「用假名溜進頂層套房的秘密私奔」在臥室牆邊展開的心跳對戲",
+      "leadRole": "主導演繹者",
+      "partnerRole": "心動搭檔",
       "acts": [
         {
           "actTitle": "第一幕 · 微光試探",
           "durationSec": 45,
-          "direction": "{lead}将{partner}引向臥室牆邊，借「用假名溜進頂層套房的秘密私奔」開啟試探對白。",
+          "direction": "{lead}將{partner}引向臥室牆邊，借「用假名溜進頂層套房的秘密私奔」開啟試探對白。",
           "whisperLine": "「既然門已經關上了，今晚的規則由我們重新定。」"
         },
         {
@@ -904,7 +904,7 @@
         {
           "actTitle": "第三幕 · 沉淪終章",
           "durationSec": 65,
-          "direction": "{partner}順勢反客為主，兩人在臥室牆邊用「先輕撫發絲再扣住後腦勺拉近」将氛围推向頂點。",
+          "direction": "{partner}順勢反客為主，兩人在臥室牆邊用「先輕撫發絲再扣住後腦勺拉近」將氛圍推向頂點。",
           "whisperLine": "「現在輪到你聽我的呼吸節奏了。」"
         }
       ]
@@ -917,14 +917,14 @@
         "physical_light"
       ],
       "title": "私密劇場 · 隱秘的深夜爵士吧",
-      "subtitle": "围繞「用假名溜進頂層套房的秘密私奔」在床沿邊上展開的心跳對戲",
-      "leadRole": "主導演绎者",
-      "partnerRole": "心動搭档",
+      "subtitle": "圍繞「用假名溜進頂層套房的秘密私奔」在床沿邊上展開的心跳對戲",
+      "leadRole": "主導演繹者",
+      "partnerRole": "心動搭檔",
       "acts": [
         {
           "actTitle": "第一幕 · 微光試探",
           "durationSec": 45,
-          "direction": "{lead}将{partner}引向床沿邊上，借「用假名溜進頂層套房的秘密私奔」開啟試探對白。",
+          "direction": "{lead}將{partner}引向床沿邊上，借「用假名溜進頂層套房的秘密私奔」開啟試探對白。",
           "whisperLine": "「既然門已經關上了，今晚的規則由我們重新定。」"
         },
         {
@@ -936,7 +936,7 @@
         {
           "actTitle": "第三幕 · 沉淪終章",
           "durationSec": 65,
-          "direction": "{partner}順勢反客為主，兩人在床沿邊上用「先溫熱掌心慢滑再突然拉進懷裡綿長的吻」将氛围推向頂點。",
+          "direction": "{partner}順勢反客為主，兩人在床沿邊上用「先溫熱掌心慢滑再突然拉進懷裡綿長的吻」將氛圍推向頂點。",
           "whisperLine": "「現在輪到你聽我的呼吸節奏了。」"
         }
       ]
@@ -948,15 +948,15 @@
         "roleplay",
         "physical_light"
       ],
-      "title": "私密劇場 · 挂滿星星的私密小院",
-      "subtitle": "围繞「用假名溜進頂層套房的秘密私奔」在全身鏡前展開的心跳對戲",
-      "leadRole": "主導演绎者",
-      "partnerRole": "心動搭档",
+      "title": "私密劇場 · 掛滿星星的私密小院",
+      "subtitle": "圍繞「用假名溜進頂層套房的秘密私奔」在全身鏡前展開的心跳對戲",
+      "leadRole": "主導演繹者",
+      "partnerRole": "心動搭檔",
       "acts": [
         {
           "actTitle": "第一幕 · 微光試探",
           "durationSec": 45,
-          "direction": "{lead}将{partner}引向全身鏡前，借「用假名溜進頂層套房的秘密私奔」開啟試探對白。",
+          "direction": "{lead}將{partner}引向全身鏡前，借「用假名溜進頂層套房的秘密私奔」開啟試探對白。",
           "whisperLine": "「既然門已經關上了，今晚的規則由我們重新定。」"
         },
         {
@@ -968,7 +968,7 @@
         {
           "actTitle": "第三幕 · 沉淪終章",
           "durationSec": 65,
-          "direction": "{partner}順勢反客為主，兩人在全身鏡前用「隔著衣料先暖暖地貼一會兒，再輕輕牽住手」将氛围推向頂點。",
+          "direction": "{partner}順勢反客為主，兩人在全身鏡前用「隔著衣料先暖暖地貼一會兒，再輕輕牽住手」將氛圍推向頂點。",
           "whisperLine": "「現在輪到你聽我的呼吸節奏了。」"
         }
       ]
@@ -982,25 +982,25 @@
       ],
       "title": "越界之夜 · 只留一盞暖燈的床頭",
       "subtitle": "深夜禁區裡的「用假名溜進頂層套房的秘密私奔」沉浸戲碼",
-      "leadRole": "主導演绎者",
-      "partnerRole": "心動搭档",
+      "leadRole": "主導演繹者",
+      "partnerRole": "心動搭檔",
       "acts": [
         {
           "actTitle": "第一幕 · 微光試探",
           "durationSec": 45,
           "direction": "{lead}把{partner}拉入只留一盞暖燈的床頭，貼耳低語「如果現在關掉所有燈你最想先做什麼」打破理智防線。",
-          "whisperLine": "「別假装鎮定了，你的呼吸早就出卖你了。」"
+          "whisperLine": "「別假裝鎮定了，你的呼吸早就出賣你了。」"
         },
         {
           "actTitle": "第二幕 · 呼吸升溫",
           "durationSec": 55,
-          "direction": "{lead}交替吹熱氣並張唇貼膚落滿灼熱濕吻於{partner}的後背脊柱，严格遵守每換一個部位前先低聲喚對方名字。",
-          "whisperLine": "「告诉我，這裡是不是最讓你招架不住？」"
+          "direction": "{lead}交替吹熱氣並張唇貼膚落滿灼熱濕吻於{partner}的後背脊柱，嚴格遵守每換一個部位前先低聲喚對方名字。",
+          "whisperLine": "「告訴我，這裡是不是最讓你招架不住？」"
         },
         {
           "actTitle": "第三幕 · 沉淪終章",
           "durationSec": 65,
-          "direction": "在只留一盞暖燈的床頭彻底貼合，{lead}專注張唇貼膚落滿灼熱濕吻於手腕脈搏處與後背脊柱完成終章。",
+          "direction": "在只留一盞暖燈的床頭徹底貼合，{lead}專注張唇貼膚落滿灼熱濕吻於手腕脈搏處與後背脊柱完成終章。",
           "whisperLine": "「今晚就盡情沉浸其中；你說停，我們就停。」"
         }
       ]
@@ -1014,25 +1014,25 @@
       ],
       "title": "越界之夜 · 暖燈下的飄窗邊",
       "subtitle": "深夜禁區裡的「用假名溜進頂層套房的秘密私奔」沉浸戲碼",
-      "leadRole": "主導演绎者",
-      "partnerRole": "心動搭档",
+      "leadRole": "主導演繹者",
+      "partnerRole": "心動搭檔",
       "acts": [
         {
           "actTitle": "第一幕 · 微光試探",
           "durationSec": 45,
-          "direction": "{lead}把{partner}拉入暖燈下的飄窗邊，貼耳低語「我哪一種撒娇最讓你毫無招架之力」打破理智防線。",
-          "whisperLine": "「別假装鎮定了，你的呼吸早就出卖你了。」"
+          "direction": "{lead}把{partner}拉入暖燈下的飄窗邊，貼耳低語「我哪一種撒嬌最讓你毫無招架之力」打破理智防線。",
+          "whisperLine": "「別假裝鎮定了，你的呼吸早就出賣你了。」"
         },
         {
           "actTitle": "第二幕 · 呼吸升溫",
           "durationSec": 55,
-          "direction": "{lead}交替吹熱氣並落下讓人喘不過氣的綿長的吻於{partner}的後頸髮際線，严格遵守在羽毛般輕撫與用力抓握之間切換。",
-          "whisperLine": "「告诉我，這裡是不是最讓你招架不住？」"
+          "direction": "{lead}交替吹熱氣並落下讓人喘不過氣的綿長的吻於{partner}的後頸髮際線，嚴格遵守在羽毛般輕撫與用力抓握之間切換。",
+          "whisperLine": "「告訴我，這裡是不是最讓你招架不住？」"
         },
         {
           "actTitle": "第三幕 · 沉淪終章",
           "durationSec": 65,
-          "direction": "在暖燈下的飄窗邊彻底貼合，{lead}專注落下讓人喘不過氣的綿長的吻於肩胛骨與後頸髮際線完成終章。",
+          "direction": "在暖燈下的飄窗邊徹底貼合，{lead}專注落下讓人喘不過氣的綿長的吻於肩胛骨與後頸髮際線完成終章。",
           "whisperLine": "「今晚就盡情沉浸其中；你說停，我們就停。」"
         }
       ]
@@ -1046,25 +1046,25 @@
       ],
       "title": "越界之夜 · 沙發扶手旁",
       "subtitle": "深夜禁區裡的「用假名溜進頂層套房的秘密私奔」沉浸戲碼",
-      "leadRole": "主導演绎者",
-      "partnerRole": "心動搭档",
+      "leadRole": "主導演繹者",
+      "partnerRole": "心動搭檔",
       "acts": [
         {
           "actTitle": "第一幕 · 微光試探",
           "durationSec": 45,
           "direction": "{lead}把{partner}拉入沙發扶手旁，貼耳低語「最想把伴侶拉去偷吻的危險角落」打破理智防線。",
-          "whisperLine": "「別假装鎮定了，你的呼吸早就出卖你了。」"
+          "whisperLine": "「別假裝鎮定了，你的呼吸早就出賣你了。」"
         },
         {
           "actTitle": "第二幕 · 呼吸升溫",
           "durationSec": 55,
-          "direction": "{lead}交替吹熱氣並用濕潤舌尖一路描摹{partner}的頸側，严格遵守每換一個部位前先低聲喚對方名字。",
-          "whisperLine": "「告诉我，這裡是不是最讓你招架不住？」"
+          "direction": "{lead}交替吹熱氣並用濕潤舌尖一路描摹{partner}的頸側，嚴格遵守每換一個部位前先低聲喚對方名字。",
+          "whisperLine": "「告訴我，這裡是不是最讓你招架不住？」"
         },
         {
           "actTitle": "第三幕 · 沉淪終章",
           "durationSec": 65,
-          "direction": "在沙發扶手旁彻底貼合，{lead}專注用濕潤舌尖一路描摹後頸髮際線與頸側完成終章。",
+          "direction": "在沙發扶手旁徹底貼合，{lead}專注用濕潤舌尖一路描摹後頸髮際線與頸側完成終章。",
           "whisperLine": "「今晚就盡情沉浸其中；你說停，我們就停。」"
         }
       ]
@@ -1078,25 +1078,25 @@
       ],
       "title": "越界之夜 · 軟軟的床尾",
       "subtitle": "深夜禁區裡的「用假名溜進頂層套房的秘密私奔」沉浸戲碼",
-      "leadRole": "主導演绎者",
-      "partnerRole": "心動搭档",
+      "leadRole": "主導演繹者",
+      "partnerRole": "心動搭檔",
       "acts": [
         {
           "actTitle": "第一幕 · 微光試探",
           "durationSec": 45,
           "direction": "{lead}把{partner}拉入軟軟的床尾，貼耳低語「哪一次擁抱讓你久久不願鬆手」打破理智防線。",
-          "whisperLine": "「別假装鎮定了，你的呼吸早就出卖你了。」"
+          "whisperLine": "「別假裝鎮定了，你的呼吸早就出賣你了。」"
         },
         {
           "actTitle": "第二幕 · 呼吸升溫",
           "durationSec": 55,
-          "direction": "{lead}交替吹熱氣並溫柔輕吻{partner}的大腿內側，严格遵守在羽毛般輕撫與用力抓握之間切換。",
-          "whisperLine": "「告诉我，這裡是不是最讓你招架不住？」"
+          "direction": "{lead}交替吹熱氣並溫柔輕吻{partner}的大腿內側，嚴格遵守在羽毛般輕撫與用力抓握之間切換。",
+          "whisperLine": "「告訴我，這裡是不是最讓你招架不住？」"
         },
         {
           "actTitle": "第三幕 · 沉淪終章",
           "durationSec": 65,
-          "direction": "在軟軟的床尾彻底貼合，{lead}專注溫柔輕吻耳後敏感處與大腿內側完成終章。",
+          "direction": "在軟軟的床尾徹底貼合，{lead}專注溫柔輕吻耳後敏感處與大腿內側完成終章。",
           "whisperLine": "「今晚就盡情沉浸其中；你說停，我們就停。」"
         }
       ]
@@ -1110,25 +1110,25 @@
       ],
       "title": "越界之夜 · 柔和燈光下的玄關",
       "subtitle": "深夜禁區裡的「用假名溜進頂層套房的秘密私奔」沉浸戲碼",
-      "leadRole": "主導演绎者",
-      "partnerRole": "心動搭档",
+      "leadRole": "主導演繹者",
+      "partnerRole": "心動搭檔",
       "acts": [
         {
           "actTitle": "第一幕 · 微光試探",
           "durationSec": 45,
           "direction": "{lead}把{partner}拉入柔和燈光下的玄關，貼耳低語「今晚睡前你最想被我怎麼哄」打破理智防線。",
-          "whisperLine": "「別假装鎮定了，你的呼吸早就出卖你了。」"
+          "whisperLine": "「別假裝鎮定了，你的呼吸早就出賣你了。」"
         },
         {
           "actTitle": "第二幕 · 呼吸升溫",
           "durationSec": 55,
-          "direction": "{lead}交替吹熱氣並用唇舌與指尖交替挑逗{partner}的胯骨邊緣，严格遵守每換一個部位前先低聲喚對方名字。",
-          "whisperLine": "「告诉我，這裡是不是最讓你招架不住？」"
+          "direction": "{lead}交替吹熱氣並用唇舌與指尖交替挑逗{partner}的胯骨邊緣，嚴格遵守每換一個部位前先低聲喚對方名字。",
+          "whisperLine": "「告訴我，這裡是不是最讓你招架不住？」"
         },
         {
           "actTitle": "第三幕 · 沉淪終章",
           "durationSec": 65,
-          "direction": "在柔和燈光下的玄關彻底貼合，{lead}專注用唇舌與指尖交替挑逗側腰肋骨與胯骨邊緣完成終章。",
+          "direction": "在柔和燈光下的玄關徹底貼合，{lead}專注用唇舌與指尖交替挑逗側腰肋骨與胯骨邊緣完成終章。",
           "whisperLine": "「今晚就盡情沉浸其中；你說停，我們就停。」"
         }
       ]
@@ -1142,25 +1142,25 @@
       ],
       "title": "越界之夜 · 微暗的衣帽間門旁",
       "subtitle": "深夜禁區裡的「用假名溜進頂層套房的秘密私奔」沉浸戲碼",
-      "leadRole": "主導演绎者",
-      "partnerRole": "心動搭档",
+      "leadRole": "主導演繹者",
+      "partnerRole": "心動搭檔",
       "acts": [
         {
           "actTitle": "第一幕 · 微光試探",
           "durationSec": 45,
           "direction": "{lead}把{partner}拉入微暗的衣帽間門旁，貼耳低語「今晚最想看對方穿上——或鬆開——的衣服」打破理智防線。",
-          "whisperLine": "「別假装鎮定了，你的呼吸早就出卖你了。」"
+          "whisperLine": "「別假裝鎮定了，你的呼吸早就出賣你了。」"
         },
         {
           "actTitle": "第二幕 · 呼吸升溫",
           "durationSec": 55,
-          "direction": "{lead}交替吹熱氣並俏皮輕吻後再溫柔吻平{partner}的耳垂，严格遵守在羽毛般輕撫與用力抓握之間切換。",
-          "whisperLine": "「告诉我，這裡是不是最讓你招架不住？」"
+          "direction": "{lead}交替吹熱氣並俏皮輕吻後再溫柔吻平{partner}的耳垂，嚴格遵守在羽毛般輕撫與用力抓握之間切換。",
+          "whisperLine": "「告訴我，這裡是不是最讓你招架不住？」"
         },
         {
           "actTitle": "第三幕 · 沉淪終章",
           "durationSec": 65,
-          "direction": "在微暗的衣帽間門旁彻底貼合，{lead}專注俏皮輕吻後再溫柔吻平喉結下方與耳垂完成終章。",
+          "direction": "在微暗的衣帽間門旁徹底貼合，{lead}專注俏皮輕吻後再溫柔吻平喉結下方與耳垂完成終章。",
           "whisperLine": "「今晚就盡情沉浸其中；你說停，我們就停。」"
         }
       ]
@@ -1172,27 +1172,27 @@
         "roleplay",
         "bite_lick"
       ],
-      "title": "越界之夜 · 铺滿抱枕的榻榻米",
+      "title": "越界之夜 · 鋪滿抱枕的榻榻米",
       "subtitle": "深夜禁區裡的「用假名溜進頂層套房的秘密私奔」沉浸戲碼",
-      "leadRole": "主導演绎者",
-      "partnerRole": "心動搭档",
+      "leadRole": "主導演繹者",
+      "partnerRole": "心動搭檔",
       "acts": [
         {
           "actTitle": "第一幕 · 微光試探",
           "durationSec": 45,
-          "direction": "{lead}把{partner}拉入铺滿抱枕的榻榻米，貼耳低語「今天在心裡偷偷想過的一個壞念頭」打破理智防線。",
-          "whisperLine": "「別假装鎮定了，你的呼吸早就出卖你了。」"
+          "direction": "{lead}把{partner}拉入鋪滿抱枕的榻榻米，貼耳低語「今天在心裡偷偷想過的一個壞念頭」打破理智防線。",
+          "whisperLine": "「別假裝鎮定了，你的呼吸早就出賣你了。」"
         },
         {
           "actTitle": "第二幕 · 呼吸升溫",
           "durationSec": 55,
-          "direction": "{lead}交替吹熱氣並用呼吸沿著極慢地氣息輕輕拂過{partner}的腰窩，严格遵守每換一個部位前先低聲喚對方名字。",
-          "whisperLine": "「告诉我，這裡是不是最讓你招架不住？」"
+          "direction": "{lead}交替吹熱氣並用呼吸沿著極慢地氣息輕輕拂過{partner}的腰窩，嚴格遵守每換一個部位前先低聲喚對方名字。",
+          "whisperLine": "「告訴我，這裡是不是最讓你招架不住？」"
         },
         {
           "actTitle": "第三幕 · 沉淪終章",
           "durationSec": 65,
-          "direction": "在铺滿抱枕的榻榻米彻底貼合，{lead}專注用呼吸沿著極慢地氣息輕輕拂過腰窩下方與腰窩完成終章。",
+          "direction": "在鋪滿抱枕的榻榻米徹底貼合，{lead}專注用呼吸沿著極慢地氣息輕輕拂過腰窩下方與腰窩完成終章。",
           "whisperLine": "「今晚就盡情沉浸其中；你說停，我們就停。」"
         }
       ]
@@ -1206,25 +1206,25 @@
       ],
       "title": "越界之夜 · 落地窗簾後",
       "subtitle": "深夜禁區裡的「用假名溜進頂層套房的秘密私奔」沉浸戲碼",
-      "leadRole": "主導演绎者",
-      "partnerRole": "心動搭档",
+      "leadRole": "主導演繹者",
+      "partnerRole": "心動搭檔",
       "acts": [
         {
           "actTitle": "第一幕 · 微光試探",
           "durationSec": 45,
           "direction": "{lead}把{partner}拉入落地窗簾後，貼耳低語「平時牽手時你悄悄藏在心底的小念頭」打破理智防線。",
-          "whisperLine": "「別假装鎮定了，你的呼吸早就出卖你了。」"
+          "whisperLine": "「別假裝鎮定了，你的呼吸早就出賣你了。」"
         },
         {
           "actTitle": "第二幕 · 呼吸升溫",
           "durationSec": 55,
-          "direction": "{lead}交替吹熱氣並輕溫柔的吻後再綿長綿長的吻{partner}的小腹線條，严格遵守在羽毛般輕撫與用力抓握之間切換。",
-          "whisperLine": "「告诉我，這裡是不是最讓你招架不住？」"
+          "direction": "{lead}交替吹熱氣並輕溫柔的吻後再綿長綿長的吻{partner}的小腹線條，嚴格遵守在羽毛般輕撫與用力抓握之間切換。",
+          "whisperLine": "「告訴我，這裡是不是最讓你招架不住？」"
         },
         {
           "actTitle": "第三幕 · 沉淪終章",
           "durationSec": 65,
-          "direction": "在落地窗簾後彻底貼合，{lead}專注輕溫柔的吻後再綿長綿長的吻鎖骨凹陷處與小腹線條完成終章。",
+          "direction": "在落地窗簾後徹底貼合，{lead}專注輕溫柔的吻後再綿長綿長的吻鎖骨凹陷處與小腹線條完成終章。",
           "whisperLine": "「今晚就盡情沉浸其中；你說停，我們就停。」"
         }
       ]
@@ -1236,27 +1236,27 @@
         "roleplay",
         "bite_lick"
       ],
-      "title": "越界之夜 · 暖光梳妝台前",
+      "title": "越界之夜 · 暖光梳妝臺前",
       "subtitle": "深夜禁區裡的「用假名溜進頂層套房的秘密私奔」沉浸戲碼",
-      "leadRole": "主導演绎者",
-      "partnerRole": "心動搭档",
+      "leadRole": "主導演繹者",
+      "partnerRole": "心動搭檔",
       "acts": [
         {
           "actTitle": "第一幕 · 微光試探",
           "durationSec": 45,
-          "direction": "{lead}把{partner}拉入暖光梳妝台前，貼耳低語「關燈之後你最渴望被觸碰的方式」打破理智防線。",
-          "whisperLine": "「別假装鎮定了，你的呼吸早就出卖你了。」"
+          "direction": "{lead}把{partner}拉入暖光梳妝臺前，貼耳低語「關燈之後你最渴望被觸碰的方式」打破理智防線。",
+          "whisperLine": "「別假裝鎮定了，你的呼吸早就出賣你了。」"
         },
         {
           "actTitle": "第二幕 · 呼吸升溫",
           "durationSec": 55,
-          "direction": "{lead}交替吹熱氣並張唇貼膚落滿灼熱濕吻於{partner}的胸口與側肋，严格遵守每換一個部位前先低聲喚對方名字。",
-          "whisperLine": "「告诉我，這裡是不是最讓你招架不住？」"
+          "direction": "{lead}交替吹熱氣並張唇貼膚落滿灼熱濕吻於{partner}的胸口與側肋，嚴格遵守每換一個部位前先低聲喚對方名字。",
+          "whisperLine": "「告訴我，這裡是不是最讓你招架不住？」"
         },
         {
           "actTitle": "第三幕 · 沉淪終章",
           "durationSec": 65,
-          "direction": "在暖光梳妝台前彻底貼合，{lead}專注張唇貼膚落滿灼熱濕吻於手腕脈搏處與胸口與側肋完成終章。",
+          "direction": "在暖光梳妝臺前徹底貼合，{lead}專注張唇貼膚落滿灼熱濕吻於手腕脈搏處與胸口與側肋完成終章。",
           "whisperLine": "「今晚就盡情沉浸其中；你說停，我們就停。」"
         }
       ]
@@ -1269,22 +1269,22 @@
         "restraint_light",
         "clothing_dare"
       ],
-      "title": "午夜主宰 · 廚房吧台邊",
+      "title": "午夜主宰 · 廚房吧檯邊",
       "subtitle": "交出主導權的「用假名溜進頂層套房的秘密私奔」高能三幕劇",
-      "leadRole": "主導演绎者",
-      "partnerRole": "心動搭档",
+      "leadRole": "主導演繹者",
+      "partnerRole": "心動搭檔",
       "acts": [
         {
           "actTitle": "第一幕 · 微光試探",
           "durationSec": 45,
-          "direction": "{lead}在廚房吧台邊宣布今晚劇本主題「用假名溜進頂層套房的秘密私奔」，要求{partner}配合把伴侶輕輕抵在牆面扶住腰胯。",
+          "direction": "{lead}在廚房吧檯邊宣佈今晚劇本主題「用假名溜進頂層套房的秘密私奔」，要求{partner}配合把伴侶輕輕抵在牆面扶住腰胯。",
           "whisperLine": "「從現在起，閉上眼睛把一切交願意的話就。」"
         },
         {
           "actTitle": "第二幕 · 呼吸升溫",
           "durationSec": 55,
-          "direction": "{lead}借用單手且保持眼神對視緩緩撥開襯衫的兩顆扣子，用「先輕蹭鼻尖再突然落下一記慢吻」挑逗鎖骨。",
-          "whisperLine": "「忍住別出聲，越克制越讓人上癮。」"
+          "direction": "{lead}借用單手且保持眼神對視緩緩撥開襯衫的兩顆釦子，用「先輕蹭鼻尖再突然落下一記慢吻」挑逗鎖骨。",
+          "whisperLine": "「忍住別出聲，越剋制越讓人上癮。」"
         },
         {
           "actTitle": "第三幕 · 沉淪終章",
@@ -1304,20 +1304,20 @@
       ],
       "title": "午夜主宰 · 昏暗的門框旁",
       "subtitle": "交出主導權的「用假名溜進頂層套房的秘密私奔」高能三幕劇",
-      "leadRole": "主導演绎者",
-      "partnerRole": "心動搭档",
+      "leadRole": "主導演繹者",
+      "partnerRole": "心動搭檔",
       "acts": [
         {
           "actTitle": "第一幕 · 微光試探",
           "durationSec": 45,
-          "direction": "{lead}在昏暗的門框旁宣布今晚劇本主題「用假名溜進頂層套房的秘密私奔」，要求{partner}配合經雙方明確同意後輕輕牽住伴侶雙手，任何一方都可隨時叫停。",
+          "direction": "{lead}在昏暗的門框旁宣佈今晚劇本主題「用假名溜進頂層套房的秘密私奔」，要求{partner}配合經雙方明確同意後輕輕牽住伴侶雙手，任何一方都可隨時叫停。",
           "whisperLine": "「從現在起，閉上眼睛把一切交願意的話就。」"
         },
         {
           "actTitle": "第二幕 · 呼吸升溫",
           "durationSec": 55,
           "direction": "{lead}借用不許用手只靠嘴唇與牙齒緩緩撥開一側肩帶或外衣，用「先在呼吸可及處停住，再溫柔地靠近」挑逗後背脊柱。",
-          "whisperLine": "「忍住別出聲，越克制越讓人上癮。」"
+          "whisperLine": "「忍住別出聲，越剋制越讓人上癮。」"
         },
         {
           "actTitle": "第三幕 · 沉淪終章",
@@ -1337,20 +1337,20 @@
       ],
       "title": "午夜主宰 · 點著夜燈的地毯上",
       "subtitle": "交出主導權的「用假名溜進頂層套房的秘密私奔」高能三幕劇",
-      "leadRole": "主導演绎者",
-      "partnerRole": "心動搭档",
+      "leadRole": "主導演繹者",
+      "partnerRole": "心動搭檔",
       "acts": [
         {
           "actTitle": "第一幕 · 微光試探",
           "durationSec": 45,
-          "direction": "{lead}在點著夜燈的地毯上宣布今晚劇本主題「用假名溜進頂層套房的秘密私奔」，要求{partner}配合單手把伴侶雙手輕按在頭頂。",
+          "direction": "{lead}在點著夜燈的地毯上宣佈今晚劇本主題「用假名溜進頂層套房的秘密私奔」，要求{partner}配合單手把伴侶雙手輕按在頭頂。",
           "whisperLine": "「從現在起，閉上眼睛把一切交願意的話就。」"
         },
         {
           "actTitle": "第二幕 · 呼吸升溫",
           "durationSec": 55,
           "direction": "{lead}借用極慢的指尖緩緩撥開一件配飾加一層外衣，用「指尖輕輕劃過，再落下一個軟軟的吻」挑逗後頸髮際線。",
-          "whisperLine": "「忍住別出聲，越克制越讓人上癮。」"
+          "whisperLine": "「忍住別出聲，越剋制越讓人上癮。」"
         },
         {
           "actTitle": "第三幕 · 沉淪終章",
@@ -1370,20 +1370,20 @@
       ],
       "title": "午夜主宰 · 只留一盞暖燈的床頭",
       "subtitle": "交出主導權的「用假名溜進頂層套房的秘密私奔」高能三幕劇",
-      "leadRole": "主導演绎者",
-      "partnerRole": "心動搭档",
+      "leadRole": "主導演繹者",
+      "partnerRole": "心動搭檔",
       "acts": [
         {
           "actTitle": "第一幕 · 微光試探",
           "durationSec": 45,
-          "direction": "{lead}在只留一盞暖燈的床頭宣布今晚劇本主題「用假名溜進頂層套房的秘密私奔」，要求{partner}配合輕托下巴並邀請對方對視；對方隨時可以移開視線。",
+          "direction": "{lead}在只留一盞暖燈的床頭宣佈今晚劇本主題「用假名溜進頂層套房的秘密私奔」，要求{partner}配合輕託下巴並邀請對方對視；對方隨時可以移開視線。",
           "whisperLine": "「從現在起，閉上眼睛把一切交願意的話就。」"
         },
         {
           "actTitle": "第二幕 · 呼吸升溫",
           "durationSec": 55,
           "direction": "{lead}借用先用手背輕擦再換滾燙嘴唇緩緩撥開拉鏈或腰線邊緣，用「先輕吹一口暖氣再極慢吻上去」挑逗頸側。",
-          "whisperLine": "「忍住別出聲，越克制越讓人上癮。」"
+          "whisperLine": "「忍住別出聲，越剋制越讓人上癮。」"
         },
         {
           "actTitle": "第三幕 · 沉淪終章",
@@ -1403,20 +1403,20 @@
       ],
       "title": "午夜主宰 · 暖燈下的飄窗邊",
       "subtitle": "交出主導權的「用假名溜進頂層套房的秘密私奔」高能三幕劇",
-      "leadRole": "主導演绎者",
-      "partnerRole": "心動搭档",
+      "leadRole": "主導演繹者",
+      "partnerRole": "心動搭檔",
       "acts": [
         {
           "actTitle": "第一幕 · 微光試探",
           "durationSec": 45,
-          "direction": "{lead}在暖燈下的飄窗邊宣布今晚劇本主題「用假名溜進頂層套房的秘密私奔」，要求{partner}配合讓伴侶十指交叉扣在腦後敞開身體。",
+          "direction": "{lead}在暖燈下的飄窗邊宣佈今晚劇本主題「用假名溜進頂層套房的秘密私奔」，要求{partner}配合讓伴侶十指交叉扣在腦後敞開身體。",
           "whisperLine": "「從現在起，閉上眼睛把一切交願意的話就。」"
         },
         {
           "actTitle": "第二幕 · 呼吸升溫",
           "durationSec": 55,
           "direction": "{lead}借用握著伴侶自己的手去引導緩緩撥開上衣的衣擺，用「先俏皮輕吻一口再立刻用呼吸沿著溫柔安撫」挑逗大腿內側。",
-          "whisperLine": "「忍住別出聲，越克制越讓人上癮。」"
+          "whisperLine": "「忍住別出聲，越剋制越讓人上癮。」"
         },
         {
           "actTitle": "第三幕 · 沉淪終章",
@@ -1436,20 +1436,20 @@
       ],
       "title": "午夜主宰 · 沙發扶手旁",
       "subtitle": "交出主導權的「用假名溜進頂層套房的秘密私奔」高能三幕劇",
-      "leadRole": "主導演绎者",
-      "partnerRole": "心動搭档",
+      "leadRole": "主導演繹者",
+      "partnerRole": "心動搭檔",
       "acts": [
         {
           "actTitle": "第一幕 · 微光試探",
           "durationSec": 45,
-          "direction": "{lead}在沙發扶手旁宣布今晚劇本主題「用假名溜進頂層套房的秘密私奔」，要求{partner}配合讓伴侶雙手貼住床頭板需要時可隨時放下。",
+          "direction": "{lead}在沙發扶手旁宣佈今晚劇本主題「用假名溜進頂層套房的秘密私奔」，要求{partner}配合讓伴侶雙手貼住床頭板需要時可隨時放下。",
           "whisperLine": "「從現在起，閉上眼睛把一切交願意的話就。」"
         },
         {
           "actTitle": "第二幕 · 呼吸升溫",
           "durationSec": 55,
           "direction": "{lead}借用只靠灼熱吐息與唇瓣緩緩撥開你親自挑選的一件衣物，用「指腹輕輕劃過手心，再慢慢握緊十指」挑逗胯骨邊緣。",
-          "whisperLine": "「忍住別出聲，越克制越讓人上癮。」"
+          "whisperLine": "「忍住別出聲，越剋制越讓人上癮。」"
         },
         {
           "actTitle": "第三幕 · 沉淪終章",
@@ -1469,20 +1469,20 @@
       ],
       "title": "午夜主宰 · 軟軟的床尾",
       "subtitle": "交出主導權的「用假名溜進頂層套房的秘密私奔」高能三幕劇",
-      "leadRole": "主導演绎者",
-      "partnerRole": "心動搭档",
+      "leadRole": "主導演繹者",
+      "partnerRole": "心動搭檔",
       "acts": [
         {
           "actTitle": "第一幕 · 微光試探",
           "durationSec": 45,
-          "direction": "{lead}在軟軟的床尾宣布今晚劇本主題「用假名溜進頂層套房的秘密私奔」，要求{partner}配合把伴侶輕輕抵在牆面扶住腰胯。",
+          "direction": "{lead}在軟軟的床尾宣佈今晚劇本主題「用假名溜進頂層套房的秘密私奔」，要求{partner}配合把伴侶輕輕抵在牆面扶住腰胯。",
           "whisperLine": "「從現在起，閉上眼睛把一切交願意的話就。」"
         },
         {
           "actTitle": "第二幕 · 呼吸升溫",
           "durationSec": 55,
-          "direction": "{lead}借用單手且保持眼神對視緩緩撥開襯衫的兩顆扣子，用「先輕吹微涼氣息再立刻覆上滾燙濕吻」挑逗耳垂。",
-          "whisperLine": "「忍住別出聲，越克制越讓人上癮。」"
+          "direction": "{lead}借用單手且保持眼神對視緩緩撥開襯衫的兩顆釦子，用「先輕吹微涼氣息再立刻覆上滾燙濕吻」挑逗耳垂。",
+          "whisperLine": "「忍住別出聲，越剋制越讓人上癮。」"
         },
         {
           "actTitle": "第三幕 · 沉淪終章",
@@ -1502,20 +1502,20 @@
       ],
       "title": "午夜主宰 · 柔和燈光下的玄關",
       "subtitle": "交出主導權的「用假名溜進頂層套房的秘密私奔」高能三幕劇",
-      "leadRole": "主導演绎者",
-      "partnerRole": "心動搭档",
+      "leadRole": "主導演繹者",
+      "partnerRole": "心動搭檔",
       "acts": [
         {
           "actTitle": "第一幕 · 微光試探",
           "durationSec": 45,
-          "direction": "{lead}在柔和燈光下的玄關宣布今晚劇本主題「用假名溜進頂層套房的秘密私奔」，要求{partner}配合經雙方明確同意後輕輕牽住伴侶雙手，任何一方都可隨時叫停。",
+          "direction": "{lead}在柔和燈光下的玄關宣佈今晚劇本主題「用假名溜進頂層套房的秘密私奔」，要求{partner}配合經雙方明確同意後輕輕牽住伴侶雙手，任何一方都可隨時叫停。",
           "whisperLine": "「從現在起，閉上眼睛把一切交願意的話就。」"
         },
         {
           "actTitle": "第二幕 · 呼吸升溫",
           "durationSec": 55,
           "direction": "{lead}借用不許用手只靠嘴唇與牙齒緩緩撥開一側肩帶或外衣，用「先輕輕握住手，再慢慢落下一個溫柔的吻」挑逗腰窩。",
-          "whisperLine": "「忍住別出聲，越克制越讓人上癮。」"
+          "whisperLine": "「忍住別出聲，越剋制越讓人上癮。」"
         },
         {
           "actTitle": "第三幕 · 沉淪終章",
@@ -1561,7 +1561,10 @@
     {
       "id": "rp_v22_01",
       "tier": 2,
-      "tags": ["roleplay", "deep_talk"],
+      "tags": [
+        "roleplay",
+        "deep_talk"
+      ],
       "title": "打烊後的最後一家書店",
       "subtitle": "閉店後的靜謐時光，讓眼神與故事慢慢拉近彼此。",
       "leadRole": "書店店員",
@@ -1590,7 +1593,11 @@
     {
       "id": "rp_v22_02",
       "tier": 2,
-      "tags": ["roleplay", "deep_talk", "physical_light"],
+      "tags": [
+        "roleplay",
+        "deep_talk",
+        "physical_light"
+      ],
       "title": "屋頂的雨夜改期約會",
       "subtitle": "延後的預約，變成一場燭光下的想像約會；節奏由你們決定。",
       "leadRole": "赴約的主人",
@@ -1613,6 +1620,38 @@
           "durationSec": 60,
           "direction": "分享一個下次約會想嘗試的小點子，再一起選擇用親吻、擁抱或一句讚美收尾；任何一方都可以跳過。",
           "whisperLine": "把一點期待，留給下一次見面。"
+        }
+      ]
+    },
+    {
+      "id": "ai_rp_hand",
+      "title": "末班車回家",
+      "subtitle": "安靜的車廂、一整排空位，還有一句你藏了一整路的話",
+      "leadRole": "主動靠近的人",
+      "partnerRole": "安靜聽著的人",
+      "tier": 2,
+      "tags": [
+        "roleplay",
+        "public_space"
+      ],
+      "acts": [
+        {
+          "actTitle": "第一幕 · 空著的一排",
+          "durationSec": 45,
+          "direction": "{lead} 坐得近到膝蓋相碰，然後讓 {partner} 猜你會先吻哪裡。",
+          "whisperLine": "這一站沒有人會下車。"
+        },
+        {
+          "actTitle": "第二幕 · 兩站之間",
+          "durationSec": 60,
+          "direction": "{lead} 一隻手留在 {partner} 的膝蓋上，把答案慢慢說給 {partner} 聽。",
+          "whisperLine": "到下一站之前，你都可以反悔。"
+        },
+        {
+          "actTitle": "第三幕 · 終點站",
+          "durationSec": 60,
+          "direction": "{lead} 站起身，伸出手，把 {partner} 牽進安靜的夜色裡。",
+          "whisperLine": "今晚還不想回家。"
         }
       ]
     }

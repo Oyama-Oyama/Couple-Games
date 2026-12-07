@@ -135,7 +135,7 @@
       "prompt": "Quel gage brûlant donne presque envie à {p1} de perdre ?",
       "options": [
         "Retirer un vêtement très lentement",
-        "Recevoir quelques petit défi ludiques",
+        "Recevoir quelques petits défis ludiques",
         "45s de taquineries poignets tenus",
         "60s d'obéissance totale"
       ]
@@ -204,7 +204,7 @@
       ],
       "prompt": "Quelle caresse buccale rend {p1} fou/folle le plus rapidement ?",
       "options": [
-        "Cercles lents et humides de la la chaleur du souffle",
+        "Cercles lents et humides de la chaleur du souffle",
         "Succion douce presque marquante",
         "Mordillements suivis d'un long baiser",
         "Souffle brûlant à 1 cm sans toucher"
@@ -261,7 +261,7 @@
       "prompt": "Si vous testez la domination douce, qu'est-ce qui excite le plus {p1} ?",
       "options": [
         "Poignets tenus au-dessus de la tête",
-        "petit défi ludiques puis caresses",
+        "petits défis ludiques puis caresses",
         "Foulard en soie / bandeau",
         "Interdire de rendre les baisers"
       ]
@@ -277,7 +277,7 @@
         "baiser lent et tendre contre le mur",
         "Se desserrer lentement yeux dans les yeux",
         "Mains chaudes sous les vêtements",
-        "laisser la chaleur effleur et mordiller du cou vers le bas"
+        "effleurer de baisers chauds et mordiller du cou vers le bas"
       ]
     },
     {
@@ -3162,6 +3162,51 @@
         "Une bougie remarquée un jour",
         "Un petit objet gravé d'une date",
         "Ses douceurs préférées"
+      ]
+    },
+    {
+      "id": "ai_qz_001",
+      "tier": 2,
+      "tags": [
+        "deep_talk",
+        "indoor"
+      ],
+      "prompt": "S'il ne restait qu'une lumière allumée ce soir, où {p1} préférerait la mettre ?",
+      "options": [
+        "Près du lit, pour voir ton visage",
+        "Dans le couloir, juste assez d'ombre",
+        "Tout éteint, rien que le toucher",
+        "Pleine lumière, sans rien cacher"
+      ]
+    },
+    {
+      "id": "ai_qz_002",
+      "tier": 2,
+      "tags": [
+        "playful",
+        "deep_talk"
+      ],
+      "prompt": "Dans les moments calmes, comment {p1} préférerait qu'on l'appelle ?",
+      "options": [
+        "Son prénom complet, très sérieusement",
+        "Une seule syllabe, tout bas",
+        "Un surnom que nous seuls comprenons",
+        "Aucun nom, juste venir tout près"
+      ]
+    },
+    {
+      "id": "ai_qz_003",
+      "tier": 3,
+      "tags": [
+        "roleplay",
+        "playful"
+      ],
+      "prompt": "Si on jouait à « se rencontrer pour la première fois », par où {p1} voudrait commencer ?",
+      "options": [
+        "Une phrase d'approche au bar",
+        "Une fausse coïncidence dans l'ascenseur",
+        "Un colis livré à la mauvaise porte",
+        "Sans préambule, direct au baiser"
       ]
     }
   ]

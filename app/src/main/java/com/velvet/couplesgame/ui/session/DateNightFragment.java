@@ -289,7 +289,21 @@ public class DateNightFragment extends Fragment {
     }
 
     private void showAftercareDialog() {
-        AftercareDialogHelper.show(this);
+        AftercareDialogHelper.show(this, this::returnToLobby);
+    }
+
+    /**
+     * 温柔结尾后真正回到大厅：清掉约会页在返回栈中的记录，避免用户再次被卡在结尾页。
+     */
+    private void returnToLobby() {
+        writeHistory();
+        if (!isAdded()) return;
+        androidx.navigation.NavOptions options = new androidx.navigation.NavOptions.Builder()
+                .setPopUpTo(R.id.nav_home, false)
+                .setLaunchSingleTop(true)
+                .build();
+        androidx.navigation.Navigation.findNavController(requireView())
+                .navigate(R.id.nav_home, null, options);
     }
 
     /** 安全暂停：与既有 Safe Word / Pause 机制保持一致（不得移除）。 */

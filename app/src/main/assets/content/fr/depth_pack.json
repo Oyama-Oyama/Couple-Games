@@ -1,0 +1,794 @@
+{
+  "ideas": [
+    {
+      "id": "fr_d001",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "Si on ne gardait qu’une seule de nos petites habitudes, laquelle choisirais-tu ?"
+    },
+    {
+      "id": "fr_d002",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "À quel moment as-tu eu l’impression que je t’écoutais vraiment, la dernière fois ?"
+    },
+    {
+      "id": "fr_d003",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "Quand tu stresses, quel geste de ma part t’aiderait plus que des mots ?"
+    },
+    {
+      "id": "fr_d004",
+      "tier": 1,
+      "tags": [
+        "deep_talk",
+        "playful"
+      ],
+      "text": "Décris-nous en trois mots, puis explique pourquoi tu en as choisi un."
+    },
+    {
+      "id": "fr_d005",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "Qu’est-ce qui te dérange vraiment alors que je crois que ça ne te fait rien ?"
+    },
+    {
+      "id": "fr_d006",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "Si on prenait une journée de congé ensemble, qu’est-ce que tu ferais ? Le travail ne compte pas."
+    },
+    {
+      "id": "fr_d007",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "Laquelle de tes qualités aimerais-tu que je garde en tête ?"
+    },
+    {
+      "id": "fr_d008",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "Y a-t-il quelque chose que tu aimerais me dire sans avoir trouvé le bon moment ? Tu peux aussi passer."
+    },
+    {
+      "id": "fr_d009",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "Quelle habitude à nous espères-tu retrouver l’année prochaine ?"
+    },
+    {
+      "id": "fr_d010",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "À quoi pensais-tu vraiment la première fois qu’on s’est retrouvés en tête à tête ?"
+    },
+    {
+      "id": "fr_d011",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "Quand je m’excuse, qu’est-ce qui compte le plus pour toi : reconnaître ce qui s’est passé, réparer les choses ou ne pas recommencer ?"
+    },
+    {
+      "id": "fr_d012",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "Si tu pouvais m’apprendre une chose sur ce qui te met à l’aise, ce serait quoi ?"
+    },
+    {
+      "id": "fr_d013",
+      "tier": 1,
+      "tags": [
+        "playful",
+        "deep_talk"
+      ],
+      "text": "Choisis une chanson pour nous aujourd’hui et une autre pour l’année que tu aimerais qu’on passe ensemble."
+    },
+    {
+      "id": "fr_d014",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "Parmi les expériences qu’on s’est offertes, laquelle valait le plus la dépense ?"
+    },
+    {
+      "id": "fr_d015",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "Quand tu as besoin d’un moment pour toi, comment puis-je te laisser l’espace qu’il te faut ?"
+    },
+    {
+      "id": "fr_d016",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "Décris un coin que tu aimerais aménager dans un chez-nous."
+    },
+    {
+      "id": "fr_d017",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "Quelle balade ou quel voyage referais-tu volontiers avec moi ?"
+    },
+    {
+      "id": "fr_d018",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "Pour notre anniversaire de couple, tu préfères une vraie fête, un moment tranquille ou rien de particulier ?"
+    },
+    {
+      "id": "fr_d019",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "Si notre relation tenait dans un seul SMS, qu’est-ce qu’il dirait ?"
+    },
+    {
+      "id": "fr_d020",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "Quel petit geste récent de ma part a compté pour toi plus que je ne l’imaginais ?"
+    },
+    {
+      "id": "fr_d021",
+      "tier": 2,
+      "tags": [
+        "playful",
+        "indoor"
+      ],
+      "text": "Inventez un signe discret rien qu’à vous, puis essayez de vous répondre sans un mot."
+    },
+    {
+      "id": "fr_d022",
+      "tier": 2,
+      "tags": [
+        "playful"
+      ],
+      "text": "Notez une chose pour laquelle vous aimeriez recevoir un compliment ce soir, puis lisez vos réponses à voix haute."
+    },
+    {
+      "id": "fr_d023",
+      "tier": 2,
+      "tags": [
+        "eye_contact"
+      ],
+      "text": "Si ça vous dit, regardez-vous dans les yeux pendant vingt secondes. La première personne qui rit peut raconter une petite vérité, ou passer."
+    },
+    {
+      "id": "fr_d024",
+      "tier": 2,
+      "tags": [
+        "playful",
+        "deep_talk"
+      ],
+      "text": "À tour de rôle, imitez gentiment le ton que prend l’autre pour vous réconforter."
+    },
+    {
+      "id": "fr_d025",
+      "tier": 2,
+      "tags": [
+        "indoor",
+        "playful"
+      ],
+      "text": "Ne laissez qu’une lampe allumée et racontez à tour de rôle les trente meilleures secondes de votre journée."
+    },
+    {
+      "id": "fr_d026",
+      "tier": 2,
+      "tags": [
+        "playful"
+      ],
+      "text": "Dites à l’autre quel vêtement vous avez aimé lui voir porter sans oser le dire sur le moment, et pourquoi."
+    },
+    {
+      "id": "fr_d027",
+      "tier": 2,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "Si on se déclarait à nouveau nos sentiments, quelle phrase changerais-tu et laquelle garderais-tu ?"
+    },
+    {
+      "id": "fr_d028",
+      "tier": 2,
+      "tags": [
+        "playful",
+        "indoor"
+      ],
+      "text": "Trouvez trois choses à faire ensemble la semaine prochaine, chacune en moins d’une heure."
+    },
+    {
+      "id": "fr_d029",
+      "tier": 2,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "Sur quoi as-tu le plus souvent l’impression que je te comprends mal ?"
+    },
+    {
+      "id": "fr_d030",
+      "tier": 2,
+      "tags": [
+        "playful"
+      ],
+      "text": "Échangez vos fonds d’écran pendant une minute et expliquez ce qui vous a fait choisir le vôtre."
+    },
+    {
+      "id": "fr_d031",
+      "tier": 2,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "Y a-t-il un contact qui t’aide à te détendre ? Tu peux simplement nommer ou indiquer l’endroit, sans contact, ou passer."
+    },
+    {
+      "id": "fr_d032",
+      "tier": 2,
+      "tags": [
+        "eye_contact",
+        "playful"
+      ],
+      "text": "À tour de rôle, commencez par « J’aimerais… ». L’autre peut dire « oui », « non », proposer autre chose ou passer. Faites jusqu’à cinq tours, si ça vous dit."
+    },
+    {
+      "id": "fr_d033",
+      "tier": 2,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "Après une dispute, quelle est la première phrase dont tu aurais vraiment besoin ?"
+    },
+    {
+      "id": "fr_d034",
+      "tier": 2,
+      "tags": [
+        "playful",
+        "indoor"
+      ],
+      "text": "Si votre soirée était un film, donnez-lui un titre et écrivez la phrase d’accroche de l’affiche."
+    },
+    {
+      "id": "fr_d035",
+      "tier": 2,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "Si on ne gardait qu’une façon de passer du temps à deux : un repas, une balade ou une soirée à la maison ?"
+    },
+    {
+      "id": "fr_d036",
+      "tier": 2,
+      "tags": [
+        "playful"
+      ],
+      "text": "À tour de rôle, citez un petit détail que vous avez apprécié chez l’autre aujourd’hui, sans vous répéter."
+    },
+    {
+      "id": "fr_d037",
+      "tier": 2,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "Pour quoi aimerais-tu que je prenne plus souvent l’initiative, et qu’aimerais-tu que je fasse moins ?"
+    },
+    {
+      "id": "fr_d038",
+      "tier": 2,
+      "tags": [
+        "indoor",
+        "playful"
+      ],
+      "text": "En dix minutes, préparez de quoi grignoter à deux avec ce que vous avez déjà dans la cuisine."
+    },
+    {
+      "id": "fr_d039",
+      "tier": 2,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "De quelle phrase d’une de nos conversations te souviens-tu mot pour mot ?"
+    },
+    {
+      "id": "fr_d040",
+      "tier": 2,
+      "tags": [
+        "playful",
+        "deep_talk"
+      ],
+      "text": "Proposez chacun une chose que vous aimeriez apprendre ensemble. Si vous avez la même idée, vous avez trouvé votre prochain projet."
+    },
+    {
+      "id": "fr_d041",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "Quelle odeur ou quel bruit du lieu où tu as grandi aimerais-tu me faire découvrir ?"
+    },
+    {
+      "id": "fr_d042",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "Si quelqu’un de notre entourage me demandait ce qui fait qu’on est toujours ensemble, qu’aimerais-tu que je réponde ?"
+    },
+    {
+      "id": "fr_d043",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "Pour quel geste resté sans merci aimerais-tu encore qu’on reconnaisse ton effort ?"
+    },
+    {
+      "id": "fr_d044",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "À quel moment te sens-tu le plus en sécurité avec moi ?"
+    },
+    {
+      "id": "fr_d045",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "Si on ne menait à bien qu’un projet commun cette année, lequel te tiendrait le plus à cœur ?"
+    },
+    {
+      "id": "fr_d046",
+      "tier": 2,
+      "tags": [
+        "playful",
+        "indoor"
+      ],
+      "text": "Installez-vous ensemble par terre, ou ailleurs si c’est plus confortable, et discutez dix minutes sans écran."
+    },
+    {
+      "id": "fr_d047",
+      "tier": 2,
+      "tags": [
+        "eye_contact"
+      ],
+      "text": "Regardez-vous, si vous en avez envie, et dites à tour de rôle une chose gentille que vous dites rarement."
+    },
+    {
+      "id": "fr_d048",
+      "tier": 2,
+      "tags": [
+        "playful"
+      ],
+      "text": "À tour de rôle, imitez un petit geste typique de l’autre."
+    },
+    {
+      "id": "fr_d049",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "Quand je te présente à quelqu’un, tu préfères que je parle de la place que tu as dans ma vie, de ta personnalité ou de notre histoire ?"
+    },
+    {
+      "id": "fr_d050",
+      "tier": 2,
+      "tags": [
+        "deep_talk",
+        "playful"
+      ],
+      "text": "Devinez à tour de rôle une chose que l’autre n’aime pas, puis demandez-lui si vous avez vu juste."
+    },
+    {
+      "id": "fr_d051",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "Quel silence te fait du bien, et dans quel silence préfères-tu que je prenne la parole en premier ?"
+    },
+    {
+      "id": "fr_d052",
+      "tier": 2,
+      "tags": [
+        "indoor",
+        "playful"
+      ],
+      "text": "Composez une page d’album qui parle de vous deux, avec une légende d’une ligne par photo."
+    },
+    {
+      "id": "fr_d053",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "Sur une échelle de 0 à 10, où en est notre confiance mutuelle ? Qu’est-ce qui pourrait la renforcer ?"
+    },
+    {
+      "id": "fr_d054",
+      "tier": 2,
+      "tags": [
+        "playful"
+      ],
+      "text": "Échangez des compliments jusqu’à ce que l’un de vous deux éclate de rire."
+    },
+    {
+      "id": "fr_d055",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "Quel vieux schéma aimerais-tu surtout éviter de reproduire dans notre relation ?"
+    },
+    {
+      "id": "fr_d056",
+      "tier": 2,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "Raconte-moi un petit secret sans gravité que je ne connais pas encore, ou passe ton tour."
+    },
+    {
+      "id": "fr_d057",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "Quand je dis « Ça va » alors que ce n’est pas le cas, qu’aimerais-tu que je fasse à la place ?"
+    },
+    {
+      "id": "fr_d058",
+      "tier": 2,
+      "tags": [
+        "playful",
+        "indoor"
+      ],
+      "text": "Regardez vingt minutes d’un film que ni l’un ni l’autre n’a vu jusqu’au bout, puis échangez vos impressions."
+    },
+    {
+      "id": "fr_d059",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "Comment aimerais-tu que nos amis nous décrivent ?"
+    },
+    {
+      "id": "fr_d060",
+      "tier": 2,
+      "tags": [
+        "eye_contact",
+        "playful"
+      ],
+      "text": "Si vous en avez envie tous les deux, posez vos paumes l’une contre l’autre jusqu’à trente secondes. Sans contact ou si vous vous arrêtez, vous pouvez quand même raconter une anecdote de la journée, ou passer."
+    },
+    {
+      "id": "ai_dp_001",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "Quel petit geste de ma part te fait sentir choisi, même un jour ordinaire ?"
+    },
+    {
+      "id": "ai_dp_002",
+      "tier": 2,
+      "tags": [
+        "deep_talk",
+        "indoor"
+      ],
+      "text": "Quand te sens-tu le plus proche de moi : pendant le sexe, après, ou dans les minutes de silence entre les deux ?"
+    }
+  ],
+  "dates": [
+    {
+      "id": "fr_dp_c01",
+      "category": "ritual",
+      "tier": 1,
+      "durationMin": 40,
+      "tags": [
+        "indoor",
+        "deep_talk"
+      ],
+      "title": "Vos bons moments de l’année sur une page",
+      "detail": "Notez trois bons moments chacun sur la même page. Lisez-les à voix haute, puis entourez-en un que vous aimeriez revivre l’an prochain."
+    },
+    {
+      "id": "fr_dp_c02",
+      "category": "indoor",
+      "tier": 1,
+      "durationMin": 60,
+      "tags": [
+        "indoor",
+        "playful"
+      ],
+      "title": "Un dîner avec ce que vous avez déjà",
+      "detail": "Faites le tour du frigo ensemble, puis répartissez-vous les tâches. Même si le plat est raté, la soirée compte."
+    },
+    {
+      "id": "fr_dp_c03",
+      "category": "outdoor",
+      "tier": 1,
+      "durationMin": 50,
+      "tags": [
+        "outdoor",
+        "deep_talk"
+      ],
+      "title": "Une rue que vous ne prenez jamais en rentrant",
+      "detail": "Promenez-vous sans vous presser. Faites une pause quand ça vous dit pour raconter une chose que vous n’avez pas dite aujourd’hui."
+    },
+    {
+      "id": "fr_dp_c04",
+      "category": "culture",
+      "tier": 1,
+      "durationMin": 70,
+      "tags": [
+        "indoor",
+        "playful"
+      ],
+      "title": "Votre mode d’emploi en une page",
+      "detail": "Écrivez chacun le vôtre : comment vous dire bonjour, comment vous remonter le moral et comment savoir que vous avez besoin d’espace."
+    },
+    {
+      "id": "fr_dp_c05",
+      "category": "ritual",
+      "tier": 1,
+      "durationMin": 30,
+      "tags": [
+        "indoor",
+        "eye_contact"
+      ],
+      "title": "Une boisson chaude, trente minutes sans notifications",
+      "detail": "Coupez les notifications et posez les téléphones face cachée. Si ça vous amuse, la première personne qui reprend son téléphone prépare les prochaines boissons."
+    },
+    {
+      "id": "fr_dp_c06",
+      "category": "getaway",
+      "tier": 2,
+      "durationMin": 180,
+      "tags": [
+        "outdoor",
+        "playful"
+      ],
+      "title": "Une escapade à une heure, sans programme",
+      "detail": "Choisissez un endroit sans chercher à l’avance ce qu’il y a à faire sur place. Décidez où manger une fois arrivés. Un petit détour fait partie de l’aventure."
+    },
+    {
+      "id": "fr_dp_c07",
+      "category": "dining",
+      "tier": 1,
+      "durationMin": 80,
+      "tags": [
+        "indoor",
+        "deep_talk"
+      ],
+      "title": "Un plat d’enfance à retrouver",
+      "detail": "L’un décrit le goût d’un plat qu’il aimait enfant, sans donner la recette. L’autre essaie du refaire."
+    },
+    {
+      "id": "fr_dp_c08",
+      "category": "culture",
+      "tier": 2,
+      "durationMin": 90,
+      "tags": [
+        "indoor",
+        "playful"
+      ],
+      "title": "Échangez vos cinq films préférés",
+      "detail": "Chacun recommande un film de sa liste. Ce soir, regardez seulement le début de l’un des deux films choisis."
+    },
+    {
+      "id": "fr_dp_c09",
+      "category": "ritual",
+      "tier": 1,
+      "durationMin": 25,
+      "tags": [
+        "indoor",
+        "deep_talk"
+      ],
+      "title": "Des lettres à ouvrir au prochain anniversaire de couple",
+      "detail": "Écrivez chacun un mot à votre couple de l’an prochain. Rangez les deux lettres au même endroit, sans les lire avant le jour prévu."
+    },
+    {
+      "id": "fr_dp_c10",
+      "category": "outdoor",
+      "tier": 1,
+      "durationMin": 45,
+      "tags": [
+        "outdoor",
+        "playful"
+      ],
+      "title": "Un petit bouquet dans une tasse",
+      "detail": "L’un choisit la couleur, l’autre achète un bouquet à petit prix. Profitez du trajet pour laisser vos téléphones dans vos poches."
+    },
+    {
+      "id": "fr_dp_c11",
+      "category": "indoor",
+      "tier": 2,
+      "durationMin": 50,
+      "tags": [
+        "indoor",
+        "playful"
+      ],
+      "title": "Une cabane de couvertures dans le salon",
+      "detail": "Quelques coussins, une lampe et de quoi grignoter : vous avez tout ce qu’il faut."
+    },
+    {
+      "id": "fr_dp_c12",
+      "category": "dining",
+      "tier": 2,
+      "durationMin": 100,
+      "tags": [
+        "indoor",
+        "deep_talk"
+      ],
+      "title": "L’un commande, l’autre cuisine",
+      "detail": "Trois plats maximum, à choisir selon vos envies et ce que vous pouvez préparer. Pour finir, dites chacun en une phrase ce que vous avez pensé du repas."
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "fr_rp_c01",
+      "tier": 1,
+      "tags": [
+        "roleplay",
+        "deep_talk"
+      ],
+      "title": "Les derniers instants à la librairie",
+      "subtitle": "La librairie va fermer, mais dehors, il pleut toujours",
+      "leadRole": "Libraire",
+      "partnerRole": "Clientèle de passage, à l’abri de la pluie",
+      "acts": [
+        {
+          "actTitle": "Acte 1 · Avant de fermer",
+          "durationSec": 40,
+          "direction": "{lead} annonce à {partner} que la librairie ferme dans dix minutes et propose de lui trouver un livre pour ce soir.",
+          "whisperLine": "« Il pleut toujours. Si tu as le temps, on peut chercher encore un peu. »"
+        },
+        {
+          "actTitle": "Acte 2 · À la même page",
+          "durationSec": 40,
+          "direction": "Placez-vous devant le même rayon, réel ou imaginaire. {lead} lit une phrase sur laquelle l’autre vient de tomber.",
+          "whisperLine": "« On dirait la phrase qu’on ne s’est pas encore dite, non ? »"
+        },
+        {
+          "actTitle": "Acte 3 · À la prochaine pluie",
+          "durationSec": 30,
+          "direction": "{partner} choisit de proposer en une phrase de revenir, de dire non ou de terminer la scène sans prévoir de suite.",
+          "whisperLine": "« Je peux repasser la prochaine fois qu’il pleut, si ça te dit. »"
+        }
+      ]
+    },
+    {
+      "id": "fr_rp_c02",
+      "tier": 2,
+      "tags": [
+        "roleplay",
+        "playful",
+        "indoor"
+      ],
+      "title": "Le restaurant à une seule table",
+      "subtitle": "Ce soir, le menu s’invente entre la cuisine et la table",
+      "leadRole": "Aux fourneaux",
+      "partnerRole": "À l’unique table",
+      "acts": [
+        {
+          "actTitle": "Acte 1 · La commande",
+          "durationSec": 40,
+          "direction": "{lead} invite {partner} à commander un plat imaginaire dont le nom ne fait que trois mots.",
+          "whisperLine": "« Ce n’est pas à la carte, mais si tu lui trouves un nom, je tente le coup. »"
+        },
+        {
+          "actTitle": "Acte 2 · La dégustation",
+          "durationSec": 40,
+          "direction": "{lead} vérifie ensemble avec l’autre ce qui peut être goûté, puis propose une bouchée. L’autre peut la prendre sans regarder, deviner un plat imaginaire ou passer.",
+          "whisperLine": "« Pas besoin de trouver juste. On peut aussi se raconter un bon moment de la journée. »"
+        },
+        {
+          "actTitle": "Acte 3 · La fermeture",
+          "durationSec": 30,
+          "direction": "Débarrassez ensemble et décidez si, pour vous, ce repas comptait comme un rendez-vous.",
+          "whisperLine": "« Ça te dirait de revenir ? Je peux te garder la table. »"
+        }
+      ]
+    },
+    {
+      "id": "fr_rp_c03",
+      "tier": 1,
+      "tags": [
+        "roleplay",
+        "deep_talk"
+      ],
+      "title": "La valise échangée",
+      "subtitle": "Dans le hall des arrivées, deux valises se ressemblent comme deux gouttes d’eau",
+      "leadRole": "Voyage en solo, à l’arrivée",
+      "partnerRole": "Voyage en solo, à l’arrivée",
+      "acts": [
+        {
+          "actTitle": "Acte 1 · La fermeture éclair",
+          "durationSec": 35,
+          "direction": "{lead} ouvre sa valise imaginaire et se sert d’un objet à portée de main pour jouer la découverte d’un objet qui appartient à l’autre.",
+          "whisperLine": "« Ça, ce n’est pas à moi. C’est à toi ? »"
+        },
+        {
+          "actTitle": "Acte 2 · En attendant le départ",
+          "durationSec": 40,
+          "direction": "Installez-vous pour attendre le prochain départ. Dites chacun ce que vous espériez de ce voyage, ou passez votre tour.",
+          "whisperLine": "« Tu voyages en solo aussi ? Ça te dit de prendre quelque chose de chaud en attendant ? »"
+        },
+        {
+          "actTitle": "Acte 3 · Retour au bon bagage",
+          "durationSec": 30,
+          "direction": "{partner} rend symboliquement la valise et choisit de proposer de se revoir pour de vrai ou d’en rester là.",
+          "whisperLine": "« Voilà ta valise. On peut se donner nos prénoms, si tu veux. »"
+        }
+      ]
+    },
+    {
+      "id": "fr_rp_c04",
+      "tier": 2,
+      "tags": [
+        "roleplay",
+        "indoor",
+        "playful"
+      ],
+      "title": "Un peu de sucre à emprunter",
+      "subtitle": "La lumière du palier est en panne. Un passage éclair, sauf invitation",
+      "leadRole": "Du voisinage",
+      "partnerRole": "De retour à la maison",
+      "acts": [
+        {
+          "actTitle": "Acte 1 · On frappe",
+          "durationSec": 30,
+          "direction": "{lead} se place devant la porte imaginaire et demande un ingrédient qu’il y a dans la cuisine. L’autre peut accepter, refuser ou passer.",
+          "whisperLine": "« La lumière du palier est en panne. Je ne fais que passer : tu aurais un peu de sucre ? »"
+        },
+        {
+          "actTitle": "Acte 2 · Dans la cuisine",
+          "durationSec": 40,
+          "direction": "{partner} peut inviter l’autre vers la cuisine et raconter un détail de la journée, ou poursuivre la conversation sur le pas de la porte.",
+          "whisperLine": "« Je vais chercher le sucre. Ça s’est bien passé, ta journée ? »"
+        },
+        {
+          "actTitle": "Acte 3 · Rendre le sucre",
+          "durationSec": 30,
+          "direction": "Si vous en avez tous les deux envie, fixez un vrai moment pour « rendre le sucre ». Sinon, terminez par un merci.",
+          "whisperLine": "« Merci ! Ça te dirait que je repasse ce week-end avec de quoi goûter ? »"
+        }
+      ]
+    }
+  ]
+}

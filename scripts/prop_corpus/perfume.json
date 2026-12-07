@@ -1,0 +1,342 @@
+[
+  {
+    "id": "pq_perfume_01",
+    "propKey": "perfume",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": ["indoor", "eye_contact"],
+    "texts": {
+      "zh": "把香水瓶举到两人之间，只看液体颜色与瓶身标签，轮流猜前调是柑橘、花香还是木质，再看答案笑成一片。",
+      "en": "Hold the perfume bottle between you and study only the liquid's color and the label. Take turns guessing whether the top note is citrus, floral, or woody, then reveal the answer.",
+      "es": "Sostén el frasco entre los dos y miren solo el color del líquido y la etiqueta. Por turnos, adivinen si la nota de salida es cítrica, floral o amaderada, y revelen.",
+      "fr": "Tenez le flacon entre vous et regardez seulement la couleur du liquide et l'étiquette. À tour de rôle, devinez si la note de tête est agrumique, florale ou boisée.",
+      "ja": "香水の瓶を二人の間に掲げ、液体の色とラベルだけを見て、トップノートが柑橘か花か木かを交互に当ててから答え合わせ。",
+      "ko": "향수 병을 두 사람 사이에 들고 액체 색과 라벨만 보고 탑노트가 시트러스·플로럴·우디 중 무엇인지 번갈아 맞힌 뒤 정답을 확인해요.",
+      "pt": "Segure o frasco entre vocês e olhem só a cor do líquido e o rótulo. Alternem palpites sobre a nota de saída: cítrica, floral ou amadeirada, depois revelem.",
+      "zh_tw": "把香水瓶舉到兩人之間，只看液體顏色與瓶身標籤，輪流猜前調是柑橘、花香還是木質，再一起揭曉答案。"
+    }
+  },
+  {
+    "id": "pq_perfume_02",
+    "propKey": "perfume",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": ["indoor", "blindfold"],
+    "texts": {
+      "zh": "蒙上眼，让TA把喷过香水的试香纸扫过鼻尖，只凭味道猜是哪种花香，猜对就请TA再靠近一点。",
+      "en": "Blindfolded, let your partner sweep a scented test strip past your nose. Guess which flower it is by smell alone — if you're right, ask them to come a little closer.",
+      "es": "Vendado, deja que tu pareja pase por tu nariz una tira con perfume. Adivina qué flor es solo por el aroma; si aciertas, pídele que se acerque un poco más.",
+      "fr": "Yeux bandés, laisse ton partenaire passer une bandelette parfumée près de ton nez. Devine quelle fleur c'est à l'odeur — si tu as raison, demande-lui d'approcher.",
+      "ja": "目隠しをして、香りを吹き付けた試香紙を鼻元へ軽く通してもらう。匂いだけでどの花か当てたら、もう少し近づいてもらおう。",
+      "ko": "눈을 가리고 파트너가 향을 뿌린 시향지를 코끝에 스치게 하세요. 향만으로 어떤 꽃인지 맞히면 조금 더 가까이 와 달라고 해 보세요.",
+      "pt": "Vendado, deixe seu parceiro passar uma fita perfumada perto do seu nariz. Adivinhe qual flor é só pelo cheiro — se acertar, peça para ele chegar um pouco mais perto.",
+      "zh_tw": "矇上眼，讓對方把噴過香水的試香紙掃過鼻尖，只憑味道猜是哪種花香，猜對就請對方再靠近一點。"
+    }
+  },
+  {
+    "id": "pq_perfume_03",
+    "propKey": "perfume",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": ["indoor", "eye_contact"],
+    "texts": {
+      "zh": "轻喷一点香水在手腕，两人对视着轮流讲：这味道让你想起谁、哪个季节，或者一段你愿意分享的旧时光。",
+      "en": "Spray a little perfume on your wrist and, meeting each other's eyes, take turns telling who or which season this scent brings back — a memory you're happy to share.",
+      "es": "Rocía un poco de perfume en la muñeca y, mirándose a los ojos, cuenten por turnos a quién o qué estación evoca este aroma: un recuerdo que quieran compartir.",
+      "fr": "Vaporisez un peu de parfum sur le poignet et, en vous regardant, racontez à tour de rôle qui ou quelle saison cette odeur évoque — un souvenir que vous aimez partager.",
+      "ja": "手首に少し香水をつけて、目を見合わせながら順に話そう。この香りが誰を、どんな季節を思い出させるか、話せる昔の話を。",
+      "ko": "손목에 향수를 조금 뿌리고 눈을 맞추며 번갈아 이야기해요. 이 향이 누구를, 어떤 계절을 떠올리게 하는지 함께 나누고 싶은 추억을.",
+      "pt": "Aplique um pouco de perfume no pulso e, olhando um para o outro, contem por turnos quem ou qual estação esse cheiro traz de volta — uma lembrança que vocês querem dividir.",
+      "zh_tw": "輕噴一點香水在手腕，兩人對望著輪流說：這味道讓你想起誰、哪個季節，或一段你願意分享的舊時光。"
+    }
+  },
+  {
+    "id": "pq_perfume_04",
+    "propKey": "perfume",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "相对而立，同时把香水喷在手腕内侧，再一起凑到鼻下深吸，看着对方的表情猜TA闻到了什么。",
+      "en": "Stand facing each other and spray perfume on the insides of your wrists at the same time. Raise them to your noses together and read each other's expression to guess what they smell.",
+      "es": "Pónganse frente a frente y rocíen perfume en el interior de las muñecas a la vez. Acérquenlas a la nariz juntos y adivinen por la expresión del otro qué huele.",
+      "fr": "Tenez-vous face à face et vaporisez le parfum sur l'intérieur des poignets en même temps. Portez-les au nez ensemble et devinez à l'expression de l'autre ce qu'il sent.",
+      "ja": "向かい合って立ち、同時に手首の内側へ香水を吹く。一緒に鼻へ近づけて深呼吸し、相手の表情から何が見えたか読み合おう。",
+      "ko": "마주 서서 동시에 손목 안쪽에 향수를 뿌려요. 함께 코에 가까이 대고 깊게 들이마시며, 상대 표정으로 무엇을 맡았는지 맞혀 보세요.",
+      "pt": "Fiquem frente a frente e apliquem perfume na parte interna dos pulsos ao mesmo tempo. Cheguem ao nariz juntos e adivinhem pela expressão um do outro o que sentem.",
+      "zh_tw": "相對而立，同時把香水噴在手腕內側，再一起湊到鼻下深吸，看著對方的表情猜對方聞到了什麼。"
+    }
+  },
+  {
+    "id": "pq_perfume_05",
+    "propKey": "perfume",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": ["indoor", "eye_contact", "playful"],
+    "texts": {
+      "zh": "喷过香水后轮流说一个由这个味道联想到的词，不能重复，从海边或雨夜开始，看谁先接不下去。",
+      "en": "After spraying, take turns saying one word the scent reminds you of, with no repeats. Start with 'seaside' or 'rainy night' and see who runs out first.",
+      "es": "Tras rociar, digan por turnos una palabra que evoque el aroma sin repetir. Empiecen con «orilla» o «noche lluviosa» y vean quién se queda sin palabras.",
+      "fr": "Après la vaporisation, dites à tour de rôle un mot que l'odeur évoque, sans répétition. Commencez par « plage » ou « nuit pluvieuse » et voyez qui s'épuise.",
+      "ja": "香水を吹いたあと、その香りが連想させる言葉をひとつずつ、重複なく言っていく。「海辺」か「雨の夜」から始めて、先に詰まるほうは？",
+      "ko": "향수를 뿌린 뒤 그 향이 떠올리게 하는 단어를 겹치지 않게 번갈아 말해요. '바닷가'나 '비 오는 밤'으로 시작해 먼저 막히는 사람이 누구일까요?",
+      "pt": "Depois de aplicar, digam por turnos uma palavra que o cheiro evoca, sem repetir. Comecem com 'praia' ou 'noite chuvosa' e vejam quem fica sem ideia primeiro.",
+      "zh_tw": "噴過香水後輪流說一個由這味道聯想到的詞，不能重複，從「海邊」或「雨夜」開始，看誰先接不下去。"
+    }
+  },
+  {
+    "id": "pq_perfume_06",
+    "propKey": "perfume",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": ["indoor", "blindfold", "playful"],
+    "texts": {
+      "zh": "蒙住眼，让TA在你小臂喷一条香味路线，你用鼻子沿线追踪，找到终点时说它停在手腕还是手肘。",
+      "en": "Blindfolded, let your partner spray a scent trail along your forearm. Follow it with your nose alone, and when you reach the end, say whether it stopped at your wrist or elbow.",
+      "es": "Vendado, deja que tu pareja rocíe un rastro de aroma por tu antebrazo. Síguelo solo con la nariz y, al llegar al final, di si termina en la muñeca o el codo.",
+      "fr": "Yeux bandés, laisse ton partenaire tracer un sillage sur ton avant-bras. Suis-le avec ton nez et, au bout, dis s'il s'arrête au poignet ou au coude.",
+      "ja": "目隠しをして、相手に腕に香りの道筋を描いてもらう。鼻だけでたどって、終点が手首かひじかを言い当てて。",
+      "ko": "눈을 가리고 파트너가 팔뚝에 향의 길을 만들게 하세요. 코만으로 그 길을 따라가다 끝에 닿으면 손목인지 팔꿈치인지 말해 보세요.",
+      "pt": "Vendado, deixe seu parceiro borrifar um rastro de cheiro no seu antebraço. Siga só com o nariz e, ao chegar ao fim, diga se parou no pulso ou no cotovelo.",
+      "zh_tw": "矇住眼，讓對方在你小臂噴一條香味路線，你用鼻子沿線追蹤，找到終點時說它停在手腕還是手肘。"
+    }
+  },
+  {
+    "id": "pq_perfume_07",
+    "propKey": "perfume",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "一人喷香水在手腕，另一人闭眼静坐，从喷洒那一刻数到闻见香味为止，再交换，看谁的鼻子更灵敏。",
+      "en": "One sprays perfume on a wrist while the other sits quietly with eyes closed, counting from the spritz until the scent arrives. Swap and see whose nose is quicker.",
+      "es": "Uno rocía perfume en una muñeca mientras el otro espera con los ojos cerrados, contando desde el rocío hasta que llega el aroma. Intercambien y vean quién huele antes.",
+      "fr": "L'un vaporise du parfum sur un poignet pendant que l'autre attend les yeux fermés, comptant depuis le geste jusqu'à l'arrivée de l'odeur. Échangez et voyez qui sent le plus vite.",
+      "ja": "一人が手首に香水を吹き、もう一人は目を閉じて吹いた瞬間から匂いが届くまで数える。役を交代して、誰の鼻が早いか比べよう。",
+      "ko": "한 사람이 손목에 향수를 뿌리는 동안 다른 사람은 눈 감고 뿌린 순간부터 향이 닿을 때까지 세어요. 역할을 바꿔 누가 더 빨리 맡는지 비교해요.",
+      "pt": "Um aplica perfume no pulso enquanto o outro espera de olhos fechados, contando desde a borrifada até o cheiro chegar. Troquem e vejam quem sente primeiro.",
+      "zh_tw": "一人噴香水在手腕，另一人閉眼靜坐，從噴灑那一刻數到聞見香味為止，再交換，看誰的鼻子更靈敏。"
+    }
+  },
+  {
+    "id": "pq_perfume_08",
+    "propKey": "perfume",
+    "tier": 2,
+    "durationSec": 30,
+    "tags": ["indoor", "blindfold", "playful"],
+    "texts": {
+      "zh": "让TA闭眼，你悄悄在一只手背喷上香水，让TA逐只凑近闻，找出香味藏在哪边，找到了就轻握一下。",
+      "en": "Have your partner close their eyes while you secretly spray perfume on the back of one hand. Let them sniff each hand in turn to find where the scent hides, then squeeze gently.",
+      "es": "Pídele a tu pareja que cierre los ojos mientras rocías perfume en el dorso de una mano. Que huela cada mano por turnos para encontrar el aroma y luego apriete suavemente.",
+      "fr": "Demande à ton partenaire de fermer les yeux pendant que tu vaporises du parfum sur le dos d'une main. Qu'il sente chaque main à son tour pour trouver, puis serre doucement.",
+      "ja": "相手に目を閉じてもらい、片方の手の甲にこっそり香水を吹く。両手を順に嗅いでどちらに香りが隠れたか当てたら、そっと握って。",
+      "ko": "파트너가 눈을 감은 사이 한쪽 손등에 몰래 향수를 뿌려요. 두 손을 번갈아 맡아 어디에 향이 숨었는지 찾게 하고, 찾으면 살짝 잡아 주세요.",
+      "pt": "Peça ao seu parceiro para fechar os olhos enquanto você borrifa perfume no dorso de uma mão. Deixe-o cheirar cada mão para descobrir onde o cheiro se escondeu, depois aperte de leve.",
+      "zh_tw": "讓對方閉眼，你悄悄在一隻手背噴上香水，讓對方逐隻湊近聞，找出香味藏在哪邊，找到了就輕握一下。"
+    }
+  },
+  {
+    "id": "pq_perfume_09",
+    "propKey": "perfume",
+    "tier": 2,
+    "durationSec": 30,
+    "tags": ["indoor", "physical_light", "playful"],
+    "texts": {
+      "zh": "先摸一下自己的手腕记住温度，再喷上香水，让TA用指背贴上来感受那阵凉意，猜你喷的是水状还是油状。",
+      "en": "Touch your wrist to note its warmth, then spray the perfume. Let your partner press their fingertips against it to feel the coolness and guess if it's a spray or an oil.",
+      "es": "Toca tu muñeca para recordar su temperatura y rocía el perfume. Deja que tu pareja apoye el dorso de los dedos para sentir el frescor y adivine si es aerosol o aceite.",
+      "fr": "Touche ton poignet pour noter sa chaleur, puis vaporise le parfum. Laisse ton partenaire poser le dos de ses doigts pour sentir le frais et deviner spray ou huile.",
+      "ja": "手首の温もりを指で確かめてから香水を吹く。相手に指の甲を当てて冷たさを感じさせ、スプレーかオイルか当ててもらおう。",
+      "ko": "손목의 온도를 손끝으로 기억한 뒤 향수를 뿌려요. 파트너가 손등을 대고 서늘함을 느끼게 해서 스프레이인지 오일인지 맞혀 보게 하세요.",
+      "pt": "Toque seu pulso para notar o calor, depois aplique o perfume. Deixe seu parceiro encostar o dorso dos dedos para sentir o frescor e adivinhar se é spray ou óleo.",
+      "zh_tw": "先摸一下自己的手腕記住溫度，再噴上香水，讓對方用指背貼上來感受那陣涼意，猜你噴的是水狀還是油狀。"
+    }
+  },
+  {
+    "id": "pq_perfume_10",
+    "propKey": "perfume",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": ["indoor", "blindfold"],
+    "texts": {
+      "zh": "在两张试香纸上各喷一下，隔一分钟再喷另一张，蒙眼的TA闻后猜哪张刚喷，再闻一次验证直觉。",
+      "en": "Spray two test strips, one now and one a minute later. Blindfolded, your partner sniffs both and guesses which is fresher, then takes a second breath to check their instinct.",
+      "es": "Rocía dos tiras, una ahora y otra un minuto después. Tu pareja, vendada, huele ambas y adivina cuál está más fresca, luego vuelve a oler para comprobar.",
+      "fr": "Vaporisez deux bandelettes, une maintenant et une une minute plus tard. Votre partenaire bandé les sent et devine laquelle est la plus fraîche, puis respire à nouveau.",
+      "ja": "試香紙を二枚用意し、一枚に今、もう一枚に一分後に香水を吹く。目隠しした相手が両方を嗅いで新しいほうを当て、もう一度で確かめる。",
+      "ko": "시향지 두 장에 각각 한 번씩, 한 장은 지금 한 장은 1분 뒤에 뿌려요. 눈 가린 파트너가 둘 다 맡아 더 신선한 쪽을 맞힌 뒤 다시 맡아 확인해요.",
+      "pt": "Borrife duas fitas, uma agora e outra um minuto depois. Seu parceiro vendado cheira as duas e adivinha qual está mais fresca, depois respira de novo para conferir.",
+      "zh_tw": "在兩張試香紙上各噴一下，隔一分鐘再噴另一張，矇眼的對方聞後猜哪張剛噴，再聞一次驗證直覺。"
+    }
+  },
+  {
+    "id": "pq_perfume_11",
+    "propKey": "perfume",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "把香水喷在自己手腕，再轻轻贴住对方的手腕，慢慢摩擦让两种气息混在一起，然后低头闻一闻共同的味道。",
+      "en": "Spray perfume on your wrist, then press it gently against your partner's. Rub slowly so the scents mingle, then lean down to breathe in what you've made together.",
+      "es": "Rocía perfume en tu muñeca y pégala suavemente a la de tu pareja. Frota despacio para que los aromas se mezclen y luego inclínate a oler lo que crearon juntos.",
+      "fr": "Vaporise du parfum sur ton poignet, puis presse-le contre celui de ton partenaire. Frottez doucement pour mélanger les odeurs, puis penche-toi pour respirer votre création.",
+      "ja": "手首に香水を吹き、相手の手首にそっと重ねる。ゆっくり擦り合わせて二つの香りを混ぜ、顔を寄せて一緒になった匂いを吸い込む。",
+      "ko": "손목에 향수를 뿌린 뒤 파트너의 손목에 살짝 포개어요. 천천히 비벼 두 향이 섞이게 한 다음, 고개를 숙여 함께 만들어진 향을 맡아 보세요.",
+      "pt": "Aplique perfume no pulso e pressione-o suavemente contra o pulso do seu parceiro. Esfregue devagar para os cheiros se misturarem, depois incline-se para sentir o que criaram juntos.",
+      "zh_tw": "把香水噴在自己手腕，再輕輕貼住對方手腕，慢慢摩擦讓兩種氣息混在一起，然後低頭聞一聞共同的味道。"
+    }
+  },
+  {
+    "id": "pq_perfume_12",
+    "propKey": "perfume",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "在对方手腕喷一点香水，等它散开后低头轻吻那片皮肤，让TA闭眼说这个吻和香味唤起了什么。",
+      "en": "Spray a little perfume on your partner's wrist, and once it settles, kiss that small patch of skin. Ask them to close their eyes and tell you what the kiss and the scent awakened.",
+      "es": "Rocía un poco de perfume en la muñeca de tu pareja y, cuando se asiente, besa esa pequeña zona de piel. Pídele que cierre los ojos y cuente qué despiertan el beso y el aroma.",
+      "fr": "Vaporisez un peu de parfum sur le poignet de ton partenaire. Une fois posé, embrassez cette zone de peau et demandez-lui de fermer les yeux pour dire ce que réveillent le baiser et l'odeur.",
+      "ja": "相手の手首に少し香水を吹き、なじんだらその小さな肌にキスをする。目を閉じてもらって、キスと香りが何を呼び起こしたか話してもらう。",
+      "ko": "파트너의 손목에 향수를 조금 뿌리고 스며들면 그 작은 피부에 입맞춰요. 눈을 감게 하고 키스와 향이 무엇을 떠올리게 했는지 이야기해 달라고 해요.",
+      "pt": "Aplique um pouco de perfume no pulso do seu parceiro e, quando assentar, beije aquela pequena área da pele. Peça para ele fechar os olhos e contar o que o beijo e o cheiro despertaram.",
+      "zh_tw": "在對方手腕噴一點香水，等它散開後低頭輕吻那片皮膚，讓對方閉眼說這個吻和香味喚起了什麼。"
+    }
+  },
+  {
+    "id": "pq_perfume_13",
+    "propKey": "perfume",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "blindfold", "physical_light"],
+    "texts": {
+      "zh": "蒙上TA的眼，你悄悄把香水喷在耳后，让TA只靠鼻子找到那一小块地方，找到了就送上一个轻轻的吻。",
+      "en": "Blindfold your partner and secretly spray perfume behind one ear. Let them find that small spot by scent alone, then reward the discovery with a gentle kiss.",
+      "es": "Venda los ojos de tu pareja y rocía perfume detrás de una oreja sin que lo vea. Que encuentre ese pequeño lugar solo por el olfato y lo recompense con un beso suave.",
+      "fr": "Bande les yeux de ton partenaire et vaporise secrètement du parfum derrière une oreille. Qu'il retrouve ce petit endroit à l'odeur seule, puis le récompense par un doux baiser.",
+      "ja": "相手の目を隠して、こっそり耳のうしろに香水を吹く。匂いだけでその小さな場所を見つけてもらい、見つけたらやさしいキスを贈る。",
+      "ko": "파트너의 눈을 가리고 몰래 귀 뒤에 향수를 뿌려요. 향만으로 그 작은 자리를 찾게 하고, 찾으면 다정한 입맞춤으로 보상해 주세요.",
+      "pt": "Vende os olhos do seu parceiro e borrife perfume atrás de uma orelha sem ele ver. Deixe que encontre o lugar só pelo olfato e recompense com um beijo suave.",
+      "zh_tw": "矇上對方的眼，你悄悄把香水噴在耳後，讓對方只靠鼻子找到那一小塊地方，找到了就送上一個輕輕的吻。"
+    }
+  },
+  {
+    "id": "pq_perfume_14",
+    "propKey": "perfume",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "请TA把香水喷在你颈侧，你凑近让气息拂过鼻尖，然后告诉TA第一层香和后面浮出的味道有什么不同。",
+      "en": "Ask your partner to spray perfume gently on the side of your neck. Lean close so the mist brushes your nose, then tell them how the first note differs from what blooms after.",
+      "es": "Pídele a tu pareja que rocíe perfume en el costado de tu cuello. Acércate para que la bruma roce tu nariz y cuéntale en qué se diferencia la primera nota de lo que surge después.",
+      "fr": "Demande à ton partenaire de vaporiser du parfum sur le côté de ton cou. Approche-toi pour que la brume effleure ton nez, puis dis-lui en quoi la première note diffère de celle qui suit.",
+      "ja": "相手に首筋へそっと香水を吹いてもらう。顔を近づけて霧が鼻をかすめるのを感じ、最初の香りとあとから立つ香りの違いを話す。",
+      "ko": "파트너에게 목 옆에 향수를 살짝 뿌려 달라고 해요. 얼굴을 가까이 대고 향이 코를 스치게 한 뒤, 첫 향과 뒤이어 피어나는 향이 어떻게 다른지 말해 주세요.",
+      "pt": "Peça ao seu parceiro para aplicar perfume suavemente no lado do seu pescoço. Chegue perto para a névoa roçar seu nariz e conte como a primeira nota difere do que floresce depois.",
+      "zh_tw": "請對方把香水噴在你頸側，你湊近讓氣息拂過鼻尖，然後告訴對方第一層香和後面浮出的味道有什麼不同。"
+    }
+  },
+  {
+    "id": "pq_perfume_15",
+    "propKey": "perfume",
+    "tier": 3,
+    "durationSec": 90,
+    "tags": ["indoor", "blindfold", "physical_light"],
+    "texts": {
+      "zh": "蒙住眼，让TA在你手背、手腕、耳后中选一处喷香水，你依次凑近寻找，找到就用唇在那儿停留三秒。",
+      "en": "Blindfolded, let your partner secretly choose one of your hand, wrist, or behind the ear to spray. Seek it out with your nose, then rest your lips there for three seconds.",
+      "es": "Vendado, deja que tu pareja elija en secreto entre tu mano, muñeca o detrás de la oreja para rociar. Búscalo con la nariz y deja tus labios ahí tres segundos.",
+      "fr": "Yeux bandés, laisse ton partenaire choisir secrètement ta main, ton poignet ou derrière ton oreille. Cherche avec ton nez, puis pose tes lèvres à cet endroit trois secondes.",
+      "ja": "目隠しをして、相手に手・手首・耳のうしろの中からこっそり選んで香水を吹かせる。鼻で探し当てたら、その場所に唇を三秒とめる。",
+      "ko": "눈을 가린 채 파트너가 손, 손목, 귀 뒤 중 한 곳을 몰래 골라 향수를 뿌리게 하세요. 코로 찾아낸 뒤 그 자리에 입술을 3초간 머물게 하세요.",
+      "pt": "Vendado, deixe seu parceiro escolher secretamente entre sua mão, pulso ou atrás da orelha. Procure com o nariz e, quando achar, encoste os lábios ali por três segundos.",
+      "zh_tw": "矇住眼，讓對方在你手背、手腕、耳後中選一處噴香水，你依次湊近尋找，找到就用唇在那兒停留三秒。"
+    }
+  },
+  {
+    "id": "pq_perfume_16",
+    "propKey": "perfume",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "两人都在手腕喷上香水，手指交缠握紧，然后轮流吻对方的内腕，每吻一下就说一句只属于此刻的悄悄话。",
+      "en": "Spray perfume on both wrists and intertwine your fingers. Take turns kissing the inside of each other's wrist, whispering a few words that belong only to this moment.",
+      "es": "Rocíen perfume en ambas muñecas y entrelacen los dedos. Por turnos, besen el interior de la muñeca del otro susurrando palabras que solo pertenecen a este instante.",
+      "fr": "Vaporisez du parfum sur vos deux poignets et entrelacez vos doigts. À tour de rôle, embrassez l'intérieur du poignet de l'autre en murmurant des mots qui n'appartiennent qu'à ce moment.",
+      "ja": "二人とも手首に香水を吹き、指を絡み合わせる。交互に相手の手首の内側にキスをして、今この瞬間だけの言葉を囁く。",
+      "ko": "두 사람 모두 손목에 향수를 뿌리고 손가락을 깍지 끼워요. 번갈아 상대 손목 안쪽에 입맞추며 지금 이 순간에만 어울리는 속삭임을 건네요.",
+      "pt": "Apliquem perfume nos dois pulsos e entrelacem os dedos. Alternem beijos no interior do pulso um do outro, sussurrando palavras que só pertencem a este momento.",
+      "zh_tw": "兩人都在手腕噴上香水，手指交纏握緊，然後輪流吻對方的內腕，每吻一下就說一句只屬於此刻的悄悄話。"
+    }
+  },
+  {
+    "id": "pq_perfume_17",
+    "propKey": "perfume",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "在你小臂喷一条香水，让TA从手腕一路轻吻上去，每到一处就停问香气名字，直到吻到唇边。",
+      "en": "Spray a line of perfume along your forearm and let your partner kiss their way up from the wrist. At each stop they pause to ask the scent's name, until they reach your lips.",
+      "es": "Rocía una línea de perfume en tu antebrazo y deja que tu pareja bese desde la muñeca hacia arriba. En cada parada pregunta el nombre del aroma, hasta llegar a tus labios.",
+      "fr": "Tracez une ligne de parfum sur ton avant-bras et laisse ton partenaire t'embrasser du poignet vers le haut. À chaque étape, il demande le nom de l'odeur, jusqu'à tes lèvres.",
+      "ja": "腕に香水の線を描き、相手に手首から唇へ向かってキスを重ねてもらう。止まるたびに香りの名を尋ね、唇にたどり着くまで続ける。",
+      "ko": "팔뚝에 향수 선을 그리고 파트너가 손목에서 위로 키스를 이어가게 하세요. 멈출 때마다 향 이름을 묻고, 입술에 닿을 때까지 계속해요.",
+      "pt": "Borrife uma linha de perfume no seu antebraço e deixe seu parceiro beijar do pulso para cima. A cada parada, ele pergunta o nome do cheiro, até chegar aos seus lábios.",
+      "zh_tw": "在你小臂噴一條香水，讓對方從手腕一路輕吻上去，每到一處就停問香氣名字，直到吻到唇邊。"
+    }
+  },
+  {
+    "id": "pq_perfume_18",
+    "propKey": "perfume",
+    "tier": 4,
+    "durationSec": 60,
+    "tags": ["indoor", "physical_light", "playful"],
+    "texts": {
+      "zh": "请TA在你颈后喷香水，同时贴耳说一个词，你凭香味和呼吸去猜，猜中就交换位置再来一次。",
+      "en": "Ask your partner to spray perfume on the back of your neck while whispering a single word in your ear. Guess the word from the mist and their breath, then switch places.",
+      "es": "Pídele a tu pareja que rocíe perfume en tu nuca mientras susurra una palabra en tu oído. Adivina por la bruma y su aliento, luego intercambien lugares.",
+      "fr": "Demande à ton partenaire de vaporiser du parfum dans ta nuque en murmurant un mot à ton oreille. Devine le mot d'après la brume et son souffle, puis échangez vos places.",
+      "ja": "相手に首のうしろへ香水を吹きながら、耳元でひとこと囁いてもらう。霧と息だけでその言葉を当てたら、今度は役を入れ替えて。",
+      "ko": "파트너가 목 뒤에 향수를 뿌리면서 귓가에 한 단어를 속삭이게 하세요. 향과 숨결만으로 그 말을 맞히고, 자리를 바꿔 다시 해 보세요.",
+      "pt": "Peça ao seu parceiro para aplicar perfume na sua nuca enquanto sussurra uma palavra no seu ouvido. Adivinhe pela névoa e pela respiração, depois troquem de lugar.",
+      "zh_tw": "請對方在你頸後噴香水，同時貼耳說一個詞，你憑香味和呼吸去猜，猜中就交換位置再來一次。"
+    }
+  },
+  {
+    "id": "pq_perfume_19",
+    "propKey": "perfume",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "在自己肩颈喷香水，与对方深深相吻，让TA把脸埋进你肩窝深吸一口气，再抬头说那香味像什么。",
+      "en": "Spray perfume on your own shoulder and neck and kiss your partner deeply. Let them bury their face in the crook of your shoulder, breathe in, then look up and describe the scent.",
+      "es": "Rocía perfume en tu hombro y cuello y besa profundamente a tu pareja. Deja que esconda su rostro en el hueco de tu hombro, respire hondo y luego diga qué huele.",
+      "fr": "Vaporise du parfum sur ton épaule et ton cou et embrasse ton partenaire profondément. Laisse-le enfouir son visage dans le creux de ton épaule, respirer, puis décrire l'odeur.",
+      "ja": "肩と首に香水を吹き、相手と深くキスを交わす。相手に肩の窪みへ顔を埋めて深呼吸させ、顔を上げて香りの様子を語ってもらう。",
+      "ko": "어깨와 목에 향수를 뿌리고 파트너와 깊게 입맞춰요. 파트너가 어깨 움푹한 곳에 얼굴을 묻고 깊게 숨을 들이마신 뒤, 고개를 들어 향을 묘사하게 하세요.",
+      "pt": "Aplique perfume no seu ombro e pescoço e beije seu parceiro profundamente. Deixe-o enterrar o rosto no vão do seu ombro, respirar fundo e depois descrever o cheiro.",
+      "zh_tw": "在自己肩頸噴香水，與對方深深相吻，讓對方把臉埋進你肩窩深吸一口氣，再抬頭說那香味像什麼。"
+    }
+  },
+  {
+    "id": "pq_perfume_20",
+    "propKey": "perfume",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "最后把香水喷在交握的手上，静静相拥，轮流说香气何时淡去，等它几乎消失时给彼此最后一个吻。",
+      "en": "For the finale, spray perfume on your joined hands and hold each other quietly. Take turns saying when the scent began to fade, and when it's nearly gone, share one last kiss.",
+      "es": "Para el final, rocía perfume en las manos entrelazadas y abrácense en silencio. Por turnos, digan cuándo empezó a desvanecerse el aroma y, cuando casi se vaya, den un último beso.",
+      "fr": "Pour finir, vaporisez du parfum sur vos mains jointes et tenez-vous enlacés en silence. Dites à tour de rôle quand l'odeur a commencé à s'effacer, puis, presque éteinte, un dernier baiser.",
+      "ja": "最後に重ねた手へ香水を吹き、静かに抱きしめ合う。香りが薄れ始めたのはいつかを順に言い、ほとんど消えたところで最後のキスを交わす。",
+      "ko": "마지막으로 포개진 손에 향수를 뿌리고 조용히 안아요. 향이 옅어지기 시작한 때를 번갈아 말하고, 거의 사라졌을 때 마지막 입맞춤을 나눠요.",
+      "pt": "Para o final, borrife perfume nas mãos entrelaçadas e abrace-se em silêncio. Alternem dizendo quando o cheiro começou a sumir e, quando quase se foi, deem um último beijo.",
+      "zh_tw": "最後把香水噴在交握的手上，靜靜相擁，輪流說香氣何時淡去，等它幾乎消失時給彼此最後一個吻。"
+    }
+  }
+]

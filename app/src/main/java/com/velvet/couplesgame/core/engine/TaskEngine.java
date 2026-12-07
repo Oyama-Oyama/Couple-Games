@@ -178,8 +178,12 @@ public class TaskEngine {
     private boolean isEligible(TaskCard card, int maxTier, String requiredType) {
         if (card == null) return false;
         if (usedCardIds.contains(card.id)) return false;
-        if (card.tier > maxTier) return false;
-        if (requiredType != null && !requiredType.equals(card.type)) return false;
+        // User-authored cards always stay in the deck; heat/type caps would otherwise hide
+        // them from most game modes. HARD_NO boundaries still apply below.
+        if (!card.isCustom) {
+            if (card.tier > maxTier) return false;
+            if (requiredType != null && !requiredType.equals(card.type)) return false;
+        }
         return consentFilter == null || consentFilter.isAllowed(card.tags);
     }
 }

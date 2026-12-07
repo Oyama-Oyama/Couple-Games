@@ -1,10 +1,13 @@
 package com.velvet.couplesgame.ui.dateplanner;
 
 import android.os.Bundle;
+import android.text.TextUtils;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.widget.EditText;
 import android.widget.RadioButton;
+import android.widget.Toast;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.fragment.app.Fragment;
@@ -74,8 +77,39 @@ public class DatePlannerFragment extends Fragment {
             HapticHelper.tick(v);
             restart();
         });
+        binding.btnDpCustom.setOnClickListener(v -> showCustomDateDialog());
 
         loadContent();
+    }
+
+    private void showCustomDateDialog() {
+        if (!isAdded()) return;
+        android.widget.LinearLayout form = new android.widget.LinearLayout(requireContext());
+        form.setOrientation(android.widget.LinearLayout.VERTICAL);
+        int pad = (int) (16 * getResources().getDisplayMetrics().density);
+        form.setPadding(pad, pad, pad, 0);
+        EditText title = new EditText(requireContext());
+        title.setHint(R.string.custom_date_title_hint);
+        EditText detail = new EditText(requireContext());
+        detail.setHint(R.string.custom_date_detail_hint);
+        form.addView(title);
+        form.addView(detail);
+        new com.google.android.material.dialog.MaterialAlertDialogBuilder(requireContext())
+                .setTitle(R.string.custom_date_add)
+                .setView(form)
+                .setNegativeButton(android.R.string.cancel, null)
+                .setPositiveButton(R.string.custom_save, (d, w) -> {
+                    String t = title.getText() != null ? title.getText().toString() : "";
+                    String body = detail.getText() != null ? detail.getText().toString() : "";
+                    if (TextUtils.getTrimmedLength(t) == 0) {
+                        Toast.makeText(requireContext(), R.string.custom_need_title, Toast.LENGTH_SHORT).show();
+                        return;
+                    }
+                    container.customContentStore.addDate(t, body);
+                    Toast.makeText(requireContext(), R.string.custom_saved, Toast.LENGTH_SHORT).show();
+                    loadContent();
+                })
+                .show();
     }
 
     private void loadContent() {
@@ -84,6 +118,7 @@ public class DatePlannerFragment extends Fragment {
             if (!isAdded()) return;
             requireActivity().runOnUiThread(() -> {
                 if (binding == null) return;
+                activities.addAll(0, container.customContentStore.getCustomDates());
                 engine.loadPool(activities);
                 engine.buildShortlist(SHORTLIST_SIZE, maxTier);
                 loaded = true;
@@ -269,7 +304,15 @@ public class DatePlannerFragment extends Fragment {
 
         String note = binding.etDpNote.getText() != null
                 ? binding.etDpNote.getText().toString().trim() : "";
-        container.datePlanManager.savePlan(date, selectedActivity.id, selectedActivity.title, note);
+        boolean remind = binding.switchDpRemind.isChecked();
+        container.datePlanManager.savePlan(
+                date, selectedActivity.id, selectedActivity.title, note, slotKey(), remind);
+        container.datePlanReminderManager.scheduleNext();
+        if (remind && !androidx.core.app.NotificationManagerCompat.from(requireContext())
+                .areNotificationsEnabled()) {
+            Toast.makeText(requireContext(), R.string.daily_reminder_permission_denied,
+                    Toast.LENGTH_LONG).show();
+        }
 
         HapticHelper.confirm(v);
         binding.layoutDpSchedule.setVisibility(View.GONE);
@@ -296,6 +339,13 @@ public class DatePlannerFragment extends Fragment {
         if (checkedId == R.id.rb_dp_slot_night) return getString(R.string.date_planner_slot_night);
         if (checkedId == R.id.rb_dp_slot_day) return getString(R.string.date_planner_slot_day);
         return getString(R.string.date_planner_slot_evening);
+    }
+
+    private String slotKey() {
+        int checkedId = binding.rgDpSlots.getCheckedRadioButtonId();
+        if (checkedId == R.id.rb_dp_slot_night) return "night";
+        if (checkedId == R.id.rb_dp_slot_day) return "day";
+        return "evening";
     }
 
     private String formatDate(LocalDate date) {

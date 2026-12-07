@@ -983,6 +983,19 @@
       ],
       "setup": "在落地窗帘后切入高阶「在卧室墙边轻轻相依的姿态」，一手稳稳护住腰胯，专注轻温柔的吻后再绵长绵长的吻大腿内侧与小腹敏感线。",
       "tip": "「今晚交愿意的话就掌控…」搭配「先轻吹微凉气息再立刻覆上滚烫湿吻」，在对方屏息时停顿 3 秒拉满张力。"
+    },
+    {
+      "id": "ai_pos_001",
+      "name": "镜前依偎",
+      "difficulty": 2,
+      "durationSec": 90,
+      "heat": 2,
+      "tags": [
+        "eye_contact",
+        "physical_light"
+      ],
+      "setup": "从背后站到对方身后，一起看向镜子，一只手扶在腰侧，另一只手沿着衣领慢慢描过。",
+      "tip": "把呼吸放慢到和对方同一个节奏，让镜子里的对视替你说话。"
     }
   ],
   "foreplayStages": [
@@ -1582,6 +1595,26 @@
         "restraint_light"
       ],
       "instruction": "全面释放节奏：在沙发扶手旁采用「面对面靠近坐着面对面贴紧的姿势」，集中用湿润舌尖一路描摹锁骨下方并贴耳倾诉最直白的渴望。"
+    },
+    {
+      "step": 5,
+      "stageTitle": "终章 · 慢慢收拢的余温",
+      "durationSec": 60,
+      "tags": [
+        "deep_talk",
+        "indoor"
+      ],
+      "instruction": "靠在一起，不要急着动，交换一个很长很长的吻，再各自说一句今晚想记住的话。"
+    },
+    {
+      "step": 5,
+      "stageTitle": "终章 · 余温里的悄悄话",
+      "durationSec": 90,
+      "tags": [
+        "deep_talk",
+        "physical_light"
+      ],
+      "instruction": "保持缠在一起的姿势，轮流说出一件今晚想带走、以后再想起的事。"
     }
   ],
   "propChallenges": [
@@ -2800,6 +2833,1040 @@
         "indoor"
       ],
       "text": "用羽毛从喉结下方撩拨至脊柱最深处，随即在锁骨切换为滚烫俏皮轻吻后再温柔吻平（50 秒）。"
+    },
+    {
+      "id": "prx_candle_1",
+      "propKey": "candle",
+      "tier": 2,
+      "durationSec": 45,
+      "tags": [
+        "indoor",
+        "playful"
+      ],
+      "text": "点亮蜡烛放在两人中间，轮流说出此刻最想被温柔对待的一件小事，说完轻轻吹灭它。"
+    },
+    {
+      "id": "prx_candle_2",
+      "propKey": "candle",
+      "tier": 2,
+      "durationSec": 45,
+      "tags": [
+        "indoor",
+        "eye_contact"
+      ],
+      "text": "关掉顶灯只留烛光，握住对方的手，安静对视三十秒，让影子在墙上慢慢交叠。"
+    },
+    {
+      "id": "prx_candle_3",
+      "propKey": "candle",
+      "tier": 3,
+      "durationSec": 40,
+      "tags": [
+        "physical_light"
+      ],
+      "text": "借烛光当小灯，隔着手背在对方掌心画一个只有你们懂的符号，让对方猜。"
+    },
+    {
+      "id": "prx_candle_4",
+      "propKey": "candle",
+      "tier": 4,
+      "durationSec": 60,
+      "tags": [
+        "eye_contact",
+        "physical_light"
+      ],
+      "text": "把蜡烛放到安全的位置，一人说出想被靠近的方式，另一人只用眼神回应，彼此随时可以停下。"
+    },
+    {
+      "id": "prx_silk_scarf_5",
+      "propKey": "silk_scarf",
+      "tier": 2,
+      "durationSec": 45,
+      "tags": [
+        "blindfold",
+        "playful"
+      ],
+      "text": "用丝巾轻轻蒙住对方眼睛三十秒，从两侧各说一句悄悄话，再问哪一边先被认出来。"
+    },
+    {
+      "id": "prx_silk_scarf_6",
+      "propKey": "silk_scarf",
+      "tier": 2,
+      "durationSec": 45,
+      "tags": [
+        "playful"
+      ],
+      "text": "把丝巾搭在两人交握的手上，轮流用另一只手在布面上写下不好意思说出口的词。"
+    },
+    {
+      "id": "prx_silk_scarf_7",
+      "propKey": "silk_scarf",
+      "tier": 3,
+      "durationSec": 45,
+      "tags": [
+        "physical_light"
+      ],
+      "text": "用丝巾的一端轻扫对方手背和手腕，边扫边讲一个你第一次注意到对方的小细节。"
+    },
+    {
+      "id": "prx_silk_scarf_8",
+      "propKey": "silk_scarf",
+      "tier": 4,
+      "durationSec": 60,
+      "tags": [
+        "blindfold",
+        "restraint_light"
+      ],
+      "text": "对方闭眼，你用丝巾在空气里划出路线，让他跟着呼吸猜你停在哪里；任何时候都可以喊停。"
+    },
+    {
+      "id": "prx_rose_petals_9",
+      "propKey": "rose_petals",
+      "tier": 2,
+      "durationSec": 45,
+      "tags": [
+        "indoor",
+        "playful"
+      ],
+      "text": "把玫瑰花瓣撒在枕边，轮流挑一片，说出它让你想起的关于对方的画面。"
+    },
+    {
+      "id": "prx_rose_petals_10",
+      "propKey": "rose_petals",
+      "tier": 2,
+      "durationSec": 40,
+      "tags": [
+        "playful"
+      ],
+      "text": "一片花瓣放在手心，闭眼猜数量；猜错的人要说出一句真心话。"
+    },
+    {
+      "id": "prx_rose_petals_11",
+      "propKey": "rose_petals",
+      "tier": 3,
+      "durationSec": 45,
+      "tags": [
+        "physical_light"
+      ],
+      "text": "用花瓣在对方手背上摆一个小图案，让对方猜是星星、月亮还是别的东西。"
+    },
+    {
+      "id": "prx_rose_petals_12",
+      "propKey": "rose_petals",
+      "tier": 4,
+      "durationSec": 60,
+      "tags": [
+        "eye_contact"
+      ],
+      "text": "把花瓣一片片放进对方手心，每放一片就说一句你欣赏对方的地方，直到手心放满。"
+    },
+    {
+      "id": "prx_warm_blanket_13",
+      "propKey": "warm_blanket",
+      "tier": 2,
+      "durationSec": 60,
+      "tags": [
+        "indoor",
+        "playful"
+      ],
+      "text": "用温暖毛毯把两人裹在一起，只留眼睛，轮流说今天最放松的一个瞬间。"
+    },
+    {
+      "id": "prx_warm_blanket_14",
+      "propKey": "warm_blanket",
+      "tier": 2,
+      "durationSec": 45,
+      "tags": [
+        "playful"
+      ],
+      "text": "把毛毯当成安全屋，一人提问，另一人只能用一个词回答，然后交换。"
+    },
+    {
+      "id": "prx_warm_blanket_15",
+      "propKey": "warm_blanket",
+      "tier": 3,
+      "durationSec": 45,
+      "tags": [
+        "indoor"
+      ],
+      "text": "背靠着背裹进同一条毛毯，一起数十次呼吸，谁先笑出声就算输。"
+    },
+    {
+      "id": "prx_warm_blanket_16",
+      "propKey": "warm_blanket",
+      "tier": 4,
+      "durationSec": 60,
+      "tags": [
+        "physical_light"
+      ],
+      "text": "在毛毯下牵住手，用指尖画一个形状，让对方隔着布料猜是什么。"
+    },
+    {
+      "id": "prx_soft_brush_17",
+      "propKey": "soft_brush",
+      "tier": 2,
+      "durationSec": 40,
+      "tags": [
+        "physical_light"
+      ],
+      "text": "隔着衣服用软毛刷轻扫对方手背三十秒，让他说说触感像什么。"
+    },
+    {
+      "id": "prx_soft_brush_18",
+      "propKey": "soft_brush",
+      "tier": 2,
+      "durationSec": 40,
+      "tags": [
+        "playful"
+      ],
+      "text": "闭眼，让对方用刷尖轻点你的手背，猜一猜点了几次。"
+    },
+    {
+      "id": "prx_soft_brush_19",
+      "propKey": "soft_brush",
+      "tier": 3,
+      "durationSec": 45,
+      "tags": [
+        "physical_light"
+      ],
+      "text": "用软毛刷替对方梳理头发三十秒，边梳边说一件最近让你感激的小事。"
+    },
+    {
+      "id": "prx_soft_brush_20",
+      "propKey": "soft_brush",
+      "tier": 4,
+      "durationSec": 50,
+      "tags": [
+        "physical_light",
+        "eye_contact"
+      ],
+      "text": "用刷柄在对方掌心写一个字母，让他闭眼猜，猜对了就换他来写。"
+    },
+    {
+      "id": "prx_chocolate_21",
+      "propKey": "chocolate",
+      "tier": 2,
+      "durationSec": 35,
+      "tags": [
+        "playful"
+      ],
+      "text": "把巧克力掰成两半，同时咬一小口，交换对味道的形容。"
+    },
+    {
+      "id": "prx_chocolate_22",
+      "propKey": "chocolate",
+      "tier": 2,
+      "durationSec": 40,
+      "tags": [
+        "playful"
+      ],
+      "text": "喂对方一小块巧克力，换一句今天的高光时刻。"
+    },
+    {
+      "id": "prx_chocolate_23",
+      "propKey": "chocolate",
+      "tier": 3,
+      "durationSec": 40,
+      "tags": [
+        "playful"
+      ],
+      "text": "让对方闭眼猜你手里是哪一种口味，猜中了要把整块让给他。"
+    },
+    {
+      "id": "prx_chocolate_24",
+      "propKey": "chocolate",
+      "tier": 4,
+      "durationSec": 50,
+      "tags": [
+        "physical_light"
+      ],
+      "text": "用融化的巧克力在盘子上画一条路线，让对方的指尖跟着走，不能碰到线。"
+    },
+    {
+      "id": "prx_wine_25",
+      "propKey": "wine",
+      "tier": 2,
+      "durationSec": 40,
+      "tags": [
+        "alcohol",
+        "indoor"
+      ],
+      "text": "碰一下杯沿，各说一句今晚的期待；不喝酒可以换成水或果汁。"
+    },
+    {
+      "id": "prx_wine_26",
+      "propKey": "wine",
+      "tier": 2,
+      "durationSec": 40,
+      "tags": [
+        "indoor"
+      ],
+      "text": "握住杯壁感受温度，用三个词形容此刻的心情。"
+    },
+    {
+      "id": "prx_wine_27",
+      "propKey": "wine",
+      "tier": 3,
+      "durationSec": 45,
+      "tags": [
+        "alcohol",
+        "playful"
+      ],
+      "text": "轮流闻一闻杯口，猜对方选中的是果香、花香还是木质香。"
+    },
+    {
+      "id": "prx_wine_28",
+      "propKey": "wine",
+      "tier": 4,
+      "durationSec": 50,
+      "tags": [
+        "playful"
+      ],
+      "text": "用杯底在桌面画一个圈，让对方猜你停在第几圈，猜错的人说一句悄悄话。"
+    },
+    {
+      "id": "prx_phone_timer_29",
+      "propKey": "phone_timer",
+      "tier": 2,
+      "durationSec": 45,
+      "tags": [
+        "playful"
+      ],
+      "text": "设三十秒倒计时，轮流说出最喜欢对方的一个瞬间，时间到就换人。"
+    },
+    {
+      "id": "prx_phone_timer_30",
+      "propKey": "phone_timer",
+      "tier": 2,
+      "durationSec": 60,
+      "tags": [
+        "eye_contact"
+      ],
+      "text": "设六十秒，全程只用眼神交流，谁先说话谁就输了。"
+    },
+    {
+      "id": "prx_phone_timer_31",
+      "propKey": "phone_timer",
+      "tier": 3,
+      "durationSec": 45,
+      "tags": [
+        "playful"
+      ],
+      "text": "设二十秒，一人用动作描述一个词，另一人猜，时间到立刻换人。"
+    },
+    {
+      "id": "prx_phone_timer_32",
+      "propKey": "phone_timer",
+      "tier": 4,
+      "durationSec": 60,
+      "tags": [
+        "eye_contact"
+      ],
+      "text": "设四十五秒，两人同时写下最想对对方说的话，时间到再交换看。"
+    },
+    {
+      "id": "prx_hairbrush_33",
+      "propKey": "hairbrush",
+      "tier": 2,
+      "durationSec": 45,
+      "tags": [
+        "physical_light"
+      ],
+      "text": "用发梳替对方梳头三十秒，边梳边说一件最近的小确幸。"
+    },
+    {
+      "id": "prx_hairbrush_34",
+      "propKey": "hairbrush",
+      "tier": 2,
+      "durationSec": 40,
+      "tags": [
+        "playful"
+      ],
+      "text": "闭眼，让对方用梳齿轻点你的手心，猜点了几次。"
+    },
+    {
+      "id": "prx_hairbrush_35",
+      "propKey": "hairbrush",
+      "tier": 3,
+      "durationSec": 45,
+      "tags": [
+        "physical_light",
+        "eye_contact"
+      ],
+      "text": "轮流为对方整理额前的头发，动作要慢，另一人只需安静看着。"
+    },
+    {
+      "id": "prx_hairbrush_36",
+      "propKey": "hairbrush",
+      "tier": 4,
+      "durationSec": 50,
+      "tags": [
+        "physical_light"
+      ],
+      "text": "用梳背在对方掌心画直线或曲线，让他闭眼猜是哪一种。"
+    },
+    {
+      "id": "prx_lip_balm_37",
+      "propKey": "lip_balm",
+      "tier": 2,
+      "durationSec": 40,
+      "tags": [
+        "playful"
+      ],
+      "text": "互相为对方涂润唇膏，轮到的那个人要先说一句赞美。"
+    },
+    {
+      "id": "prx_lip_balm_38",
+      "propKey": "lip_balm",
+      "tier": 2,
+      "durationSec": 40,
+      "tags": [
+        "playful"
+      ],
+      "text": "涂完后做一个只有你们懂的表情，让对方猜是什么意思。"
+    },
+    {
+      "id": "prx_lip_balm_39",
+      "propKey": "lip_balm",
+      "tier": 3,
+      "durationSec": 45,
+      "tags": [
+        "eye_contact"
+      ],
+      "text": "把润唇膏放在两人中间，轮流说出希望被温柔对待的一个地方，只说不做。"
+    },
+    {
+      "id": "prx_lip_balm_40",
+      "propKey": "lip_balm",
+      "tier": 4,
+      "durationSec": 45,
+      "tags": [
+        "eye_contact"
+      ],
+      "text": "涂完后安静对视二十秒，谁先移开视线就要说一句情话。"
+    },
+    {
+      "id": "prx_perfume_41",
+      "propKey": "perfume",
+      "tier": 2,
+      "durationSec": 40,
+      "tags": [
+        "playful"
+      ],
+      "text": "把香水喷在手腕内侧，交换闻一闻，各用三个词形容。"
+    },
+    {
+      "id": "prx_perfume_42",
+      "propKey": "perfume",
+      "tier": 2,
+      "durationSec": 45,
+      "tags": [
+        "indoor",
+        "playful"
+      ],
+      "text": "把香水放在房间一角，让对方循着气味找到它。"
+    },
+    {
+      "id": "prx_perfume_43",
+      "propKey": "perfume",
+      "tier": 3,
+      "durationSec": 45,
+      "tags": [
+        "indoor"
+      ],
+      "text": "在信纸上喷一点香水，写一句悄悄话折好塞给对方。"
+    },
+    {
+      "id": "prx_perfume_44",
+      "propKey": "perfume",
+      "tier": 4,
+      "durationSec": 50,
+      "tags": [
+        "eye_contact"
+      ],
+      "text": "轮流说这款香味让你想起的一个地点，再说说为什么是那里。"
+    },
+    {
+      "id": "prx_pillow_45",
+      "propKey": "pillow",
+      "tier": 2,
+      "durationSec": 50,
+      "tags": [
+        "indoor"
+      ],
+      "text": "背靠背坐着抱住枕头，轮流说今天最想放下的疲惫。"
+    },
+    {
+      "id": "prx_pillow_46",
+      "propKey": "pillow",
+      "tier": 2,
+      "durationSec": 40,
+      "tags": [
+        "playful"
+      ],
+      "text": "用枕头轻轻碰一下对方肩膀，接到的人要接一句情话。"
+    },
+    {
+      "id": "prx_pillow_47",
+      "propKey": "pillow",
+      "tier": 3,
+      "durationSec": 50,
+      "tags": [
+        "eye_contact"
+      ],
+      "text": "把枕头抱在怀里，描述你理想中和对方一起度过的周末。"
+    },
+    {
+      "id": "prx_pillow_48",
+      "propKey": "pillow",
+      "tier": 4,
+      "durationSec": 45,
+      "tags": [
+        "eye_contact"
+      ],
+      "text": "一人用枕头挡住脸只露出眼睛，另一人猜此刻的心情。"
+    },
+    {
+      "id": "prx_sheet_49",
+      "propKey": "sheet",
+      "tier": 2,
+      "durationSec": 40,
+      "tags": [
+        "physical_light"
+      ],
+      "text": "把手放在丝质床单上感受凉滑，轮流形容它像什么。"
+    },
+    {
+      "id": "prx_sheet_50",
+      "propKey": "sheet",
+      "tier": 2,
+      "durationSec": 40,
+      "tags": [
+        "blindfold"
+      ],
+      "text": "用床单一角轻轻盖住对方眼睛二十秒，轻声说一句话。"
+    },
+    {
+      "id": "prx_sheet_51",
+      "propKey": "sheet",
+      "tier": 3,
+      "durationSec": 45,
+      "tags": [
+        "playful"
+      ],
+      "text": "坐在床边用脚尖碰床单，轮流说最想一起去的旅行。"
+    },
+    {
+      "id": "prx_sheet_52",
+      "propKey": "sheet",
+      "tier": 4,
+      "durationSec": 60,
+      "tags": [
+        "physical_light"
+      ],
+      "text": "把床单拉平，一人用指尖画一个图案，另一人接着画下去。"
+    },
+    {
+      "id": "prx_handcream_53",
+      "propKey": "handcream",
+      "tier": 2,
+      "durationSec": 50,
+      "tags": [
+        "physical_light"
+      ],
+      "text": "给对方涂护手霜，每涂一根手指就说一句喜欢他地方。"
+    },
+    {
+      "id": "prx_handcream_54",
+      "propKey": "handcream",
+      "tier": 2,
+      "durationSec": 40,
+      "tags": [
+        "eye_contact"
+      ],
+      "text": "涂完后握住对方的手二十秒，什么都不说。"
+    },
+    {
+      "id": "prx_handcream_55",
+      "propKey": "handcream",
+      "tier": 3,
+      "durationSec": 35,
+      "tags": [
+        "playful"
+      ],
+      "text": "闭眼，猜对方涂的是左手还是右手。"
+    },
+    {
+      "id": "prx_handcream_56",
+      "propKey": "handcream",
+      "tier": 4,
+      "durationSec": 45,
+      "tags": [
+        "playful"
+      ],
+      "text": "把护手霜的管身当成麦克风，轮流说一句情话。"
+    },
+    {
+      "id": "prx_ice_cube_tray_57",
+      "propKey": "ice_cube_tray",
+      "tier": 2,
+      "durationSec": 50,
+      "tags": [
+        "physical_light"
+      ],
+      "text": "从冰格取一颗冰握在掌心，等它化成水时说说你想到了什么。"
+    },
+    {
+      "id": "prx_ice_cube_tray_58",
+      "propKey": "ice_cube_tray",
+      "tier": 2,
+      "durationSec": 45,
+      "tags": [
+        "playful"
+      ],
+      "text": "把冰格放在桌上，轮流说一件想冷却的小争执，然后握手言和。"
+    },
+    {
+      "id": "prx_ice_cube_tray_59",
+      "propKey": "ice_cube_tray",
+      "tier": 3,
+      "durationSec": 40,
+      "tags": [
+        "playful"
+      ],
+      "text": "把冰格当骰子掷一下，数出格子数决定谁先说情话。"
+    },
+    {
+      "id": "prx_ice_cube_tray_60",
+      "propKey": "ice_cube_tray",
+      "tier": 4,
+      "durationSec": 40,
+      "tags": [
+        "playful"
+      ],
+      "text": "隔着冰格底部轻敲几下，让对方猜你敲了几次。"
+    },
+    {
+      "id": "prx_ribbon_61",
+      "propKey": "ribbon",
+      "tier": 2,
+      "durationSec": 40,
+      "tags": [
+        "playful"
+      ],
+      "text": "用丝带轻轻绕住两人交握的手，一起说一句「我们」。"
+    },
+    {
+      "id": "prx_ribbon_62",
+      "propKey": "ribbon",
+      "tier": 2,
+      "durationSec": 45,
+      "tags": [
+        "blindfold"
+      ],
+      "text": "用丝带蒙眼二十秒，对方从不同方向叫你的名字，猜方向。"
+    },
+    {
+      "id": "prx_ribbon_63",
+      "propKey": "ribbon",
+      "tier": 3,
+      "durationSec": 45,
+      "tags": [
+        "physical_light"
+      ],
+      "text": "用丝带在对方手背系一个松松的结，轻轻拉一下当作暗号。"
+    },
+    {
+      "id": "prx_ribbon_64",
+      "propKey": "ribbon",
+      "tier": 4,
+      "durationSec": 55,
+      "tags": [
+        "playful"
+      ],
+      "text": "一人用丝带在地板摆出形状，另一人猜是什么，猜对才换人。"
+    },
+    {
+      "id": "prx_flower_65",
+      "propKey": "flower",
+      "tier": 2,
+      "durationSec": 40,
+      "tags": [
+        "playful"
+      ],
+      "text": "抽一支花，说出它让你想到的关于对方的一个瞬间。"
+    },
+    {
+      "id": "prx_flower_66",
+      "propKey": "flower",
+      "tier": 2,
+      "durationSec": 40,
+      "tags": [
+        "eye_contact"
+      ],
+      "text": "把花递给对方时，必须说一句感谢才松手。"
+    },
+    {
+      "id": "prx_flower_67",
+      "propKey": "flower",
+      "tier": 3,
+      "durationSec": 45,
+      "tags": [
+        "playful"
+      ],
+      "text": "花瓣一片片摘下，每摘一片说一个愿望。"
+    },
+    {
+      "id": "prx_flower_68",
+      "propKey": "flower",
+      "tier": 4,
+      "durationSec": 45,
+      "tags": [
+        "physical_light"
+      ],
+      "text": "用花茎在对方掌心轻轻画圈，让他猜方向。"
+    },
+    {
+      "id": "prx_music_69",
+      "propKey": "music",
+      "tier": 2,
+      "durationSec": 45,
+      "tags": [
+        "indoor"
+      ],
+      "text": "播放对方选的歌，前三十秒只听不说话。"
+    },
+    {
+      "id": "prx_music_70",
+      "propKey": "music",
+      "tier": 2,
+      "durationSec": 45,
+      "tags": [
+        "eye_contact"
+      ],
+      "text": "轮流说出这首歌里最像你们的一句歌词。"
+    },
+    {
+      "id": "prx_music_71",
+      "propKey": "music",
+      "tier": 3,
+      "durationSec": 40,
+      "tags": [
+        "playful"
+      ],
+      "text": "闭眼听前奏，猜下一句歌词是什么。"
+    },
+    {
+      "id": "prx_music_72",
+      "propKey": "music",
+      "tier": 4,
+      "durationSec": 50,
+      "tags": [
+        "playful"
+      ],
+      "text": "一人哼出旋律，另一人猜歌名，猜对才能点下一首。"
+    },
+    {
+      "id": "prx_cushion_73",
+      "propKey": "cushion",
+      "tier": 2,
+      "durationSec": 45,
+      "tags": [
+        "playful"
+      ],
+      "text": "把抱枕当成发言权，抱着的人说今晚的期待。"
+    },
+    {
+      "id": "prx_cushion_74",
+      "propKey": "cushion",
+      "tier": 2,
+      "durationSec": 40,
+      "tags": [
+        "playful"
+      ],
+      "text": "背靠背传递抱枕，接住的人要补一句感谢。"
+    },
+    {
+      "id": "prx_cushion_75",
+      "propKey": "cushion",
+      "tier": 3,
+      "durationSec": 40,
+      "tags": [
+        "physical_light"
+      ],
+      "text": "用抱枕轻轻推对方肩膀，力度要以对方点头为准。"
+    },
+    {
+      "id": "prx_cushion_76",
+      "propKey": "cushion",
+      "tier": 4,
+      "durationSec": 45,
+      "tags": [
+        "eye_contact"
+      ],
+      "text": "把抱枕放在两人中间，说出一件想一起完成的小事。"
+    },
+    {
+      "id": "prx_satin_glove_77",
+      "propKey": "satin_glove",
+      "tier": 2,
+      "durationSec": 40,
+      "tags": [
+        "physical_light"
+      ],
+      "text": "戴上手套替对方整理衣领，动作慢一点。"
+    },
+    {
+      "id": "prx_satin_glove_78",
+      "propKey": "satin_glove",
+      "tier": 2,
+      "durationSec": 35,
+      "tags": [
+        "playful"
+      ],
+      "text": "戴手套的手轻拍对方手背，猜是左手还是右手。"
+    },
+    {
+      "id": "prx_satin_glove_79",
+      "propKey": "satin_glove",
+      "tier": 3,
+      "durationSec": 40,
+      "tags": [
+        "physical_light"
+      ],
+      "text": "交换手套戴一次，说说感受有什么不同。"
+    },
+    {
+      "id": "prx_satin_glove_80",
+      "propKey": "satin_glove",
+      "tier": 4,
+      "durationSec": 50,
+      "tags": [
+        "eye_contact"
+      ],
+      "text": "把手套放在两人中间，轮流说出一件想一起尝试的新鲜事。"
+    },
+    {
+      "id": "prx_warm_stone_81",
+      "propKey": "warm_stone",
+      "tier": 2,
+      "durationSec": 45,
+      "tags": [
+        "physical_light"
+      ],
+      "text": "把暖石握在掌心，感受热度，说说最近被温暖到的瞬间。"
+    },
+    {
+      "id": "prx_warm_stone_82",
+      "propKey": "warm_stone",
+      "tier": 2,
+      "durationSec": 40,
+      "tags": [
+        "playful"
+      ],
+      "text": "暖石放在两人手中间，谁先握住谁先说情话。"
+    },
+    {
+      "id": "prx_warm_stone_83",
+      "propKey": "warm_stone",
+      "tier": 3,
+      "durationSec": 40,
+      "tags": [
+        "playful"
+      ],
+      "text": "闭眼传递暖石，猜它传到了第几个人手里。"
+    },
+    {
+      "id": "prx_warm_stone_84",
+      "propKey": "warm_stone",
+      "tier": 4,
+      "durationSec": 45,
+      "tags": [
+        "physical_light"
+      ],
+      "text": "用暖石在对方掌心画圈，数到十就交换。"
+    },
+    {
+      "id": "prx_paper_note_85",
+      "propKey": "paper_note",
+      "tier": 2,
+      "durationSec": 45,
+      "tags": [
+        "indoor"
+      ],
+      "text": "各写一句想说却没说出口的话，折起来交换。"
+    },
+    {
+      "id": "prx_paper_note_86",
+      "propKey": "paper_note",
+      "tier": 2,
+      "durationSec": 45,
+      "tags": [
+        "playful"
+      ],
+      "text": "便签上写一个词，对方用动作表演出来。"
+    },
+    {
+      "id": "prx_paper_note_87",
+      "propKey": "paper_note",
+      "tier": 3,
+      "durationSec": 45,
+      "tags": [
+        "indoor"
+      ],
+      "text": "轮流写下一个愿望，贴在对方明天能看到的地方。"
+    },
+    {
+      "id": "prx_paper_note_88",
+      "propKey": "paper_note",
+      "tier": 4,
+      "durationSec": 45,
+      "tags": [
+        "physical_light"
+      ],
+      "text": "把便签卷成小卷，轻轻碰一下对方手背，再说一句晚安。"
+    },
+    {
+      "id": "prx_fan_89",
+      "propKey": "fan",
+      "tier": 2,
+      "durationSec": 40,
+      "tags": [
+        "playful"
+      ],
+      "text": "用折扇轻轻扇风二十秒，然后交换服务。"
+    },
+    {
+      "id": "prx_fan_90",
+      "propKey": "fan",
+      "tier": 2,
+      "durationSec": 40,
+      "tags": [
+        "eye_contact"
+      ],
+      "text": "打开折扇遮住半张脸，只露出眼睛对视。"
+    },
+    {
+      "id": "prx_fan_91",
+      "propKey": "fan",
+      "tier": 3,
+      "durationSec": 40,
+      "tags": [
+        "physical_light"
+      ],
+      "text": "用扇骨在对方手心轻点三下，让他猜节奏。"
+    },
+    {
+      "id": "prx_fan_92",
+      "propKey": "fan",
+      "tier": 4,
+      "durationSec": 45,
+      "tags": [
+        "eye_contact"
+      ],
+      "text": "扇面朝上，轮流说一个最想一起去的季节。"
+    },
+    {
+      "id": "prx_bell_93",
+      "propKey": "bell",
+      "tier": 2,
+      "durationSec": 40,
+      "tags": [
+        "playful"
+      ],
+      "text": "摇一下铃铛代表轮到你说话，说一句真心话。"
+    },
+    {
+      "id": "prx_bell_94",
+      "propKey": "bell",
+      "tier": 2,
+      "durationSec": 40,
+      "tags": [
+        "playful"
+      ],
+      "text": "铃铛放在中间，谁先碰到谁先完成一个小挑战。"
+    },
+    {
+      "id": "prx_bell_95",
+      "propKey": "bell",
+      "tier": 3,
+      "durationSec": 35,
+      "tags": [
+        "blindfold"
+      ],
+      "text": "闭眼辨方向，猜铃铛在左边还是右边。"
+    },
+    {
+      "id": "prx_bell_96",
+      "propKey": "bell",
+      "tier": 4,
+      "durationSec": 45,
+      "tags": [
+        "indoor"
+      ],
+      "text": "摇三下代表暂停，任何一方随时都可以摇铃喊停。"
+    },
+    {
+      "id": "prx_bracelet_97",
+      "propKey": "bracelet",
+      "tier": 2,
+      "durationSec": 40,
+      "tags": [
+        "physical_light"
+      ],
+      "text": "帮对方戴上手链，扣扣子时说一句祝福。"
+    },
+    {
+      "id": "prx_bracelet_98",
+      "propKey": "bracelet",
+      "tier": 2,
+      "durationSec": 50,
+      "tags": [
+        "playful"
+      ],
+      "text": "轻轻转动手链，每转一圈说一件喜欢对方的事。"
+    },
+    {
+      "id": "prx_bracelet_99",
+      "propKey": "bracelet",
+      "tier": 3,
+      "durationSec": 45,
+      "tags": [
+        "eye_contact"
+      ],
+      "text": "手链放在两人手中间，轮流说一个你们之间的暗号。"
+    },
+    {
+      "id": "prx_bracelet_100",
+      "propKey": "bracelet",
+      "tier": 4,
+      "durationSec": 40,
+      "tags": [
+        "playful"
+      ],
+      "text": "闭眼摸手链，猜它戴在哪一只手上。"
+    },
+    {
+      "id": "ai_pr_001",
+      "propKey": "feather",
+      "tier": 1,
+      "durationSec": 30,
+      "tags": [
+        "physical_light",
+        "timed"
+      ],
+      "text": "用羽毛从我的手腕一路扫到肩膀，我在哪里发抖就停在哪里多留一会儿（30 秒）。"
+    },
+    {
+      "id": "ai_pr_002",
+      "propKey": "blindfold",
+      "tier": 2,
+      "durationSec": 45,
+      "tags": [
+        "blindfold",
+        "playful"
+      ],
+      "text": "替我蒙上眼睛，一次吻一个地方，让我猜你吻了哪三处（45 秒）。"
     }
   ],
   "connect4Actions": [
@@ -3972,6 +5039,25 @@
         "clothing_dare"
       ],
       "fullDare": "在双方都同意的舒适姿势，双手保持自由并可随时移动或暂停下用只靠灼热吐息与唇瓣挑逗锁骨下方（35 秒）。"
+    },
+    {
+      "id": "ai_c4_001",
+      "shortLabel": "腕上轻吻",
+      "tier": 1,
+      "tags": [
+        "physical_light"
+      ],
+      "fullDare": "把对方的手腕抬到唇边，在脉搏上停留一个缓慢的吻，数到五再松开。"
+    },
+    {
+      "id": "ai_c4_002",
+      "shortLabel": "赢来的奖励",
+      "tier": 2,
+      "tags": [
+        "playful",
+        "physical_light"
+      ],
+      "fullDare": "赢家可以索要一个慢吻，落在哪里由输家决定。"
     }
   ],
   "ladderSteps": [
@@ -4626,6 +5712,28 @@
       ],
       "foreplayAction": "保持轻托下巴并邀请对方对视；对方随时可以移开视线，借先用手背轻擦再换滚烫嘴唇拨开拉链或腰线边缘专注用呼吸沿着极慢地气息轻轻拂过腰侧凹陷处（55 秒）。",
       "truthQuestion": "看着我的眼睛，直白告诉我现在这一秒你最渴望我为你做什么。"
+    },
+    {
+      "step": 11,
+      "tier": 2,
+      "durationSec": 30,
+      "tags": [
+        "physical_light",
+        "eye_contact"
+      ],
+      "foreplayAction": "用指腹沿着对方的锁骨慢慢描一遍，描到哪里就轻轻按一下。",
+      "truthQuestion": "你身上哪个地方，只要被碰到就会立刻软下来？"
+    },
+    {
+      "step": 12,
+      "tier": 2,
+      "durationSec": 30,
+      "tags": [
+        "eye_contact",
+        "deep_talk"
+      ],
+      "foreplayAction": "把额头抵住对方的额头，什么也不做，只跟着对方的呼吸。",
+      "truthQuestion": "刚才那几秒，你脑子里闪过的第一个画面是什么？"
     }
   ]
 }

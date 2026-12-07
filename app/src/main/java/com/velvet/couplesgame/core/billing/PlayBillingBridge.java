@@ -37,12 +37,19 @@ public class PlayBillingBridge implements PurchasesUpdatedListener {
         void onCatalogUpdated();
         void onPurchaseSuccess();
         void onBillingMessage(String message);
+
+        /** True when a restore attempt confirmed an owned entitlement. */
+        void onRestoreFinished(boolean restored);
     }
 
     private final BillingClient billingClient;
     private final EntitlementManager entitlementManager;
     private final Map<String, ProductDetails> productCatalog = new ConcurrentHashMap<>();
     private BillingUiListener uiListener;
+    private boolean connecting;
+    private boolean restorePending;
+    private int restoreQueriesPending;
+    private boolean restoreQuerySucceeded;
 
     public PlayBillingBridge(Context context, EntitlementManager entitlementManager) {
         this.entitlementManager = entitlementManager;
@@ -58,6 +65,15 @@ public class PlayBillingBridge implements PurchasesUpdatedListener {
 
     public void setUiListener(@Nullable BillingUiListener listener) {
         this.uiListener = listener;
+        if (listener == null) {
+            // Drop in-flight restore bookkeeping once the paywall is gone.
+            restorePending = false;
+            restoreQueriesPending = 0;
+        }
+    }
+
+    public boolean isReady() {
+        return billingClient.isReady();
     }
 
     public void startConnectionAndSync() {
@@ -66,20 +82,62 @@ public class PlayBillingBridge implements PurchasesUpdatedListener {
             queryActiveEntitlements();
             return;
         }
+        if (connecting) return;
+        connecting = true;
         billingClient.startConnection(new BillingClientStateListener() {
             @Override
             public void onBillingSetupFinished(@NonNull BillingResult result) {
+                connecting = false;
                 if (result.getResponseCode() == BillingClient.BillingResponseCode.OK) {
                     queryCatalog();
                     queryActiveEntitlements();
+                } else {
+                    notifyRestoreUnavailable();
                 }
             }
 
             @Override
             public void onBillingServiceDisconnected() {
-                // Offline or Play Store unavailable: cached offline EntitlementManager remains valid
+                // Offline or Play Store unavailable: cached offline EntitlementManager remains valid.
+                connecting = false;
+                notifyRestoreUnavailable();
             }
         });
+    }
+
+    /**
+     * Restores purchases from the Play account. Works even when the connection is still being
+     * established (e.g. restore tapped immediately after the paywall opened).
+     */
+    public void restorePurchases() {
+        if (restorePending) return;
+        restorePending = true;
+        restoreQueriesPending = 0;
+        restoreQuerySucceeded = false;
+        if (billingClient.isReady()) {
+            queryActiveEntitlements();
+        } else {
+            startConnectionAndSync();
+        }
+    }
+
+    private void notifyRestoreUnavailable() {
+        if (!restorePending) return;
+        restorePending = false;
+        if (uiListener != null) uiListener.onBillingMessage("billing_unavailable");
+    }
+
+    private void finishRestoreQueryIfNeeded() {
+        if (!restorePending) return;
+        if (--restoreQueriesPending > 0) return;
+        restorePending = false;
+        if (!restoreQuerySucceeded) {
+            if (uiListener != null) uiListener.onBillingMessage("billing_unavailable");
+            return;
+        }
+        boolean restored = entitlementManager.isLifetimeUnlocked()
+                || entitlementManager.isSubscriptionActive();
+        if (uiListener != null) uiListener.onRestoreFinished(restored);
     }
 
     public void queryCatalog() {
@@ -176,13 +234,17 @@ public class PlayBillingBridge implements PurchasesUpdatedListener {
 
     public void queryActiveEntitlements() {
         if (!billingClient.isReady()) return;
+        final boolean partOfRestore = restorePending;
+        if (partOfRestore) restoreQueriesPending += 2;
 
         billingClient.queryPurchasesAsync(
                 QueryPurchasesParams.newBuilder().setProductType(BillingClient.ProductType.INAPP).build(),
                 (result, purchases) -> {
                     if (result.getResponseCode() == BillingClient.BillingResponseCode.OK) {
                         handlePurchases(purchases, false);
+                        if (partOfRestore) restoreQuerySucceeded = true;
                     }
+                    if (partOfRestore) finishRestoreQueryIfNeeded();
                 }
         );
 
@@ -191,7 +253,9 @@ public class PlayBillingBridge implements PurchasesUpdatedListener {
                 (result, purchases) -> {
                     if (result.getResponseCode() == BillingClient.BillingResponseCode.OK) {
                         handlePurchases(purchases, true);
+                        if (partOfRestore) restoreQuerySucceeded = true;
                     }
+                    if (partOfRestore) finishRestoreQueryIfNeeded();
                 }
         );
     }

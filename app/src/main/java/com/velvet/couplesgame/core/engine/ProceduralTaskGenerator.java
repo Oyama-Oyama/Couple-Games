@@ -214,7 +214,12 @@ public class ProceduralTaskGenerator {
             matcher.appendReplacement(sb, Matcher.quoteReplacement(replacement));
         }
         matcher.appendTail(sb);
-        return new RenderResult(sb.toString(), resolvedDuration);
+        return new RenderResult(cleanText(sb.toString()), resolvedDuration);
+    }
+
+    private static String cleanText(String raw) {
+        if (raw == null) return "";
+        return raw.replaceAll(" {2,}", " ").trim();
     }
 
     private String pickFreshSlotValue(String slotKey, List<String> options, Set<String> usedInPrompt) {
@@ -241,7 +246,7 @@ public class ProceduralTaskGenerator {
         }
         history.remove(chosen);
         history.addLast(chosen);
-        int maxDepth = Math.min(SLOT_MEMORY_DEPTH, Math.max(1, options.size() - 1));
+        int maxDepth = Math.min(SLOT_MEMORY_DEPTH, Math.max(1, options.size() - 2));
         while (history.size() > maxDepth) {
             history.removeFirst();
         }

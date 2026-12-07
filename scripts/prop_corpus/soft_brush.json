@@ -1,0 +1,414 @@
+[
+  {
+    "id": "pq_soft_brush_01",
+    "propKey": "soft_brush",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": [
+      "indoor",
+      "eye_contact"
+    ],
+    "texts": {
+      "zh": "把软毛刷托在掌心，闭眼想象它扫过皮肤的触感，再睁眼对视三秒，说出一个形容它的词。",
+      "en": "Cradle the soft brush in your palm, close your eyes and imagine how it would sweep over skin, then hold my gaze for three seconds and name one word for it.",
+      "es": "Sostén el cepillo suave en tu palma, cierra los ojos e imagina cómo rozaría la piel; luego mirame tres segundos y di una palabra que lo describa.",
+      "fr": "Portez le pinceau doux dans votre paume, fermez les yeux et imaginez son frôlement sur la peau, puis soutenez mon regard trois secondes et trouvez un mot.",
+      "ja": "柔らかいブラシを手のひらにのせ、目を閉じて肌を撫でる感触を想像して。それから三秒間目を見合い、一言で表してね。",
+      "ko": "부드러운 브러시를 손바닥에 올리고 눈을 감아 피부를 스치는 느낌을 상상해 봐. 그리고 3초간 눈을 맞추며 한 단어로 표현해줘.",
+      "pt": "Segure a escova macia na palma, feche os olhos e imagine como ela passaria na pele; então me encare por três segundos e diga uma palavra que a descreva.",
+      "zh_tw": "把軟毛刷托在掌心，閉眼想像它掃過肌膚的觸感，再睜眼對視三秒，說出一個形容它的詞。"
+    }
+  },
+  {
+    "id": "pq_soft_brush_02",
+    "propKey": "soft_brush",
+    "tier": 1,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "各拿一把软毛刷，轮流讲小时候被人梳头的记忆；说到温柔处，就用刷子轻扫一下对方的手背。",
+      "en": "Each hold a soft brush and take turns telling a memory of someone brushing your hair as a child; when the story turns tender, lightly sweep the brush over the other's hand.",
+      "es": "Cada uno toma un cepillo suave y por turnos cuenta un recuerdo de cuando alguien te peinaba de niño; cuando se vuelva tierno, pasa el cepillo por la mano del otro.",
+      "fr": "Vous tenez chacun une brosse douce et racontez à tour de rôle un souvenir de quelqu'un vous brossant les cheveux enfant; quand c'est tendre, effleurez la main de l'autre.",
+      "ja": "それぞれ柔らかいブラシを持ち、子どもの頃に誰かに髪を梳いてもらった記憶を交互に話して。優しくなったら、相手の手の甲をブラシでそっと撫でてね。",
+      "ko": "각자 부드러운 브러시를 들고, 어릴 때 누군가 머리를 빗겨 주던 기억을 번갈아 말해요. 다정해질 때면 브러시로 상대 손등을 살짝 쓸어줘.",
+      "pt": "Cada um segura uma escova macia e conta, por vez, uma lembrança de alguém pentear seu cabelo na infância; quando ficar terna, passe a escova levemente na mão do outro.",
+      "zh_tw": "各拿一把軟毛刷，輪流講小時候被人梳頭的記憶；說到溫柔處，就用刷子輕掃一下對方的手背。"
+    }
+  },
+  {
+    "id": "pq_soft_brush_03",
+    "propKey": "soft_brush",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "playful"
+    ],
+    "texts": {
+      "zh": "闭眼让刷子从耳侧扫过空气，只凭风声猜另一半用的是硬毛还是软毛；猜中后交换。",
+      "en": "Close your eyes as the brush sweeps through the air beside your ear and guess from the sound alone whether your partner is using soft or stiff bristles; then swap.",
+      "es": "Cierra los ojos mientras el cepillo pasa por el aire junto a tu oído y adivina solo por el sonido si tu pareja usa cerdas suaves o duras; luego cambien.",
+      "fr": "Fermez les yeux pendant que la brosse passe dans l'air près de votre oreille et devinez au seul bruit si votre partenaire utilise des poils doux ou durs, puis échangez.",
+      "ja": "目を閉じて、ブラシが耳の横の空気を撫でる音を聞く。音だけで柔らかい毛か硬い毛か当てて、それから入れ替わってね。",
+      "ko": "눈 감고 브러시가 귓가 공기를 스치는 소리를 들어요. 소리만으로 부드러운 솔인지 단단한 솔인지 맞히고 자리를 바꿔요.",
+      "pt": "Feche os olhos enquanto a escova passa pelo ar ao lado do seu ouvido e adivinhe só pelo som se seu parceiro usa cerdas macias ou duras; depois troquem.",
+      "zh_tw": "閉眼讓刷子從耳側掃過空氣，只憑風聲猜另一半用的是硬毛還是軟毛；猜中後交換。"
+    }
+  },
+  {
+    "id": "pq_soft_brush_04",
+    "propKey": "soft_brush",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "playful",
+      "eye_contact"
+    ],
+    "texts": {
+      "zh": "面对面，不用碰到对方，隔空用刷子镜像他的动作：他抬你也抬，他绕你也绕，十次后换他带领。",
+      "en": "Face to face and without touching, mirror your partner's brush movements through the air: when they lift, you lift; when they circle, you circle—let them lead after ten.",
+      "es": "Cara a cara, sin tocarse, reflejen en el aire los movimientos del cepillo del otro: si levanta, levantas; si gira, giras; a los diez él guía.",
+      "fr": "Vous vous faites face et, sans vous toucher, reflétez dans l'air les gestes de la brosse de l'autre : s'il lève, levez; s'il tourne, tournez; après dix, c'est lui qui mène.",
+      "ja": "向かい合って、相手に触れずに空気の中でブラシの動きを真似する。相手が上げれば上げ、回せば回す。十回でリード役を交代ね。",
+      "ko": "마주 보고 닿지 않게, 공기 중에서 상대 브러시 동작을 따라 해요. 상대가 올리면 올리고, 돌리면 돌려요. 열 번 뒤 상대가 리드해요.",
+      "pt": "Frente a frente, sem se tocarem, espelhem no ar os movimentos da escova do outro: se ele ergue, você ergue; se ele gira, você gira — após dez, ele lidera.",
+      "zh_tw": "面對面，不用碰到對方，隔空用刷子鏡像他的動作：他抬你也抬，他繞你也繞，十次後換他帶領。"
+    }
+  },
+  {
+    "id": "pq_soft_brush_05",
+    "propKey": "soft_brush",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": [
+      "indoor",
+      "eye_contact"
+    ],
+    "texts": {
+      "zh": "把刷子举在两人之间当焦点，轮流用一句话形容今天最柔软的瞬间，说完安静对视到笑出来。",
+      "en": "Hold the brush up between you as a focal point and take turns describing the softest moment of your day in one sentence, then gaze quietly until one of you laughs.",
+      "es": "Sostengan el cepillo entre ambos como punto focal y por turnos describan en una frase el momento más tierno del día; luego mírense hasta que alguien se ría.",
+      "fr": "Tenez la brosse entre vous comme point focal et décrivez à tour de rôle en une phrase le moment le plus doux de la journée, puis regardez-vous jusqu'au fou rire.",
+      "ja": "ブラシを二人の間に掲げて焦点にし、今日いちばん柔らかかった瞬間を一文で言い合って。それから笑いが出るまで黙って見つめ合ってね。",
+      "ko": "브러시를 사이에 들어 올려 초점으로 삼고, 오늘 가장 부드러웠던 순간을 한 문장씩 말해요. 그다음 웃음이 나올 때까지 조용히 눈을 맞춰요.",
+      "pt": "Segure a escova entre vocês como ponto focal e descrevam por vez em uma frase o momento mais suave do dia; depois olhem em silêncio até alguém rir.",
+      "zh_tw": "把刷子舉在兩人之間當焦點，輪流用一句話形容今天最柔軟的瞬間，說完安靜對視到笑出來。"
+    }
+  },
+  {
+    "id": "pq_soft_brush_06",
+    "propKey": "soft_brush",
+    "tier": 2,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "blindfold",
+      "playful"
+    ],
+    "texts": {
+      "zh": "蒙上眼睛，另一半用软毛刷轻点你的手背、耳后或膝盖；猜中位置得分，五分后换你刷。",
+      "en": "Blindfolded, have your partner tap your hand, behind your ear, or your knee with the soft brush; score each spot you guess, and after five switch who brushes.",
+      "es": "Vendado, tu pareja te toca la mano, detrás de la oreja o la rodilla con el cepillo suave; suma un punto por cada lugar acertado y a los cinco cambien.",
+      "fr": "Les yeux bandés, votre partenaire touche votre main, derrière votre oreille ou votre genou avec la brosse douce; marquez un point par endroit deviné et échangez après cinq.",
+      "ja": "目隠しして、相手が柔らかいブラシで手の甲や耳の裏、膝を軽くたたく。当てたらポイント、五点で役を交代ね。",
+      "ko": "눈 가린 채, 상대가 부드러운 브러시로 손등이나 귀 뒤, 무릎을 살짝 눌러요. 맞힐 때마다 점수, 다섯 점 뒤 역할을 바꿔요.",
+      "pt": "De olhos vendados, seu parceiro toca sua mão, atrás da orelha ou o joelho com a escova macia; ganhe um ponto por cada lugar adivinhado e troquem após cinco.",
+      "zh_tw": "蒙上眼睛，另一半用軟毛刷輕點你的手背、耳後或膝蓋；猜中位置得分，五分後換你刷。"
+    }
+  },
+  {
+    "id": "pq_soft_brush_07",
+    "propKey": "soft_brush",
+    "tier": 2,
+    "durationSec": 30,
+    "tags": [
+      "indoor",
+      "playful"
+    ],
+    "texts": {
+      "zh": "计时三十秒：轮流用刷子在对方手掌画圈，每画一圈数一声；数得少的人给对方一个轻轻的吻。",
+      "en": "Thirty-second timer: take turns drawing circles on the other's palm with the brush, counting each circle; whoever draws fewer gives the other a gentle kiss.",
+      "es": "Treinta segundos: por turnos dibujen círculos en la palma del otro con el cepillo, contando cada uno; quien haga menos da un beso suave.",
+      "fr": "Trente secondes : dessinez à tour de rôle des cercles dans la paume de l'autre avec la brosse, en comptant; celui qui en fait le moins offre un baiser doux.",
+      "ja": "三十秒計測：交互にブラシで相手の手のひらに丸を描き、一描きごとに数える。少なかった人は相手に優しいキスをしてね。",
+      "ko": "30초 타이머: 번갈아 브러시로 상대 손바닥에 원을 그리며 하나씩 세어요. 더 적게 그린 사람은 상대에게 부드러운 키스를 해줘.",
+      "pt": "Trinta segundos: por vez, desenhe círculos na palma do outro com a escova, contando cada um; quem fizer menos dá um beijo suave.",
+      "zh_tw": "計時三十秒：輪流用刷子在對方手掌畫圈，每畫一圈數一聲；數得少的人給對方一個輕輕的吻。"
+    }
+  },
+  {
+    "id": "pq_soft_brush_08",
+    "propKey": "soft_brush",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "blindfold",
+      "playful"
+    ],
+    "texts": {
+      "zh": "准备两把软硬不同的刷子，蒙眼后让另一半轮流扫你手背；猜哪一把更软，猜中三次就交换。",
+      "en": "Set out two brushes with different softness; blindfolded, let your partner sweep each across your hand in turn and guess which is softer—three correct, then swap.",
+      "es": "Prepara dos cepillos de distinta suavidad; vendado, tu pareja pasa cada uno por tu mano por turnos y adivinas cuál es más suave: tres aciertos y cambian.",
+      "fr": "Préparez deux brosses de douceur différente; les yeux bandés, votre partenaire passe chacune sur votre main à tour de rôle et vous devinez la plus douce : trois réussites, puis échangez.",
+      "ja": "柔らかさの違うブラシを二本用意し、目隠しして相手が交互に手の甲へ滑らせる。どちらが柔らかいか当てて、三回当てたら入れ替わってね。",
+      "ko": "부드러움이 다른 브러시 두 개를 준비하고, 눈 가린 채 상대가 번갈아 손등을 쓸어요. 어느 쪽이 더 부드러운지 맞혀, 세 번 맞히면 바꿔요.",
+      "pt": "Prepare duas escovas com maciez diferente; de olhos vendados, seu parceiro passa cada uma na sua mão, por vez, e você adivinha qual é mais macia — três acertos e troquem.",
+      "zh_tw": "準備兩把軟硬不同的刷子，蒙眼後讓另一半輪流掃你手背；猜哪一把更軟，猜中三次就交換。"
+    }
+  },
+  {
+    "id": "pq_soft_brush_09",
+    "propKey": "soft_brush",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "blindfold",
+      "playful"
+    ],
+    "texts": {
+      "zh": "闭眼静听另一半用刷子梳头发的沙沙声，只凭声音猜他梳的是长发还是短发；连对三次换你梳。",
+      "en": "Close your eyes and listen to your partner brushing their hair; from the sound alone, guess whether it's long or short—three in a row and you do the brushing.",
+      "es": "Cierra los ojos y escucha a tu pareja cepillarse el cabello; solo por el sonido, adivina si lo tiene largo o corto: tres aciertos y tú cepillas.",
+      "fr": "Fermez les yeux et écoutez votre partenaire se brosser les cheveux; au seul son, devinez s'ils sont longs ou courts : trois réussites et c'est à vous de brosser.",
+      "ja": "目を閉じて、相手が髪をブラッシングする音を聞く。音だけでロングかショートか当ててね。三回連続で当てたら、あなたが梳いて。",
+      "ko": "눈 감고 상대가 머리를 빗는 소리를 들어요. 소리만으로 긴 머리인지 짧은 머리인지 맞혀요. 세 번 연속 맞히면 네가 빗겨줘.",
+      "pt": "Feche os olhos e ouça seu parceiro escovar o cabelo; pelo som sozinho, adivinhe se é longo ou curto — três acertos e você escova.",
+      "zh_tw": "閉眼靜聽另一半用刷子梳頭髮的沙沙聲，只憑聲音猜他梳的是長髮還是短髮；連對三次換你梳。"
+    }
+  },
+  {
+    "id": "pq_soft_brush_10",
+    "propKey": "soft_brush",
+    "tier": 2,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "physical_light",
+      "eye_contact"
+    ],
+    "texts": {
+      "zh": "面对面，互相用软毛刷梳对方的发梢，动作要一模一样；全程保持对视，十下后交换左右手。",
+      "en": "Face to face, brush each other's hair ends with matching strokes and keep eye contact throughout; after ten strokes, switch which hand you use.",
+      "es": "Cara a cara, cepillen las puntas del cabello del otro con movimientos iguales y mantengan la mirada; a los diez golpes, cambien de mano.",
+      "fr": "Face à face, brossez les pointes des cheveux de l'autre avec des gestes identiques en gardant le regard; après dix coups, changez de main.",
+      "ja": "向かい合って、同じ動きで相手の髪の毛先をブラシで梳く。ずっと目を見つめ合って、十回で利き手を入れ替えてね。",
+      "ko": "마주 보고, 같은 동작으로 상대 머리끝을 브러시로 빗어요. 계속 눈을 맞추고, 열 번 뒤 손을 바꿔요.",
+      "pt": "Frente a frente, escovem as pontas do cabelo um do outro com movimentos iguais e mantenham o olhar; após dez escovadas, troquem de mão.",
+      "zh_tw": "面對面，互相用軟毛刷梳對方髮梢，動作要一模一樣；全程保持對視，十下後交換左右手。"
+    }
+  },
+  {
+    "id": "pq_soft_brush_11",
+    "propKey": "soft_brush",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "blindfold",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "蒙住眼睛，另一半用刷子从你手腕一路扫到肩头；只用声音描述那种酥麻与温度，到他喊停。",
+      "en": "Blindfolded, have your partner sweep the brush from your wrist all the way to your shoulder; describe the tingle and warmth aloud until they call stop.",
+      "es": "Vendado, tu pareja pasa el cepillo de tu muñeca hasta el hombro; describe en voz alta el hormigueo y el calor hasta que diga alto.",
+      "fr": "Les yeux bandés, votre partenaire fait glisser la brosse du poignet jusqu'à l'épaule; décrivez à voix haute le frisson et la chaleur jusqu'à ce qu'il dise stop.",
+      "ja": "目隠しして、相手がブラシを手首から肩までゆっくり滑らせる。ぴりぴりとする感覚と温もりを声に出して述べて、止められるまで続けてね。",
+      "ko": "눈을 가린 채, 상대가 브러시를 손목에서 어깨까지 쓸어요. 간질이는 느낌과 온기를 소리 내어 묘사하고, 멈추라고 할 때까지 해요.",
+      "pt": "De olhos vendados, seu parceiro passa a escova do pulso até o ombro; descreva em voz alta o arrepio e o calor até ele dizer pare.",
+      "zh_tw": "蒙住眼睛，另一半用刷子從你手腕一路掃到肩頭；只用聲音描述那種酥麻與溫度，到他喊停。"
+    }
+  },
+  {
+    "id": "pq_soft_brush_12",
+    "propKey": "soft_brush",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "让另一半用刷子轻轻梳你的长发，边梳边说一句赞美；轮到你时，也梳他的头发并回一句。",
+      "en": "Let your partner gently brush your long hair while offering a compliment with each stroke; when it's your turn, brush their hair and return one.",
+      "es": "Deja que tu pareja cepille suavemente tu cabello largo y diga un halago con cada pasada; cuando te toque, cepilla su pelo y devuelve uno.",
+      "fr": "Laissez votre partenaire brosser doucement vos longs cheveux en glissant un compliment à chaque geste; à votre tour, brossez les siens et rendez-en un.",
+      "ja": "相手が柔らかく長い髪を梳きながら、一梳きごとに褒めの言葉をくれる。次はあなたが相手の髪を梳いて、一言返してね。",
+      "ko": "상대가 긴 머리를 부드럽게 빗으며 한 번씩 칭찬을 해줘요. 이번엔 네가 상대 머리를 빗고 칭찬을 돌려줘.",
+      "pt": "Deixe seu parceiro escovar suavemente seu cabelo longo e dizer um elogio a cada passada; na sua vez, escove o cabelo dele e retribua um.",
+      "zh_tw": "讓另一半用刷子輕輕梳你的長髮，邊梳邊說一句讚美；輪到你時，也梳他的頭髮並回一句。"
+    }
+  },
+  {
+    "id": "pq_soft_brush_13",
+    "propKey": "soft_brush",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "blindfold"
+    ],
+    "texts": {
+      "zh": "蒙眼后，另一半把一颗莓果放在刷毛上送到你唇边；猜是什么水果，再喂他一颗。",
+      "en": "Blindfolded, have your partner balance a berry on the bristles and bring it to your lips; guess the fruit, then feed one back to them.",
+      "es": "Vendado, tu pareja pone una baya sobre las cerdas y la acerca a tus labios; adivina la fruta y luego dale una a él.",
+      "fr": "Les yeux bandés, votre partenaire pose une baie sur les poils et l'approche de vos lèvres; devinez le fruit, puis offrez-lui en une.",
+      "ja": "目隠しして、相手がブラシの毛先にベリーをのせて唇まで運んでくれる。どの果物か当てて、次はあなたが相手にあげてね。",
+      "ko": "눈 가린 채, 상대가 브러시 솔 끝에 베리를 올려 입술로 가져와요. 어떤 과일인지 맞히고, 이번엔 네가 상대에게 먹여줘.",
+      "pt": "De olhos vendados, seu parceiro equilibra uma fruta vermelha nas cerdas e a leva aos seus lábios; adivinhe o sabor e depois ofereça uma a ele.",
+      "zh_tw": "蒙眼後，另一半把一顆莓果放在刷毛上送到你唇邊；猜是什麼水果，再餵他一顆。"
+    }
+  },
+  {
+    "id": "pq_soft_brush_14",
+    "propKey": "soft_brush",
+    "tier": 3,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "blindfold",
+      "playful"
+    ],
+    "texts": {
+      "zh": "闭眼，另一半一边用刷子扫你的耳后，一边低声说一个词；你猜那个词，猜中后换你说给他听。",
+      "en": "Eyes closed, have your partner sweep the brush behind your ear while whispering a single word; guess the word, then whisper one back for them to guess.",
+      "es": "Ojos cerrados, tu pareja pasa el cepillo detrás de tu oreja mientras susurra una palabra; adivínala y luego tú le susurras una a él.",
+      "fr": "Les yeux fermés, votre partenaire effleure l'arrière de votre oreille avec la brosse en murmurant un mot; devinez-le, puis murmurez-en un à votre tour.",
+      "ja": "目を閉じて、相手がブラシで耳の裏を撫でながら単語を一つささやく。その言葉を当てて、次はあなたが相手にささやいて当ててもらってね。",
+      "ko": "눈 감은 채, 상대가 브러시로 귀 뒤를 쓸며 단어 하나를 속삭여요. 그 말을 맞히고, 이번엔 네가 상대에게 속삭여 줘.",
+      "pt": "De olhos fechados, seu parceiro passa a escova atrás da sua orelha enquanto sussurra uma palavra; adivinhe qual é e depois sussurre uma de volta.",
+      "zh_tw": "閉眼，另一半一邊用刷子掃你的耳後，一邊低聲說一個詞；你猜那個詞，猜中後換你說給他聽。"
+    }
+  },
+  {
+    "id": "pq_soft_brush_15",
+    "propKey": "soft_brush",
+    "tier": 3,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "blindfold",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "把刷子贴在你的手背上，另一半顺着刷毛落下一个吻；你猜他吻在刷子的哪一端，再换你回敬。",
+      "en": "Rest the brush on the back of your hand and have your partner place a kiss along the bristles; guess which end they touched, then return the gesture.",
+      "es": "Pon el cepillo sobre el dorso de tu mano y tu pareja posa un beso sobre las cerdas; adivina qué extremo tocó y devuelve el gesto.",
+      "fr": "Posez la brosse sur le dos de votre main et faites poser un baiser le long des poils; devinez quelle extrémité a été touchée, puis rendez le geste.",
+      "ja": "ブラシを手の甲にのせ、相手が毛並みに沿ってキスをしてくれる。どちらの端に触れたか当てて、次はあなたが返してね。",
+      "ko": "브러시를 손등에 올리면, 상대가 솔결을 따라 키스를 해요. 어느 쪽 끝을 만졌는지 맞히고, 이번엔 네가 돌려줘.",
+      "pt": "Apoie a escova no dorso da sua mão e seu parceiro dá um beijo ao longo das cerdas; adivinhe qual ponta ele tocou e retribua o gesto.",
+      "zh_tw": "把刷子貼在你的手背上，另一半順著刷毛落下一個吻；你猜他吻在刷子的哪一端，再換你回敬。"
+    }
+  },
+  {
+    "id": "pq_soft_brush_16",
+    "propKey": "soft_brush",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "eye_contact",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "面对面，用最慢的速度把刷子从对方发梢扫到肩头，全程不语只看眼睛；扫完后说出最柔软的感受。",
+      "en": "Face to face, sweep the brush from the other's hair ends to their shoulder at the slowest pace, saying nothing, only watching their eyes; then name the softest feeling.",
+      "es": "Cara a cara, pasa el cepillo desde las puntas del pelo del otro hasta su hombro al ritmo más lento, sin hablar, solo mirándole los ojos; luego di la sensación más tierna.",
+      "fr": "Face à face, faites glisser la brosse des pointes des cheveux à l'épaule de l'autre au rythme le plus lent, sans rien dire, seulement son regard; puis nommez le sentiment le plus doux.",
+      "ja": "向かい合って、最もゆっくりした速度でブラシを相手の毛先から肩へと滑らせる。言葉を交わさず目を見つめる。終わったら、一番柔らかい気持ちを言ってね。",
+      "ko": "마주 보고, 가장 느린 속도로 브러시를 상대 머리끝에서 어깨로 쓸어요. 말 없이 눈만 맞추고, 끝나면 가장 부드러운 마음을 말해요.",
+      "pt": "Frente a frente, passe a escova das pontas do cabelo ao ombro do outro no ritmo mais lento, sem falar, apenas olhando os olhos; depois diga o sentimento mais suave.",
+      "zh_tw": "面對面，用最慢的速度把刷子從對方髮梢掃到肩頭，全程不語只看眼睛；掃完後說出最柔軟的感受。"
+    }
+  },
+  {
+    "id": "pq_soft_brush_17",
+    "propKey": "soft_brush",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "physical_light",
+      "playful"
+    ],
+    "texts": {
+      "zh": "两人各拿一把刷子，同时从对方肩膀扫向手肘，让动作完全同步；合上节奏后，慢慢靠近到额头相抵。",
+      "en": "Each take a brush and sweep from the other's shoulder to elbow at the very same time; once your rhythms match, draw closer until your foreheads touch.",
+      "es": "Cada uno toma un cepillo y pasa del hombro al codo del otro al mismo tiempo; cuando los ritmos coincidan, acérquense hasta que sus frentes se toquen.",
+      "fr": "Vous prenez chacun une brosse et passez de l'épaule au coude de l'autre en même temps; quand vos rythmes s'accordent, rapprochez-vous jusqu'à vous toucher le front.",
+      "ja": "二人ともブラシを持ち、同時に相手の肩から肘へと滑らせる。リズムがぴったり合ったら、額が触れ合うまでゆっくり近づいてね。",
+      "ko": "둘이 각자 브러시를 들고 동시에 상대 어깨에서 팔꿈치로 쓸어요. 리듬이 맞으면 이마가 닿을 때까지 천천히 가까워져요.",
+      "pt": "Cada um pegue uma escova e passe do ombro ao cotovelo do outro ao mesmo tempo; quando os ritmos se igualarem, aproximem-se até as testas se tocarem.",
+      "zh_tw": "兩人各拿一把刷子，同時從對方肩膀掃向手肘，讓動作完全同步；合上節奏後，慢慢靠近到額頭相抵。"
+    }
+  },
+  {
+    "id": "pq_soft_brush_18",
+    "propKey": "soft_brush",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "blindfold"
+    ],
+    "texts": {
+      "zh": "蒙住眼，让另一半用刷尖轻轻引导你的手，带你找到放在桌上的小礼物；找到时靠进他怀里。",
+      "en": "Blindfolded, let your partner guide your hand with the brush tip until you find the little gift waiting on the table; when you find it, lean into their arms.",
+      "es": "Vendado, deja que tu pareja guíe tu mano con la punta del cepillo hasta hallar el pequeño regalo sobre la mesa; al encontrarlo, recuéstate en sus brazos.",
+      "fr": "Les yeux bandés, laissez votre partenaire guider votre main avec la pointe de la brosse jusqu'au petit cadeau posé sur la table; quand vous le trouvez, blottissez-vous dans ses bras.",
+      "ja": "目隠しして、相手がブラシの先で手を案内し、テーブルに置いた小さな贈り物を見つける。見つけたら、相手の腕の中に寄り添ってね。",
+      "ko": "눈을 가린 채, 상대가 브러시 끝으로 손을 이끌어 책상 위의 작은 선물을 찾아요. 찾으면 그 품에 기대요.",
+      "pt": "De olhos vendados, deixe seu parceiro guiar sua mão com a ponta da escova até encontrar o pequeno presente sobre a mesa; ao achá-lo, encoste-se nos braços dele.",
+      "zh_tw": "蒙住眼，讓另一半用刷尖輕輕引導你的手，帶你找到放在桌上的小禮物；找到時靠進他懷裡。"
+    }
+  },
+  {
+    "id": "pq_soft_brush_19",
+    "propKey": "soft_brush",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "blindfold",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "闭眼坐着，另一半用刷子从你眉心一路扫到下巴，沿途停两三次落下轻吻；你只用呼吸掌控节奏。",
+      "en": "Sit with eyes closed while your partner sweeps the brush from your brow to your chin, pausing two or three times for soft kisses; let your breath set the pace.",
+      "es": "Siéntate con los ojos cerrados mientras tu pareja pasa el cepillo de tu frente a tu barbilla, parando dos o tres veces para besos suaves; marca el ritmo con la respiración.",
+      "fr": "Asseyez-vous les yeux fermés pendant que votre partenaire fait glisser la brosse du front au menton, s'arrêtant deux ou trois fois pour de doux baisers; laissez votre souffle donner le tempo.",
+      "ja": "目を閉じて座り、相手がブラシを眉間から顎へとゆっくり滑らせ、二、三回止まって優しいキスをする。息だけでリズムを握ってね。",
+      "ko": "눈 감고 앉아 있으면, 상대가 브러시를 이마에서 턱까지 천천히 쓸며 두세 번 멈춰 부드러운 키스를 해요. 숨결로 리듬을 쥐어요.",
+      "pt": "Sente-se de olhos fechados enquanto seu parceiro passa a escova da testa ao queixo, parando duas ou três vezes para beijos suaves; controle o ritmo com a respiração.",
+      "zh_tw": "閉眼坐著，另一半用刷子從你眉心一路掃到下巴，沿途停兩三次落下輕吻；你只用呼吸掌控節奏。"
+    }
+  },
+  {
+    "id": "pq_soft_brush_20",
+    "propKey": "soft_brush",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "eye_contact",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "最后把刷子放在交握的手上，静默听呼吸与心跳；一分钟后，同时说出今天最想被温柔对待的一刻。",
+      "en": "Finally, rest the brush on your joined hands and sit in silence, listening to breath and heartbeat; after a minute, name at once when you most longed for tenderness today.",
+      "es": "Al final, pon el cepillo sobre sus manos entrelazadas y guarden silencio, escuchando la respiración y el latido; tras un minuto, digan a la vez cuándo anhelaron más ternura hoy.",
+      "fr": "Enfin, posez la brosse sur vos mains jointes et restez silencieux, écoutant le souffle et le battement; après une minute, dites en même temps quand vous avez le plus désiré de tendresse.",
+      "ja": "最後にブラシを重ねた手の上にのせ、言葉をやめて息と鼓動を聴く。一分後、今日いちばん優しくされたかった瞬間を二人同時に言ってね。",
+      "ko": "마지막으로 브러시를 맞잡은 손 위에 올리고 말 없이 숨결과 심장 소리를 들어요. 1분 뒤, 오늘 가장 다정하게 대접받고 싶었던 순간을 둘이 동시에 말해요.",
+      "pt": "Por fim, apoie a escova nas mãos entrelaçadas e fique em silêncio, ouvindo a respiração e o batimento; após um minuto, digam ao mesmo tempo quando mais desejaram carinho hoje.",
+      "zh_tw": "最後把刷子放在交握的手上，靜默聽呼吸與心跳；一分鐘後，同時說出今天最想被溫柔對待的一刻。"
+    }
+  }
+]

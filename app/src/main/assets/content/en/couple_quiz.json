@@ -132,7 +132,7 @@
       "tags": [
         "restraint_light"
       ],
-      "prompt": "Which bold playful dare dare would {p1} actually look forward to losing for?",
+      "prompt": "Which bold playful dare would {p1} actually look forward to losing for?",
       "options": [
         "Slowly losing a piece of clothing",
         "Playful caress with no dodging",
@@ -206,7 +206,7 @@
       "options": [
         "Slow wet soft, lingering kisses",
         "Soft kiss & light marks",
-        "Playful soft kiss & soft kiss",
+        "Playful kiss & tease",
         "Hot breath hovering 1 cm away"
       ]
     },
@@ -277,7 +277,7 @@
         "Deep unhurried, lingering kissing against a wall",
         "Slow loosen with unbroken eye contact",
         "Warm hands sliding under clothes",
-        "kiss & soft kiss from neck downward"
+        "kiss & kiss from neck downward"
       ]
     },
     {
@@ -3162,6 +3162,51 @@
         "A candle scent they once praised",
         "A tiny handmade dated keepsake",
         "A bag of their favorite snacks"
+      ]
+    },
+    {
+      "id": "ai_qz_001",
+      "tier": 2,
+      "tags": [
+        "deep_talk",
+        "indoor"
+      ],
+      "prompt": "If you could leave only one light on tonight, where would {p1} put it?",
+      "options": [
+        "By the bed, to see your face",
+        "In the hallway, just enough shadow",
+        "Off completely, nothing but touch",
+        "Full brightness, no hiding tonight"
+      ]
+    },
+    {
+      "id": "ai_qz_002",
+      "tier": 2,
+      "tags": [
+        "playful",
+        "deep_talk"
+      ],
+      "prompt": "When things get quiet, what does {p1} secretly want to be called?",
+      "options": [
+        "Their full name, dead serious",
+        "Just one syllable, soft",
+        "A nickname only we understand",
+        "No name at all, just come closer"
+      ]
+    },
+    {
+      "id": "ai_qz_003",
+      "tier": 3,
+      "tags": [
+        "roleplay",
+        "playful"
+      ],
+      "prompt": "If we played 'meeting for the first time' tonight, where would {p1} start?",
+      "options": [
+        "A pick-up line at the bar",
+        "A coincidence in the elevator",
+        "A wrong-delivery story at the door",
+        "Skip the setup and just kiss"
       ]
     }
   ]

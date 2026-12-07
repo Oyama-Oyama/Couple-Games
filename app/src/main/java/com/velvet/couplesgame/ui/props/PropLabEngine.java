@@ -15,9 +15,9 @@ import java.util.Set;
  * Filters bold sensory dares strictly to props the couple actually has on hand tonight.
  */
 public class PropLabEngine {
-    public static final List<String> ALL_PROP_KEYS = Arrays.asList(
-            "ice", "blindfold", "oil", "tie", "honey", "mirror", "feather"
-    );
+    /** @deprecated kept for the legacy corpus test; use {@link PropCatalog#ALL_KEYS} for all 32 presets. */
+    @Deprecated
+    public static final List<String> ALL_PROP_KEYS = PropCatalog.CORE_KEYS;
 
     private final List<PropChallengeDto> allEligible = new ArrayList<>();
     private final Set<String> selectedProps = new HashSet<>(Arrays.asList("ice", "blindfold", "oil", "mirror"));
@@ -49,23 +49,19 @@ public class PropLabEngine {
 
     public void loadChallenges(List<PropChallengeDto> source, ConsentFilter filter, int maxTier) {
         allEligible.clear();
-        List<PropChallengeDto> consentOnly = new ArrayList<>();
         if (source != null) {
             for (PropChallengeDto c : source) {
                 if (filter == null || filter.isAllowed(c.tags)) {
-                    consentOnly.add(c);
                     if (c.tier <= maxTier) {
                         allEligible.add(c);
                     }
                 }
             }
         }
-        if (allEligible.isEmpty() && !consentOnly.isEmpty()) {
-            allEligible.addAll(consentOnly);
-        }
     }
 
     public boolean toggleProp(String propKey) {
+        if (propKey == null || propKey.isEmpty()) return false;
         if (selectedProps.contains(propKey)) {
             if (selectedProps.size() <= 1) return true; // Keep at least 1 prop selected
             selectedProps.remove(propKey);
@@ -77,6 +73,35 @@ public class PropLabEngine {
 
     public boolean isPropSelected(String propKey) {
         return selectedProps.contains(propKey);
+    }
+
+    /** Select a prop explicitly (used when a custom prop is added). */
+    public void selectProp(String propKey) {
+        if (propKey != null && !propKey.isEmpty()) selectedProps.add(propKey);
+    }
+
+    /** Deselect a prop and drop its challenges (used when a custom prop is removed). */
+    public void deselectProp(String propKey) {
+        if (propKey == null) return;
+        if (selectedProps.size() <= 1) return;
+        selectedProps.remove(propKey);
+        allEligible.removeIf(challenge -> propKey.equals(challenge.propKey));
+        if (currentChallenge != null && propKey.equals(currentChallenge.propKey)) {
+            currentChallenge = null;
+        }
+    }
+
+    /** Merge freshly generated challenges (custom props / extended presets) into the pool. */
+    public void addChallenges(List<PropChallengeDto> extra) {
+        if (extra == null) return;
+        for (PropChallengeDto challenge : extra) {
+            if (challenge == null || challenge.propKey == null) continue;
+            if (selectedProps.contains(challenge.propKey)) allEligible.add(challenge);
+        }
+    }
+
+    public int availableChallengeCount() {
+        return allEligible.size();
     }
 
     public void removePropSelection(String propKey) {

@@ -76,6 +76,20 @@ dependencies {
     implementation 'androidx.room:room-runtime:2.6.1'
     annotationProcessor 'androidx.room:room-compiler:2.6.1'
 
+    // Local-only video re-encoding for the private affinity log (no network involved)
+    implementation 'androidx.media3:media3-transformer:1.8.0'
+    implementation 'androidx.media3:media3-effect:1.8.0'
+    // Private vault: streaming decryption playback through a custom DataSource
+    implementation 'androidx.media3:media3-exoplayer:1.8.0'
+    implementation 'androidx.media3:media3-ui:1.8.0'
+
+    // In-app encrypted camera (photo + video), never routed through the system gallery
+    implementation 'androidx.camera:camera-core:1.4.1'
+    implementation 'androidx.camera:camera-camera2:1.4.1'
+    implementation 'androidx.camera:camera-lifecycle:1.4.1'
+    implementation 'androidx.camera:camera-video:1.4.1'
+    implementation 'androidx.camera:camera-view:1.4.1'
+
     // Offline JSON assets & template parsing
     implementation 'com.google.code.gson:gson:2.11.0'
 
@@ -84,4 +98,9 @@ dependencies {
 
     // Unit testing
     testImplementation 'junit:junit:4.13.2'
+
+    // Instrumented checks for the private vault (encrypted import pipeline)
+    androidTestImplementation 'androidx.test.ext:junit:1.2.1'
+    androidTestImplementation 'androidx.test:runner:1.6.2'
+    androidTestImplementation 'androidx.test:core:1.6.1'
 }

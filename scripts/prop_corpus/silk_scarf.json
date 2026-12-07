@@ -1,0 +1,413 @@
+[
+  {
+    "id": "pq_silk_scarf_01",
+    "propKey": "silk_scarf",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": [
+      "indoor",
+      "eye_contact"
+    ],
+    "texts": {
+      "zh": "把丝巾搭在掌心，闭眼想象它的颜色，再睁眼与你对视三秒，说出脑中浮现的第一个词。",
+      "en": "Rest the silk scarf in your palm, close your eyes and imagine its color, then hold my gaze for three seconds and say the first word that comes to mind.",
+      "es": "Deja el pañuelo de seda en tu palma, cierra los ojos e imagina su color; luego mírame fijamente tres segundos y di la primera palabra que te venga.",
+      "fr": "Pose le foulard en soie dans ta paume, ferme les yeux et imagine sa couleur, puis soutiens mon regard trois secondes et dis le premier mot qui te vient.",
+      "ja": "シルクのスカーフを手のひらにのせ、目を閉じてその色を想像して。それから三秒間目を見合い、思いついた最初の言葉を言ってね。",
+      "ko": "실크 스카프를 손바닥에 올려 놓고 눈을 감아 그 색을 상상해 봐. 그리고 3초 동안 눈을 맞추며 떠오른 첫 단어를 말해줘.",
+      "pt": "Deixe o lenço de seda na palma da mão, feche os olhos e imagine sua cor; então me encare por três segundos e diga a primeira palavra que vier à mente.",
+      "zh_tw": "把絲巾輕放在掌心，閉眼想像它的顏色，再睜眼與我對望三秒，說出腦中浮現的第一個詞。"
+    }
+  },
+  {
+    "id": "pq_silk_scarf_02",
+    "propKey": "silk_scarf",
+    "tier": 1,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "两人各执丝巾一角，轮流讲一段最温柔的回忆，讲到动情处就把丝巾轻轻贴一下对方的手背。",
+      "en": "Each of you holds a corner of the scarf and takes turns telling a gentle memory; whenever the story turns tender, let the silk brush lightly across the other's hand.",
+      "es": "Cada uno sostiene una punta del pañuelo y se turnan para contar un recuerdo tierno; cuando la historia se vuelva dulce, deja que la seda roce suavemente la mano del otro.",
+      "fr": "Vous tenez chacun un coin du foulard et racontez à tour de rôle un souvenir doux; quand l'histoire s'attendrit, laissez la soie frôler la main de l'autre.",
+      "ja": "二人でスカーフの端をそれぞれ持ち、やさしい思い出を交互に語って。語りが優しくなったら、シルクを相手の手の甲にそっと触れてね。",
+      "ko": "각자 스카프의 한 귀퉁이를 잡고 다정한 추억을 번갈아 이야기해. 이야기가 따뜻해질 때면 실크를 상대의 손등에 살짝 스쳐줘.",
+      "pt": "Cada um segura uma ponta do lenço e conta, alternando, uma lembrança carinhosa; quando a história ficar terna, deixe a seda roçar levemente a mão do outro.",
+      "zh_tw": "兩人各執絲巾一角，輪流說一段最溫柔的回憶，說到動情處就讓絲巾輕輕貼一下對方的手背。"
+    }
+  },
+  {
+    "id": "pq_silk_scarf_03",
+    "propKey": "silk_scarf",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "blindfold",
+      "playful"
+    ],
+    "texts": {
+      "zh": "用丝巾松松蒙住眼睛，另一半在你周围悄悄移动；只凭空气流动猜他停在哪一侧，猜对就交换角色。",
+      "en": "Loosely drape the scarf over your eyes while your partner moves quietly around you; guess which side they've settled on from the faint stir of air, then switch roles.",
+      "es": "Cúbrete los ojos holgadamente con el pañuelo mientras tu pareja se mueve en silencio a tu alrededor; adivina de qué lado se ha detenido por el leve movimiento del aire y cambien de rol.",
+      "fr": "Vous bandez les yeux avec le foulard sans serrer pendant que votre partenaire bouge en silence autour de vous; devinez de quel côté il s'est arrêté grâce au léger courant d'air, puis échangez.",
+      "ja": "スカーフで目をゆるく覆い、相手が静かに周りを動く。空気の揺れだけでどちら側にいるか当てて、当たったら役を交代してね。",
+      "ko": "스카프로 눈을 느슨하게 가린 채, 상대가 조용히 주위를 움직여요. 공기의 흐름만으로 어느 쪽에 멈췄는지 맞히고, 맞으면 역할을 바꿔요.",
+      "pt": "Cubra os olhos frouxamente com o lenço enquanto seu parceiro se move em silêncio ao redor; adivinhe de qual lado ele parou pelo leve movimento do ar e depois troquem de vez.",
+      "zh_tw": "用絲巾鬆鬆蒙住眼睛，另一半在你四周悄悄移動；只憑空氣流動猜他停在哪一側，猜對就交換角色。"
+    }
+  },
+  {
+    "id": "pq_silk_scarf_04",
+    "propKey": "silk_scarf",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "把丝巾在指尖滑动，闭眼把它滑过皮肤的触感比作熟悉的东西——水、羽毛或微风，并说明理由。",
+      "en": "Slide the scarf between your fingertips, then close your eyes and compare how it feels on skin to something familiar—water, a feather, or a breeze—and explain why.",
+      "es": "Desliza el pañuelo entre los dedos, cierra los ojos y compara cómo se siente en la piel con algo conocido: agua, una pluma o una brisa, y explica por qué.",
+      "fr": "Faites glisser le foulard entre vos doigts, fermez les yeux et comparez sa sensation sur la peau à quelque chose de familier : l'eau, une plume ou une brise, puis expliquez pourquoi.",
+      "ja": "スカーフを指先で滑らせ、目を閉じて、肌の上の感触を水や羽、そよ風など馴染みのあるものに喩えて、その理由も話してね。",
+      "ko": "스카프를 손가락 끝으로 미끄럽게 하고 눈을 감아, 피부에 닿는 느낌을 물이나 깃털, 산들바람 같은 익숙한 것에 비유하며 이유를 말해줘.",
+      "pt": "Deslize o lenço entre os dedos, feche os olhos e compare como ele parece na pele com algo familiar — água, uma pena ou uma brisa — e explique o porquê.",
+      "zh_tw": "把絲巾在指尖滑動，閉眼把它滑過膚的觸感比作熟悉的東西——水、羽毛或微風，並說理由。"
+    }
+  },
+  {
+    "id": "pq_silk_scarf_05",
+    "propKey": "silk_scarf",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": [
+      "indoor",
+      "eye_contact"
+    ],
+    "texts": {
+      "zh": "两人面对面，把丝巾举在中间当焦点，轮流用一个词形容此刻心情，说完后安静对视到笑出来。",
+      "en": "Face each other and hold the scarf up between you as a focal point; take turns naming your mood in one word, then gaze quietly until one of you laughs.",
+      "es": "Mírense frente a frente y sostengan el pañuelo entre ambos como punto focal; por turnos digan su ánimo en una palabra y luego mírense en silencio hasta que alguien se ría.",
+      "fr": "Vous vous faites face et tenez le foulard entre vous comme point focal; nommez chacun votre humeur en un mot, puis regardez-vous en silence jusqu'à ce que l'un de vous rie.",
+      "ja": "向かい合ってスカーフを二人の間に掲げ、一言で今の気持ちを言い合って。その後、笑いが出るまで黙って見つめ合ってね。",
+      "ko": "마주 보고 스카프를 사이에 들어 올려 초점으로 삼고, 각자 한 단어로 지금 기분을 말해요. 그다음 웃음이 나올 때까지 조용히 눈을 맞춰요.",
+      "pt": "Olhem-se frente a frente e segurem o lenço entre vocês como ponto focal; digam cada um o humor em uma palavra e então olhem em silêncio até alguém rir.",
+      "zh_tw": "兩人面對面，把絲巾舉在中間當焦點，輪流用一個詞形容此刻心情，說完後安靜對視到笑出來為止。"
+    }
+  },
+  {
+    "id": "pq_silk_scarf_06",
+    "propKey": "silk_scarf",
+    "tier": 2,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "blindfold",
+      "playful"
+    ],
+    "texts": {
+      "zh": "蒙上眼睛，让另一半用丝巾末端轻点你的手背、脸颊或脖颈；每次猜中部位就得分，五分后换你来点。",
+      "en": "Blindfolded, let your partner tap your hand, cheek, or neck with the scarf's tip; score a point each time you guess the spot, and after five switch who does the tapping.",
+      "es": "Con los ojos vendados, tu pareja te toca la mano, la mejilla o el cuello con la punta del pañuelo; suma un punto por cada zona que adivines y a los cinco cambien.",
+      "fr": "Les yeux bandés, laissez votre partenaire effleurer votre main, votre joue ou votre cou avec la pointe du foulard; marquez un point à chaque endroit deviné, puis échangez après cinq.",
+      "ja": "目隠しをして、相手がスカーフの端で手や頬、首を軽くたたく。当てるたびにポイント、五点ついたら役を交代してね。",
+      "ko": "눈을 가린 채, 상대가 스카프 끝으로 손이나 볼, 목을 살짝 건드려요. 맞힐 때마다 점수를 얻고 다섯 점이 되면 역할을 바꿔요.",
+      "pt": "De olhos vendados, deixe seu parceiro tocar levemente sua mão, bochecha ou pescoço com a ponta do lenço; ganhe um ponto por cada local adivinhado e troquem após cinco.",
+      "zh_tw": "蒙上眼睛，讓另一半用絲巾末端輕點你的手背、臉頰或脖子；每次猜中部位就得分，五分後換你來點。"
+    }
+  },
+  {
+    "id": "pq_silk_scarf_07",
+    "propKey": "silk_scarf",
+    "tier": 2,
+    "durationSec": 30,
+    "tags": [
+      "indoor",
+      "playful"
+    ],
+    "texts": {
+      "zh": "计时三十秒：两人各拿丝巾一端，在彼此手臂上画「8」字，数数完成几个，输的人给对方一个吻手。",
+      "en": "Thirty-second timer: each holds an end of the scarf and traces as many figure-eights as possible along the other's arm; count how many you finish, and the loser offers a polite kiss on the hand.",
+      "es": "Treinta segundos: cada uno sostiene un extremo y traza cuántos ochos pueda sobre el brazo del otro; cuenten cuántos logran y quien pierde da un beso cortés en la mano.",
+      "fr": "Trente secondes : chacun tient une extrémité et dessine le plus de huits possibles sur le bras de l'autre; comptez-en le nombre et le perdant offre un baiser galant sur la main.",
+      "ja": "三十秒計測：それぞれスカーフの端を持ち、相手の腕にできるだけ多くの「8」を描く。数を数えて、負けた人は相手の手に丁寧なキスをしてね。",
+      "ko": "30초 타이머: 각자 스카프 한 끝을 잡고 상대 팔에 최대한 많은 8자 그리기. 개수를 세고, 진 사람은 상대 손에 정중한 키스를 해줘.",
+      "pt": "Trinta segundos: cada um segura uma ponta e desenha o máximo de 'oitos' no braço do outro; contem quantos conseguem e quem perder dá um beijo educado na mão.",
+      "zh_tw": "計時三十秒：兩人各拿絲巾一端，在彼此手臂上畫「8」字，數數完成幾個，輸的給對方一個吻手。"
+    }
+  },
+  {
+    "id": "pq_silk_scarf_08",
+    "propKey": "silk_scarf",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "blindfold"
+    ],
+    "texts": {
+      "zh": "事先让丝巾沾上香味，蒙眼后由另一半拂过你鼻尖；猜是花香、果香还是木质香，再互换。",
+      "en": "Scent the scarf beforehand with something familiar; blindfolded, have your partner waft it gently past your nose and guess whether it's floral, fruity, or woody, then trade places.",
+      "es": "Perfuma antes el pañuelo con algo conocido; con los ojos vendados, tu pareja lo acerca suavemente a tu nariz y adivinas si es floral, afrutado o amaderado, luego cambian.",
+      "fr": "Parfumez d'abord le foulard avec quelque chose de familier; les yeux bandés, votre partenaire le fait passer doucement sous votre nez et vous devinez floral, fruité ou boisé, puis échangez.",
+      "ja": "予めスカーフに馴染みのある香りを少しつけておき、目隠しした状態で相手が鼻元にそっとかざす。花か果実か木の香りか当てて、入れ替わってね。",
+      "ko": "미리 스카프에 익숙한 향을 살짝 묻혀 두고, 눈을 가린 채 상대가 코앞에 살랑 흔들어요. 꽃향기인지 과일인지 나무 향인지 맞히고 자리를 바꿔요.",
+      "pt": "Perfume antes o lenço com algo familiar; de olhos vendados, seu parceiro o aproxima suavemente do seu nariz e você adivinha se é floral, frutado ou amadeirado, depois troquem.",
+      "zh_tw": "事先讓絲巾沾上香味，蒙眼後由另一半拂過鼻尖；猜是花香、果香還是木質香，再互換。"
+    }
+  },
+  {
+    "id": "pq_silk_scarf_09",
+    "propKey": "silk_scarf",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "playful",
+      "blindfold"
+    ],
+    "texts": {
+      "zh": "闭眼听另一半抖动丝巾，只凭声音猜它从左、右还是头顶来；连对三次，换你出声让对方猜。",
+      "en": "Close your eyes and listen to your partner rustle the scarf; judge from sound alone whether it passes from the left, right, or overhead. Guess three in a row, then you make the sound.",
+      "es": "Cierra los ojos y escucha a tu pareja agitar el pañuelo; por el sonido alone dice si pasa por la izquierda, la derecha o por encima. Acierta tres seguidos y ahora tú haces el ruido.",
+      "fr": "Fermez les yeux et écoutez votre partenaire faire bruisser le foulard; au seul son, dites s'il passe à gauche, à droite ou au-dessus. Trois réussites d'affilée, et c'est à vous.",
+      "ja": "目を閉じて、相手がスカーフを揺らす音を聞く。音だけで左右か頭上かを当ててね。三回連続で当てたら、今度はあなたが音を出して相手に当ててもらって。",
+      "ko": "눈 감고 상대가 스카프를 흔드는 소리를 들어요. 소리만으로 왼쪽, 오른쪽, 머리 위 중 어디를 지나가는지 맞혀요. 세 번 연속 맞히면 이번엔 네가 소리를 내줘.",
+      "pt": "Feche os olhos e ouça seu parceiro agitar o lenço; pelo som sozinho, diga se ele passa à esquerda, à direita ou por cima. Acerte três seguidos e aí você faz o barulho.",
+      "zh_tw": "閉眼聽另一半抖動絲巾，只憑聲音猜它從左、右還是頭頂來；連對三次，換你出聲讓對方猜。"
+    }
+  },
+  {
+    "id": "pq_silk_scarf_10",
+    "propKey": "silk_scarf",
+    "tier": 2,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "physical_light",
+      "playful"
+    ],
+    "texts": {
+      "zh": "各握丝巾一端，面对面镜像对方手腕：他绕圈你也绕圈，他上扬你也上扬，同步十秒后交换带领权。",
+      "en": "Each grip an end and slowly mirror your partner's wrist movements: when they circle, you circle; when they lift, you lift—stay in sync ten seconds, then swap the lead.",
+      "es": "Cada uno toma un extremo y refleja despacio los movimientos de muñeca del otro frente a frente: si gira, giras; si levanta, levantas; mantengan la sincronía diez segundos y cambien de guía.",
+      "fr": "Saisissez chacun une extrémité et reflétez lentement les gestes du poignet de l'autre : s'il tourne, tournez; s'il lève, levez; restez synchronisés dix secondes, puis échangez le rôle.",
+      "ja": "それぞれスカーフの端を持ち、向かい合って相手の手首の動きをゆっくり真似する。相手が回せば回し、上げれば上げる。十秒間シンクロしたらリード役を交代ね。",
+      "ko": "각자 스카프 끝을 잡고 마주 앉아 상대 손목 동작을 천천히 따라 해요. 상대가 돌리면 돌리고, 올리면 올려요. 10초간 맞추고 리드를 바꿔요.",
+      "pt": "Cada um segura uma ponta e espelha devagar os movimentos do pulso do outro: se ele gira, você gira; se ele ergue, você ergue — fiquem sincronizados por dez segundos, depois troquem a liderança.",
+      "zh_tw": "各握絲巾一端，面對面鏡像對方手腕：他繞圈你也繞圈，他上揚你也上揚，同步十秒後交換帶領權。"
+    }
+  },
+  {
+    "id": "pq_silk_scarf_11",
+    "propKey": "silk_scarf",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "blindfold",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "蒙住眼睛，让另一半用丝巾从手腕缓缓滑到手肘，你只用语言描述温度与触感，说到他觉得够了为止。",
+      "en": "Blindfolded, have your partner trail the scarf slowly from your wrist to your elbow; describe the warmth and texture aloud until they feel you've said enough.",
+      "es": "Con los ojos vendados, tu pareja desliza el pañuelo despacio de tu muñeca al codo; describe en voz alta la temperatura y la textura hasta que sienta que ya has dicho suficiente.",
+      "fr": "Les yeux bandés, votre partenaire fait glisser le foulard doucement du poignet au coude; décrivez à voix haute la chaleur et la texture jusqu'à ce qu'il vous semble en avoir assez dit.",
+      "ja": "目隠しをして、相手がスカーフを手首から肘までゆっくり滑らせる。温度や触感を声に出して述べて、相手が十分だと感じるまで続けてね。",
+      "ko": "눈을 가린 채, 상대가 스카프를 손목에서 팔꿈치까지 천천히 미끄러뜨려요. 온도와 촉감을 소리 내어 묘사하고, 상대가 충분하다고 느낄 때까지 계속해요.",
+      "pt": "De olhos vendados, seu parceiro desliza o lenço devagar do pulso ao cotovelo; descreva em voz alta a temperatura e a textura até ele sentir que você já falou o suficiente.",
+      "zh_tw": "蒙住眼睛，讓另一半用絲巾從手腕滑到手肘，只用語言描述溫度與觸感，說到他覺得夠了為止。"
+    }
+  },
+  {
+    "id": "pq_silk_scarf_12",
+    "propKey": "silk_scarf",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "blindfold"
+    ],
+    "texts": {
+      "zh": "用丝巾松松蒙眼，由另一半喂你一颗剥好的莓果；先猜是什么味道，猜中后再喂对方一颗，轮到他猜。",
+      "en": "Loosely blindfolded, let your partner feed you a peeled berry; guess the flavor first, then feed one back to them and let them guess in turn.",
+      "es": "Con los ojos vendados sin apretar, tu pareja te da a probar una baya pelada; adivina el sabor y luego tú le das una a él para que adivine.",
+      "fr": "Les yeux bandés sans serrer, votre partenaire vous donne une baie épluchée à goûter; devinez la saveur, puis offrez-lui une baie à son tour.",
+      "ja": "スカーフで目をゆるく覆い、相手が皮をむいたベリーを一口くれる。まず味を当てて、次はあなたが相手に一口あげて、順番に当ててもらってね。",
+      "ko": "스카프로 눈을 느슨하게 가린 채, 상대가 껍질 벗긴 베리를 한 알 먹여줘요. 맛을 먼저 맞히고, 이번엔 네가 상대에게 한 알 건네고 순서를 바꿔요.",
+      "pt": "De olhos vendados sem apertar, seu parceiro lhe dá uma fruta vermelha descascada para provar; adivinhe o sabor e então ofereça uma a ele, deixando-o adivinhar.",
+      "zh_tw": "用絲巾鬆鬆蒙眼，由另一半餵你一顆剝好的莓果；先猜是什麼味道，猜中後再餵對方一顆，換他猜。"
+    }
+  },
+  {
+    "id": "pq_silk_scarf_13",
+    "propKey": "silk_scarf",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "两人同意后，用丝巾松松圈住交握的手，轻轻相系、随时可抽开；保持姿势，慢慢说一句心里话。",
+      "en": "If you both agree, loosely loop the scarf around your joined hands—only gently tied, releasable at any moment—and hold the pose while slowly sharing one thing you've kept in your heart.",
+      "es": "Si ambos están de acuerdo, enrolla holgadamente el pañuelo alrededor de sus manos entrelazadas, apenas atado y siempre soltable; mantengan la postura mientras comparten despacio algo guardado en el corazón.",
+      "fr": "Si vous êtes d'accord tous les deux, enroulez lâchement le foulard autour de vos mains jointes, à peine noué et toujours défait possible; gardez la pose en partageant doucement un secret du cœur.",
+      "ja": "二人とも同意したら、スカーフを重ねた手のまわりにゆるく巻く。軽く結ぶだけ、いつでも外せる状態で。その姿勢を保ちながら、心にしまっていた言葉をゆっくり話してね。",
+      "ko": "둘 다 동의한다면, 스카프를 맞잡은 손 주위에 느슨하게 감아요. 살짝 묶을 뿐, 언제든 풀 수 있어요. 그 자세로 마음에 품었던 말 하나를 천천히 나눠요.",
+      "pt": "Se vocês dois concordarem, enrole frouxamente o lenço em torno das mãos entrelaçadas — apenas preso de leve e sempre soltável — e mantenham a pose enquanto compartilham devagar algo guardado no coração.",
+      "zh_tw": "兩人同意後，用絲巾鬆鬆圈住交握的手，輕輕相繫、隨時可抽開；保持姿勢，慢慢說一句心裡話。"
+    }
+  },
+  {
+    "id": "pq_silk_scarf_14",
+    "propKey": "silk_scarf",
+    "tier": 3,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "blindfold",
+      "playful"
+    ],
+    "texts": {
+      "zh": "蒙眼后，另一半靠近耳边用一个词说悄悄话，你猜是哪个词；猜错再来，直到听出他声音里的笑意。",
+      "en": "Blindfolded, have your partner lean close and whisper a single word in your ear; guess which word it was, and if wrong, try again until you hear the smile in their voice.",
+      "es": "Con los ojos vendados, tu pareja se acerca a tu oído y susurra una sola palabra; adivina cuál fue y, si fallas, repite hasta que oigas la sonrisa en su voz.",
+      "fr": "Les yeux bandés, votre partenaire se penche et murmure un seul mot à votre oreille; devinez lequel, et recommencez jusqu'à entendre le sourire dans sa voix.",
+      "ja": "目隠しをして、相手が耳元で単語を一つささやく。どの言葉か当ててね。外れたらもう一度、声に込めた笑みが伝わるまで続けて。",
+      "ko": "눈을 가린 채, 상대가 귓가에 단어 하나를 속삭여요. 어떤 말이었는지 맞히고, 틀리면 다시 해서 목소리에 담긴 웃음이 느껴질 때까지 반복해요.",
+      "pt": "De olhos vendados, seu parceiro se aproxima e sussurra uma única palavra no seu ouvido; adivinhe qual foi e, se errar, tente de novo até ouvir o sorriso na voz dele.",
+      "zh_tw": "蒙眼後，另一半靠近耳邊用一個詞說悄悄話，你猜是哪個詞；猜錯再來，直到聽出他聲音裡的笑意。"
+    }
+  },
+  {
+    "id": "pq_silk_scarf_15",
+    "propKey": "silk_scarf",
+    "tier": 3,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "blindfold",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "把丝巾覆在手背，另一半隔丝巾落一个轻吻；你猜吻在哪，再隔丝巾回敬一个同样轻的吻。",
+      "en": "Drape the scarf over the back of your hand and have your partner place a very light kiss through the silk; guess where it landed, then return an equally soft kiss through the fabric.",
+      "es": "Pon el pañuelo sobre el dorso de tu mano y tu pareja da un beso muy leve a través de la seda; adivina dónde cayó y luego devuelve un beso igual de suave.",
+      "fr": "Posez le foulard sur le dos de votre main et faites déposer un baiser très léger à travers la soie; devinez où il a atterri, puis rendez un baiser tout aussi doux.",
+      "ja": "スカーフを手の甲にかぶせ、相手がシルク越しにとても軽いキスをしてくれる。どこに触れたか当てて、次はあなたが同じくらい優しいキスを返してね。",
+      "ko": "스카프를 손등에 덮고, 상대가 실크 너머로 아주 가벼운 키스를 해요. 어디에 닿았는지 맞히고, 이번엔 네가 똑같이 부드러운 키스를 돌려줘.",
+      "pt": "Coloque o lenço sobre o dorso da sua mão e seu parceiro dá um beijo bem leve através da seda; adivinhe onde ele caiu e depois retribua com um beijo igualmente suave.",
+      "zh_tw": "把絲巾覆在手背，另一半隔絲巾落一個輕吻；你猜吻在哪，再隔絲巾回敬一個同樣輕的吻。"
+    }
+  },
+  {
+    "id": "pq_silk_scarf_16",
+    "propKey": "silk_scarf",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "eye_contact",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "各执丝巾一端，最慢速把它一寸寸绕过彼此手臂，全程不语，只看眼睛；结束时说出最真实的感受。",
+      "en": "Each hold an end and wind the scarf inch by inch around the other's arm at the slowest pace, saying nothing, only watching each other's eyes; then trade your most honest feeling.",
+      "es": "Cada uno sostiene un extremo y enrolla el pañuelo pulgada a pulgada alrededor del brazo del otro al ritmo más lento, sin hablar, solo mirándose a los ojos; al terminar, compartan la emoción más sincera.",
+      "fr": "Chacun tient une extrémité et enroule le foulard pouce par pouce autour du bras de l'autre, très lentement, sans rien dire, seulement vos regards; puis partagez votre sentiment le plus sincère.",
+      "ja": "それぞれ端を持ち、最もゆっくりとした速度でスカーフを相手の腕に一寸ずつ巻きつける。言葉は交わさず、ただ目を見つめ合う。終わったら今一番正直な気持ちを言い合ってね。",
+      "ko": "각자 끝을 잡고 가장 느린 속도로 스카프를 상대 팔에 한 치씩 감아요. 말 없이 오직 눈만 맞추고, 끝나면 지금 가장 솔직한 마음을 나눠요.",
+      "pt": "Cada um segura uma ponta e enrola o lenço polegada por polegada no braço do outro bem devagar, sem dizer nada, apenas olhando os olhos um do outro; ao final, compartilhem o sentimento mais sincero.",
+      "zh_tw": "各執絲巾一端，最慢速把它一寸寸繞過彼此手臂，全程不語，只看眼睛；結束時說出最真實的感受。"
+    }
+  },
+  {
+    "id": "pq_silk_scarf_17",
+    "propKey": "silk_scarf",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "physical_light",
+      "playful"
+    ],
+    "texts": {
+      "zh": "闭眼，两人同时用丝巾末端扫对方手臂，让节奏一致；动作合一后，保持默契，慢慢靠近到额头相抵。",
+      "en": "Eyes closed, both sweep the scarf's tip along the other's arm at the very same rhythm; when your movements merge into one, hold that harmony and draw closer until your foreheads touch.",
+      "es": "Ojos cerrados, ambos barren con la punta del pañuelo el brazo del otro al mismo ritmo; cuando sus movimientos se fundan en uno, mantengan esa sintonía y acérquense hasta que sus frentes se toquen.",
+      "fr": "Les yeux fermés, effleurez le bras de l'autre avec la pointe du foulard au même rythme; quand vos gestes ne font qu'un, gardez l'harmonie et rapprochez-vous jusqu'à vous toucher le front.",
+      "ja": "目を閉じて、二人同時にスカーフの端で相手の腕を同じリズムで撫でる。動きが一つになったら、その息を合わせたまま、額が触れ合うまでゆっくり近づいてね。",
+      "ko": "눈 감고, 둘이 같은 리듬으로 스카프 끝으로 상대 팔을 쓸어요. 움직임이 하나가 되면 그 호흡을 유지하며 이마가 닿을 때까지 천천히 가까워져요.",
+      "pt": "De olhos fechados, ambos passam a ponta do lenço no braço do outro no mesmo ritmo; quando os movimentos se fundirem em um, mantenham essa sintonia e aproximem-se até as testas se tocarem.",
+      "zh_tw": "閉眼，兩人同時用絲巾末端掃對方手臂，讓節奏一致；動作合一後，保持默契，慢慢靠近到額頭相抵。"
+    }
+  },
+  {
+    "id": "pq_silk_scarf_18",
+    "propKey": "silk_scarf",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "blindfold"
+    ],
+    "texts": {
+      "zh": "用丝巾蒙眼，让另一半牵手带你慢走几步，告诉他你最信任的瞬间；停下时轻轻拥抱，不急着松开。",
+      "en": "Blindfolded, let your partner take your hand and lead a few slow steps; tell them the moment you trusted them most, and when you stop, hold a gentle embrace without rushing to let go.",
+      "es": "Con los ojos vendados, deja que tu pareja te guíe unos pasos lentos tomándote de la mano; cuéntale cuándo confiaste más en él y, al parar, abrácense sin prisa.",
+      "fr": "Les yeux bandés, laissez votre partenaire vous prendre la main et vous guider quelques pas lents; dites-lui le moment où vous lui avez le plus fait confiance et, à l'arrêt, étreignez-vous sans vous dépêcher.",
+      "ja": "スカーフで目隠しされ、相手に手を引かれてゆっくり数歩歩く。一番信頼を感じた瞬間を伝えて。止まったら、急いで離さずに優しく抱きしめてね。",
+      "ko": "스카프로 눈을 가린 채, 상대가 손을 잡고 천천히 몇 걸음 이끌어요. 가장 신뢰했던 순간을 말해주고, 멈추면 서두르지 말고 부드럽게 안아요.",
+      "pt": "De olhos vendados com o lenço, deixe seu parceiro pegar sua mão e guiá-la alguns passos lentos; conte o momento em que mais confiou nele e, ao parar, abrace-se sem pressa de soltar.",
+      "zh_tw": "用絲巾蒙眼，讓另一半牽手帶你慢走幾步，告訴他你最信任的瞬間；停下時輕輕擁抱，不急著鬆開。"
+    }
+  },
+  {
+    "id": "pq_silk_scarf_19",
+    "propKey": "silk_scarf",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "blindfold",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "蒙眼坐着，另一半用丝巾从颈侧滑到肩头，停两三次，每次给一个轻吻；你只用呼吸回应，掌控节奏。",
+      "en": "Sit blindfolded while your partner trails the scarf from your neck to your shoulder, pausing twice for a soft kiss; answer only with your breath and let it set the pace.",
+      "es": "Siéntate vendado mientras tu pareja desliza el pañuelo del cuello al hombro, deteniéndose dos o tres veces para dar un beso suave; responde solo con la respiración y deja que tu aliento marque el ritmo.",
+      "fr": "Asseyez-vous les yeux bandés pendant que votre partenaire fait glisser le foulard du cou à l'épaule, s'arrêtant pour poser un baiser doux; répondez par votre souffle et laissez-le donner le tempo.",
+      "ja": "目隠しして座り、相手がスカーフを首元から肩へとゆっくり滑らせ、二、三回止まっては優しいキスをしてくれる。息だけ返して、その呼吸でリズムを決めてね。",
+      "ko": "눈 가린 채 앉아 있으면, 상대가 스카프를 목에서 어깨로 천천히 미끄러뜨리며 두세 번 멈춰 부드러운 키스를 해요. 숨결로만 반응하고, 그 호흡이 리듬을 정하게 두세요.",
+      "pt": "Sente-se de olhos vendados enquanto seu parceiro desliza o lenço do pescoço ao ombro, parando duas ou três vezes para um beijo suave; responda apenas com a respiração e deixe que ela dite o ritmo.",
+      "zh_tw": "蒙眼坐著，另一半用絲巾從頸側滑到肩頭，停兩三次，每次給一個輕吻；你只用呼吸回應，掌控節奏。"
+    }
+  },
+  {
+    "id": "pq_silk_scarf_20",
+    "propKey": "silk_scarf",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "physical_light",
+      "eye_contact"
+    ],
+    "texts": {
+      "zh": "最后，把丝巾绕在相握手上，静默听彼此的呼吸与心跳；一分钟后，同时说出今天最心动的一个举动。",
+      "en": "Finally, wind the scarf gently around your clasped hands; say nothing, only listen to each other's breath and heartbeat. After a minute, both name one thing the other did today that made your heart race.",
+      "es": "Al final, enrolla el pañuelo alrededor de sus manos entrelazadas; no digan nada, solo escuchen la respiración y el latido del otro. Tras un minuto, digan qué gesto de hoy les aceleró el corazón.",
+      "fr": "Enfin, enroulez doucement le foulard autour de vos mains jointes; ne dites rien, écoutez le souffle et le battement de cœur de l'autre. Après une minute, dites quel geste vous a fait battre le cœur.",
+      "ja": "最後に、スカーフを重ねた手に優しく巻きつける。言葉はやめて、お互いの息と鼓動だけを聴く。一分後、今日相手がしたことで一番胸が高鳴った仕草を二人同時に言ってね。",
+      "ko": "마지막으로 스카프를 맞잡은 손에 부드럽게 감아요. 말 없이 서로의 숨결과 심장 박동만 들어요. 1분 뒤, 오늘 상대가 해서 가장 가슴이 뛴 행동을 둘 다 동시에 말해요.",
+      "pt": "Por fim, enrole o lenço em torno das mãos entrelaçadas; não digam nada, apenas ouçam a respiração e o batimento um do outro. Após um minuto, digam qual gesto de hoje acelerou seu coração.",
+      "zh_tw": "最後，把絲巾繞在相握手上，靜默聽彼此的呼吸與心跳；一分鐘後，同時說出今天最心動的一個舉動。"
+    }
+  }
+]

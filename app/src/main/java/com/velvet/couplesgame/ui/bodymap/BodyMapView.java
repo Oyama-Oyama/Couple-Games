@@ -20,6 +20,7 @@ import androidx.annotation.Nullable;
 import androidx.core.content.ContextCompat;
 import com.velvet.couplesgame.core.i18n.AssetContentLoader.BodyMapZoneDto;
 import com.velvet.couplesgame.core.theme.AppTheme;
+import java.util.ArrayList;
 import java.util.List;
 
 /**
@@ -206,9 +207,13 @@ public class BodyMapView extends View {
         if (engine == null) return;
         List<BodyMapZoneDto> zones = engine.getZones();
         boolean settingPhase = (engine.getPhase() == BodyMapEngine.Phase.SET_TRAPS);
-        float pinR = 16f * density;
-        labelPaint.setTextSize(10.5f * density);
+        float pinR = 10f * density;
+        labelPaint.setTextSize(10f * density);
+        labelPaint.setTextAlign(Paint.Align.CENTER);
+        Paint.FontMetrics fm = labelPaint.getFontMetrics();
 
+        // Pass 1: draw pins and remember their footprints so captions never cover them.
+        List<RectF> occupied = new ArrayList<>();
         for (BodyMapZoneDto z : zones) {
             float cx = z.nx * w;
             float cy = z.ny * h;
@@ -246,27 +251,88 @@ public class BodyMapView extends View {
             canvas.drawCircle(cx, cy, pinR, pinRingPaint);
 
             labelPaint.setColor(colorText);
-            Paint.FontMetrics fm = labelPaint.getFontMetrics();
             canvas.drawText(glyph, cx, cy - (fm.ascent + fm.descent) / 2f, labelPaint);
 
-            // Zone caption pill directly below pin
-            labelPaint.setColor(isSelectedHot || isFoundHot ? colorAccent : colorText);
-            float labelY = cy + pinR + 12f * density;
-            if (labelY > h - 4f * density) {
-                labelY = cy - pinR - 6f * density;
-            }
-            float labelWidth = labelPaint.measureText(z.label);
-            float labelX = cx;
-            if (z.nx < 0.46f) {
-                labelPaint.setTextAlign(Paint.Align.RIGHT);
-                labelX = Math.max(pad + labelWidth, cx - pinR - 4f * density);
-            } else if (z.nx > 0.54f) {
-                labelPaint.setTextAlign(Paint.Align.LEFT);
-                labelX = Math.min(w - pad - labelWidth, cx + pinR + 4f * density);
-            }
-            canvas.drawText(z.label, labelX, labelY, labelPaint);
-            labelPaint.setTextAlign(Paint.Align.CENTER);
+            float footprint = pinR + 2f * density;
+            occupied.add(new RectF(cx - footprint, cy - footprint, cx + footprint, cy + footprint));
         }
+
+        // Pass 2: place each caption in the first free slot around its pin (below, above,
+        // right, left). This keeps the denser intimate map readable instead of stacking labels.
+        float gap = 4f * density;
+        float padX = 4f * density;
+        float padY = 3f * density;
+        float textH = fm.descent - fm.ascent;
+        float minX = frameRect.left + 2f * density;
+        float maxX = frameRect.right - 2f * density;
+        float minY = frameRect.top + 2f * density;
+        float maxY = frameRect.bottom - 2f * density;
+
+        for (BodyMapZoneDto z : zones) {
+            float cx = z.nx * w;
+            float cy = z.ny * h;
+            boolean isSelectedHot = settingPhase && engine.isSecretHotSpot(z.id);
+            boolean isFoundHot = !settingPhase && engine.isFoundHotSpot(z.id);
+            labelPaint.setColor(isSelectedHot || isFoundHot ? colorAccent : colorText);
+
+            float textW = labelPaint.measureText(z.label);
+            float boxW = textW + padX * 2f;
+            float boxH = textH + padY * 2f;
+
+            float[][] candidates = {
+                    {cx, cy + pinR + gap + boxH / 2f},
+                    {cx, cy - pinR - gap - boxH / 2f},
+                    {cx + pinR + gap + boxW / 2f, cy},
+                    {cx - pinR - gap - boxW / 2f, cy},
+            };
+
+            RectF chosen = null;
+            for (float[] candidate : candidates) {
+                RectF box = new RectF(
+                        candidate[0] - boxW / 2f, candidate[1] - boxH / 2f,
+                        candidate[0] + boxW / 2f, candidate[1] + boxH / 2f);
+                clampInto(box, minX, minY, maxX, maxY);
+                if (!intersectsAny(box, occupied)) {
+                    chosen = box;
+                    break;
+                }
+            }
+            if (chosen == null) {
+                chosen = new RectF(cx - boxW / 2f, cy + pinR + gap,
+                        cx + boxW / 2f, cy + pinR + gap + boxH);
+                clampInto(chosen, minX, minY, maxX, maxY);
+            }
+
+            float baseline = chosen.top + padY - fm.ascent;
+            canvas.drawText(z.label, chosen.centerX(), baseline, labelPaint);
+            occupied.add(chosen);
+        }
+    }
+
+    private static void clampInto(RectF box, float minX, float minY, float maxX, float maxY) {
+        if (box.width() > maxX - minX) {
+            box.left = minX;
+            box.right = maxX;
+        } else if (box.left < minX) {
+            box.offset(minX - box.left, 0f);
+        } else if (box.right > maxX) {
+            box.offset(maxX - box.right, 0f);
+        }
+        if (box.height() > maxY - minY) {
+            box.top = minY;
+            box.bottom = maxY;
+        } else if (box.top < minY) {
+            box.offset(0f, minY - box.top);
+        } else if (box.bottom > maxY) {
+            box.offset(0f, maxY - box.bottom);
+        }
+    }
+
+    private static boolean intersectsAny(RectF box, List<RectF> occupied) {
+        for (RectF other : occupied) {
+            if (RectF.intersects(box, other)) return true;
+        }
+        return false;
     }
 
     private void drawArtisticSilhouette(Canvas canvas, float w, float h, float density) {
@@ -275,35 +341,82 @@ public class BodyMapView extends View {
         outlinePaint.setStrokeWidth(1.5f * density);
         outlinePaint.setColor(withAlpha(colorAccent, 65));
 
-        // Head oval
-        RectF head = new RectF(cx - w * 0.11f, h * 0.05f, cx + w * 0.11f, h * 0.21f);
+        // Head oval (full-body proportions: head occupies the top ~11%)
+        RectF head = new RectF(cx - w * 0.072f, h * 0.020f, cx + w * 0.072f, h * 0.130f);
         canvas.drawOval(head, silhouettePaint);
         canvas.drawOval(head, outlinePaint);
 
-        // Neck + shoulders + hourglass waist + hips
+        // Neck
         silhouettePath.reset();
-        silhouettePath.moveTo(cx - w * 0.045f, h * 0.21f);
-        silhouettePath.lineTo(cx - w * 0.055f, h * 0.28f);
-        silhouettePath.quadTo(cx - w * 0.24f, h * 0.30f, cx - w * 0.26f, h * 0.42f);
-        silhouettePath.quadTo(cx - w * 0.17f, h * 0.54f, cx - w * 0.18f, h * 0.60f);
-        silhouettePath.quadTo(cx - w * 0.24f, h * 0.72f, cx - w * 0.18f, h * 0.92f);
-        silhouettePath.lineTo(cx + w * 0.18f, h * 0.92f);
-        silhouettePath.quadTo(cx + w * 0.24f, h * 0.72f, cx + w * 0.18f, h * 0.60f);
-        silhouettePath.quadTo(cx + w * 0.17f, h * 0.54f, cx + w * 0.26f, h * 0.42f);
-        silhouettePath.quadTo(cx + w * 0.24f, h * 0.30f, cx + w * 0.055f, h * 0.28f);
-        silhouettePath.lineTo(cx + w * 0.045f, h * 0.21f);
+        silhouettePath.moveTo(cx - w * 0.042f, h * 0.125f);
+        silhouettePath.lineTo(cx - w * 0.042f, h * 0.170f);
+        silhouettePath.lineTo(cx + w * 0.042f, h * 0.170f);
+        silhouettePath.lineTo(cx + w * 0.042f, h * 0.125f);
         silhouettePath.close();
-
         canvas.drawPath(silhouettePath, silhouettePaint);
         canvas.drawPath(silhouettePath, outlinePaint);
 
-        outlinePaint.setStrokeWidth(10f * density);
+        // Torso: shoulders -> waist -> hips
+        silhouettePath.reset();
+        silhouettePath.moveTo(cx - w * 0.042f, h * 0.170f);
+        silhouettePath.quadTo(cx - w * 0.120f, h * 0.175f, cx - w * 0.155f, h * 0.185f);
+        silhouettePath.quadTo(cx - w * 0.180f, h * 0.240f, cx - w * 0.145f, h * 0.270f);
+        silhouettePath.quadTo(cx - w * 0.120f, h * 0.330f, cx - w * 0.128f, h * 0.370f);
+        silhouettePath.quadTo(cx - w * 0.165f, h * 0.420f, cx - w * 0.165f, h * 0.455f);
+        silhouettePath.lineTo(cx + w * 0.165f, h * 0.455f);
+        silhouettePath.quadTo(cx + w * 0.165f, h * 0.420f, cx + w * 0.128f, h * 0.370f);
+        silhouettePath.quadTo(cx + w * 0.120f, h * 0.330f, cx + w * 0.145f, h * 0.270f);
+        silhouettePath.quadTo(cx + w * 0.180f, h * 0.240f, cx + w * 0.155f, h * 0.185f);
+        silhouettePath.quadTo(cx + w * 0.120f, h * 0.175f, cx + w * 0.042f, h * 0.170f);
+        silhouettePath.close();
+        canvas.drawPath(silhouettePath, silhouettePaint);
+        canvas.drawPath(silhouettePath, outlinePaint);
+
+        // Left leg (right leg is a mirror of it)
+        silhouettePath.reset();
+        silhouettePath.moveTo(cx - w * 0.165f, h * 0.450f);
+        silhouettePath.quadTo(cx - w * 0.175f, h * 0.600f, cx - w * 0.165f, h * 0.700f);
+        silhouettePath.quadTo(cx - w * 0.180f, h * 0.800f, cx - w * 0.165f, h * 0.880f);
+        silhouettePath.lineTo(cx - w * 0.095f, h * 0.880f);
+        silhouettePath.quadTo(cx - w * 0.085f, h * 0.800f, cx - w * 0.075f, h * 0.700f);
+        silhouettePath.quadTo(cx - w * 0.060f, h * 0.600f, cx - w * 0.050f, h * 0.470f);
+        silhouettePath.close();
+        canvas.drawPath(silhouettePath, silhouettePaint);
+        canvas.drawPath(silhouettePath, outlinePaint);
+
+        // Mirror the leg for the right side
+        canvas.save();
+        canvas.scale(-1f, 1f, cx, 0f);
+        canvas.drawPath(silhouettePath, silhouettePaint);
+        canvas.drawPath(silhouettePath, outlinePaint);
+        canvas.restore();
+
+        // Feet
+        RectF leftFoot = new RectF(
+                cx - w * 0.176f, h * 0.878f, cx - w * 0.080f, h * 0.926f);
+        RectF rightFoot = new RectF(
+                cx + w * 0.080f, h * 0.878f, cx + w * 0.176f, h * 0.926f);
+        canvas.drawOval(leftFoot, silhouettePaint);
+        canvas.drawOval(leftFoot, outlinePaint);
+        canvas.drawOval(rightFoot, silhouettePaint);
+        canvas.drawOval(rightFoot, outlinePaint);
+
+        // Arms hanging along the body
+        outlinePaint.setStrokeWidth(9f * density);
         outlinePaint.setStrokeCap(Paint.Cap.ROUND);
         outlinePaint.setColor(withAlpha(colorPrimary, 70));
-        canvas.drawLine(cx - w * 0.21f, h * 0.34f, cx - w * 0.34f, h * 0.52f, outlinePaint);
-        canvas.drawLine(cx + w * 0.21f, h * 0.34f, cx + w * 0.34f, h * 0.52f, outlinePaint);
-        canvas.drawLine(cx - w * 0.09f, h * 0.78f, cx - w * 0.15f, h * 0.98f, outlinePaint);
-        canvas.drawLine(cx + w * 0.09f, h * 0.78f, cx + w * 0.15f, h * 0.98f, outlinePaint);
+        canvas.drawLine(cx - w * 0.155f, h * 0.185f, cx - w * 0.240f, h * 0.440f, outlinePaint);
+        canvas.drawLine(cx + w * 0.155f, h * 0.185f, cx + w * 0.240f, h * 0.440f, outlinePaint);
+
+        // Hands
+        RectF leftHand = new RectF(
+                cx - w * 0.262f, h * 0.432f, cx - w * 0.218f, h * 0.472f);
+        RectF rightHand = new RectF(
+                cx + w * 0.218f, h * 0.432f, cx + w * 0.262f, h * 0.472f);
+        canvas.drawOval(leftHand, silhouettePaint);
+        canvas.drawOval(leftHand, outlinePaint);
+        canvas.drawOval(rightHand, silhouettePaint);
+        canvas.drawOval(rightHand, outlinePaint);
     }
 
     @Override

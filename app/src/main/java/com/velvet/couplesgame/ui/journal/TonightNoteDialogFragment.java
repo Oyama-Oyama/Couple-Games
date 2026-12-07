@@ -13,6 +13,7 @@ import androidx.fragment.app.DialogFragment;
 import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 import com.velvet.couplesgame.CouplesGameApp;
 import com.velvet.couplesgame.R;
+import com.velvet.couplesgame.core.journal.TonightNote;
 import com.velvet.couplesgame.core.journal.TonightNoteManager;
 import com.velvet.couplesgame.databinding.DialogTonightNoteBinding;
 
@@ -41,9 +42,12 @@ public class TonightNoteDialogFragment extends DialogFragment {
         // 保存失败时 save() 不 dismiss，用户可修正后重试。
         dialog = new MaterialAlertDialogBuilder(requireContext())
                 .setView(binding.getRoot())
-                .setPositiveButton(R.string.tonight_note_save, (d, which) -> save())
+                .setPositiveButton(R.string.tonight_note_save, null)
                 .setNegativeButton(R.string.action_cancel, (d, which) -> dismissAllowingStateLoss())
                 .create();
+        // Override the positive button so a failed save() keeps the dialog open.
+        dialog.setOnShowListener(ignored -> dialog.getButton(AlertDialog.BUTTON_POSITIVE)
+                .setOnClickListener(v -> save()));
         return dialog;
     }
 
@@ -57,15 +61,32 @@ public class TonightNoteDialogFragment extends DialogFragment {
         if (binding == null) return;
         TonightNoteManager manager = manager();
         String today = manager.getTodayIsoDate();
+        TonightNote note = manager.getNote(today);
         if (binding.etTnNoteA != null) {
-            binding.etTnNoteA.setText(manager.getNote(today) != null
-                    ? manager.getNote(today).noteA : "");
+            binding.etTnNoteA.setText(note != null ? note.noteA : "");
         }
         if (binding.etTnNoteB != null) {
-            binding.etTnNoteB.setText(manager.getNote(today) != null
-                    ? manager.getNote(today).noteB : "");
+            binding.etTnNoteB.setText(note != null ? note.noteB : "");
         }
-        if (binding.rbTnMood3 != null) binding.rbTnMood3.setChecked(true);
+        int mood = ((CouplesGameApp) requireActivity().getApplication())
+                .getContainer().moodCheckinManager.getTodayMood();
+        switch (mood) {
+            case 1:
+                binding.rbTnMood1.setChecked(true);
+                break;
+            case 2:
+                binding.rbTnMood2.setChecked(true);
+                break;
+            case 4:
+                binding.rbTnMood4.setChecked(true);
+                break;
+            case 5:
+                binding.rbTnMood5.setChecked(true);
+                break;
+            default:
+                if (binding.rbTnMood3 != null) binding.rbTnMood3.setChecked(true);
+                break;
+        }
     }
 
     private void save() {

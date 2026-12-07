@@ -1,0 +1,342 @@
+[
+  {
+    "id": "pq_oil_01",
+    "propKey": "oil",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "拧开精油瓶，凑近闻一闻，告诉我这香气让你想到清晨的森林还是雨后的花园。",
+      "en": "Uncap the oil and lean in to smell it. Tell me: does this scent remind you of a morning forest or a garden after rain?",
+      "es": "Destapa el aceite y acércate a olerlo. Dime: ¿te recuerda este aroma a un bosque matutino o a un jardín tras la lluvia?",
+      "fr": "Ouvre le flacon d'huile et penche-toi pour la sentir. Dis-moi : ce parfum te rappelle-t-il une forêt du matin ou un jardin après la pluie ?",
+      "ja": "オイルのフタを開けて、香りをかいでみて。朝の森みたい？それとも雨上がりの庭みたい？",
+      "ko": "오일 뚜껑을 열고 향을 맡아봐. 아침 숲이 떠오르는지, 비 온 뒤 정원이 떠오르는지 말해줘.",
+      "pt": "Abra o frasco de óleo e aproxime para sentir. Me diga: esse aroma lembra uma floresta da manhã ou um jardim depois da chuva?",
+      "zh_tw": "擰開精油瓶，湊近聞一聞，告訴我這香氣讓你想到清晨的森林還是雨後的花園。"
+    }
+  },
+  {
+    "id": "pq_oil_02",
+    "propKey": "oil",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": ["indoor", "eye_contact"],
+    "texts": {
+      "zh": "把精油滴在掌心搓热，隔着掌心看进我眼里，说说你期待这双手先落在哪里。",
+      "en": "Rub a drop of oil between your palms until warm, then look into my eyes and tell me where you hope these hands land first.",
+      "es": "Frota una gota de aceite entre tus palmas hasta que se caliente y mírame a los ojos: ¿dónde esperas que caigan primero estas manos?",
+      "fr": "Frotte une goutte d'huile entre tes paumes jusqu'à ce qu'elle chauffe, puis regarde-moi : où espères-tu que ces mains se posent d'abord ?",
+      "ja": "手のひらでオイルを温めて、私の目を見て。この手がまずどこへ行ってほしい？",
+      "ko": "손바닥에 오일을 문지르고 따뜻하게 한 다음, 내 눈을 봐. 이 손이 어디에 먼저 닿았으면 해?",
+      "pt": "Esfregue uma gota de óleo entre as palmas até aquecer, depois olhe nos meus olhos e diga onde espera que estas mãos pousem primeiro.",
+      "zh_tw": "把精油滴在掌心搓熱，隔著掌心看進我眼裡，說說你期待這雙手先落在哪裡。"
+    }
+  },
+  {
+    "id": "pq_oil_03",
+    "propKey": "oil",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": ["indoor", "playful"],
+    "texts": {
+      "zh": "闭眼闻三种精油——薰衣草、甜橙、薄荷，猜哪种让我今天挑中了它，猜错要猜到对为止。",
+      "en": "Eyes closed, smell three oils—lavender, orange, mint—and guess which one I chose for tonight. Keep guessing until you're right.",
+      "es": "Ojos cerrados, huele tres aceites—lavanda, naranja, menta—y adivina cuál elegí para esta noche. Sigue hasta acertar.",
+      "fr": "Yeux fermés, sens trois huiles—lavande, orange, menthe—et devine celle que j'ai choisie ce soir. Continue jusqu'à tomber juste.",
+      "ja": "目を閉じて、ラベンダー、オレンジ、ミントの三つをかいで。今夜どれを選んだか当てるまで続けて。",
+      "ko": "눈 감고 라벤더, 오렌지, 민트 세 가지 향을 맡아봐. 오늘 밤 어떤 걸 골랐는지 맞출 때까지 계속해.",
+      "pt": "De olhos fechados, sinta três óleos—lavanda, laranja, hortelã—e adivinhe qual escolhi para hoje. Continue até acertar.",
+      "zh_tw": "閉眼聞三種精油——薰衣草、甜橙、薄荷，猜哪種讓我今天挑中了它，猜錯要猜到對為止。"
+    }
+  },
+  {
+    "id": "pq_oil_04",
+    "propKey": "oil",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "握住精油瓶讲故事：如果今晚只按一次，你希望是从肩头、手心还是脚踝开始，为什么？",
+      "en": "Hold the oil bottle and tell me a story: if I could press only once tonight, should it start at your shoulder, palm, or ankle—and why?",
+      "es": "Sostén el frasco y cuéntame: si solo presionara una vez esta noche, ¿empezaría por tu hombro, palma o tobillo? ¿Por qué?",
+      "fr": "Tiens le flacon et raconte-moi : si je ne devais presser qu'une fois ce soir, ce serait ton épaule, ta paume ou ta cheville—et pourquoi ?",
+      "ja": "オイルの瓶を持って話して。今夜一回だけなら、肩、手のひら、足首のどこから始めてほしい？なぜ？",
+      "ko": "오일 병을 쥐고 이야기해줘. 오늘 밤 한 번만 누른다면 어깨, 손바닥, 발목 중 어디부터 시작했으면 해? 왜?",
+      "pt": "Segure o frasco e me conte: se eu pressionasse só uma vez hoje, começaria pelo seu ombro, palma ou tornozelo—e por quê?",
+      "zh_tw": "握住精油瓶講故事：如果今晚只按一次，你希望是從肩頭、手心還是腳踝開始，為什麼？"
+    }
+  },
+  {
+    "id": "pq_oil_05",
+    "propKey": "oil",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": ["indoor", "playful"],
+    "texts": {
+      "zh": "两人各滴一滴精油在掌心，搓开再同时贴上脸颊，像照镜子一样，看谁先舒服地眯起眼睛。",
+      "en": "Each drop a bit of oil on your palm, rub it in, then press it to your cheek at the same time. Like a mirror—see who closes their eyes first.",
+      "es": "Cada uno deja caer una gota en su palma, la frota y la pone en su mejilla a la vez. Como un espejo: quién cierra los ojos primero.",
+      "fr": "Déposez chacun une goutte dans votre paume, frottez, puis appuyez sur votre joue en même temps. Comme un miroir—premier qui ferme les yeux.",
+      "ja": "それぞれ手のひらにオイルを落として伸ばし、同時に頬に当てて。鏡みたいに、先に目を閉じたのは誰？",
+      "ko": "각자 손바닥에 오일을 한 방울 떨어뜨려 문지르고, 동시에 볼에 대봐. 거울처럼 먼저 눈 감는 사람이 누구야?",
+      "pt": "Cada um deixa cair uma gota na palma, esfrega e encosta na bochecha ao mesmo tempo. Como um espelho—quem fecha os olhos primeiro?",
+      "zh_tw": "兩人各滴一滴精油在掌心，搓開再同時貼上臉頰，像照鏡子一樣，看誰先舒服地謎起眼睛。"
+    }
+  },
+  {
+    "id": "pq_oil_06",
+    "propKey": "oil",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "把精油搓热，轻轻按住我的掌心慢慢打圈，我猜你用了几成力；猜中换我给你按。",
+      "en": "Warm the oil and press slow circles into my palm. I'll guess how much pressure you used—if right, I'll massage you instead.",
+      "es": "Calienta el aceite y haz círculos lentos en mi palma. Adivinaré cuánta presión usaste; si acierto, te masajeo a ti.",
+      "fr": "Réchauffe l'huile et trace de lents cercles dans ma paume. Je devinerai ta pression—si j'ai raison, c'est à mon tour de te masser.",
+      "ja": "オイルを温めて、手のひらにゆっくり円を描くように押して。強さを当てるね。当たったら今度は私がマッサージするよ。",
+      "ko": "오일을 따뜻하게 해서 손바닥에 천천히 원을 그리듯 눌러줘. 세기를 맞힐게. 맞으면 이제 내가 널 마사지해줄게.",
+      "pt": "Aqueça o óleo e faça círculos lentos na minha palma. Vou adivinhar a pressão—se acertar, faço massagem em você.",
+      "zh_tw": "把精油搓熱，輕輕按住我的掌心慢慢打圈，我猜你用了幾成力；猜中換我給你按。"
+    }
+  },
+  {
+    "id": "pq_oil_07",
+    "propKey": "oil",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "滴一滴温精油在你手腕内侧，数它慢慢晕开要几秒，数到停时告诉我皮肤有什么感觉。",
+      "en": "Drop a bit of warm oil on the inside of your wrist and count how many seconds it takes to spread. When it stops, tell me how your skin feels.",
+      "es": "Deja caer una gota tibia en el interior de tu muñeca y cuenta cuántos segundos tarda en extenderse. Cuando pare, dime cómo se siente tu piel.",
+      "fr": "Dépose une goutte tiède à l'intérieur de ton poignet et compte combien de secondes elle met à s'étaler. Quand elle s'arrête, dis-moi ce que ressent ta peau.",
+      "ja": "手首の内側に温かいオイルを一滴落として、広がるまで何秒か数えて。止まったら肌の感じを教えて。",
+      "ko": "손목 안쪽에 따뜻한 오일을 한 방울 떨어뜨리고 퍼지는 데 몇 초 걸리는지 세어봐. 다 퍼지면 피부 느낌을 말해줘.",
+      "pt": "Deixe cair uma gota morna no interior do pulso e conte quantos segundos leva para espalhar. Quando parar, me diga como sua pele se sente.",
+      "zh_tw": "滴一滴溫精油在你手腕內側，數它慢慢暈開要幾秒，數到停時告訴我皮膚有什麼感覺。"
+    }
+  },
+  {
+    "id": "pq_oil_08",
+    "propKey": "oil",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": ["indoor", "playful"],
+    "texts": {
+      "zh": "蒙住眼，我依次把玫瑰和雪松精油凑到你鼻尖，你猜哪瓶是花的、哪瓶是木的。",
+      "en": "Blindfolded, I'll hold rose and cedar oil under your nose in turn. Guess which is the flower and which is the wood.",
+      "es": "Con los ojos vendados, acercaré aceite de rosa y de cedro a tu nariz por turnos. Adivina cuál es la flor y cuál la madera.",
+      "fr": "Les yeux bandés, je porterai tour à tour l'huile de rose et de cèdre sous ton nez. Devine laquelle est la fleur et laquelle est le bois.",
+      "ja": "目隠しをして、バラと杉のオイルを順に鼻元へ。どっちが花でどっちが木か当てて。",
+      "ko": "안대를 쓰고 장미와 삼나무 오일을 번갈아 코앞에 대줄게. 어느 쪽이 꽃이고 어느 쪽이 나무인지 맞혀봐.",
+      "pt": "De olhos vendados, vou aproximar óleo de rosa e de cedro do seu nariz. Adivinhe qual é a flor e qual é a madeira.",
+      "zh_tw": "蒙住眼，我依次把玫瑰和雪松精油湊到你鼻尖，猜哪瓶是花的、哪瓶是木的。"
+    }
+  },
+  {
+    "id": "pq_oil_09",
+    "propKey": "oil",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "用沾了精油的指尖，从你手腕到肘弯画一条线，你猜我画了直线还是波浪，猜错再画一次。",
+      "en": "With oiled fingertips, draw a line from your wrist to your elbow. Guess whether I traced a straight line or a wave—wrong, I draw again.",
+      "es": "Con los dedos aceitados, traza una línea de tu muñeca al codo. Adivina si fue recta u ondulada; si fallas, la repito.",
+      "fr": "Avec des doigts huilés, trace une ligne de ton poignet à ton coude. Devine si c'était droit ou ondulé—si tu te trompes, je recommence.",
+      "ja": "オイルをつけた指先で、手首から肘まで線を引くよ。直線か波線か当てて。外したらもう一度。",
+      "ko": "오일 묻힌 손끝으로 손목에서 팔꿈치까지 선을 그려줄게. 직선인지 물결인지 맞혀봐. 틀리면 다시 그려줄게.",
+      "pt": "Com dedos untados de óleo, trace uma linha do pulso ao cotovelo. Adivinhe se foi reta ou ondulada—se errar, faço de novo.",
+      "zh_tw": "用沾了精油的指尖，從你手腕到肘彎畫一條線，你猜我畫了直線還是波浪，猜錯再畫一次。"
+    }
+  },
+  {
+    "id": "pq_oil_10",
+    "propKey": "oil",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": ["indoor", "playful"],
+    "texts": {
+      "zh": "滴一滴精油在掌心，我用它在你手背写个数字，你猜写的是几，猜中我就再滴一滴在你手腕上。",
+      "en": "With a drop of oil on my fingertip, I'll write a number on the back of your hand. Guess which—if right, I'll place another on your wrist.",
+      "es": "Con una gota de aceite en el dedo, escribiré un número en el dorso de tu mano. Adivina cuál; si aciertas, pongo otra en tu muñeca.",
+      "fr": "Avec une goutte d'huile au doigt, j'écrirai un chiffre sur le dos de ta main. Devine lequel—si tu as raison, j'en pose un autre sur ton poignet.",
+      "ja": "指先にオイルを一滴つけて、手の甲に数字を書くね。当てたら手首にもう一滴つけてあげる。",
+      "ko": "손끝에 오일을 묻혀 손등에 숫자를 써줄게. 맞히면 손목에 한 방울 더 떨어뜨려줄게.",
+      "pt": "Com uma gota de óleo no dedo, vou escrever um número no dorso da sua mão. Adivinhe qual—se acertar, coloco outra no seu pulso.",
+      "zh_tw": "滴一滴精油在掌心，我用它在你手背寫個數字，你猜寫的是幾，猜中我就再滴一滴在你手腕上。"
+    }
+  },
+  {
+    "id": "pq_oil_11",
+    "propKey": "oil",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "把精油搓暖，用拇指沿着你肩头慢慢打圈，边按边告诉我，这股温热往哪儿流去了。",
+      "en": "Warm the oil and press slow circles into your shoulder with my thumb. As I do, tell me where that warmth is flowing.",
+      "es": "Calienta el aceite y haz círculos lentos en tu hombro con el pulgar. Mientras lo hago, dime hacia dónde va ese calor.",
+      "fr": "Réchauffe l'huile et appuie de lents cercles sur ton épaule avec le pouce. Pendant ce temps, dis-moi où va cette chaleur.",
+      "ja": "オイルを温めて、親指で肩にゆっくり円を描くように押すね。押しながら、その温かさがどこへ流れるか教えて。",
+      "ko": "오일을 따뜻하게 해서 엄지로 어깨에 천천히 원을 그리며 눌러줄게. 하면서 그 온기가 어디로 흐르는지 말해줘.",
+      "pt": "Aqueci o óleo e faço círculos lentos no seu ombro com o polegar. Enquanto faço, me diga para onde essa temperatura está indo.",
+      "zh_tw": "把精油搓暖，用拇指沿著你肩頭慢慢打圈，邊按邊告訴我，這股溫熱往哪兒流去了。"
+    }
+  },
+  {
+    "id": "pq_oil_12",
+    "propKey": "oil",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "我们互相给对方滴一滴精油在掌心，同时为彼此按摩手指，看谁先轻叹出声，输了要再按一轮。",
+      "en": "We each place a drop of oil in the other's palm and massage their fingers at the same time. First to sigh softly loses—loser goes again.",
+      "es": "Cada uno pone una gota en la palma del otro y masajeamos los dedos a la vez. Quien suspire primero pierde y repite.",
+      "fr": "Nous posons chacun une goutte dans la paume de l'autre et massons les doigts en même temps. Premier qui soupire perd—le perdant recommence.",
+      "ja": "お互いの手のひらにオイルを一滴ずつ落として、同時に指をマッサージし合うね。先にため息が出たら負け、もう一回。",
+      "ko": "서로 손바닥에 오일을 한 방울씩 떨어뜨리고 동시에 손가락을 마사지해줘. 먼저 한숨 나오면 지고, 한 번 더.",
+      "pt": "Cada um coloca uma gota na palma do outro e massageamos os dedos ao mesmo tempo. Quem suspirar primeiro perde—quem perde repete.",
+      "zh_tw": "我們互相給對方滴一滴精油在掌心，同時為彼此按摩手指，看誰先輕嘆出聲，輸了要再按一輪。"
+    }
+  },
+  {
+    "id": "pq_oil_13",
+    "propKey": "oil",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "温精油抹在你颈侧，我用指腹画小圈，每画一圈你数一次呼吸，数到第五圈我停下看你。",
+      "en": "I'll smooth warm oil along your neck and draw small circles with my fingertips. Count one breath per circle—at the fifth, I'll stop and look at you.",
+      "es": "Uniré aceite tibio en tu cuello y haré pequeños círculos con las yemas. Cuenta una respiración por círculo; en el quinto, paro y te miro.",
+      "fr": "J'étalerai l'huile tiède sur ton cou et tracerai de petits cercles avec les doigts. Une respiration par cercle—au cinquième, je m'arrête et te regarde.",
+      "ja": "温かいオイルを首に塗って、指の腹で小さな円を描くね。一回転ごとに息を数えて。五回目で止まってあなたを見るよ。",
+      "ko": "따뜻한 오일을 목에 바르고 손가락 끝으로 작은 원을 그려줄게. 한 바퀴마다 숨을 하나 세어봐. 다섯 번째에 멈추고 널 볼게.",
+      "pt": "Vou espalhar óleo morno no seu pescoço e fazer pequenos círculos com os dedos. Conte uma respiração por círculo—no quinto, paro e olho para você.",
+      "zh_tw": "溫精油抹在你頸側，我用指腹畫小圈，每畫一圈你數一次呼吸，數到第五圈我停下看你。"
+    }
+  },
+  {
+    "id": "pq_oil_14",
+    "propKey": "oil",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "掌心带油从你肩胛慢慢推到手臂，一边按摩一边听我讲一个藏了很久的小心愿。",
+      "en": "With oiled palms, glide from your shoulder blade down your arm, and as you massage, listen to a little wish I've held close for a long time.",
+      "es": "Con las palmas aceitadas, desliza desde la escápula al brazo y, mientras masajeas, escucha un deseo que guardo desde hace tiempo.",
+      "fr": "Avec les paumes huilées, glisse de ton omoplate le long de ton bras et, en massant, écoute un petit vœu que je garde depuis longtemps.",
+      "ja": "オイルを塗った手のひらで肩甲骨から腕へ滑らせながら、長く抱いている小さな願いを聞いて。",
+      "ko": "오일 묻힌 손바닥으로 견갑에서 팔까지 쓸어내리며, 오래 품어온 작은 소원을 들어줘.",
+      "pt": "Com as palmas untadas de óleo, deslize da escápula pelo braço e, enquanto massaja, ouça um pequeno desejo que guardo há muito tempo.",
+      "zh_tw": "掌心帶油從你肩胛慢慢推到手臂，一邊按摩一邊聽我講一個藏了很久的小心願。"
+    }
+  },
+  {
+    "id": "pq_oil_15",
+    "propKey": "oil",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "先用干手按你手背十秒，再抹上精油按十秒，告诉我哪一种触感更让你放松，为什么。",
+      "en": "Massage the back of your hand dry for ten seconds, then with oil for ten. Tell me which touch relaxes you more, and why.",
+      "es": "Masajea el dorso de tu mano en seco diez segundos y luego con aceite otros diez. Dime cuál caricia te relaja más y por qué.",
+      "fr": "Masse le dos de ta main à sec pendant dix secondes, puis avec de l'huile dix secondes. Dis-moi quel toucher te détend le plus, et pourquoi.",
+      "ja": "手の甲を十秒ドライでマッサージし、次にオイルで十秒。どちらの触れ方がよりリラックスできる？なぜ？",
+      "ko": "손등을 마른 손으로 10초, 그다음 오일로 10초 마사지해줘. 어느 쪽이 더 편안한지, 왜 그런지 말해줘.",
+      "pt": "Passe dez segundos massageando o dorso da sua mão a seco, depois dez com óleo. Me diga qual toque relaxa mais, e por quê.",
+      "zh_tw": "先用乾手按你手背十秒，再抹上精油按十秒，告訴我哪一種觸感更讓你放鬆，為什麼。"
+    }
+  },
+  {
+    "id": "pq_oil_16",
+    "propKey": "oil",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "physical_light", "bite_lick"],
+    "texts": {
+      "zh": "用温精油从你肩头推到后背，手掌一路慢慢压下，然后沿着脊柱落下几个轻轻的吻。",
+      "en": "With warm oil, press from your shoulder down your back, palms gliding slowly, then place soft kisses along your spine.",
+      "es": "Con aceite tibio, presiona del hombro a la espalda con las palmas deslizando despacio, luego deja besos suaves a lo largo de tu columna.",
+      "fr": "Avec l'huile tiède, appuie de ton épaule jusqu'au dos, paumes glissantes, puis pose de doux baisers le long de ta colonne.",
+      "ja": "温かいオイルで肩から背中へと手のひらを滑らせて、背骨に沿って優しいキスを落として。",
+      "ko": "따뜻한 오일로 어깨에서 등까지 손바닥을 천천히 미끄러뜨리고, 척추를 따라 부드러운 키스를 해줘.",
+      "pt": "Com óleo morno, pressione do ombro às costas com as palmas deslizando devagar, depois deixe beijos suaves ao longo da coluna.",
+      "zh_tw": "用溫精油從你肩頭推到後背，手掌一路慢慢壓下，然後沿著脊柱落下幾個輕輕的吻。"
+    }
+  },
+  {
+    "id": "pq_oil_17",
+    "propKey": "oil",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "把精油抹在两人交叠的手臂上，慢慢收紧相拥，让滑腻的温度贴着皮肤，什么也不用说。",
+      "en": "Smooth oil over our overlapping arms, then draw slowly closer until our skin presses together—slick and warm, with nothing to say.",
+      "es": "Unge con aceite nuestros brazos superpuestos y acércate despacio hasta que la piel se pegue, resbaladiza y tibia, sin decir nada.",
+      "fr": "Étale l'huile sur nos bras superposés, puis rapproche-toi lentement jusqu'à ce que nos peaux se collent—glissantes et tièdes, sans un mot.",
+      "ja": "重ねた腕にオイルを塗って、ゆっくり近づいて肌をくっつけるね。つるつるで温かく、言葉はいらない。",
+      "ko": "포개진 팔에 오일을 바르고 천천히 가까워져 피부가 닿게 해줘. 미끈하고 따뜻하게, 말은 필요 없어.",
+      "pt": "Espalhe óleo nos nossos braços sobrepostos, depois aproxime-se devagar até as peles se colarem—lisa e quente, sem dizer nada.",
+      "zh_tw": "把精油抹在兩人交疊的手臂上，慢慢收緊相擁，讓滑膩的溫度貼著皮膚，什麼也不用說。"
+    }
+  },
+  {
+    "id": "pq_oil_18",
+    "propKey": "oil",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "physical_light", "bite_lick"],
+    "texts": {
+      "zh": "温精油从小腿一路揉到脚踝，掌心裹住脚跟慢慢按压，再用唇在脚背落下一个吻。",
+      "en": "Knead warm oil from your calf down to your ankle, cup your heel and press slowly, then leave one kiss on the top of your foot.",
+      "es": "Amasa con aceite tibio desde la pantorrilla al tobillo, envuelve el talón y presiona despacio, luego deja un beso en el empeine.",
+      "fr": "Pétris l'huile tiède du mollet à la cheville, enveloppe le talon et appuie lentement, puis pose un baiser sur le cou-de-pied.",
+      "ja": "温かいオイルをふくらはぎから足首へ揉み込んで、かかとを包んでゆっくり押し、甲にキスを一つ。",
+      "ko": "따뜻한 오일로 종아리에서 발목까지 주물러주고, 뒤꿈치를 감싸 천천히 누른 다음, 발등에 키스 한 번.",
+      "pt": "Esfregue óleo morno da panturrilha ao tornozelo, envolva o calcanhar e pressione devagar, depois deixe um beijo no peito do pé.",
+      "zh_tw": "溫精油從小腿一路揉到腳踝，掌心裹住腳跟慢慢按壓，再用唇在腳背落下一個吻。"
+    }
+  },
+  {
+    "id": "pq_oil_19",
+    "propKey": "oil",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "涂满精油的手掌贴在你腰侧，缓缓把你带近，鼻尖擦过你的耳廓，低声说出一个只属于你的称呼。",
+      "en": "Press oiled palms to your waist and draw you slowly near, brushing my nose past your ear as I whisper a nickname that's only yours.",
+      "es": "Pega las palmas aceitadas a tu cintura y atráete despacio, rozando tu oreja con la nariz mientras susurro un apodo que solo es tuyo.",
+      "fr": "Je pose mes paumes huilées sur ta taille et je t'attire lentement, ma joue frôlant ton oreille, en murmurant un surnom qui n'est que pour toi.",
+      "ja": "オイルを塗った手のひらを腰に当てて、ゆっくり引き寄せ、鼻先で耳をなぞりながら、あなただけの呼び名をささやくよ。",
+      "ko": "오일 묻힌 손바닥을 허리에 대고 천천히 끌어안으며, 코끝으로 귀를 스치고 너만의 호칭을 속삭여줄게.",
+      "pt": "Encoste as palmas untadas de óleo na sua cintura e puxe você devagar, roçando sua orelha com o nariz enquanto sussurro um apelido que é só seu.",
+      "zh_tw": "塗滿精油的手掌貼在你腰側，緩緩把你帶近，鼻尖擦過你的耳廓，低聲說出一個只屬於你的稱呼。"
+    }
+  },
+  {
+    "id": "pq_oil_20",
+    "propKey": "oil",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "physical_light", "bite_lick"],
+    "texts": {
+      "zh": "最后用温精油覆住你的双眼片刻，再轻轻移开，让你在温热与微凉之间，给我一个长长的吻。",
+      "en": "Finally, cover your eyes with a warm, oiled palm for a moment, then lift it away—and in the shift from warmth to cool, give me a long kiss.",
+      "es": "Al final, cubre tus ojos con la palma tibia y aceitada un instante, luego retírala: entre el calor y el fresco, dame un beso largo.",
+      "fr": "Enfin, couvre tes yeux d'une paume tiède et huilée un instant, puis retire-la—dans le passage de la chaleur à la fraîcheur, donne-moi un long baiser.",
+      "ja": "最後に温かいオイルを塗った手のひらで目をしばらく覆い、離した瞬間、温もりから冷たさへ変わる間に長いキスをして。",
+      "ko": "마지막으로 따뜻한 오일 묻힌 손바닥으로 눈을 잠시 덮었다가 떼줘. 온기와 서늘함 사이에서 긴 키스를 해줘.",
+      "pt": "Por fim, cubra seus olhos com a palma morna e untada por um instante, depois retire—entre o calor e o frescor, me dê um beijo longo.",
+      "zh_tw": "最後用溫精油覆住你的雙眼片刻，再輕輕移開，讓你在溫熱與微涼之間，給我一個長長的吻。"
+    }
+  }
+]

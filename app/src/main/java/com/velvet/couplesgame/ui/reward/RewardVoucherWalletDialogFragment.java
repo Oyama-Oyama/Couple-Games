@@ -1,30 +1,45 @@
 package com.velvet.couplesgame.ui.reward;
 
 import android.app.Dialog;
+import android.content.Context;
 import android.content.DialogInterface;
 import android.os.Bundle;
+import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
-import android.widget.CheckBox;
+import android.widget.Button;
 import android.widget.LinearLayout;
-import android.widget.ScrollView;
-import android.widget.TextView;
 import android.widget.Toast;
+
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.appcompat.app.AlertDialog;
 import androidx.fragment.app.DialogFragment;
-import com.google.android.material.checkbox.MaterialCheckBox;
+
 import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 import com.velvet.couplesgame.AppContainer;
 import com.velvet.couplesgame.CouplesGameApp;
 import com.velvet.couplesgame.R;
 import com.velvet.couplesgame.core.reward.RewardVoucher;
+import com.velvet.couplesgame.databinding.DialogRewardDetailBinding;
+import com.velvet.couplesgame.databinding.DialogRewardWalletBinding;
+import com.velvet.couplesgame.databinding.ItemRewardVoucherBinding;
+
 import java.util.ArrayList;
 import java.util.List;
 
+/**
+ * Local reward wallet built from the shipped velvet-themed layouts.
+ *
+ * <p>The history dialog outlives this DialogFragment: tapping "redeemed history" dismisses
+ * the wallet dialog and detaches the fragment. All nested dialogs therefore use the Activity
+ * context captured up front instead of {@code requireContext()}, so clicking a history entry
+ * cannot crash with "Fragment not attached to a context".
+ */
 public class RewardVoucherWalletDialogFragment extends DialogFragment {
     public static final String TAG = "reward_voucher_wallet";
+
+    private DialogRewardWalletBinding binding;
 
     public static RewardVoucherWalletDialogFragment newInstance() {
         return new RewardVoucherWalletDialogFragment();
@@ -33,222 +48,177 @@ public class RewardVoucherWalletDialogFragment extends DialogFragment {
     @NonNull
     @Override
     public Dialog onCreateDialog(@Nullable Bundle savedInstanceState) {
-        AppContainer container = ((CouplesGameApp) requireActivity().getApplication()).getContainer();
-        if (!container.consentRepository.isInitialized()) {
-            return new MaterialAlertDialogBuilder(requireContext())
+        Context context = requireContext();
+        AppContainer app = ((CouplesGameApp) context.getApplicationContext()).getContainer();
+        if (!app.consentRepository.isInitialized()) {
+            return new MaterialAlertDialogBuilder(context)
                     .setTitle(R.string.reward_wallet_title)
                     .setMessage(R.string.reward_wallet_rules_loading)
                     .setPositiveButton(android.R.string.ok, null)
                     .create();
         }
-        List<RewardVoucher> vouchers = container.rewardVoucherManager.getAvailable(
-                container.consentFilter, container.getEffectiveMaxTier());
+
+        List<RewardVoucher> vouchers = app.rewardVoucherManager.getAvailable(
+                app.consentFilter, app.getEffectiveMaxTier());
         List<RewardVoucher> history = new ArrayList<>();
-        for (RewardVoucher voucher : container.rewardVoucherManager.getAll()) {
+        for (RewardVoucher voucher : app.rewardVoucherManager.getAll()) {
             if (voucher.isRedeemed()) history.add(voucher);
         }
-        if (vouchers.isEmpty()) {
-            MaterialAlertDialogBuilder builder = new MaterialAlertDialogBuilder(requireContext())
-                    .setTitle(R.string.reward_wallet_title)
-                    .setView(createEmptyState())
-                    .setPositiveButton(android.R.string.ok, null);
-            if (!history.isEmpty()) {
-                builder.setNeutralButton(R.string.reward_wallet_history,
-                        (dialog, which) -> showHistory(history));
-            }
-            return builder.create();
+
+        binding = DialogRewardWalletBinding.inflate(LayoutInflater.from(context));
+        binding.tvWalletHint.setText(R.string.reward_wallet_hint);
+        renderVoucherCards(context, binding.containerVoucherList, vouchers, app, false);
+
+        boolean empty = vouchers.isEmpty();
+        binding.containerWalletEmpty.setVisibility(empty ? View.VISIBLE : View.GONE);
+        binding.containerVoucherList.setVisibility(empty ? View.GONE : View.VISIBLE);
+        limitHeightInto(context, binding.scrollRewardWallet, vouchers.size());
+
+        MaterialAlertDialogBuilder builder = new MaterialAlertDialogBuilder(context)
+                .setTitle(R.string.reward_wallet_title)
+                .setView(binding.getRoot());
+        if (empty) {
+            builder.setPositiveButton(android.R.string.ok, null);
+        } else {
+            builder.setNegativeButton(android.R.string.cancel, null);
+        }
+        if (!history.isEmpty()) {
+            builder.setNeutralButton(R.string.reward_wallet_history, null);
         }
 
-        MaterialAlertDialogBuilder builder = new MaterialAlertDialogBuilder(requireContext())
-                .setTitle(R.string.reward_wallet_title)
-                .setView(createVoucherList(vouchers, container, false))
-                .setNegativeButton(android.R.string.cancel, null);
+        AlertDialog walletDialog = builder.create();
         if (!history.isEmpty()) {
-            builder.setNeutralButton(R.string.reward_wallet_history,
-                    (dialog, which) -> showHistory(history));
+            // Take over the neutral button so opening history keeps the wallet behind it
+            // instead of dismissing this fragment.
+            walletDialog.setOnShowListener(d -> {
+                Button historyButton = walletDialog.getButton(DialogInterface.BUTTON_NEUTRAL);
+                if (historyButton != null) {
+                    historyButton.setOnClickListener(v -> showHistory(context, history, app));
+                }
+            });
         }
-        return builder.create();
+        return walletDialog;
     }
 
-    private void showHistory(List<RewardVoucher> history) {
-        new MaterialAlertDialogBuilder(requireContext())
+    /** Reuse the wallet layout for the redeemed history list. */
+    private void showHistory(Context context, List<RewardVoucher> history, AppContainer app) {
+        DialogRewardWalletBinding historyBinding =
+                DialogRewardWalletBinding.inflate(LayoutInflater.from(context));
+        historyBinding.tvWalletHint.setText(R.string.reward_wallet_history);
+        historyBinding.containerWalletEmpty.setVisibility(View.GONE);
+        historyBinding.containerVoucherList.setVisibility(View.VISIBLE);
+        renderCardsInto(context, historyBinding.containerVoucherList, history, app, true);
+        limitHeightInto(context, historyBinding.scrollRewardWallet, history.size());
+
+        new MaterialAlertDialogBuilder(context)
                 .setTitle(R.string.reward_wallet_history)
-                .setView(createVoucherList(history, null, true))
+                .setView(historyBinding.getRoot())
                 .setNegativeButton(android.R.string.cancel, null)
                 .show();
     }
 
-    private View createEmptyState() {
-        TextView empty = new TextView(requireContext());
-        empty.setText(R.string.reward_wallet_empty);
-        empty.setTextColor(resolveThemeColor(R.attr.velvetTextMuted));
-        empty.setTextSize(14f);
-        empty.setLineSpacing(0f, 1.2f);
-        empty.setPadding(dp(18), dp(18), dp(18), dp(18));
-        empty.setBackgroundResource(R.drawable.bg_card_velvet);
-        return empty;
+    private void renderVoucherCards(Context context, LinearLayout list,
+                                    List<RewardVoucher> vouchers, AppContainer app,
+                                    boolean history) {
+        renderCardsInto(context, list, vouchers, app, history);
     }
 
-    private View createVoucherList(List<RewardVoucher> vouchers, AppContainer container,
-                                   boolean history) {
-        LinearLayout list = new LinearLayout(requireContext());
-        list.setOrientation(LinearLayout.VERTICAL);
-        list.setPadding(dp(16), dp(12), dp(16), dp(8));
+    private void renderCardsInto(Context context, LinearLayout list,
+                                 List<RewardVoucher> vouchers, AppContainer app,
+                                 boolean history) {
+        list.removeAllViews();
         for (RewardVoucher voucher : vouchers) {
-            LinearLayout card = new LinearLayout(requireContext());
-            card.setOrientation(LinearLayout.VERTICAL);
-            card.setPadding(dp(16), dp(14), dp(16), dp(14));
-            card.setBackgroundResource(R.drawable.bg_card_velvet_glow);
-            card.setClickable(true);
-            card.setFocusable(true);
-
-            TextView title = new TextView(requireContext());
-            title.setText(getString(R.string.reward_wallet_item_fmt,
-                    voucher.winnerName, voucher.title));
-            title.setTextColor(resolveThemeColor(R.attr.velvetTextPrimary));
-            title.setTextSize(16f);
-            title.setTypeface(null, android.graphics.Typeface.BOLD);
-            card.addView(title, new LinearLayout.LayoutParams(
-                    ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
-
-            TextView description = new TextView(requireContext());
+            ItemRewardVoucherBinding row = ItemRewardVoucherBinding.inflate(
+                    LayoutInflater.from(context), list, false);
+            row.tvVoucherTag.setText(voucher.winnerName);
+            row.tvVoucherBadge.setVisibility(View.VISIBLE);
+            row.tvVoucherBadge.setText("T" + Math.max(1, Math.min(4, voucher.tier)));
+            row.tvVoucherTitle.setText(voucher.title);
             if (history) {
-                description.setText(R.string.reward_wallet_redeemed);
+                row.tvVoucherDesc.setText(R.string.reward_wallet_redeemed);
             } else {
-                description.setText(voucher.description);
+                row.tvVoucherDesc.setText(voucher.description);
             }
-            description.setTextColor(resolveThemeColor(R.attr.velvetTextMuted));
-            description.setTextSize(13f);
-            description.setMaxLines(2);
-            description.setEllipsize(android.text.TextUtils.TruncateAt.END);
-            LinearLayout.LayoutParams descriptionParams = new LinearLayout.LayoutParams(
-                    ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
-            descriptionParams.topMargin = dp(6);
-            card.addView(description, descriptionParams);
-
-            card.setOnClickListener(v -> {
-                if (history) showHistoryDetails(voucher);
-                else if (container != null) showVoucher(container, voucher);
+            row.getRoot().setOnClickListener(v -> {
+                if (history) showHistoryDetails(context, voucher);
+                else showVoucher(context, app, voucher);
             });
-            LinearLayout.LayoutParams cardParams = new LinearLayout.LayoutParams(
-                    ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
-            cardParams.bottomMargin = dp(10);
-            list.addView(card, cardParams);
+            list.addView(row.getRoot());
         }
+    }
 
-        ScrollView scroll = new ScrollView(requireContext());
-        scroll.setClipToPadding(false);
-        scroll.addView(list);
-        int contentHeight = dp(30 + vouchers.size() * 88);
-        int maxHeight = Math.round(getResources().getDisplayMetrics().heightPixels * 0.58f);
+    /** Keep a long wallet scrollable instead of covering the whole screen. */
+    private void limitHeightInto(Context context, View scroll, int voucherCount) {
+        int contentHeight = dp(context, 24 + voucherCount * 104);
+        int maxHeight = Math.round(context.getResources().getDisplayMetrics().heightPixels * 0.58f);
         scroll.setLayoutParams(new ViewGroup.LayoutParams(
                 ViewGroup.LayoutParams.MATCH_PARENT, Math.min(contentHeight, maxHeight)));
-        return scroll;
     }
 
-    private void showHistoryDetails(RewardVoucher voucher) {
-        String details = getString(R.string.reward_wallet_detail_fmt,
-                voucher.winnerName, voucher.title, voucher.description);
-        TextView detailView = new TextView(requireContext());
-        detailView.setText(details);
-        detailView.setTextColor(resolveThemeColor(R.attr.velvetTextPrimary));
-        detailView.setTextSize(15f);
-        detailView.setLineSpacing(0f, 1.2f);
-        detailView.setPadding(dp(18), dp(18), dp(18), dp(18));
-        detailView.setBackgroundResource(R.drawable.bg_card_velvet);
-        new MaterialAlertDialogBuilder(requireContext())
+    private void showHistoryDetails(Context context, RewardVoucher voucher) {
+        DialogRewardDetailBinding detail = DialogRewardDetailBinding.inflate(
+                LayoutInflater.from(context));
+        detail.tvRewardDetailTitle.setText(voucher.title);
+        detail.tvRewardDetailBody.setText(context.getString(R.string.reward_wallet_detail_fmt,
+                voucher.winnerName, voucher.title, voucher.description));
+        detail.tvRewardDetailWarning.setVisibility(View.GONE);
+        detail.cbRewardConsent.setVisibility(View.GONE);
+        new MaterialAlertDialogBuilder(context)
                 .setTitle(R.string.reward_wallet_history)
-                .setView(detailView)
+                .setView(detail.getRoot())
                 .setPositiveButton(android.R.string.ok, null)
                 .show();
     }
 
-    private void showVoucher(AppContainer container, RewardVoucher voucher) {
-        if (!isAdded()) return;
-        String details = getString(R.string.reward_wallet_detail_fmt,
-                voucher.winnerName, voucher.title, voucher.description);
-        int padding = dp(18);
-        LinearLayout content = new LinearLayout(requireContext());
-        content.setOrientation(LinearLayout.VERTICAL);
-        content.setPadding(padding, padding, padding, 0);
+    private void showVoucher(Context context, AppContainer app, RewardVoucher voucher) {
+        DialogRewardDetailBinding detail = DialogRewardDetailBinding.inflate(
+                LayoutInflater.from(context));
+        detail.tvRewardDetailTitle.setText(voucher.title);
+        detail.tvRewardDetailBody.setText(context.getString(R.string.reward_wallet_detail_fmt,
+                voucher.winnerName, voucher.title, voucher.description));
 
-        TextView detailView = new TextView(requireContext());
-        detailView.setText(details);
-        detailView.setTextColor(resolveThemeColor(R.attr.velvetTextPrimary));
-        detailView.setTextSize(15f);
-        detailView.setLineSpacing(0f, 1.2f);
-        detailView.setPadding(padding, padding, padding, padding);
-        detailView.setBackgroundResource(R.drawable.bg_card_velvet_glow);
-        content.addView(detailView, new LinearLayout.LayoutParams(
-                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
+        boolean softLimit = app.consentFilter.hasSoftLimit(voucher.tags);
+        detail.tvRewardDetailWarning.setVisibility(softLimit ? View.VISIBLE : View.GONE);
+        detail.cbRewardConsent.setVisibility(View.VISIBLE);
+        detail.cbRewardConsent.setChecked(false);
 
-        if (container.consentFilter.hasSoftLimit(voucher.tags)) {
-            TextView softLimitWarning = new TextView(requireContext());
-            softLimitWarning.setText(R.string.soft_limit_warning);
-            softLimitWarning.setTextColor(resolveThemeColor(R.attr.velvetAccent));
-            softLimitWarning.setTextSize(13f);
-            softLimitWarning.setPadding(padding, padding / 2, padding, padding / 2);
-            softLimitWarning.setBackgroundResource(R.drawable.bg_card_velvet);
-            LinearLayout.LayoutParams warningParams = new LinearLayout.LayoutParams(
-                    ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
-            warningParams.topMargin = padding / 2;
-            content.addView(softLimitWarning, warningParams);
-        }
-
-        CheckBox consentCheck = new MaterialCheckBox(requireContext());
-        consentCheck.setText(R.string.soft_limit_ack);
-        consentCheck.setTextColor(resolveThemeColor(R.attr.velvetTextPrimary));
-        LinearLayout.LayoutParams checkParams = new LinearLayout.LayoutParams(
-                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
-        checkParams.topMargin = padding / 2;
-        content.addView(consentCheck, checkParams);
-        ScrollView scrollContent = new ScrollView(requireContext());
-        scrollContent.addView(content);
-
-        AlertDialog dialog = new MaterialAlertDialogBuilder(requireContext())
+        AlertDialog dialog = new MaterialAlertDialogBuilder(context)
                 .setTitle(R.string.reward_wallet_title)
-                .setView(scrollContent)
+                .setView(detail.getRoot())
                 .setNegativeButton(android.R.string.cancel, null)
-                .setPositiveButton(R.string.reward_wallet_redeem, (buttonDialog, which) -> {
-                    if (!container.consentRepository.isInitialized()
-                            || !container.consentFilter.isAllowed(voucher.tags)
-                            || voucher.tier > container.getEffectiveMaxTier()) {
-                        Toast.makeText(requireContext(), R.string.reward_wallet_blocked,
-                                Toast.LENGTH_LONG).show();
-                        return;
-                    }
-                    boolean redeemed = container.rewardVoucherManager.redeem(voucher.id);
-                    if (isAdded()) {
-                        Toast.makeText(requireContext(), redeemed
-                                        ? R.string.reward_wallet_redeemed
-                                        : R.string.reward_wallet_redeem_failed,
-                                redeemed ? Toast.LENGTH_SHORT : Toast.LENGTH_LONG).show();
-                    }
-                })
+                .setPositiveButton(R.string.reward_wallet_redeem,
+                        (buttonDialog, which) -> {
+                            if (!app.consentRepository.isInitialized()
+                                    || !app.consentFilter.isAllowed(voucher.tags)
+                                    || voucher.tier > app.getEffectiveMaxTier()) {
+                                Toast.makeText(context, R.string.reward_wallet_blocked,
+                                        Toast.LENGTH_LONG).show();
+                                return;
+                            }
+                            boolean redeemed = app.rewardVoucherManager.redeem(voucher.id);
+                            Toast.makeText(context, redeemed
+                                            ? R.string.reward_wallet_redeemed
+                                            : R.string.reward_wallet_redeem_failed,
+                                    redeemed ? Toast.LENGTH_SHORT : Toast.LENGTH_LONG).show();
+                        })
                 .create();
         dialog.setOnShowListener(ignored -> {
-            android.widget.Button redeemButton = dialog.getButton(DialogInterface.BUTTON_POSITIVE);
+            Button redeemButton = dialog.getButton(DialogInterface.BUTTON_POSITIVE);
             if (redeemButton == null) return;
-            redeemButton.setTextColor(resolveThemeColor(R.attr.velvetAccent));
-            redeemButton.setEnabled(consentCheck.isChecked());
-            consentCheck.setOnCheckedChangeListener((button, checked) ->
+            redeemButton.setEnabled(detail.cbRewardConsent.isChecked());
+            detail.cbRewardConsent.setOnCheckedChangeListener((button, checked) ->
                     redeemButton.setEnabled(checked));
         });
         dialog.show();
     }
 
-    private int resolveThemeColor(int attrId) {
-        android.util.TypedValue value = new android.util.TypedValue();
-        if (requireContext().getTheme().resolveAttribute(attrId, value, true)) {
-            if (value.resourceId != 0) {
-                return androidx.core.content.ContextCompat.getColor(requireContext(), value.resourceId);
-            }
-            return value.data;
-        }
-        return 0xFFFFFFFF;
+    @Override
+    public void onDismiss(@NonNull DialogInterface dialog) {
+        binding = null;
+        super.onDismiss(dialog);
     }
 
-    private int dp(int value) {
-        return Math.round(value * getResources().getDisplayMetrics().density);
+    private int dp(Context context, int value) {
+        return Math.round(value * context.getResources().getDisplayMetrics().density);
     }
 }

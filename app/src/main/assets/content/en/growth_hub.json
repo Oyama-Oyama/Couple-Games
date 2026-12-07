@@ -1,0 +1,381 @@
+{
+  "version": 2,
+  "options": [
+    {"label": "Rarely", "score": 0},
+    {"label": "Now and then", "score": 1},
+    {"label": "Often", "score": 2},
+    {"label": "Almost always", "score": 3}
+  ],
+  "dimensions": [
+    {"id": "communication", "label": "Communication"},
+    {"id": "intimacy", "label": "Closeness"},
+    {"id": "trust", "label": "Trust"}
+  ],
+  "bands": [
+    {"minScore": 0, "title": "Room to breathe", "body": "This part feels a little distant right now. That is not a verdict, just an invitation. Pick one small moment this week to talk without fixing anything."},
+    {"minScore": 7, "title": "Finding your rhythm", "body": "There is a solid base here, with a few spots that could use care. Choose the area that felt lowest today and give it one honest conversation."},
+    {"minScore": 13, "title": "Warm and steady", "body": "This area is in a good place. Keep doing the small things that got you here, and protect them when life gets loud."}
+  ],
+  "sets": [
+    {
+      "id": "connection",
+      "title": "Staying connected",
+      "subtitle": "How close you feel on ordinary days.",
+      "intro": "A quick look at how connected you have felt lately — not how busy you are, just how close.",
+      "questions": [
+        {"id": "connection_q1", "dimension": "communication", "text": "We check in with each other during the day, even with a short message."},
+        {"id": "connection_q2", "dimension": "communication", "text": "When we are together, we put our phones down for a while."},
+        {"id": "connection_q3", "dimension": "intimacy", "text": "We still have little rituals that are just ours — a morning coffee, a show, a walk."},
+        {"id": "connection_q4", "dimension": "intimacy", "text": "I feel noticed by my partner, even on ordinary days."},
+        {"id": "connection_q5", "dimension": "trust", "text": "I can be myself around my partner without editing myself."},
+        {"id": "connection_q6", "dimension": "trust", "text": "When one of us is quiet, the other notices and asks."}
+      ],
+      "courses": [
+        {
+          "id": "course_connection",
+          "title": "Small moments that count",
+          "subtitle": "Connection is built in the ordinary.",
+          "minutes": 5,
+          "lessons": [
+            {
+              "id": "connection_l1",
+              "title": "Connection is built in the ordinary",
+              "body": "Connection rarely arrives in one big conversation. It is built in small, repeatable moments: a message at lunch, a hand on the shoulder, a shared joke. These moments tell your partner, without words, that they are still on your mind. Pick one ordinary moment this week and protect it — the first five minutes after work, the walk to the car, the last minutes before sleep. Put your phone away and be there. Small moments, repeated, become the feeling of home.",
+              "action": "Choose one daily moment to be fully present, and keep it for a week."
+            },
+            {
+              "id": "connection_l2",
+              "title": "Ask a better question",
+              "body": "How was your day can get a one-word answer. Try something more specific: What was the best part of today? What drained you? What are you looking forward to tomorrow? Specific questions invite real answers and show that you are paying attention. Take turns, and listen without jumping in with advice. You are not fixing the day; you are letting your partner feel heard. A few minutes of real curiosity can do more than an hour of small talk.",
+              "action": "Tonight, ask one specific question and let the answer run without interrupting."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "communication",
+      "title": "Talking it through",
+      "subtitle": "Saying the real thing, even when it is uncomfortable.",
+      "intro": "How well do you two say the real thing — especially when it is uncomfortable?",
+      "questions": [
+        {"id": "communication_q1", "dimension": "communication", "text": "I can tell my partner when something bothers me without softening it into nothing."},
+        {"id": "communication_q2", "dimension": "communication", "text": "We finish difficult conversations instead of leaving them half-open."},
+        {"id": "communication_q3", "dimension": "intimacy", "text": "I feel safe being honest about what I want."},
+        {"id": "communication_q4", "dimension": "intimacy", "text": "We can laugh together even when we disagree."},
+        {"id": "communication_q5", "dimension": "trust", "text": "I believe my partner tells me the truth, even when it is hard."},
+        {"id": "communication_q6", "dimension": "trust", "text": "When I say something vulnerable, it is not used against me later."}
+      ],
+      "courses": [
+        {
+          "id": "course_communication",
+          "title": "Say it before it grows",
+          "subtitle": "Small honesty keeps small problems small.",
+          "minutes": 5,
+          "lessons": [
+            {
+              "id": "communication_l1",
+              "title": "Name the feeling, not the person",
+              "body": "Arguments often start with a label about the other person: careless, selfish, always. Labels invite defence. Feelings invite conversation. Try saying what happened, how it felt, and what you need, in that order. Instead of you never help, try I felt alone with the dishes tonight, and I would love a hand after dinner. It is the same request, but your partner can hear it without needing to protect themselves. One feeling and one situation at a time is enough.",
+              "action": "Use the pattern: what happened, how I felt, what I need."
+            },
+            {
+              "id": "communication_l2",
+              "title": "Don't save it all up",
+              "body": "Small annoyances can pile up until one tiny thing sets off a landslide. The problem is not the last straw; it is the pile. Try mentioning small things early, while they are still small and easy to talk about. Keep it light: I noticed this, it stayed with me. Your partner may not have realised. Early honesty prevents the moment when everything comes out at once. You are not keeping score; you are keeping the air clear.",
+              "action": "Bring up one small thing this week before it turns into a big one."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intimacy",
+      "title": "Keeping the spark",
+      "subtitle": "Closeness without pressure.",
+      "intro": "Closeness is not only physical. It is also how wanted, seen and relaxed you feel with each other.",
+      "questions": [
+        {"id": "intimacy_q1", "dimension": "communication", "text": "We can talk about what we like and do not like without embarrassment."},
+        {"id": "intimacy_q2", "dimension": "communication", "text": "I can say no without it turning into a problem."},
+        {"id": "intimacy_q3", "dimension": "intimacy", "text": "We still flirt, even in small ways."},
+        {"id": "intimacy_q4", "dimension": "intimacy", "text": "We make time for touch that does not have to lead anywhere."},
+        {"id": "intimacy_q5", "dimension": "trust", "text": "I feel safe being fully myself in intimate moments."},
+        {"id": "intimacy_q6", "dimension": "trust", "text": "I trust my partner to respect a boundary the first time."}
+      ],
+      "courses": [
+        {
+          "id": "course_intimacy",
+          "title": "Closeness without pressure",
+          "subtitle": "Make touch easy again.",
+          "minutes": 5,
+          "lessons": [
+            {
+              "id": "intimacy_l1",
+              "title": "Touch doesn't need a destination",
+              "body": "When every touch is expected to lead somewhere, it becomes hard to relax. Take the pressure off by making touch ordinary again: a hand on the back, a hug that lasts a few seconds, sitting close on the sofa. These small, non-demanding touches rebuild safety and warmth. They say I like being near you, with no agenda. Over time, that ease is what makes desire feel possible again. Start with touch that asks nothing and see what grows from there.",
+              "action": "Give one touch today that expects nothing in return."
+            },
+            {
+              "id": "intimacy_l2",
+              "title": "Say what you like",
+              "body": "Many couples hope the other will guess. But guessing is a game with a lot of misses. Telling your partner what you enjoy — a slower pace, a certain place, a word — is not a demand. It is a map that makes it easier to meet you. Share it when you are both relaxed, not in the middle of the moment. Keep it playful: I really like it when... Your partner gets useful information, and you get a better chance of being met.",
+              "action": "Share one thing you enjoy, using I really like it when..."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trust",
+      "title": "Building trust",
+      "subtitle": "Small promises, kept.",
+      "intro": "Trust is built in the small, boring promises as much as in the big ones.",
+      "questions": [
+        {"id": "trust_q1", "dimension": "communication", "text": "We tell each other the truth, even when it is inconvenient."},
+        {"id": "trust_q2", "dimension": "communication", "text": "If something is unclear, we ask instead of assuming."},
+        {"id": "trust_q3", "dimension": "intimacy", "text": "I can show my messy side without fearing judgement."},
+        {"id": "trust_q4", "dimension": "intimacy", "text": "We feel like teammates, not rivals."},
+        {"id": "trust_q5", "dimension": "trust", "text": "My partner does what they say they will do."},
+        {"id": "trust_q6", "dimension": "trust", "text": "I do not need to monitor my partner to feel secure."}
+      ],
+      "courses": [
+        {
+          "id": "course_trust",
+          "title": "Small promises, kept",
+          "subtitle": "Reliability is a kind of love.",
+          "minutes": 5,
+          "lessons": [
+            {
+              "id": "trust_l1",
+              "title": "Keep the tiny promises",
+              "body": "Trust is not only about big promises. It is built when you say I will call at lunch and you do, or I will be home by seven and you are. Each small promise kept is a tiny deposit. Each one broken is a withdrawal. You do not have to be perfect, but you do need to notice. If you cannot keep a promise, say so early and make a new one. Reliability in small things is what makes the big things feel safe.",
+              "action": "Pick one small promise this week and keep it exactly."
+            },
+            {
+              "id": "trust_l2",
+              "title": "Assume less, ask more",
+              "body": "When we feel unsure, we often fill the gap with a story: they are ignoring me, they do not care. The story can feel like a fact, but it is usually a guess. Before you react, ask a simple question: I noticed you were quiet tonight, is everything okay? Curiosity gives your partner a chance to explain, and gives you a chance to be wrong. Trust grows when we check our stories instead of defending them.",
+              "action": "Next time you feel a story forming, ask one question first."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repair",
+      "title": "After a fight",
+      "subtitle": "Coming back together, not just calming down.",
+      "intro": "Every couple argues. What matters is how you come back afterwards.",
+      "questions": [
+        {"id": "repair_q1", "dimension": "communication", "text": "We can pause a fight before it becomes cruel."},
+        {"id": "repair_q2", "dimension": "communication", "text": "After a disagreement, we talk about what happened."},
+        {"id": "repair_q3", "dimension": "intimacy", "text": "I can be upset with my partner and still feel close to them."},
+        {"id": "repair_q4", "dimension": "intimacy", "text": "We can laugh about a fight once the storm has passed."},
+        {"id": "repair_q5", "dimension": "trust", "text": "I believe we are trying to solve the problem, not to win."},
+        {"id": "repair_q6", "dimension": "trust", "text": "I can apologise without feeling humiliated."}
+      ],
+      "courses": [
+        {
+          "id": "course_repair",
+          "title": "Come back together",
+          "subtitle": "Repair is the part that counts.",
+          "minutes": 5,
+          "lessons": [
+            {
+              "id": "repair_l1",
+              "title": "Call a real pause",
+              "body": "When a fight heats up, the body goes into alarm mode and the kind, thinking part of the brain steps back. A pause is not running away. It is a promise: I need twenty minutes, and I will come back. Say when you will return, and return. Go for a walk, breathe, drink water. The goal is not to win in your head but to cool down enough to hear each other. Coming back is what makes the pause safe instead of abandoning.",
+              "action": "Agree on a pause phrase you can both use."
+            },
+            {
+              "id": "repair_l2",
+              "title": "Repair is the win",
+              "body": "The couples who last are not the ones who never fight. They are the ones who repair. Repair can be small: a hand on the arm, a joke that lands, an honest I am sorry I snapped. It does not erase the disagreement, but it says the connection matters more than being right. After things calm down, ask what set it off, what each of you needed, and what would help next time. Keep it curious, not like a trial.",
+              "action": "After your next disagreement, ask what would have helped in that moment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boundaries",
+      "title": "Space and closeness",
+      "subtitle": "Being close, staying yourself.",
+      "intro": "Being close does not mean having no space. It means trusting each other with it.",
+      "questions": [
+        {"id": "boundaries_q1", "dimension": "communication", "text": "We can ask for space without the other taking it personally."},
+        {"id": "boundaries_q2", "dimension": "communication", "text": "We talk about what we need before we are resentful."},
+        {"id": "boundaries_q3", "dimension": "intimacy", "text": "We each have parts of life that are ours alone, and that is okay."},
+        {"id": "boundaries_q4", "dimension": "intimacy", "text": "Being apart for a while makes coming back sweeter."},
+        {"id": "boundaries_q5", "dimension": "trust", "text": "I can say no to my partner without fear."},
+        {"id": "boundaries_q6", "dimension": "trust", "text": "My partner respects my boundaries after the first no."}
+      ],
+      "courses": [
+        {
+          "id": "course_boundaries",
+          "title": "Being close, staying yourself",
+          "subtitle": "Space is part of togetherness.",
+          "minutes": 5,
+          "lessons": [
+            {
+              "id": "boundaries_l1",
+              "title": "Space is part of closeness",
+              "body": "Some couples treat time apart as a warning sign. But a little space is not a threat; it is what lets each of you stay a full person. An evening with friends, a quiet hour alone, a hobby nobody else shares — these are not withdrawals from the relationship. They are ways to refill. The key is to say what you need clearly and to return warmly. Time apart, chosen and trusted, makes time together feel like a choice rather than a duty.",
+              "action": "Plan one small pocket of time apart this week, without guilt."
+            },
+            {
+              "id": "boundaries_l2",
+              "title": "No is a complete sentence",
+              "body": "A healthy relationship needs room for no. No to a plan, no to a touch, no to a conversation right now. A no is not a rejection of the person; it is information about the moment. Practice saying it kindly and clearly, and practice hearing it without turning it into a wound. If no is always allowed, the yes that follows is real. Couples who can say no safely tend to feel closer, not further apart.",
+              "action": "Practice one kind no this week, and one warm yes after it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "play",
+      "title": "Playing together",
+      "subtitle": "The silly, unplanned kind of fun.",
+      "intro": "How much fun do you still have together — the silly, unplanned kind?",
+      "questions": [
+        {"id": "play_q1", "dimension": "communication", "text": "We can joke with each other without it turning sharp."},
+        {"id": "play_q2", "dimension": "communication", "text": "We make plans just for fun, not only for errands."},
+        {"id": "play_q3", "dimension": "intimacy", "text": "We are still curious about each other."},
+        {"id": "play_q4", "dimension": "intimacy", "text": "We have something we both find genuinely silly and love anyway."},
+        {"id": "play_q5", "dimension": "trust", "text": "I can be playful without feeling embarrassed."},
+        {"id": "play_q6", "dimension": "trust", "text": "My partner is one of the people I most like spending time with."}
+      ],
+      "courses": [
+        {
+          "id": "course_play",
+          "title": "Make room for silly",
+          "subtitle": "Fun needs a little planning too.",
+          "minutes": 4,
+          "lessons": [
+            {
+              "id": "play_l1",
+              "title": "Schedule the unserious",
+              "body": "Fun does not always happen on its own. Life fills up, and play gets pushed to last place. Treat it like anything else you care about and give it a slot: a game night, a walk with no purpose, a ridiculous show you both love. The point is not the activity. It is the shared mood — the feeling of being on the same team, not managing a list. A little planned silliness protects the spontaneous kind.",
+              "action": "Put one fun plan on the calendar this week."
+            },
+            {
+              "id": "play_l2",
+              "title": "Ask a curious question",
+              "body": "Long-term partners can stop asking questions because they think they already know the answers. But people keep changing. Try something small: What is something you have changed your mind about lately? What is a tiny thing that made you happy today? What did you love as a kid? Ask because you are interested, not to test them. Curiosity is a form of attention, and attention keeps a relationship from becoming a routine.",
+              "action": "Ask your partner one curious, non-practical question today."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "support",
+      "title": "Hard days",
+      "subtitle": "How you show up when one of you struggles.",
+      "intro": "When one of you is struggling, how well does the other one show up?",
+      "questions": [
+        {"id": "support_q1", "dimension": "communication", "text": "I can tell my partner when I am not okay."},
+        {"id": "support_q2", "dimension": "communication", "text": "We ask each other what kind of support is wanted before giving it."},
+        {"id": "support_q3", "dimension": "intimacy", "text": "I feel less alone when I am having a hard time."},
+        {"id": "support_q4", "dimension": "intimacy", "text": "We can be quiet together without it feeling awkward."},
+        {"id": "support_q5", "dimension": "trust", "text": "I believe my partner will be there on a bad day."},
+        {"id": "support_q6", "dimension": "trust", "text": "I do not have to perform being fine with my partner."}
+      ],
+      "courses": [
+        {
+          "id": "course_support",
+          "title": "Holding each other up",
+          "subtitle": "Support without fixing.",
+          "minutes": 5,
+          "lessons": [
+            {
+              "id": "support_l1",
+              "title": "Ask before you fix",
+              "body": "When someone we love is struggling, we want to solve it. But advice can feel like distance. Try asking first: Do you want ideas, or do you just need to vent? Both answers are valid. If they want to vent, listen without planning your reply. If they want ideas, give them gently. This one question prevents a lot of frustration, because it lets your partner choose what help looks like. Support is not only about doing; sometimes it is about being there.",
+              "action": "Ask what kind of support is wanted before offering advice."
+            },
+            {
+              "id": "support_l2",
+              "title": "Be there on ordinary bad days",
+              "body": "Support is not only for emergencies. It is also for the flat, tired, nothing-special days. A cup of tea, a quieter evening, a text that says I am thinking of you, taking one thing off their plate without being asked. These small acts say I see you are carrying something. You do not need to fix the mood. You just need to be on their side while they move through it.",
+              "action": "Do one small unasked thing for your partner this week."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "future",
+      "title": "Looking ahead",
+      "subtitle": "Talking about what is next, calmly.",
+      "intro": "Do you talk about what is next in a way that feels shared and calm?",
+      "questions": [
+        {"id": "future_q1", "dimension": "communication", "text": "We can talk about the future without it turning into a debate."},
+        {"id": "future_q2", "dimension": "communication", "text": "We share our hopes, not just our plans."},
+        {"id": "future_q3", "dimension": "intimacy", "text": "I feel like we are building something together."},
+        {"id": "future_q4", "dimension": "intimacy", "text": "We can talk about money, family or work without shutting down."},
+        {"id": "future_q5", "dimension": "trust", "text": "I believe my partner includes me in big decisions."},
+        {"id": "future_q6", "dimension": "trust", "text": "We can disagree about the future and still feel secure."}
+      ],
+      "courses": [
+        {
+          "id": "course_future",
+          "title": "Planning without pressure",
+          "subtitle": "Two futures, talked about honestly.",
+          "minutes": 5,
+          "lessons": [
+            {
+              "id": "future_l1",
+              "title": "Talk in pictures, not spreadsheets",
+              "body": "Big conversations can feel like negotiations. Try starting with pictures instead: Where would you love to wake up in five years? What does a good ordinary Sunday look like? What kind of old couple do you want to be? Pictures reveal values, and values are easier to share than plans. You are not signing a contract; you are learning what matters to each of you. Once you know that, practical decisions get easier.",
+              "action": "Ask one picture question about the future and just listen."
+            },
+            {
+              "id": "future_l2",
+              "title": "Make room for two futures",
+              "body": "A shared future is not one person's plan with the other tagging along. It is two visions that have been talked about honestly. If something matters deeply to one of you, say so. If something worries you, say that too. The goal is not to agree on everything, but to understand where each of you is willing to bend and where you cannot. That honesty now prevents quiet resentment later.",
+              "action": "Name one hope and one worry about the future, and swap."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "appreciation",
+      "title": "Feeling valued",
+      "subtitle": "Noticing the good things out loud.",
+      "intro": "How often do you notice the good things out loud?",
+      "questions": [
+        {"id": "appreciation_q1", "dimension": "communication", "text": "We say thank you for ordinary things."},
+        {"id": "appreciation_q2", "dimension": "communication", "text": "We tell each other what we appreciate, not only what is wrong."},
+        {"id": "appreciation_q3", "dimension": "intimacy", "text": "I feel valued by my partner."},
+        {"id": "appreciation_q4", "dimension": "intimacy", "text": "We remember the small things the other person likes."},
+        {"id": "appreciation_q5", "dimension": "trust", "text": "I know my partner sees my effort."},
+        {"id": "appreciation_q6", "dimension": "trust", "text": "I do not have to earn my place in this relationship."}
+      ],
+      "courses": [
+        {
+          "id": "course_appreciation",
+          "title": "Notice out loud",
+          "subtitle": "Appreciation is a daily practice.",
+          "minutes": 5,
+          "lessons": [
+            {
+              "id": "appreciation_l1",
+              "title": "Catch them doing something right",
+              "body": "It is easy to notice what is missing and miss what is there. Try catching your partner doing something right: the coffee made before you woke, the errand they remembered, the patience they showed. Say it out loud, specifically: I noticed you did that, thank you. Specific appreciation lands better than a general you are great. It tells your partner exactly what to keep doing, and it makes the good behaviour more visible to both of you.",
+              "action": "Name one specific thing you appreciated today."
+            },
+            {
+              "id": "appreciation_l2",
+              "title": "Appreciate who they are",
+              "body": "Thanking someone for tasks is good. Noticing who they are is deeper. Tell your partner about a quality you admire: their kindness to a stranger, their stubborn optimism, the way they listen. These compliments are harder to dismiss because they are about character, not performance. Say them when there is no occasion. Being seen for who you are, not only for what you do, is one of the deepest forms of love.",
+              "action": "Compliment one quality, not one task, before bed tonight."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

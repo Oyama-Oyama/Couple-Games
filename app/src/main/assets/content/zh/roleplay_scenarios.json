@@ -381,7 +381,7 @@
           "actTitle": "第一幕 · 签订听话令",
           "durationSec": 50,
           "direction": "{lead} 轻柔蒙住 {partner} 的双眼并扣住手腕，用低沉温柔的嗓音定下规则：只准回答「好的」。",
-          "whisperLine": "「今晚不用想任何事，闭上眼，把心跳交愿意的话就。」"
+          "whisperLine": "「今晚什么都不用想，闭上眼，把心跳交给我就好。」"
         },
         {
           "actTitle": "第二幕 · 感官寸止",
@@ -1561,7 +1561,10 @@
     {
       "id": "rp_v22_01",
       "tier": 2,
-      "tags": ["roleplay", "deep_talk"],
+      "tags": [
+        "roleplay",
+        "deep_talk"
+      ],
       "title": "打烊后的最后一家书店",
       "subtitle": "在闭店后的安静时光里，用眼神和故事慢慢靠近。",
       "leadRole": "书店店员",
@@ -1590,7 +1593,11 @@
     {
       "id": "rp_v22_02",
       "tier": 2,
-      "tags": ["roleplay", "deep_talk", "physical_light"],
+      "tags": [
+        "roleplay",
+        "deep_talk",
+        "physical_light"
+      ],
       "title": "屋顶的雨夜改期约会",
       "subtitle": "迟到的预约变成一场烛光下的想象约会，节奏由你们决定。",
       "leadRole": "赴约的主人",
@@ -1613,6 +1620,38 @@
           "durationSec": 60,
           "direction": "分享一个下次约会想尝试的小点子，再一起选择用亲吻、拥抱或一句赞美收尾；任何一方都可以跳过。",
           "whisperLine": "把一点期待，留给下一次见面。"
+        }
+      ]
+    },
+    {
+      "id": "ai_rp_hand",
+      "title": "末班车回家",
+      "subtitle": "安静的车厢、一整排空座，还有一句你藏了一路的话",
+      "leadRole": "主动靠近的人",
+      "partnerRole": "安静听着的人",
+      "tier": 2,
+      "tags": [
+        "roleplay",
+        "public_space"
+      ],
+      "acts": [
+        {
+          "actTitle": "第一幕 · 空着的一排",
+          "durationSec": 45,
+          "direction": "{lead} 坐得近到膝盖相碰，然后让 {partner} 猜你会先吻哪里。",
+          "whisperLine": "这一站没有人会下车。"
+        },
+        {
+          "actTitle": "第二幕 · 两站之间",
+          "durationSec": 60,
+          "direction": "{lead} 一只手留在 {partner} 的膝盖上，把答案慢慢说给 {partner} 听。",
+          "whisperLine": "到下一站之前，你都可以反悔。"
+        },
+        {
+          "actTitle": "第三幕 · 终点站",
+          "durationSec": 60,
+          "direction": "{lead} 站起身，伸出手，把 {partner} 牵进安静的夜色里。",
+          "whisperLine": "今晚还不想回家。"
         }
       ]
     }

@@ -122,7 +122,7 @@
         "indoor"
       ],
       "durationSec": 0,
-      "pattern": "Escolha ousada: {playful_dare_twist} — ou peça à pessoa parceira que lhe dê um beijo demorado por 30 segundos. Só a gente aqui: se você disser para, a gente para."
+      "pattern": "Escolha ousada: {playful_dare_twist} — ou peça à pessoa parceira que dê um beijo demorado na sua {intimate_zone} por 30 segundos. Só a gente aqui: se você disser para, a gente para."
     },
     {
       "id": "gen_hot_04",
@@ -135,7 +135,7 @@
         "indoor"
       ],
       "durationSec": 45,
-      "pattern": "Se ambos concordarem antes, peça à pessoa parceira que feche os olhos; depois, alterne sopros mornos com beijos lentos pela pele durante {duration}s. O mundo pode esperar: paramos quando você quiser."
+      "pattern": "Se ambos concordarem antes, peça à pessoa parceira que feche os olhos; depois, alterne sopros mornos com beijos lentos pela sua {intimate_zone} durante {duration}s. O mundo pode esperar: paramos quando você quiser."
     },
     {
       "id": "gen_explore_01",

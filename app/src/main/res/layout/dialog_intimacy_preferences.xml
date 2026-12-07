@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Couple style preferences, built from the shared velvet card language so it
+     matches the game and follows the active theme through ?attr references. -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:clipToPadding="false"
+    android:paddingStart="16dp"
+    android:paddingTop="8dp"
+    android:paddingEnd="16dp"
+    android:paddingBottom="2dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_card_velvet"
+            android:lineSpacingMultiplier="1.18"
+            android:padding="10dp"
+            android:text="@string/intimacy_preferences_body"
+            android:textColor="?attr/velvetTextMuted"
+            android:textSize="13sp" />
+
+        <TextView
+            android:id="@+id/tv_pref_empty"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:paddingStart="2dp"
+            android:paddingEnd="2dp"
+            android:text="@string/intimacy_preferences_none_saved"
+            android:textColor="?attr/velvetTextMuted"
+            android:textSize="13sp"
+            android:visibility="gone" />
+
+        <!-- Always visible: these rows are both the editor and the saved-state display. -->
+        <LinearLayout
+            android:id="@+id/container_pref_items"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:orientation="vertical" />
+    </LinearLayout>
+</ScrollView>

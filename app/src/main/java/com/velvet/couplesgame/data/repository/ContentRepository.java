@@ -1,6 +1,7 @@
 package com.velvet.couplesgame.data.repository;
 
 import androidx.lifecycle.LiveData;
+import com.velvet.couplesgame.core.ai.AiMixPolicy;
 import com.velvet.couplesgame.core.i18n.AssetContentLoader;
 import com.velvet.couplesgame.core.model.DeckMeta;
 import com.velvet.couplesgame.core.model.DrawWord;
@@ -148,7 +149,12 @@ public class ContentRepository {
 
     public void loadRoleplayAsync(RoleplayCallback callback) {
         ioExecutor.execute(() -> {
-            AssetContentLoader.RoleplayRootDto bundle = assetLoader.loadRoleplayScenarios();
+            AssetContentLoader.RoleplayRootDto bundle = new AssetContentLoader.RoleplayRootDto();
+            bundle.scenarios = new ArrayList<>();
+            var official = assetLoader.loadRoleplayScenarios().scenarios;
+            var extra = assetLoader.loadDepthPack().scenarios;
+            if (official != null) bundle.scenarios.addAll(official);
+            if (extra != null) bundle.scenarios.addAll(extra);
             if (callback != null) callback.onReady(bundle);
         });
     }
@@ -156,6 +162,21 @@ public class ContentRepository {
     public void loadCoupleQuizAsync(CoupleQuizCallback callback) {
         ioExecutor.execute(() -> {
             AssetContentLoader.QuizRootDto bundle = assetLoader.loadCoupleQuiz();
+            // Offline AI quiz generation: blend into the curated bank instead of appending.
+            java.util.List<AssetContentLoader.QuizQuestionDto> aiQuestions =
+                    assetLoader.generateAiQuizQuestions(40);
+            java.util.List<AssetContentLoader.QuizQuestionDto> curated = bundle != null
+                    ? bundle.questions : null;
+            java.util.List<AssetContentLoader.QuizQuestionDto> mixed = AiMixPolicy.mix(
+                    curated, aiQuestions,
+                    q -> q != null ? q.id : null,
+                    q -> q != null ? q.prompt : null,
+                    new java.util.Random());
+            if (!mixed.isEmpty()) {
+                AssetContentLoader.QuizRootDto merged = new AssetContentLoader.QuizRootDto();
+                merged.questions = new ArrayList<>(mixed);
+                bundle = merged;
+            }
             if (callback != null) callback.onReady(bundle);
         });
     }
@@ -173,6 +194,16 @@ public class ContentRepository {
             AssetContentLoader.DatePlannerRootDto root = assetLoader.loadDatePlanner();
             List<com.velvet.couplesgame.core.dateplanner.DatePlannerEngine.Activity> activities =
                     new ArrayList<>();
+            AssetContentLoader.DepthPackDto depth = assetLoader.loadDepthPack();
+            if (depth != null && depth.dates != null) {
+                for (AssetContentLoader.DateActivityDto dto : depth.dates) {
+                    if (dto == null || dto.id == null) continue;
+                    activities.add(new com.velvet.couplesgame.core.dateplanner.DatePlannerEngine.Activity(
+                            dto.id, dto.category, dto.tier <= 0 ? 1 : dto.tier,
+                            dto.durationMin, dto.tags, dto.title, dto.detail
+                    ));
+                }
+            }
             if (root != null && root.activities != null) {
                 for (AssetContentLoader.DateActivityDto dto : root.activities) {
                     if (dto == null || dto.id == null) continue;

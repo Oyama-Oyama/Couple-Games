@@ -1,0 +1,409 @@
+[
+  {
+    "id": "pq_hairbrush_01",
+    "propKey": "hairbrush",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": [
+      "indoor",
+      "playful"
+    ],
+    "texts": {
+      "zh": "把发梳贴在掌心描述它的触感，再闭眼用它梳过对方的头发，说说你想到什么词。",
+      "en": "Hold the hairbrush against your palm and describe its texture, then close your eyes and run it through your partner's hair. What words come to mind?",
+      "es": "Apoya el cepillo en la palma y describe su textura; luego cierra los ojos y páselo por el cabello de tu pareja. Qué palabras te vienen a la mente.",
+      "fr": "Appuyez la brosse contre votre paume et décrivez sa texture, puis fermez les yeux et passez-la dans les cheveux de votre partenaire. Quels mots vous viennent ?",
+      "ja": "ブラシを手のひらに当てて触り心地を描写し、次に目を閉じて相手の髪をとかして。どんな言葉が浮かぶ？",
+      "ko": "빗을 손바닥에 대고 감촉을 묘사한 뒤, 눈을 감고 상대의 머리카락을 빗어보세요. 어떤 단어가 떠오르나요?",
+      "pt": "Apoie a escova na palma e descreva sua textura; depois feche os olhos e passe-a pelo cabelo do seu parceiro. Que palavras vêm à mente?",
+      "zh_tw": "把髮梳貼在掌心描述它的觸感，再閉眼用它梳過對方的頭髮，說說你想到什麼詞。"
+    }
+  },
+  {
+    "id": "pq_hairbrush_02",
+    "propKey": "hairbrush",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": [
+      "indoor",
+      "playful"
+    ],
+    "texts": {
+      "zh": "互相讲一个小时候被梳头的记忆：谁帮你梳、坐在哪里、是什么感觉，让故事带出温柔的氛围。",
+      "en": "Tell each other a memory of having your hair brushed as a child: who did it, where you sat, and how it felt. Let the story set a gentle mood.",
+      "es": "Cuéntense un recuerdo de cuando les cepillaban el cabello de niños: quién lo hacía, dónde se sentaban y cómo se sentía. Dejen que la historia cree un ambiente tierno.",
+      "fr": "Racontez-vous un souvenir de brossage des cheveux dans l'enfance : qui le faisait, où vous étiez assis et ce que vous ressentiez. Laissez l'histoire installer une douceur.",
+      "ja": "子どもの頃に髪を梳かされた思い出を語り合って。誰が、どこで、どんな感じだったか。優しい空気を作って。",
+      "ko": "어릴 적 머리를 빗겨받던 기억을 들려주세요. 누가, 어디서, 어떤 느낌이었는지. 다정한 분위기를 만들어보세요.",
+      "pt": "Contem um ao outro uma lembrança de quando escovavam seu cabelo na infância: quem fazia, onde você sentava e como era. Deixem a história criar um clima carinhoso.",
+      "zh_tw": "互相講一個小時候被梳頭的記憶：誰幫你梳、坐在哪裡、是什麼感覺，讓故事帶出溫柔的氛圍。"
+    }
+  },
+  {
+    "id": "pq_hairbrush_03",
+    "propKey": "hairbrush",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "eye_contact",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "安静地慢慢为对方梳头，在心里数每一梳。梳完后，先对视片刻，再有人开口。",
+      "en": "Brush your partner's hair slowly in silence, counting each stroke under your breath. When you finish, hold the gaze for a moment before either of you speaks.",
+      "es": "Cepilla el cabello de tu pareja lentamente en silencio, contando cada pasada en voz baja. Al terminar, sostén la mirada un momento antes de hablar.",
+      "fr": "Brossez les cheveux de votre partenaire lentement en silence, en comptant chaque passage à voix basse. Quand vous avez fini, gardez le regard un instant avant de parler.",
+      "ja": "黙ってゆっくり相手の髪をとかし、一梳ごとに心の中で数えて。終わったら、言葉を交わす前に目を合わせて。",
+      "ko": "조용히 상대의 머리를 천천히 빗으면서 한 번씩 속으로 세어보세요. 끝나면 말하기 전에 잠시 눈을 맞추세요.",
+      "pt": "Escove o cabelo do seu parceiro lentamente em silêncio, contando cada passada baixinho. Quando terminar, segure o olhar por um instante antes de falar.",
+      "zh_tw": "安靜地慢慢為對方梳頭，在心裡數每一梳。梳完後，先對視片刻，再有人開口。"
+    }
+  },
+  {
+    "id": "pq_hairbrush_04",
+    "propKey": "hairbrush",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "playful"
+    ],
+    "texts": {
+      "zh": "听发梳梳过干发和微湿头发时的声音，描述节奏有什么不同，你更喜欢哪一种。",
+      "en": "Listen to the sound the brush makes in dry hair, then in slightly damp hair. Describe how the rhythm changes and which sound you prefer.",
+      "es": "Escucha el sonido del cepillo en el cabello seco y luego en el ligeramente húmedo. Describe cómo cambia el ritmo y cuál sonido te gusta más.",
+      "fr": "Écoutez le son de la brosse dans des cheveux secs, puis dans des cheveux légèrement humides. Décrivez comment le rythme change et quel son vous préférez.",
+      "ja": "乾いた髪と少し湿った髪をブラシでとかす音を聞いて。リズムがどう変わるか、どちらが好きか描写して。",
+      "ko": "마른 머리와 살짝 젖은 머리를 빗을 때의 소리를 들어보세요. 리듬이 어떻게 달라지는지, 어느 쪽이 더 좋은지 묘사해보세요.",
+      "pt": "Ouça o som da escova no cabelo seco e depois no levemente úmido. Descreva como o ritmo muda e qual som você prefere.",
+      "zh_tw": "聽髮梳梳過乾髮和微濕頭髮時的聲音，描述節奏有什麼不同，你更喜歡哪一種。"
+    }
+  },
+  {
+    "id": "pq_hairbrush_05",
+    "propKey": "hairbrush",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "playful"
+    ],
+    "texts": {
+      "zh": "问问对方最喜欢别人怎么碰自己的头发，再描述一个你一直想为对方梳的发型，保持俏皮和温柔。",
+      "en": "Ask your partner how they love to have their hair touched, then describe a hairstyle you have always imagined for them. Keep it playful and kind.",
+      "es": "Pregunta a tu pareja cómo le gusta que le toquen el cabello y describe un peinado que siempre imaginaste para él o ella. Mantén el tono juguetón y amable.",
+      "fr": "Demandez à votre partenaire comment il aime qu'on touche ses cheveux, puis décrivez une coiffure que vous imaginez pour lui. Restez espiègle et tendre.",
+      "ja": "相手にどんな髪の触れ方が好きか聞いて、いつも思い描いていた髪型を描写して。遊び心と優しさを込めて。",
+      "ko": "상대가 머리를 어떻게 만져받는 걸 좋아하는지 물어보고, 늘 상상해온 헤어스타일을 묘사해보세요. 장난기 있게 다정하게.",
+      "pt": "Pergunte ao seu parceiro como ele gosta que toquem seu cabelo e descreva um penteado que você sempre imaginou para ele. Mantenha o tom brincalhão e gentil.",
+      "zh_tw": "問問對方最喜歡別人怎麼碰自己的頭髮，再描述一個你一直想為對方梳的髮型，保持俏皮和溫柔。"
+    }
+  },
+  {
+    "id": "pq_hairbrush_06",
+    "propKey": "hairbrush",
+    "tier": 2,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "blindfold",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "蒙上眼，让对方长长地梳你的头发，猜对方梳的方向，以及用的是宽梳还是细梳。",
+      "en": "Blindfolded, let your partner brush your hair in long strokes. Guess which direction they are brushing and whether they use wide or narrow strokes.",
+      "es": "Con los ojos vendados, deja que tu pareja te cepille el cabello con pasadas largas. Adivina en qué dirección cepilla y si usa pasadas anchas o estrechas.",
+      "fr": "Les yeux bandés, laissez votre partenaire brosser vos cheveux en longs gestes. Devinez la direction du brossage et s'il utilise de larges ou de fines mèches.",
+      "ja": "目隠しで、相手に髪を長く梳かせて。どの方向に梳いているか、広い梳き方か細かい梳き方か当てて。",
+      "ko": "눈을 가리고 상대가 머리를 길게 빗게 하세요. 어느 방향으로 빗는지, 넓게인지 촘촘히인지 맞혀보세요.",
+      "pt": "Com os olhos vendados, deixe seu parceiro escovar seu cabelo em passadas longas. Adivinhe em qual direção ele escova e se usa passadas largas ou estreitas.",
+      "zh_tw": "蒙上眼，讓對方長長地梳你的頭髮，猜對方梳的方向，以及用的是寬梳還是細梳。"
+    }
+  },
+  {
+    "id": "pq_hairbrush_07",
+    "propKey": "hairbrush",
+    "tier": 2,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "用发梳的平面给对方做头皮按摩，慢慢画圈三十秒，问对方哪里力度刚刚好。",
+      "en": "Give your partner a gentle scalp massage with the flat side of the brush, making slow circles for thirty seconds. Ask where the pressure feels just right.",
+      "es": "Haz un masaje suave en el cuero cabelludo de tu pareja con el lado plano del cepillo, haciendo círculos lentos durante treinta segundos. Pregunta dónde la presión es justa.",
+      "fr": "Massez doucement le cuir chevelu de votre partenaire avec le plat de la brosse, en faisant des cercles lents pendant trente secondes. Demandez où la pression est juste.",
+      "ja": "ブラシの平らな面で相手の頭皮をやさしくマッサージし、三十秒ゆっくり円を描いて。心地よい強さを聞いて。",
+      "ko": "빗의 넓은 면으로 상대의 두피를 부드럽게 마사지하며 30초 동안 천천히 원을 그려보세요. 어디가 알맞은 세기인지 물어보세요.",
+      "pt": "Faça uma massagem suave no couro cabeludo do seu parceiro com o lado plano da escova, fazendo círculos lentos por trinta segundos. Pergunte onde a pressão está certa.",
+      "zh_tw": "用髮梳的平面給對方做頭皮按摩，慢慢畫圈三十秒，問對方哪裡力道剛剛好。"
+    }
+  },
+  {
+    "id": "pq_hairbrush_08",
+    "propKey": "hairbrush",
+    "tier": 2,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "physical_light",
+      "playful"
+    ],
+    "texts": {
+      "zh": "随意为对方梳一小撮头发做个造型，然后描述你做出来的样子，再让对方换个造型回敬你。",
+      "en": "Style a small section of your partner's hair however you like, then describe the look you created. Let them return the favor with a different style.",
+      "es": "Peina una pequeña sección del cabello de tu pareja como quieras y describe el look que creaste. Deja que te devuelva el favor con otro estilo.",
+      "fr": "Coiffez une petite mèche des cheveux de votre partenaire comme vous le voulez, puis décrivez le résultat. Laissez-le vous rendre la pareille avec un autre style.",
+      "ja": "相手の髪の小さな束を好きなようにスタイリングし、できあがりを描写して。今度は相手が別の髪型でお返し。",
+      "ko": "상대 머리카락 한 가닥을 마음대로 스타일링하고 결과를 묘사해보세요. 이번에는 상대가 다른 스타일로 되돌려주세요.",
+      "pt": "Pentine uma pequena mecha do cabelo do seu parceiro como quiser e descreva o visual que criou. Deixe que ele retribua com outro estilo.",
+      "zh_tw": "隨意為對方梳一小撮頭髮做個造型，然後描述你做出來的樣子，再讓對方換個造型回敬你。"
+    }
+  },
+  {
+    "id": "pq_hairbrush_09",
+    "propKey": "hairbrush",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "playful"
+    ],
+    "texts": {
+      "zh": "设三十秒计时，看要多少下轻柔的梳理才能把对方一缕翘起的头发抚平，为最后一梳欢呼。",
+      "en": "Set a thirty-second timer and see how many gentle strokes it takes to smooth one stubborn strand of your partner's hair. Celebrate the final smooth pass.",
+      "es": "Pon un temporizador de treinta segundos y cuenta cuántas pasadas suaves hacen falta para alisar un mechón rebelde del cabello de tu pareja. Celebra la última pasada.",
+      "fr": "Réglez un minuteur de trente secondes et voyez combien de gestes doux il faut pour lisser une mèche rebelle des cheveux de votre partenaire. Célébrez le dernier passage.",
+      "ja": "三十秒のタイマーで、相手の跳ねた髪一束を整えるのに何回のやさしい梳きが必要か。最後の一梳を祝って。",
+      "ko": "30초 타이머를 맞추고 상대의 삐진 머리카락 한 올을 매끄럽게 하는 데 부드러운 빗질이 몇 번 필요한지 세어보세요. 마지막 빗질에 환호하세요.",
+      "pt": "Ajuste um timer de trinta segundos e veja quantas passadas suaves são necessárias para alisar uma mecha rebelde do cabelo do seu parceiro. Celebre a última passada.",
+      "zh_tw": "設三十秒計時，看要多少下輕柔的梳理才能把對方一縷翹起的頭髮撫平，為最後一梳歡呼。"
+    }
+  },
+  {
+    "id": "pq_hairbrush_10",
+    "propKey": "hairbrush",
+    "tier": 2,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "用发梳光滑的柄沿着对方的小臂和手腕滑过，描述那种凉爽滑行的感觉，再交换比较。",
+      "en": "Run the smooth handle of the brush along your partner's forearm and wrist, then describe the cool, gliding sensation. Switch and compare notes.",
+      "es": "Pasa el mango liso del cepillo por el antebrazo y la muñeca de tu pareja y describe la sensación fresca y deslizante. Cambien y comparen.",
+      "fr": "Faites glisser le manche lisse de la brosse le long de l'avant-bras et du poignet de votre partenaire, puis décrivez la sensation fraîche et glissante. Échangez et comparez.",
+      "ja": "ブラシのつるつるした柄を相手の前腕や手首に沿って滑らせ、冷たく滑る感覚を描写して。交代して比べて。",
+      "ko": "빗의 매끄러운 손잡이를 상대의 팔뚝과 손목을 따라 미끄럽게 하고, 서늘하고 매끄러운 감각을 묘사해보세요. 바꿔서 비교하세요.",
+      "pt": "Deslize o cabo liso da escova pelo antebraço e pulso do seu parceiro e descreva a sensação fresca e deslizante. Troquem e comparem.",
+      "zh_tw": "用髮梳光滑的柄沿著對方的小臂和手腕滑過，描述那種涼爽滑行的感覺，再交換比較。"
+    }
+  },
+  {
+    "id": "pq_hairbrush_11",
+    "propKey": "hairbrush",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "紧贴在对方身后，从头根到发梢慢慢梳头。最后一梳结束时，在对方头顶落下一个轻吻。",
+      "en": "Stand close behind your partner and brush their hair slowly from root to tip. When the last stroke ends, rest a soft kiss on the crown of their head.",
+      "es": "Ponte cerca detrás de tu pareja y cepilla su cabello lentamente desde la raíz hasta las puntas. Al terminar, deja un beso suave en la coronilla.",
+      "fr": "Tenez-vous juste derrière votre partenaire et brossez ses cheveux lentement des racines aux pointes. À la dernière passe, posez un baiser doux sur le sommet de sa tête.",
+      "ja": "相手のすぐ後ろに立ち、髪の根元から毛先までゆっくりとかして。最後の一梳で頭の上にやさしいキスを。",
+      "ko": "상대의 바로 뒤에 서서 머리카락을 뿌리부터 끝까지 천천히 빗어주세요. 마지막 빗질 후 정수리에 부드러운 키스를 남겨주세요.",
+      "pt": "Fique bem atrás do seu parceiro e escove o cabelo lentamente da raiz às pontas. Na última passada, deixe um beijo suave no topo da cabeça.",
+      "zh_tw": "緊貼在對方身後，從髮根到髮梢慢慢梳頭。最後一梳結束時，在對方頭頂落下一個輕吻。"
+    }
+  },
+  {
+    "id": "pq_hairbrush_12",
+    "propKey": "hairbrush",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "physical_light",
+      "playful"
+    ],
+    "texts": {
+      "zh": "一梳一梳地为对方梳头，每梳一下就低声说一句你觉得对方美好的地方，声音放轻放慢。",
+      "en": "Brush your partner's hair stroke by stroke, and whisper one thing you find beautiful about them with each pass. Let your voice stay low and unhurried.",
+      "es": "Cepilla el cabello de tu pareja pasada a pasada y susurra algo que te parezca hermoso en cada una. Mantén la voz baja y tranquila.",
+      "fr": "Brossez les cheveux de votre partenaire passage par passage et chuchotez à chaque fois une chose que vous trouvez belle chez lui. Gardez une voix basse et posée.",
+      "ja": "一梳ごとに相手の素敵なところをささやいて。声は低く、ゆっくりと。",
+      "ko": "한 빗질마다 상대의 아름다운 점을 속삭여주세요. 목소리는 낮고 느긋하게 유지하세요.",
+      "pt": "Escove o cabelo do seu parceiro passada por passada e sussurre algo bonito sobre ele a cada gesto. Mantenha a voz baixa e tranquila.",
+      "zh_tw": "一梳一梳地為對方梳頭，每梳一下就低聲說一句你覺得對方美好的地方，聲音放輕放慢。"
+    }
+  },
+  {
+    "id": "pq_hairbrush_13",
+    "propKey": "hairbrush",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "blindfold",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "蒙上眼，让对方为你梳头，猜每一梳的方向和力度，并告诉对方什么时候特别舒服。",
+      "en": "Blindfolded, let your partner brush your hair. Guess the direction of each stroke and the pressure they use, and tell them when it feels especially good.",
+      "es": "Con los ojos vendados, deja que tu pareja te cepille el cabello. Adivina la dirección y la presión de cada pasada y dile cuándo se siente especialmente bien.",
+      "fr": "Les yeux bandés, laissez votre partenaire vous brosser les cheveux. Devinez la direction et la pression de chaque geste, et dites-lui quand c'est particulièrement agréable.",
+      "ja": "目隠しで相手に髪を梳かせて。一梳ごとの方向と強さを当て、特に気持ちいいときに伝えて。",
+      "ko": "눈을 가리고 상대가 머리를 빗게 하세요. 각 빗질의 방향과 세기를 맞히고, 특히 기분 좋을 때 말해주세요.",
+      "pt": "Com os olhos vendados, deixe seu parceiro escovar seu cabelo. Adivinhe a direção e a pressão de cada passada e diga quando parece especialmente bom.",
+      "zh_tw": "蒙上眼，讓對方為你梳頭，猜每一梳的方向和力道，並告訴對方什麼時候特別舒服。"
+    }
+  },
+  {
+    "id": "pq_hairbrush_14",
+    "propKey": "hairbrush",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "把对方的头发梳顺，放下发梳，再用手指穿过同样的一绺头发，描述两种触感的差别。",
+      "en": "Brush your partner's hair until it is smooth, then set the brush aside and run your fingers through the same strands. Describe the difference in texture.",
+      "es": "Cepilla el cabello de tu pareja hasta que quede liso, deja el cepillo a un lado y pasa los dedos por las mismas hebras. Describe la diferencia de textura.",
+      "fr": "Brossez les cheveux de votre partenaire jusqu'à ce qu'ils soient lisses, posez la brosse et passez vos doigts dans les mêmes mèches. Décrivez la différence de texture.",
+      "ja": "相手の髪を梳き整えたらブラシを置き、同じ髪束に指を通して。触り心地の違いを描写して。",
+      "ko": "상대 머리를 매끄럽게 빗은 뒤 빗을 내려놓고, 같은 가닥에 손가락을 넣어보세요. 감촉의 차이를 묘사해보세요.",
+      "pt": "Escove o cabelo do seu parceiro até ficar liso, deixe a escova de lado e passe os dedos nas mesmas mechas. Descreva a diferença de textura.",
+      "zh_tw": "把對方的頭髮梳順，放下髮梳，再用手指穿過同樣的一縷頭髮，描述兩種觸感的差別。"
+    }
+  },
+  {
+    "id": "pq_hairbrush_15",
+    "propKey": "hairbrush",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "用发梳为对方梳一个简单的发型，然后凑近轻吻对方太阳穴，问问这个发型感觉如何。",
+      "en": "Create a simple style in your partner's hair with the brush, then lean in and kiss their temple. Ask how the style feels to them.",
+      "es": "Crea un peinado sencillo en el cabello de tu pareja con el cepillo, inclínate y besa su sien. Pregunta cómo se siente el peinado.",
+      "fr": "Réalisez une coiffure simple dans les cheveux de votre partenaire avec la brosse, puis penchez-vous et embrassez sa tempe. Demandez ce qu'il en pense.",
+      "ja": "ブラシで相手の髪を簡単にまとめて、こめかみにキスを。髪型の感じを聞いてみて。",
+      "ko": "빗으로 상대 머리를 간단히 스타일링한 뒤 관자놀이에 키스를 하세요. 스타일이 어떤지 물어보세요.",
+      "pt": "Crie um penteado simples no cabelo do seu parceiro com a escova, incline-se e beije a têmpora dele. Pergunte como o penteado parece.",
+      "zh_tw": "用髮梳為對方梳一個簡單的髮型，然後湊近輕吻對方太陽穴，問問這個髮型感覺如何。"
+    }
+  },
+  {
+    "id": "pq_hairbrush_16",
+    "propKey": "hairbrush",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "开始一场漫长的梳发仪式：九十秒不慌不忙地从发顶梳到肩头，让最后一梳自然变成相拥。",
+      "en": "Begin a long, slow brushing ritual: ninety seconds of unhurried strokes from crown to shoulders. Let the last stroke lead naturally into a close embrace.",
+      "es": "Inicia un ritual de cepillado largo y lento: noventa segundos de pasadas tranquilas desde la coronilla hasta los hombros. Deja que la última pasada termine en un abrazo.",
+      "fr": "Commencez un long rituel de brossage : quatre-vingt-dix secondes de gestes paisibles du sommet de la tête aux épaules. Laissez le dernier geste devenir une étreinte.",
+      "ja": "長くゆっくりした髪を梳く儀式を。九十秒、頭の上から肩へ穏やかに梳いて。最後の一梳をそのまま抱擁へ。",
+      "ko": "길고 느린 빗질 의식을 시작하세요. 90초 동안 정수리에서 어깨까지 느긋하게 빗고, 마지막 빗질을 자연스러운 포옹으로 이어가세요.",
+      "pt": "Comece um ritual longo e lento de escovação: noventa segundos de passadas tranquilas do topo da cabeça aos ombros. Deixe a última passada terminar em um abraço.",
+      "zh_tw": "開始一場漫長的梳髮儀式：九十秒不慌不忙地從髮頂梳到肩頭，讓最後一梳自然變成相擁。"
+    }
+  },
+  {
+    "id": "pq_hairbrush_17",
+    "propKey": "hairbrush",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "eye_contact",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "同时为对方梳头，让每一梳的节奏一致。当节奏合一，停下来对视，然后亲吻。",
+      "en": "Brush each other's hair at the same time, matching the pace of every stroke. When the rhythm feels one, stop, look into each other's eyes, and kiss.",
+      "es": "Cepíllense el cabello al mismo tiempo, igualando el ritmo de cada pasada. Cuando el ritmo se sienta uno solo, deténganse, mírense a los ojos y besen.",
+      "fr": "Brossez-vous les cheveux en même temps, en accordant le rythme de chaque geste. Quand le rythme ne fait plus qu'un, arrêtez-vous, regardez-vous et embrassez-vous.",
+      "ja": "同時に相手の髪を梳き、一梳ごとのリズムを合わせて。リズムが一つになったら止まり、目を見てキスを。",
+      "ko": "동시에 서로의 머리를 빗으며 모든 빗질의 리듬을 맞추세요. 리듬이 하나가 되면 멈추고 눈을 마주친 뒤 키스하세요.",
+      "pt": "Escovem o cabelo um do outro ao mesmo tempo, igualando o ritmo de cada passada. Quando o ritmo se tornar um só, parem, olhem um nos olhos e beijem-se.",
+      "zh_tw": "同時為對方梳頭，讓每一梳的節奏一致。當節奏合一，停下來對視，然後親吻。"
+    }
+  },
+  {
+    "id": "pq_hairbrush_18",
+    "propKey": "hairbrush",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "把发梳和指尖结合：慢慢画圈按摩头皮，再用宽梳梳理。让对方靠近，保持触摸的温柔。",
+      "en": "Combine the brush with your fingertips: massage the scalp in slow circles, then comb through with wide strokes. Keep your partner close and let the touch stay tender.",
+      "es": "Combina el cepillo con las yemas de los dedos: masajea el cuero cabelludo en círculos lentos y luego peina con pasadas amplias. Mantén a tu pareja cerca y el tacto tierno.",
+      "fr": "Associez la brosse et vos doigts : massez le cuir chevelu en cercles lents, puis peignez en larges gestes. Gardez votre partenaire près et le toucher tendre.",
+      "ja": "ブラシと指先を組み合わせて。ゆっくり円を描きながら頭皮をマッサージし、広い梳きでとかす。相手を近くに、優しい触れ合いを。",
+      "ko": "빗과 손가락 끝을 함께 사용하세요. 천천히 원을 그리며 두피를 마사지한 뒤 넓게 빗어주세요. 상대를 가까이 두고 다정한 손길을 유지하세요.",
+      "pt": "Combine a escova com as pontas dos dedos: massageie o couro cabeludo em círculos lentos e depois penteie em passadas amplas. Mantenha seu parceiro perto e o toque carinhoso.",
+      "zh_tw": "把髮梳和指尖結合：慢慢畫圈按摩頭皮，再用寬梳梳理。讓對方靠近，保持觸摸的溫柔。"
+    }
+  },
+  {
+    "id": "pq_hairbrush_19",
+    "propKey": "hairbrush",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "blindfold",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "蒙上眼，让对方随意为你梳一个发型，完全信任对方的手。梳好后，找到对方并亲吻致谢。",
+      "en": "Blindfolded, let your partner style your hair however they like. Trust their hands completely, and when they finish, find them and kiss them in thanks.",
+      "es": "Con los ojos vendados, deja que tu pareja te peine como quiera. Confía por completo en sus manos y, al terminar, busca y besa a tu pareja en agradecimiento.",
+      "fr": "Les yeux bandés, laissez votre partenaire vous coiffer comme il le souhaite. Fiez-vous entièrement à ses mains et, quand il a fini, trouvez-le et embrassez-le.",
+      "ja": "目隠しで、相手の好きなように髪を梳かせて。その手を完全に信じて。終わったら相手を見つけてキスでお礼を。",
+      "ko": "눈을 가리고 상대가 원하는 대로 머리를 스타일링하게 하세요. 상대의 손을 완전히 믿고, 끝나면 상대를 찾아 키스로 감사하세요.",
+      "pt": "Com os olhos vendados, deixe seu parceiro pentear seu cabelo como quiser. Confie completamente nas mãos dele e, ao terminar, encontre-o e beije-o em agradecimento.",
+      "zh_tw": "蒙上眼，讓對方隨意為你梳一個髮型，完全信任對方的手。梳好後，找到對方並親吻致謝。"
+    }
+  },
+  {
+    "id": "pq_hairbrush_20",
+    "propKey": "hairbrush",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "最后一梳，慢慢为对方梳头，再用手轻轻拢起，吻一吻对方的后颈，紧紧相拥，静静停留。",
+      "en": "For the last stroke, brush your partner's hair slowly and gather it gently in your hands. Kiss the nape of their neck and hold them close for a long, quiet moment.",
+      "es": "Para la última pasada, cepilla el cabello de tu pareja lentamente y recógelo con suavidad en tus manos. Besa la nuca y abrázalo un largo rato en silencio.",
+      "fr": "Pour le dernier geste, brossez lentement les cheveux de votre partenaire et rassemblez-les doucement dans vos mains. Embrassez la nuque et serrez-le longuement dans le silence.",
+      "ja": "最後の一梳で、相手の髪をゆっくり梳き、手でやさしくまとめて。うなじにキスをして、長く静かに抱きしめて。",
+      "ko": "마지막 빗질로 상대의 머리를 천천히 빗고 손으로 부드럽게 모아주세요. 목덜미에 키스를 하고 오래도록 조용히 안아주세요.",
+      "pt": "Na última passada, escove o cabelo do seu parceiro devagar e reúna-o suavemente nas mãos. Beije a nuca e aperte-o por um longo e silencioso momento.",
+      "zh_tw": "最後一梳，慢慢為對方梳頭，再用手輕輕攏起，吻一吻對方的後頸，緊緊相擁，靜靜停留。"
+    }
+  }
+]

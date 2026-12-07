@@ -1,14 +1,17 @@
 package com.velvet.couplesgame.ui.props;
 
+import android.content.Context;
 import android.os.Bundle;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.widget.LinearLayout;
 import android.widget.Toast;
+
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.fragment.app.Fragment;
-import com.google.android.material.chip.Chip;
+
 import com.google.android.material.button.MaterialButton;
 import com.velvet.couplesgame.AppContainer;
 import com.velvet.couplesgame.CouplesGameApp;
@@ -16,27 +19,39 @@ import com.velvet.couplesgame.R;
 import com.velvet.couplesgame.core.engine.DareTimerHelper;
 import com.velvet.couplesgame.core.i18n.AssetContentLoader.PropChallengeDto;
 import com.velvet.couplesgame.databinding.FragmentPropLabBinding;
-import java.util.ArrayList;
-import java.util.List;
-import java.util.Locale;
 import com.velvet.couplesgame.ui.common.HapticHelper;
 import com.velvet.couplesgame.ui.common.PhysicsAnimator;
 import com.velvet.couplesgame.ui.common.SoftLimitPromptHelper;
-import org.json.JSONArray;
-import org.json.JSONException;
 
+import java.util.ArrayList;
+import java.util.HashSet;
+import java.util.LinkedHashMap;
+import java.util.List;
+import java.util.Map;
+import java.util.Set;
+
+/**
+ * Prop & Sensory Lab UI.
+ *
+ * <p>All 32 built-in presets are rendered with the same button style. The list is
+ * collapsed to the 7 core props by default and can be expanded to show every preset.
+ * Every preset has hand-written, prop-specific questions in the corpus; the generic
+ * {@link CustomPropQuestionGenerator} is only a fallback for locales without them.
+ */
 public class PropLabFragment extends Fragment {
     private static final String PREFS_PROPS = "prop_lab_local";
-    private static final String KEY_CUSTOM_PROPS = "custom_props";
-    private static final int MAX_CUSTOM_PROPS = 8;
+    private static final String LEGACY_KEY_CUSTOM_PROPS = "custom_props";
+    private static final int CORE_PROP_COUNT = 7;
+    private static final int PROPS_PER_ROW = 4;
 
     private FragmentPropLabBinding binding;
     private AppContainer container;
     private final PropLabEngine engine = new PropLabEngine();
     private final DareTimerHelper dareTimer = new DareTimerHelper();
-    private boolean actorIsPlayerA = true;
-    private final List<String> customProps = new ArrayList<>();
     private final List<PropChallengeDto> baseChallenges = new ArrayList<>();
+    private final Map<String, MaterialButton> propButtons = new LinkedHashMap<>();
+    private boolean actorIsPlayerA = true;
+    private boolean propsExpanded = false;
     private int effectiveMaxTier = 4;
 
     @Nullable
@@ -52,18 +67,14 @@ public class PropLabFragment extends Fragment {
         super.onViewCreated(view, savedInstanceState);
         container = ((CouplesGameApp) requireActivity().getApplication()).getContainer();
         engine.attachHistoryStore(container.promptHistory);
-        loadCustomProps();
+        dropLegacyCustomProps();
 
-        bindPropToggle(binding.btnPropIce, "ice");
-        bindPropToggle(binding.btnPropBlindfold, "blindfold");
-        bindPropToggle(binding.btnPropOil, "oil");
-        bindPropToggle(binding.btnPropTie, "tie");
-        bindPropToggle(binding.btnPropHoney, "honey");
-        bindPropToggle(binding.btnPropMirror, "mirror");
-        bindPropToggle(binding.btnPropFeather, "feather");
-        binding.btnAddPropCustom.setOnClickListener(v -> addCustomProp());
-        refreshCustomPropChips();
-        refreshPropChipStates();
+        renderPropGrid();
+        binding.btnPropToggleList.setOnClickListener(v -> {
+            HapticHelper.tick(v);
+            propsExpanded = !propsExpanded;
+            renderPropGrid();
+        });
 
         binding.btnPropTimer.setOnClickListener(v -> {
             PropChallengeDto c = engine.getCurrentChallenge();
@@ -93,7 +104,8 @@ public class PropLabFragment extends Fragment {
             if (engine.getCurrentChallenge() != null) {
                 engine.markCompleted();
                 if (engine.getCompletedCount() % 3 == 0) {
-                    container.contentRepository.recordSessionStat("PROP_LAB", engine.getCompletedCount(), engine.getCompletedCount(), 0);
+                    container.contentRepository.recordSessionStat(
+                            "PROP_LAB", engine.getCompletedCount(), engine.getCompletedCount(), 0);
                 }
             }
             actorIsPlayerA = !actorIsPlayerA;
@@ -105,7 +117,8 @@ public class PropLabFragment extends Fragment {
             baseChallenges.clear();
             if (bundle.propChallenges != null) baseChallenges.addAll(bundle.propChallenges);
             baseChallenges.addAll(container.modeSynthesizer.synthesizePropChallenges(
-                    container.assetLoader.loadGeneratorBundle(), container.consentFilter, effectiveMaxTier, 48
+                    container.assetLoader.loadGeneratorBundle(),
+                    container.consentFilter, effectiveMaxTier, 48
             ));
             if (!isAdded()) return;
             requireActivity().runOnUiThread(() -> {
@@ -116,130 +129,100 @@ public class PropLabFragment extends Fragment {
         });
     }
 
-    private void bindPropToggle(MaterialButton btn, String key) {
-        btn.setOnClickListener(v -> {
-            HapticHelper.tick(v);
-            engine.toggleProp(key);
-            refreshPropChipStates();
-        });
+    // ------------------------------------------------------------------
+    // Prop selection (single, uniform list)
+    // ------------------------------------------------------------------
+
+    /** Remove anything saved by the retired custom-prop entry point. */
+    private void dropLegacyCustomProps() {
+        requireContext().getSharedPreferences(PREFS_PROPS, Context.MODE_PRIVATE)
+                .edit().remove(LEGACY_KEY_CUSTOM_PROPS).apply();
     }
 
-    private void refreshPropChipStates() {
-        styleChip(binding.btnPropIce, "ice");
-        styleChip(binding.btnPropBlindfold, "blindfold");
-        styleChip(binding.btnPropOil, "oil");
-        styleChip(binding.btnPropTie, "tie");
-        styleChip(binding.btnPropHoney, "honey");
-        styleChip(binding.btnPropMirror, "mirror");
-        styleChip(binding.btnPropFeather, "feather");
-    }
-
-    private void addCustomProp() {
-        String text = binding.etPropCustom.getText() != null
-                ? binding.etPropCustom.getText().toString().trim() : "";
-        if (text.isEmpty()) {
-            binding.inputPropCustom.setError(getString(R.string.props_custom_required));
-            return;
-        }
-        binding.inputPropCustom.setError(null);
-        if (customProps.size() >= MAX_CUSTOM_PROPS) {
-            Toast.makeText(requireContext(), R.string.props_custom_max, Toast.LENGTH_SHORT).show();
-            return;
-        }
-        if (customProps.stream().anyMatch(prop -> prop.equalsIgnoreCase(text))) {
-            binding.inputPropCustom.setError(getString(R.string.props_custom_duplicate));
-            return;
-        }
-        customProps.add(text);
-        persistCustomProps();
-        engine.toggleProp(customPropKey(text));
-        refreshCustomPropChips();
-        reloadChallengePool();
-        binding.etPropCustom.setText("");
-        HapticHelper.confirm(binding.btnAddPropCustom);
-    }
-
-    private void loadCustomProps() {
-        customProps.clear();
-        String saved = requireContext().getSharedPreferences(PREFS_PROPS, 0)
-                .getString(KEY_CUSTOM_PROPS, null);
-        if (saved == null) return;
-        try {
-            JSONArray array = new JSONArray(saved);
-            for (int i = 0; i < array.length() && customProps.size() < MAX_CUSTOM_PROPS; i++) {
-                String prop = array.optString(i, "").trim();
-                if (!prop.isEmpty() && customProps.stream().noneMatch(p -> p.equalsIgnoreCase(prop))) {
-                    customProps.add(prop);
-                }
-            }
-        } catch (JSONException exception) {
-            requireContext().getSharedPreferences(PREFS_PROPS, 0).edit()
-                    .remove(KEY_CUSTOM_PROPS).apply();
-            Toast.makeText(requireContext(), R.string.props_custom_restore_hint, Toast.LENGTH_LONG).show();
-        }
-    }
-
-    private void persistCustomProps() {
-        JSONArray array = new JSONArray();
-        for (String prop : customProps) array.put(prop);
-        requireContext().getSharedPreferences(PREFS_PROPS, 0).edit()
-                .putString(KEY_CUSTOM_PROPS, array.toString()).apply();
-    }
-
-    private void refreshCustomPropChips() {
+    /** Render core (collapsed) or all 32 presets (expanded) with one shared button style. */
+    private void renderPropGrid() {
         if (binding == null) return;
-        binding.groupPropCustom.removeAllViews();
-        for (String prop : customProps) {
-            String key = customPropKey(prop);
-            Chip chip = new Chip(requireContext());
-            chip.setText(prop);
-            chip.setCheckable(true);
-            chip.setChecked(engine.isPropSelected(key));
-            chip.setCloseIconVisible(true);
-            chip.setOnClickListener(v -> {
-                engine.toggleProp(key);
-                chip.setChecked(engine.isPropSelected(key));
-            });
-            chip.setOnCloseIconClickListener(v -> {
-                engine.removePropSelection(key);
-                customProps.remove(prop);
-                persistCustomProps();
-                refreshCustomPropChips();
-                reloadChallengePool();
-            });
-            binding.groupPropCustom.addView(chip);
+        binding.containerPropGrid.removeAllViews();
+        propButtons.clear();
+
+        int count = propsExpanded ? PropCatalog.ALL_PRESETS.size() : CORE_PROP_COUNT;
+        int visibleCount = Math.min(count, PropCatalog.ALL_PRESETS.size());
+        for (int start = 0; start < visibleCount; start += PROPS_PER_ROW) {
+            LinearLayout row = new LinearLayout(requireContext());
+            row.setOrientation(LinearLayout.HORIZONTAL);
+            LinearLayout.LayoutParams rowParams = new LinearLayout.LayoutParams(
+                    LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT);
+            if (start > 0) rowParams.topMargin = dp(6);
+            binding.containerPropGrid.addView(row, rowParams);
+
+            int end = Math.min(start + PROPS_PER_ROW, visibleCount);
+            for (int i = start; i < end; i++) {
+                PropCatalog.Prop prop = PropCatalog.ALL_PRESETS.get(i);
+                MaterialButton button = (MaterialButton) LayoutInflater.from(requireContext())
+                        .inflate(R.layout.item_prop_button, row, false);
+                button.setText(resolvePropLabel(prop.key));
+                button.setAlpha(engine.isPropSelected(prop.key) ? 1.0f : 0.42f);
+                button.setOnClickListener(v -> {
+                    HapticHelper.tick(v);
+                    engine.toggleProp(prop.key);
+                    refreshPropButtonStates();
+                    reloadChallengePool();
+                });
+                row.addView(button);
+                propButtons.put(prop.key, button);
+            }
+        }
+
+        int hidden = PropCatalog.ALL_PRESETS.size() - CORE_PROP_COUNT;
+        if (propsExpanded) {
+            binding.btnPropToggleList.setText(R.string.props_collapse_list);
+        } else {
+            binding.btnPropToggleList.setText(getString(R.string.props_expand_more, hidden));
         }
     }
 
-    private String customPropKey(String prop) {
-        return "custom:" + prop.toLowerCase(Locale.ROOT);
+    private void refreshPropButtonStates() {
+        for (Map.Entry<String, MaterialButton> entry : propButtons.entrySet()) {
+            entry.getValue().setAlpha(engine.isPropSelected(entry.getKey()) ? 1.0f : 0.42f);
+        }
     }
 
+    private int dp(int value) {
+        return Math.round(value * getResources().getDisplayMetrics().density);
+    }
+
+    // ------------------------------------------------------------------
+    // Challenge pool + rendering
+    // ------------------------------------------------------------------
+
+    /**
+     * Prefer hand-written, prop-specific challenges from the corpus. The generic template
+     * generator is only a fallback for locales that do not ship dedicated questions yet,
+     * so a candle never gets the same text as a block of ice.
+     */
     private void reloadChallengePool() {
         if (container == null) return;
         List<PropChallengeDto> combined = new ArrayList<>(baseChallenges);
-        String[] promptTemplates = getResources().getStringArray(R.array.props_custom_prompt_templates);
-        for (int i = 0; i < customProps.size(); i++) {
-            String prop = customProps.get(i);
-            String propKey = customPropKey(prop);
-            String propId = Integer.toHexString(propKey.hashCode());
-            for (int promptIndex = 0; promptIndex < promptTemplates.length; promptIndex++) {
-                PropChallengeDto challenge = new PropChallengeDto();
-                challenge.id = "custom_prop_" + propId + "_" + promptIndex;
-                challenge.propKey = propKey;
-                challenge.tier = 1;
-                challenge.durationSec = 30;
-                challenge.tags = java.util.Collections.singletonList("physical_light");
-                challenge.text = String.format(Locale.ROOT, promptTemplates[promptIndex], prop);
-                combined.add(challenge);
+
+        Set<String> withDedicatedQuestions = new HashSet<>();
+        for (PropChallengeDto challenge : baseChallenges) {
+            if (challenge != null && challenge.propKey != null) {
+                withDedicatedQuestions.add(challenge.propKey);
             }
         }
-        engine.loadChallenges(combined, container.consentFilter, effectiveMaxTier);
-    }
 
-    private void styleChip(MaterialButton btn, String key) {
-        boolean on = engine.isPropSelected(key);
-        btn.setAlpha(on ? 1.0f : 0.42f);
+        CustomPropQuestionGenerator generator = new CustomPropQuestionGenerator();
+        Map<String, List<String>> slots = container.assetLoader.loadGeneratorBundle().slots;
+        for (PropCatalog.Prop preset : PropCatalog.ALL_PRESETS) {
+            if (!engine.isPropSelected(preset.key)) continue;
+            if (withDedicatedQuestions.contains(preset.key)) continue;
+            combined.addAll(generator.generate(
+                    preset.key,
+                    resolvePropLabel(preset.key),
+                    slots, container.consentFilter, effectiveMaxTier));
+        }
+
+        engine.loadChallenges(combined, container.consentFilter, effectiveMaxTier);
     }
 
     private void drawNext() {
@@ -276,17 +259,19 @@ public class PropLabFragment extends Fragment {
         });
     }
 
+    /** Localized label for a preset key; falls back to the catalog's label. */
     private String resolvePropLabel(String key) {
-        if (key != null && key.startsWith("custom:")) return key.substring("custom:".length());
-        switch (key) {
-            case "ice": return getString(R.string.prop_ice);
-            case "blindfold": return getString(R.string.prop_blindfold);
-            case "oil": return getString(R.string.prop_oil);
-            case "tie": return getString(R.string.prop_tie);
-            case "honey": return getString(R.string.prop_honey);
-            case "mirror": return getString(R.string.prop_mirror);
-            default: return getString(R.string.prop_feather);
+        if (key == null) return "";
+        // Legacy challenges may still carry keys saved by the retired custom-prop feature.
+        String plainKey = key.startsWith("custom:") ? key.substring("custom:".length()) : key;
+        PropCatalog.Prop prop = PropCatalog.find(plainKey);
+        if (prop == null) return plainKey;
+        if (prop.labelResName != null) {
+            int resId = getResources().getIdentifier(
+                    prop.labelResName, "string", requireContext().getPackageName());
+            if (resId != 0) return getString(resId);
         }
+        return prop.fallbackLabel;
     }
 
     @Override

@@ -1,0 +1,413 @@
+[
+  {
+    "id": "pq_warm_blanket_01",
+    "propKey": "warm_blanket",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": [
+      "indoor",
+      "eye_contact"
+    ],
+    "texts": {
+      "zh": "两人裹着同一条毛毯对视，轮流用一个词形容此刻的暖意，再说一件毛毯让你想起的往事。",
+      "en": "Wrapped in the same warm blanket, face each other and name the coziness in one word each, then share a memory the blanket brings back.",
+      "es": "Envueltos en la misma manta, mírense y digan en una palabra qué tan acogedor se siente, luego cuenten un recuerdo que evoque la manta.",
+      "fr": "Enveloppés dans la même couverture, regardez-vous et nommez chacun la chaleur en un mot, puis partagez un souvenir qu'elle évoque.",
+      "ja": "同じ毛布にくるまって向かい合い、今の暖かさを一言で言い合って。それから毛布が思い出させる出来事を話してね。",
+      "ko": "같은 담요를 덮고 마주 보며, 지금의 포근함을 한 단어씩 말해요. 그리고 담요가 떠올리게 하는 추억을 나눠요.",
+      "pt": "Enrolados na mesma manta, olhem-se e digam em uma palavra o aconchego que sentem, depois compartilhem uma lembrança que a manta desperta.",
+      "zh_tw": "兩人裹著同一條毛毯對視，輪流用一個詞形容此刻的暖意，再說一件毛毯讓你想起的往事。"
+    }
+  },
+  {
+    "id": "pq_warm_blanket_02",
+    "propKey": "warm_blanket",
+    "tier": 1,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "playful"
+    ],
+    "texts": {
+      "zh": "把毛毯搭成小帐篷，钻进去轮流讲童年躲在被窝里的秘密；讲完轻轻碰一下对方的肩膀。",
+      "en": "Drape the blanket into a little tent, crawl inside and take turns telling childhood secrets you kept under the covers; when done, gently tap the other's shoulder.",
+      "es": "Arma una carpa con la manta, métete y por turnos cuenta secretos de infancia que guardabas bajo las cobijas; al terminar, toca suavemente el hombro del otro.",
+      "fr": "Transformez la couverture en petite tente, glissez-vous dessous et racontez à tour de rôle vos secrets d'enfance sous les draps; à la fin, touchez doucement l'épaule de l'autre.",
+      "ja": "毛布で小さなテントを作って中に入り、子どもの頃に布団の中で隠していた秘密を交互に話して。終わったら相手の肩をそっと触ってね。",
+      "ko": "담요로 작은 텐트를 만들어 안으로 들어가, 어릴 때 이불 속에서 숨기던 비밀을 번갈아 말해요. 끝나면 상대 어깨를 살짝 건드려요.",
+      "pt": "Arme uma tendinha com a manta, entre nela e conte, por vez, segredos de infância escondidos sob as cobertas; ao terminar, toque de leve o ombro do outro.",
+      "zh_tw": "把毛毯搭成小帳篷，鑽進去輪流講童年躲在被窩裡的秘密；講完輕輕碰一下對方的肩膀。"
+    }
+  },
+  {
+    "id": "pq_warm_blanket_03",
+    "propKey": "warm_blanket",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "裹紧毛毯背靠背坐着，一起数彼此的呼吸，数到二十就同时说出对方此刻的心情。",
+      "en": "Sit back to back wrapped tight in the blanket, count each other's breaths together, and at twenty both say what mood you sense in the other.",
+      "es": "Siéntense espalda con espalda bien envueltos en la manta, cuenten juntos las respiraciones y al llegar a veinte digan al mismo tiempo el ánimo del otro.",
+      "fr": "Asseyez-vous dos à dos, bien enveloppés dans la couverture, comptez ensemble vos souffles et à vingt dites en même temps l'humeur de l'autre.",
+      "ja": "毛布をきつく巻いて背中合わせに座り、息の数を一緒に数える。二十になったら同時に、相手の今の気持ちを言ってね。",
+      "ko": "담요를 꽉 두르고 등지고 앉아, 서로의 숨결을 함께 세어요. 스물이 되면 동시에 상대의 지금 기분을 말해요.",
+      "pt": "Sentem-se de costas, bem enrolados na manta, contem juntos as respirações e, ao chegar a vinte, digam ao mesmo tempo o humor um do outro.",
+      "zh_tw": "裹緊毛毯背靠背坐著，一起數彼此的呼吸，數到二十就同時說出對方此刻的心情。"
+    }
+  },
+  {
+    "id": "pq_warm_blanket_04",
+    "propKey": "warm_blanket",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "physical_light",
+      "playful"
+    ],
+    "texts": {
+      "zh": "闭眼靠在对方背上，只凭触感猜他用毛毯的哪一角盖住了你的手；猜中就换你盖。",
+      "en": "Lean back against them with eyes closed and guess, from touch alone, which corner of the blanket they've laid over your hand; if right, you do the covering.",
+      "es": "Recuéstate en su espalda con los ojos cerrados y adivina, solo al tacto, qué esquina de la manta puso sobre tu mano; si aciertas, tú la cubres.",
+      "fr": "Appuyez-vous contre eux les yeux fermés et devinez, au seul toucher, quel coin de la couverture ils ont posé sur votre main; si vous avez raison, c'est à vous.",
+      "ja": "目を閉じて相手の背中にもたれ、触感だけで毛布のどの角が手にかかっているか当てて。当たったら今度はあなたがかけてね。",
+      "ko": "눈 감고 상대 등에 기대어, 촉감만으로 담요의 어느 귀퉁이가 손을 덮었는지 맞혀요. 맞히면 이번엔 네가 덮어줘.",
+      "pt": "Recoste-se neles de olhos fechados e adivinhe, só pelo toque, qual canto da manta eles puseram sobre sua mão; se acertar, você cobre.",
+      "zh_tw": "閉眼靠在對方背上，只憑觸感猜他用毛毯的哪一角蓋住了你的手；猜中就換你蓋。"
+    }
+  },
+  {
+    "id": "pq_warm_blanket_05",
+    "propKey": "warm_blanket",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": [
+      "indoor",
+      "physical_light",
+      "playful"
+    ],
+    "texts": {
+      "zh": "各抓毛毯一角，闭眼摸一摸，猜哪边是对方刚捂热的地方；睁眼验证，输的人给对方掖一次毯角。",
+      "en": "Each grab a corner, close your eyes and feel around to guess which side the other just warmed; check with eyes open, and the loser tucks the blanket around them.",
+      "es": "Tomen cada uno una esquina, cierren los ojos y palpen para adivinar qué lado acaba de calentar el otro; comprueben y quien pierde acomoda la manta.",
+      "fr": "Saisissez chacun un coin, fermez les yeux et tâtez pour deviner quel côté vient d'être réchauffé; vérifiez, et le perdant reborde la couverture sur l'autre.",
+      "ja": "それぞれ毛布の角を持ち、目を閉じて触り、どちらが相手の温めた場所か当てて。目を開けて確認し、負けた人は相手に毛布をかけてね。",
+      "ko": "각자 담요 귀퉁이를 잡고 눈을 감아 만져 보며, 어느 쪽이 상대가 방금 데운 곳인지 맞혀요. 확인하고, 진 사람은 상대에게 담요를 여며줘.",
+      "pt": "Cada um pegue uma ponta, feche os olhos e apalpe para adivinhar qual lado o outro acabou de aquecer; confirmem e quem perder ajeita a manta no parceiro.",
+      "zh_tw": "各抓毛毯一角，閉眼摸一摸，猜哪邊是對方剛捂熱的地方；睜眼驗證，輸的人給對方掖一次毯角。"
+    }
+  },
+  {
+    "id": "pq_warm_blanket_06",
+    "propKey": "warm_blanket",
+    "tier": 2,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "blindfold",
+      "playful"
+    ],
+    "texts": {
+      "zh": "蒙眼裹进毛毯，另一半隔着毯子轻点你的手背或膝盖；猜中位置得分，五分后换你来点。",
+      "en": "Blindfolded and wrapped in the blanket, have your partner tap your hand or knee through the fabric; score for each spot guessed, and after five switch roles.",
+      "es": "Vendado y envuelto en la manta, tu pareja te toca la mano o la rodilla a través de la tela; suma un punto por cada lugar acertado y a los cinco cambien.",
+      "fr": "Les yeux bandés et enveloppé dans la couverture, votre partenaire vous tapote la main ou le genou à travers le tissu; marquez un point par endroit deviné et échangez après cinq.",
+      "ja": "目隠しして毛布にくるまり、相手が布越しに手や膝を軽くたたく。当てたらポイント、五点で役を交代ね。",
+      "ko": "눈 가리고 담요에 싸인 채, 상대가 천 너머로 손이나 무릎을 살짝 눌러요. 맞힐 때마다 점수, 다섯 점 뒤 역할을 바꿔요.",
+      "pt": "De olhos vendados e enrolado na manta, seu parceiro toca sua mão ou joelho através do tecido; ganhe um ponto por cada lugar adivinhado e troquem após cinco.",
+      "zh_tw": "蒙眼裹進毛毯，另一半隔著毯子輕點你的手背或膝蓋；猜中位置得分，五分後換你來點。"
+    }
+  },
+  {
+    "id": "pq_warm_blanket_07",
+    "propKey": "warm_blanket",
+    "tier": 2,
+    "durationSec": 30,
+    "tags": [
+      "indoor",
+      "playful"
+    ],
+    "texts": {
+      "zh": "计时三十秒：两人钻进同一条毛毯，说出里面能找到的五种东西；少说一种就给对方一个毯下吻。",
+      "en": "Thirty-second timer: crawl under one blanket together and name five things you can find in there; for each one missed, give the other a kiss beneath the blanket.",
+      "es": "Treinta segundos: métanse juntos bajo una manta y nombren cinco cosas que puedan encontrar ahí; por cada una que falte, den un beso bajo la manta.",
+      "fr": "Trente secondes : glissez-vous sous la même couverture et nommez cinq choses qui s'y trouvent; pour chaque manquant, offrez un baiser sous la couverture.",
+      "ja": "三十秒計測：二人で同じ毛布に入り、中で見つけられるものを五つ言う。一つ足りなかったら毛布の中でキスをしてね。",
+      "ko": "30초 타이머: 둘이 같은 담요 안으로 들어가 안에서 찾을 수 있는 것 다섯 개를 말해요. 하나 빠질 때마다 담요 아래에서 키스를 해줘.",
+      "pt": "Trinta segundos: entrem juntos numa manta e digam cinco coisas que acham lá dentro; por cada uma que faltar, deem um beijo sob a manta.",
+      "zh_tw": "計時三十秒：兩人鑽進同一條毛毯，說出裡面能找到的五種東西；少說一種就給對方一個毯下吻。"
+    }
+  },
+  {
+    "id": "pq_warm_blanket_08",
+    "propKey": "warm_blanket",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "blindfold",
+      "playful"
+    ],
+    "texts": {
+      "zh": "用毛毯蒙住头玩捉迷藏，另一半轻声喊你的名字，你只凭声音猜他离你有多近；猜中后换你藏。",
+      "en": "Hide your head under the blanket for hide-and-seek while your partner softly calls your name; guess from the voice how close they are, then swap who hides.",
+      "es": "Cúbrete la cabeza con la manta para jugar al escondite mientras tu pareja dice tu nombre bajito; adivina por la voz qué tan cerca está y cambien.",
+      "fr": "Cachez votre tête sous la couverture pour jouer à cache-cache pendant que votre partenaire appelle doucement votre prénom; devinez au son de la voix sa proximité, puis échangez.",
+      "ja": "毛布を頭からかぶってかくれんぼ。相手が小さく名前を呼ぶので、声だけでどれくらい近いか当てて。当たったら今度はあなたが隠れてね。",
+      "ko": "담요로 머리를 덮고 숨바꼭질을 해요. 상대가 조용히 이름을 부르면 목소리만으로 얼마나 가까운지 맞히고, 맞으면 네가 숨어요.",
+      "pt": "Esconda a cabeça na manta para brincar de esconde-esconde enquanto seu parceiro chama seu nome baixinho; adivinhe pela voz o quanto ele está perto e troquem.",
+      "zh_tw": "用毛毯矇住頭玩捉迷藏，另一半輕聲喊你的名字，你只憑聲音猜他離你有多近；猜中後換你藏。"
+    }
+  },
+  {
+    "id": "pq_warm_blanket_09",
+    "propKey": "warm_blanket",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "playful"
+    ],
+    "texts": {
+      "zh": "钻进毛毯只露出眼睛，听对方在毯外念一句悄悄话；猜那句话是甜蜜还是调皮，再互换。",
+      "en": "Slip under the blanket with only your eyes showing and listen to your partner whisper a line from outside; guess if it's sweet or teasing, then trade places.",
+      "es": "Métete bajo la manta con solo los ojos afuera y escucha a tu pareja susurrar una frase desde fuera; adivina si es dulce o traviesa y cambien.",
+      "fr": "Glissez sous la couverture, les yeux seuls visibles, et écoutez votre partenaire murmurer une phrase de l'extérieur; devinez si elle est douce ou espiègle, puis échangez.",
+      "ja": "目だけ出して毛布に入り、相手が外からささやく一言を聞く。甘い言葉かいたずらか当てて、それから入れ替わってね。",
+      "ko": "눈만 내고 담요 안으로 들어가, 상대가 밖에서 속삭이는 한마디를 들어요. 다정한 말인지 장난인지 맞히고 자리를 바꿔요.",
+      "pt": "Entre na manta com só os olhos de fora e ouça seu parceiro sussurrar uma frase de fora; adivinhe se é doce ou travessa e depois troquem.",
+      "zh_tw": "鑽進毛毯只露出眼睛，聽對方在毯外念一句悄悄話；猜那句話是甜蜜還是調皮，再互換。"
+    }
+  },
+  {
+    "id": "pq_warm_blanket_10",
+    "propKey": "warm_blanket",
+    "tier": 2,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "physical_light",
+      "playful"
+    ],
+    "texts": {
+      "zh": "同盖一条毛毯，面对面用膝盖轻轻镜像对方动作：他抬你也抬，他转你也转，十次后交换带领。",
+      "en": "Under one blanket, face each other and gently mirror each other's knees: when they lift, you lift; when they turn, you turn—swap the lead after ten.",
+      "es": "Bajo una manta, mírense y reflejen suavemente las rodillas del otro: si levanta, levantas; si gira, giras; cambien de guía a los diez.",
+      "fr": "Sous une couverture, faites-vous face et reflétez doucement les genoux de l'autre : s'il lève, levez; s'il tourne, tournez; échangez le rôle après dix.",
+      "ja": "同じ毛布をかぶって向かい合い、膝の動きをそっと真似する。相手が上げれば上げ、回せば回す。十回でリードを交代ね。",
+      "ko": "같은 담요 아래서 마주 보고, 무릎 동작을 부드럽게 따라 해요. 상대가 올리면 올리고, 돌리면 돌려요. 열 번 뒤 리드를 바꿔요.",
+      "pt": "Sob uma manta, olhem-se e espelhem de leve os joelhos um do outro: se ele ergue, você ergue; se ele gira, você gira — troquem a liderança após dez.",
+      "zh_tw": "同蓋一條毛毯，面對面用膝蓋輕輕鏡像對方動作：他抬你也抬，他轉你也轉，十次後交換帶領。"
+    }
+  },
+  {
+    "id": "pq_warm_blanket_11",
+    "propKey": "warm_blanket",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "blindfold",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "蒙眼裹好毛毯，另一半把手伸进毯下从你手腕滑到指尖；只用语言描述温度与触感，到他喊停。",
+      "en": "Blindfolded and snug in the blanket, have your partner slip a hand beneath and trace from your wrist to your fingertips; describe the warmth and texture until they call stop.",
+      "es": "Vendado y bien envuelto, tu pareja mete la mano bajo la manta y recorre de tu muñeca a tus dedos; describe el calor y la textura hasta que diga alto.",
+      "fr": "Les yeux bandés et bien enveloppé, votre partenaire glisse une main sous la couverture du poignet au bout des doigts; décrivez la chaleur et la texture jusqu'à ce qu'il dise stop.",
+      "ja": "目隠しして毛布にくるまり、相手が手を入れて手首から指先へ滑らせる。温もりと触感を声に出して述べて、止められるまで続けてね。",
+      "ko": "눈 가리고 담요에 폭 싸인 채, 상대가 손을 넣어 손목에서 손끝까지 그려요. 온기와 촉감을 소리 내어 묘사하고, 멈추라고 할 때까지 해요.",
+      "pt": "De olhos vendados e bem enrolado, seu parceiro enfia a mão sob a manta e traça do pulso às pontas dos dedos; descreva o calor e a textura até ele dizer pare.",
+      "zh_tw": "蒙眼裹好毛毯，另一半把手伸進毯下從你手腕滑到指尖；只用語言描述溫度與觸感，到他喊停。"
+    }
+  },
+  {
+    "id": "pq_warm_blanket_12",
+    "propKey": "warm_blanket",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "blindfold"
+    ],
+    "texts": {
+      "zh": "毯下蒙眼，另一半喂你一颗葡萄；先猜是甜的还是酸的，再喂他一颗，由他来猜。",
+      "en": "Blindfolded under the blanket, let your partner feed you a grape; guess whether it's sweet or tart, then feed one back and let them guess.",
+      "es": "Vendado bajo la manta, tu pareja te da una uva; adivina si es dulce o ácida, luego dale una a él para que adivine.",
+      "fr": "Les yeux bandés sous la couverture, votre partenaire vous donne un raisin; devinez s'il est doux ou acidulé, puis offrez-lui en un à son tour.",
+      "ja": "毛布の中で目隠しされ、相手がぶどうを一口くれる。甘いか酸っぱいか当てて、次はあなたが相手にあげて当ててもらってね。",
+      "ko": "담요 아래서 눈을 가린 채, 상대가 포도를 한 알 먹여줘요. 달콤한지 새콤한지 맞히고, 이번엔 네가 상대에게 줘서 맞혀봐.",
+      "pt": "De olhos vendados sob a manta, seu parceiro lhe dá uma uva; adivinhe se é doce ou ácida, depois ofereça uma a ele para ele adivinhar.",
+      "zh_tw": "毯下蒙眼，另一半餵你一顆葡萄；先猜是甜的還是酸的，再餵他一顆，由他來猜。"
+    }
+  },
+  {
+    "id": "pq_warm_blanket_13",
+    "propKey": "warm_blanket",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "背靠背裹在毛毯里，另一半隔着毯子在你肩头落下一个吻；你猜是哪边肩膀，然后换你回敬。",
+      "en": "Wrapped in the blanket back to back, your partner places a kiss on your shoulder through the fabric; guess which shoulder it was, then return the favor.",
+      "es": "Envueltos en la manta espalda con espalda, tu pareja posa un beso en tu hombro a través de la tela; adivina qué hombro fue y devuélvele uno.",
+      "fr": "Enveloppés dans la couverture dos à dos, votre partenaire pose un baiser sur votre épaule à travers le tissu; devinez quelle épaule, puis rendez-lui.",
+      "ja": "毛布にくるまって背中合わせになり、相手が布越しに肩へキスをしてくれる。どちらの肩だったか当てて、次はあなたが返してね。",
+      "ko": "담요에 싸인 채 등지고 앉아, 상대가 천 너머로 어깨에 키스를 해요. 어느 쪽 어깨였는지 맞히고, 이번엔 네가 돌려줘.",
+      "pt": "Enrolados na manta de costas, seu parceiro dá um beijo no seu ombro através do tecido; adivinhe qual ombro foi e retribua.",
+      "zh_tw": "背靠背裹在毛毯裡，另一半隔著毯子在你肩頭落下一個吻；你猜是哪邊肩膀，然後換你回敬。"
+    }
+  },
+  {
+    "id": "pq_warm_blanket_14",
+    "propKey": "warm_blanket",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "blindfold",
+      "playful"
+    ],
+    "texts": {
+      "zh": "把毛毯拉到下巴，两人轮流在毯下说一个从没讲过的秘密；说完用毯角碰一碰对方表示懂得。",
+      "en": "Pull the blanket up to your chin and take turns sharing a secret you've never told; when finished, brush the other with a blanket corner to show you understand.",
+      "es": "Sube la manta hasta la barbilla y por turnos cuenten un secreto que nunca contaron; al terminar, roza al otro con una esquina para mostrar que entiendes.",
+      "fr": "Remontez la couverture jusqu'au menton et partagez à tour de rôle un secret jamais dit; à la fin, frôlez l'autre d'un coin pour montrer que vous comprenez.",
+      "ja": "毛布を顎まで引き上げ、まだ誰にも話したことのない秘密を交互に話して。終わったら毛布の角で相手に触れて、わかったよと伝えてね。",
+      "ko": "담요를 턱까지 올리고, 아직 아무에게도 안 한 비밀을 번갈아 말해요. 끝나면 담요 귀퉁이로 상대를 스쳐 이해한다는 걸 보여줘.",
+      "pt": "Puxe a manta até o queixo e compartilhem, por vez, um segredo nunca contado; ao terminar, roce o outro com uma ponta para mostrar que entendeu.",
+      "zh_tw": "把毛毯拉到下巴，兩人輪流在毯下說一個從沒講過的秘密；說完用毯角碰一碰對方表示懂得。"
+    }
+  },
+  {
+    "id": "pq_warm_blanket_15",
+    "propKey": "warm_blanket",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "blindfold",
+      "playful"
+    ],
+    "texts": {
+      "zh": "用毛毯把自己藏起来，只留一只手，另一半靠吻找到那只手；找到后换你藏、他来猜。",
+      "en": "Hide yourself under the blanket with only one hand showing; let your partner find that hand by kissing it, then you hide and they guess.",
+      "es": "Escóndete bajo la manta dejando ver solo una mano; tu pareja la encuentra besándola, luego tú te escondes y él adivina.",
+      "fr": "Cachez-vous sous la couverture en ne laissant qu'une main visible; votre partenaire la trouve par un baiser, puis c'est à vous de vous cacher.",
+      "ja": "毛布の中に体を隠し、手だけを出しておく。相手がキスでその手を見つけたら、今度はあなたが隠れて相手に当ててもらってね。",
+      "ko": "담요 아래에 몸을 숨기고 손 한 배만 내밀어요. 상대가 키스로 그 손을 찾으면, 이번엔 네가 숨고 상대가 맞혀요.",
+      "pt": "Esconda-se sob a manta deixando apenas uma mão à mostra; seu parceiro a encontra com um beijo, depois você esconde e ele adivinha.",
+      "zh_tw": "用毛毯把自己藏起來，只留一隻手，另一半靠吻找到那隻手；找到後換你藏、他來猜。"
+    }
+  },
+  {
+    "id": "pq_warm_blanket_16",
+    "propKey": "warm_blanket",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "eye_contact",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "面对面，用最慢的速度把毛毯一寸寸裹上对方，全程不语只看眼睛；裹好后说出最安心的感受。",
+      "en": "Face to face, wrap the blanket inch by inch around the other at the slowest pace, saying nothing, only watching their eyes; once wrapped, name the feeling of perfect safety.",
+      "es": "Cara a cara, envuelve la manta pulgada a pulgada alrededor del otro al ritmo más lento, sin hablar, solo mirándole los ojos; al terminar, di la sensación de total calma.",
+      "fr": "Face à face, enroulez la couverture pouce par pouce autour de l'autre au rythme le plus lent, sans rien dire, seulement son regard; une fois enveloppé, nommez le sentiment de sécurité.",
+      "ja": "向かい合って、最もゆっくりした速度で毛布を一寸ずつ相手に巻きつける。言葉を交わさず目を見つめる。巻き終えたら、一番安心できる気持ちを言ってね。",
+      "ko": "마주 보고, 가장 느린 속도로 담요를 한 치씩 상대에게 감아요. 말 없이 눈만 맞추고, 다 감은 뒤 가장 편안한 마음을 말해요.",
+      "pt": "Frente a frente, enrole a manta polegada por polegada no outro no ritmo mais lento, sem falar, apenas olhando os olhos; ao terminar, diga o sentimento de total segurança.",
+      "zh_tw": "面對面，用最慢的速度把毛毯一寸寸裹上對方，全程不語只看眼睛；裹好後說出最安心的感受。"
+    }
+  },
+  {
+    "id": "pq_warm_blanket_17",
+    "propKey": "warm_blanket",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "两人同盖一条毛毯，把呼吸调到同一个节奏，慢慢靠近到额头相抵；保持十秒，再同时深呼吸。",
+      "en": "Under one blanket, tune your breathing to the same rhythm and draw slowly closer until your foreheads touch; hold for ten seconds, then breathe in deep together.",
+      "es": "Bajo una manta, ajusten la respiración al mismo ritmo y acérquense despacio hasta que sus frentes se toquen; mantengan diez segundos y respiren hondo juntos.",
+      "fr": "Sous une couverture, synchronisez votre souffle et rapprochez-vous lentement jusqu'à vous toucher le front; tenez dix secondes, puis respirez profondément ensemble.",
+      "ja": "同じ毛布をかぶり、呼吸を同じリズムに合わせ、額が触れ合うまでゆっくり近づく。十秒保ってから、二人で深く息を吸ってね。",
+      "ko": "같은 담요 아래서 호흡을 같은 리듬으로 맞추고, 이마가 닿을 때까지 천천히 가까워져요. 10초 유지한 뒤 둘이 함께 깊게 숨을 쉬어요.",
+      "pt": "Sob uma manta, sintonize a respiração no mesmo ritmo e aproxime-se devagar até as testas se tocarem; segure dez segundos e respirem fundo juntos.",
+      "zh_tw": "兩人同蓋一條毛毯，把呼吸調到同一個節奏，慢慢靠近到額頭相抵；保持十秒，再同時深呼吸。"
+    }
+  },
+  {
+    "id": "pq_warm_blanket_18",
+    "propKey": "warm_blanket",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "blindfold"
+    ],
+    "texts": {
+      "zh": "蒙住眼，让另一半牵着你坐进铺好的毛毯里；只凭触感猜自己被裹成了什么样，坐下时靠着他。",
+      "en": "Blindfolded, let your partner lead you into a laid-out blanket; guess from touch alone how they've wrapped you, and as you sit, lean against them.",
+      "es": "Vendado, deja que tu pareja te guíe hacia una manta extendida; adivina solo al tacto cómo te ha envuelto y, al sentarte, recuéstate en él.",
+      "fr": "Les yeux bandés, laissez votre partenaire vous conduire vers une couverture étendue; devinez au toucher comment il vous a enveloppé et, en vous asseyant, appuyez-vous contre lui.",
+      "ja": "目隠しされ、相手に敷いた毛布まで案内される。触感だけでどんなふうに巻かれたか当てて、座ったら相手にもたれてね。",
+      "ko": "눈을 가린 채, 상대가 펼쳐 둔 담요로 이끌어요. 촉감만으로 어떻게 싸였는지 맞히고, 앉을 때 상대에게 기대요.",
+      "pt": "De olhos vendados, deixe seu parceiro guiá-la até uma manta estendida; adivinhe só pelo toque como ele a envolveu e, ao sentar, encoste-se nele.",
+      "zh_tw": "蒙住眼，讓另一半牽著你坐進鋪好的毛毯裡；只憑觸感猜自己被裹成了什麼樣，坐下時靠著他。"
+    }
+  },
+  {
+    "id": "pq_warm_blanket_19",
+    "propKey": "warm_blanket",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "blindfold",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "毯下蒙眼，另一半用指尖从你肩膀慢慢划到手心，沿途停两三次留下轻吻；你只用呼吸回应。",
+      "en": "Blindfolded under the blanket, have your partner trace a fingertip from your shoulder to your palm, pausing two or three times for soft kisses; answer only with your breath.",
+      "es": "Vendado bajo la manta, tu pareja recorre con un dedo del hombro a la palma, parando dos o tres veces para besos suaves; responde solo con la respiración.",
+      "fr": "Les yeux bandés sous la couverture, votre partenaire suit du doigt votre épaule jusqu'à la paume, s'arrêtant deux ou trois fois pour de doux baisers; répondez par votre seul souffle.",
+      "ja": "毛布の中で目隠しされ、相手が指先で肩から手のひらへゆっくり線を描き、二、三回止まって優しいキスをする。息だけで返してね。",
+      "ko": "담요 아래서 눈을 가린 채, 상대가 손끝으로 어깨에서 손바닥까지 천천히 그리며 두세 번 멈춰 부드러운 키스를 해요. 숨결로만 반응해요.",
+      "pt": "De olhos vendados sob a manta, seu parceiro traça um dedo do ombro à palma, parando duas ou três vezes para beijos suaves; responda apenas com a respiração.",
+      "zh_tw": "毯下蒙眼，另一半用指尖從你肩膀慢慢劃到手心，沿途停兩三次留下輕吻；你只用呼吸回應。"
+    }
+  },
+  {
+    "id": "pq_warm_blanket_20",
+    "propKey": "warm_blanket",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "eye_contact",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "最后把两人一起裹进毛毯，静默听彼此心跳；一分钟后，同时说出今天最想被拥抱的一刻。",
+      "en": "Finally, wrap the two of you together in the blanket and sit in silence, listening to each other's hearts; after a minute, name at once when you most wanted a hug today.",
+      "es": "Al final, envuelvan a los dos juntos en la manta y guarden silencio escuchando los latidos; tras un minuto, digan a la vez cuándo quisieron más un abrazo hoy.",
+      "fr": "Enfin, enveloppez-vous tous les deux dans la couverture et restez silencieux, écoutant vos cœurs; après une minute, dites en même temps quand vous avez le plus voulu un câlin.",
+      "ja": "最後に二人で毛布にくるまり、言葉をやめて心音を聴く。一分後、今日いちばん抱きしめてほしかった瞬間を二人同時に言ってね。",
+      "ko": "마지막으로 둘이 함께 담요에 싸여 말 없이 심장 소리를 들어요. 1분 뒤, 오늘 가장 안고 싶었던 순간을 둘이 동시에 말해요.",
+      "pt": "Por fim, enrolem os dois juntos na manta e fiquem em silêncio, ouvindo os corações; após um minuto, digam ao mesmo tempo quando mais quiseram um abraço hoje.",
+      "zh_tw": "最後把兩人一起裹進毛毯，靜默聽彼此心跳；一分鐘後，同時說出今天最想被擁抱的一刻。"
+    }
+  }
+]

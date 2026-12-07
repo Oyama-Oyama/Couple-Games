@@ -11,6 +11,7 @@ import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Collections;
 import java.util.List;
+import java.util.Random;
 import org.junit.Test;
 
 /**
@@ -53,6 +54,50 @@ public class DatePlannerEngineTest {
         for (DatePlannerEngine.Activity a : engine.getShortlist()) {
             assertTrue("activity " + a.id + " tier " + a.tier + " exceeds ceiling", a.tier <= 2);
         }
+    }
+
+    @Test
+    public void customActivitiesDoNotAlwaysOccupyTheShortlist() {
+        DatePlannerEngine engine = new DatePlannerEngine(new Random(23));
+        List<DatePlannerEngine.Activity> activities = new ArrayList<>();
+        for (int i = 0; i < 8; i++) {
+            activities.add(activity("custom_" + i, 1, "custom", 60));
+        }
+        for (int i = 0; i < 8; i++) {
+            activities.add(activity("built_in_" + i, 1, "dining", 60));
+        }
+        engine.loadPool(activities);
+
+        int customCount = 0;
+        for (int round = 0; round < 20; round++) {
+            engine.buildShortlist(6, 4);
+            for (DatePlannerEngine.Activity candidate : engine.getShortlist()) {
+                if (candidate.id.startsWith("custom_")) customCount++;
+            }
+        }
+
+        assertTrue("built-in activities should appear despite custom entries at the front",
+                customCount < 20 * 6);
+    }
+
+    @Test
+    public void everyEligibleActivityCanAppearAcrossShortlistRebuilds() {
+        DatePlannerEngine engine = new DatePlannerEngine(new Random(23));
+        List<DatePlannerEngine.Activity> activities = new ArrayList<>();
+        for (int i = 0; i < 12; i++) {
+            activities.add(activity("dp_eligible_" + i, 1, "dining", 60));
+        }
+        engine.loadPool(activities);
+
+        java.util.Set<String> seen = new java.util.HashSet<>();
+        for (int round = 0; round < 30; round++) {
+            engine.buildShortlist(6, 4);
+            for (DatePlannerEngine.Activity candidate : engine.getShortlist()) {
+                seen.add(candidate.id);
+            }
+        }
+
+        assertEquals(12, seen.size());
     }
 
     @Test

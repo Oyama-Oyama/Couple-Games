@@ -1,0 +1,409 @@
+[
+  {
+    "id": "pq_cushion_01",
+    "propKey": "cushion",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": [
+      "indoor",
+      "eye_contact"
+    ],
+    "texts": {
+      "zh": "把抱枕轻轻抱在胸前，看着对方的眼睛，说说你第一次注意到他是在哪里；让这个软软的靠垫替你稳住心跳。",
+      "en": "Hold the cushion gently against your chest and, looking into your partner's eyes, tell them where you first noticed them. Let this soft pillow steady your heartbeat.",
+      "es": "Abraza el cojín contra el pecho y, mirando a tu pareja a los ojos, cuéntale dónde lo notaste por primera vez. Deja que este cojín suave calme tu corazón.",
+      "fr": "Serrez le coussin contre votre poitrine et, regardant votre partenaire dans les yeux, dites-lui où vous l'avez remarqué pour la première fois. Laissez ce coussin apaiser votre cœur.",
+      "ja": "クッションを胸にそっと抱えて、相手の目を見ながら、初めてその人に気づいた場所を話して。この柔らかい枕が鼓動を落ち着かせてくれるよ。",
+      "ko": "쿠션을 가슴에 살짝 안고 상대의 눈을 보며, 처음 그 사람을 알아본 곳을 이야기해 줘. 이 부드러운 베개가 심장을 진정시켜 주게 해 줘.",
+      "pt": "Abrace o travesseiro contra o peito e, olhando nos olhos do seu parceiro, conte onde o notou pela primeira vez. Deixe esse travesseiro macio acalmar seu coração.",
+      "zh_tw": "把抱枕輕輕抱在胸前，看著對方的眼睛，說說你第一次注意到他是在哪裡；讓這個軟軟的靠墊替你穩住心跳。"
+    }
+  },
+  {
+    "id": "pq_cushion_02",
+    "propKey": "cushion",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "一起把几个抱枕堆成一个小窝，坐进去分享今晚最放松的一刻；谁先把头靠上对方肩膀，就算这个窝搭得刚好。",
+      "en": "Pile a few cushions into a little nest and sit together inside, sharing your most relaxed moment tonight. Whoever rests their head on the other's shoulder first made it just right.",
+      "es": "Apilen unos cojines para hacer un nido y siéntense dentro, compartiendo el momento más relajado de la noche. Quien apoye la cabeza en el hombro del otro primero lo hizo bien.",
+      "fr": "Empilez quelques coussins en un petit nid et asseyez-vous dedans en partageant votre moment le plus détendu de la soirée. Celui qui pose la tête sur l'épaule de l'autre en premier a réussi.",
+      "ja": "クッションをいくつか積んで小さな巣を作り、一緒に座って今夜いちばんリラックスした瞬間を分かち合って。先に相手の肩に頭をのせたほうが、上手に作れたね。",
+      "ko": "쿠션 몇 개를 쌓아 작은 둥지를 만들고 함께 앉아 오늘 밤 가장 편안했던 순간을 나눠. 먼저 상대 어깨에 머리를 기댄 사람이 잘 만든 거야.",
+      "pt": "Empilhe alguns travesseiros num pequeno ninho e sentem-se dentro, dividindo o momento mais relaxante da noite. Quem encostar a cabeça no ombro do outro primeiro fez certo.",
+      "zh_tw": "一起把幾個抱枕堆成一個小窩，坐進去分享今晚最放鬆的一刻；誰先把頭靠上對方肩膀，就算這個窩搭得剛好。"
+    }
+  },
+  {
+    "id": "pq_cushion_03",
+    "propKey": "cushion",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": [
+      "indoor",
+      "eye_contact",
+      "playful"
+    ],
+    "texts": {
+      "zh": "隔着一小段距离，把抱枕轻轻抛向对方，抛的时候喊出一个你喜欢的名字；接住的人要笑着回抛过去。",
+      "en": "Stand a short distance apart and gently toss the cushion to your partner, calling out a nickname you love as you throw. The one who catches it tosses it back with a smile.",
+      "es": "A cierta distancia, lanza suavemente el cojín a tu pareja y grita un apodo que te guste al tirarlo. Quien lo atrapa lo devuelve con una sonrisa.",
+      "fr": "À courte distance, lancez doucement le coussin à votre partenaire en criant un surnom qui vous plaît. Celui qui le reçoit le renvoie avec un sourire.",
+      "ja": "少し離れて、クッションを相手にそっと投げて、そのとき好きな呼び名を呼んで。受け取った人は笑って投げ返して。",
+      "ko": "조금 떨어져서 쿠션을 상대에게 살짝 던지며, 좋아하는 애칭을 외쳐 줘. 받은 사람은 웃으며 다시 던져 주기로 해.",
+      "pt": "A uma curta distância, jogue o travesseiro para seu parceiro e grite um apelido que você ama ao lançar. Quem pegar devolve com um sorriso.",
+      "zh_tw": "隔著一小段距離，把抱枕輕輕拋向對方，拋的時候喊出一個你喜歡的名字；接住的人要笑著回拋過去。"
+    }
+  },
+  {
+    "id": "pq_cushion_04",
+    "propKey": "cushion",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "闭上眼睛摸摸手里的抱枕，用三个形容词形容它；再听听对方的版本，看看同一个枕头在两人手里有什么不同。",
+      "en": "Close your eyes and feel the cushion in your hands, describing it with three adjectives. Then hear your partner's version and see how one pillow can feel so different in two pairs of hands.",
+      "es": "Cierra los ojos y palpa el cojín; descríbelo con tres adjetivos. Luego escucha la versión de tu pareja y mira cómo una misma almohada se siente distinto en dos pares de manos.",
+      "fr": "Fermez les yeux et palpez le coussin, décrivez-le avec trois adjectifs. Écoutez ensuite la version de votre partenaire : un même oreiller peut sembler si différent entre deux paires de mains.",
+      "ja": "目を閉じて手のクッションを触り、形容詞を三つで表してみて。それから相手の答えを聞いて、同じ枕が二人の手でどう違う感じるか見て。",
+      "ko": "눈을 감고 손 안의 쿠션을 만지며 형용사 세 개로 표현해 봐. 그다음 상대의 버전을 들어 봐, 같은 베개가 두 사람 손에서 어떻게 다르게 느껴지는지 봐 줘.",
+      "pt": "Feche os olhos e apalpe o travesseiro, descrevendo-o com três adjetivos. Depois ouça a versão do seu parceiro e veja como a mesma almohada parece tão diferente em duas mãos.",
+      "zh_tw": "閉上眼睛摸摸手裡的抱枕，用三個形容詞形容它；再聽聽對方的版本，看看同一個枕頭在兩人手裡有什麼不同。"
+    }
+  },
+  {
+    "id": "pq_cushion_05",
+    "propKey": "cushion",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": [
+      "indoor",
+      "eye_contact"
+    ],
+    "texts": {
+      "zh": "抱着抱枕，请对方猜你此刻在想什么；你只用眼神和点头回应，看他能不能读懂你藏在枕头后的心思。",
+      "en": "Hug the cushion and ask your partner to guess what you're thinking right now. Answer only with your eyes and a nod — see if they can read the thoughts you're hiding behind the pillow.",
+      "es": "Abraza el cojín y pide a tu pareja que adivine qué estás pensando. Responde solo con la mirada y un asentimiento; ve si logra leer lo que escondes detrás de la almohada.",
+      "fr": "Serrez le coussin et demandez à votre partenaire de deviner ce que vous pensez. Répondez seulement des yeux et d'un hochement — voyez s'il lit ce que vous cachez derrière l'oreiller.",
+      "ja": "クッションを抱いて、相手に今何を考えているか当ててもらって。目と頷きだけで答えて、枕の向こうに隠した気持ちが伝わるか試して。",
+      "ko": "쿠션을 안고 상대에게 지금 무슨 생각을 하는지 맞혀 보게 해 줘. 눈과 고개 끄덕임으로만 대답해서, 베개 뒤에 숨은 마음을 읽어내는지 봐 줘.",
+      "pt": "Abrace o travesseiro e peça ao seu parceiro para adivinhar o que você está pensando. Responda só com os olhos e um aceno — veja se ele lê o que você esconde atrás do travesseiro.",
+      "zh_tw": "抱著抱枕，請對方猜你此刻在想什麼；你只用眼神和點頭回應，看他能不能讀懂你藏在枕頭後的心思。"
+    }
+  },
+  {
+    "id": "pq_cushion_06",
+    "propKey": "cushion",
+    "tier": 2,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "背靠背坐着，把抱枕从你身后递到他身后，全程不出声；用传递的快慢告诉对方你今晚想被靠近还是安静待着。",
+      "en": "Sit back to back and pass the cushion from behind you to behind them without saying a word. Let the speed of your passing tell them whether you want closeness or quiet tonight.",
+      "es": "Siéntense espalda contra espalda y pásense el cojín por detrás sin decir una palabra. Que la rapidez del paso le diga si quieres cercanía o calma esta noche.",
+      "fr": "Asseyez-vous dos à dos et faites passer le coussin sans un mot. Que la vitesse du geste lui dise si vous voulez de la proximité ou du calme ce soir.",
+      "ja": "背中を合わせて座り、クッションを後ろから後ろへ、言葉なしで渡して。渡す速さで、今夜は近づきたいのか静かにしたいのかを伝えて。",
+      "ko": "등을 맞대고 앉아 쿠션을 뒤에서 뒤로 말없이 건네 줘. 건네는 속도로 오늘 밤 가까이하고 싶은지 조용히 있고 싶은지 전해 줘.",
+      "pt": "Sentem-se costas contra costas e passem o travesseiro de trás de você para trás dele sem dizer uma palavra. Deixe a velocidade dizer se você quer proximidade ou silêncio hoje.",
+      "zh_tw": "背靠背坐著，把抱枕從你身後遞到他身後，全程不出聲；用傳遞的快慢告訴對方你今晚想被靠近還是安靜待著。"
+    }
+  },
+  {
+    "id": "pq_cushion_07",
+    "propKey": "cushion",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "physical_light",
+      "playful"
+    ],
+    "texts": {
+      "zh": "来一场慢动作的枕头战：只用抱枕轻轻碰对方的肩膀和手背，谁先笑出来，就请对方再轻碰一下另一边。",
+      "en": "Have a slow-motion pillow fight: only use the cushion to softly tap your partner's shoulder and the back of their hand. Whoever laughs first asks for one more gentle tap on the other side.",
+      "es": "Hagan una batalla de almohadas a cámara lenta: solo toquen suavemente el hombro y el dorso de la mano del otro con el cojín. Quien se ría primero pide otro toque en el otro lado.",
+      "fr": "Livrez-vous une bataille de coussins au ralenti : tapotez seulement l'épaule et le dos de la main de l'autre. Celui qui rit en premier demande une autre caresse de l'autre côté.",
+      "ja": "スローモーションの枕合戦をして。クッションで相手の肩と手の甲をそっと触るだけ。先に笑った人は、反対側にもう一度そっと触れてもらって。",
+      "ko": "슬로우 모션 베개 싸움을 해 봐. 쿠션으로 상대의 어깨와 손등을 살짝 톡톡 두드리기만 해. 먼저 웃는 사람은 반대쪽도 한 번 더 살짝 두드려 달라고 해.",
+      "pt": "Façam uma briga de travesseiros em câmera lenta: só encoste o travesseiro no ombro e no dorso da mão do outro. Quem rir primeiro pede mais uma tapinha do outro lado.",
+      "zh_tw": "來一場慢動作的枕頭戰：只用抱枕輕輕碰對方的肩膀和手背，誰先笑出來，就請對方再輕碰一下另一邊。"
+    }
+  },
+  {
+    "id": "pq_cushion_08",
+    "propKey": "cushion",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "physical_light",
+      "playful"
+    ],
+    "texts": {
+      "zh": "趁对方闭眼，把一个小秘密或一句悄悄话塞进抱枕套里，让他伸手摸到；猜不出来就由你贴着枕头念给他听。",
+      "en": "As your partner closes their eyes, slip a tiny secret into the cushion cover for them to find by touch. If they can't guess it, hold the pillow close and whisper it.",
+      "es": "Mientras tu pareja cierra los ojos, esconde una notita o un secreto en la funda del cojín para que lo encuentre al tacto. Si no lo adivina, acerca la almohada y díctaselo al oído.",
+      "fr": "Pendant que votre partenaire ferme les yeux, glissez un petit mot ou un secret dans la housse du coussin pour qu'il le découvre au toucher. S'il ne devine pas, approchez l'oreiller et chuchotez-le.",
+      "ja": "相手が目を閉じている間に、小さなメモや秘密をクッションのカバーに忍ばせて、手で見つけてもらって。当てられなかったら、枕を近づけて耳元で読んで聞かせて。",
+      "ko": "상대가 눈 감은 사이에 작은 쪽지나 비밀을 쿠션 커버 속에 숨겨 손으로 찾게 해 줘. 맞히지 못하면 베개를 가까이 대고 귓가에 읽어 줘.",
+      "pt": "Enquanto seu parceiro fecha os olhos, esconda um bilhete ou segredo na capa do travesseiro para ele encontrar pelo tato. Se não adivinhar, aproxime o travesseiro e sussurre.",
+      "zh_tw": "趁對方閉眼，把一個小秘密或一句悄悄話塞進抱枕套裡，讓他伸手摸到；猜不出來就由你貼著枕頭念給他聽。"
+    }
+  },
+  {
+    "id": "pq_cushion_09",
+    "propKey": "cushion",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "把抱枕当成发言权：只有抱着它的人能说话，讲一件今天让你微笑的小事，再递给对方；轮流三轮就好。",
+      "en": "Treat the cushion as a talking stick: only the person holding it speaks, sharing one small thing that made them smile today, then passing it on. Three rounds is plenty.",
+      "es": "Usa el cojín como bastón de palabra: solo habla quien lo sostiene y cuenta algo pequeño que le hizo sonreír hoy, luego lo pasa. Tres rondas bastan.",
+      "fr": "Faites du coussin un bâton de parole : seule la personne qui le tient parle et partage une petite chose qui l'a fait sourire aujourd'hui, puis le passe. Trois tours suffisent.",
+      "ja": "クッションを発言権にして。持っている人だけが話して、今日笑った小さな出来事を一つ語り、また渡して。三周くらいでいいよ。",
+      "ko": "쿠션을 발언권으로 삼아. 쥐고 있는 사람만 말하며 오늘 웃었던 작은 일 하나를 이야기하고, 다시 건네 줘. 세 번 정도면 충분해.",
+      "pt": "Use o travesseiro como bastão da palavra: só quem o segura fala, conta uma coisinha que fez você sorrir hoje e passa adiante. Três rodadas bastam.",
+      "zh_tw": "把抱枕當成發言權：只有抱著它的人能說話，講一件今天讓你微笑的小事，再遞給對方；輪流三輪就好。"
+    }
+  },
+  {
+    "id": "pq_cushion_10",
+    "propKey": "cushion",
+    "tier": 2,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "blindfold",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "蒙上眼睛，面前放三个不同的抱枕，只靠触摸找出对方刚描述过的那一个；摸到时说一句你联想到的人。",
+      "en": "Blindfolded, three different cushions are placed before you. Find the one your partner just described using touch alone — when you've got it, say who it reminds you of.",
+      "es": "Con los ojos vendados, coloca tres cojines distintos frente a ti. Encuentra solo con el tacto el que tu pareja acaba de describir; cuando lo tengas, cuéntale a tu pareja quién te recuerda.",
+      "fr": "Les yeux bandés, trois coussins différents sont placés devant vous. Trouvez au toucher celui que votre partenaire vient de décrire — quand vous l'avez, dites-lui à qui il vous fait penser.",
+      "ja": "目隠しをして、目の前に三つの違うクッションを並べてもらって。触った感じだけで相手がさっき説明したものを当てて。見つけたら、誰を思い出すか言って。",
+      "ko": "안대를 하고 앞에 서로 다른 쿠션 세 개를 놓아 줘. 촉감만으로 상대가 방금 묘사한 걸 찾아. 찾으면 누가 떠오르는지 말해 줘.",
+      "pt": "De olhos vendados, três travesseiros diferentes são colocados à sua frente. Encontre pelo tato o que seu parceiro acabou de descrever — quando achar, conte quem ele faz você lembrar.",
+      "zh_tw": "蒙上眼睛，面前放三個不同的抱枕，只靠觸摸找出對方剛描述過的那一個；摸到時說一句你聯想到的人。"
+    }
+  },
+  {
+    "id": "pq_cushion_11",
+    "propKey": "cushion",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "把抱枕垫在腿上，让对方把头枕上去，你用指尖梳理他的发丝；谁困了就轻声说一句，另一个人接住这份安静。",
+      "en": "Rest the cushion on your lap and let your partner lay their head there while you slowly comb their hair with your fingertips. Whoever feels sleepy says so softly, and the other holds the quiet.",
+      "es": "Pon el cojín sobre tus piernas y deja que tu pareja apoye la cabeza mientras le peinas el pelo con las yemas. Quien tenga sueño lo dice bajito y el otro sostiene el silencio.",
+      "fr": "Posez le coussin sur vos genoux et laissez votre partenaire y poser sa tête pendant que vous lui peignez les cheveux. Celui qui a sommeil le dit doucement, l'autre garde le silence.",
+      "ja": "クッションを膝にのせて、相手に頭をのせてもらい、指先で髪をゆっくりとかして。眠くなったらそっと言って、もう一人がその静けさを抱えていて。",
+      "ko": "쿠션을 무릎에 깔고 상대가 머리를 누이게 해 줘. 손끝으로 머리카락을 천천히 빗어 주고. 졸리면 살짝 말해, 다른 사람이 그 고요를 안아 주게.",
+      "pt": "Coloque o travesseiro no colo e deixe seu parceiro apoiar a cabeça enquanto você pentelha o cabelo dele com os dedos. Quem ficar com sono diz baixinho, e o outro segura o silêncio.",
+      "zh_tw": "把抱枕墊在腿上，讓對方把頭枕上去，你用指尖梳理他的髮絲；誰睏了就輕聲說一句，另一個人接住這份安靜。"
+    }
+  },
+  {
+    "id": "pq_cushion_12",
+    "propKey": "cushion",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "抱着抱枕从背后轻轻靠近对方，让枕头先贴上他的肩，再落下你的吻；用这个顺序告诉他，你在一步步走近。",
+      "en": "Approach your partner from behind, cushion held to your chest. Let the pillow touch their shoulder first, then follow with a kiss — showing them, step by step, that you're coming closer.",
+      "es": "Acércate a tu pareja por detrás, abrazando el cojín. Deja que la almohada toque su hombro primero y síguela con un beso; dile, paso a paso, que te estás acercando.",
+      "fr": "Approchez votre partenaire par derrière, le coussin contre vous. Laissez d'abord le coussin toucher son épaule, puis suivez d'un baiser — montrez-lui, pas à pas, que vous vous rapprochez.",
+      "ja": "クッションを胸に抱えて、相手の後ろからそっと近づいて。枕が先に肩に触れて、そのあとにキスをして。その順番で、少しずつ近づいていることを伝えて。",
+      "ko": "쿠션을 가슴에 안고 상대 뒤에서 살짝 다가가. 베개가 먼저 어깨에 닿고, 그다음 입맞춤이 따라가게 해 줘. 그 순서로 한 걸음씩 가까워진다고 알려 줘.",
+      "pt": "Aproxime-se do seu parceiro por trás, com o travesseiro no peito. Deixe o travesseiro tocar o ombro dele primeiro e siga com um beijo — mostrando, passo a passo, que você está chegando mais perto.",
+      "zh_tw": "抱著抱枕從背後輕輕靠近對方，讓枕頭先貼上他的肩，再落下你的吻；用這個順序告訴他，你在一步步走近。"
+    }
+  },
+  {
+    "id": "pq_cushion_13",
+    "propKey": "cushion",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "eye_contact",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "把抱枕竖在两人中间当成一堵软墙，隔着它说三句真心话；说完一人慢慢把它放倒，让两张脸在原地相遇。",
+      "en": "Stand the cushion upright between you like a soft wall and exchange three honest sentences through it. Then slowly lower it together and let your faces meet where they already were.",
+      "es": "Pongan el cojín de pie entre los dos como un muro blando y díganse tres frases sinceras a través de él. Luego bájenlo despacio y dejen que sus caras se encuentren donde ya estaban.",
+      "fr": "Dressez le coussin entre vous comme un mur doux et échangez trois phrases sincères à travers lui. Puis abaissez-le lentement et laissez vos visages se retrouver là où ils étaient déjà.",
+      "ja": "クッションを二人の間に立てて柔らかい壁にして、その向こうと三つの正直な言葉を交わして。それからゆっくり倒して、同じ場所で顔と顔を出会わせて。",
+      "ko": "쿠션을 두 사람 사이에 세워 부드러운 벽으로 만들고, 그 너머로 진심 담은 말 세 마디를 나눠. 그다음 천천히 눕혀서, 그 자리에서 얼굴이 마주치게 해 줘.",
+      "pt": "Coloque o travesseiro em pé entre vocês como uma parede macia e troquem três frases sinceras através dele. Depois abaixem-no devagar e deixem os rostos se encontrarem onde já estavam.",
+      "zh_tw": "把抱枕豎在兩人中間當成一堵軟牆，隔著它說三句真心話；說完一人慢慢把它放倒，讓兩張臉在原地相遇。"
+    }
+  },
+  {
+    "id": "pq_cushion_14",
+    "propKey": "cushion",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "两人一起钻进抱枕堆里，只留一条缝隙透光；在昏暗里轮流讲一个只属于你们的秘密，讲到心跳加速时停一下。",
+      "en": "Crawl together into a pile of cushions, leaving only a slender crack for light. In the dimness, take turns telling a secret that belongs only to you two — pause whenever your heartbeat quickens.",
+      "es": "Métanse juntos en una pila de cojines dejando solo una rendija para la luz. En la penumbra, alternen secretos que solo sean de ustedes; hagan una pausa cuando el corazón se acelere.",
+      "fr": "Blottissez-vous dans un tas de coussins, ne laissant qu'une fente pour la lumière. Dans la pénombre, racontez à tour de rôle un secret qui n'appartient qu'à vous — marquez une pause quand votre cœur s'emballe.",
+      "ja": "クッションの山に一緒にもぐりこんで、光が差す細い隙間だけ残して。薄暗がりで、二人だけの秘密を順に話して。鼓動が速くなったら、少し止まって。",
+      "ko": "쿠션 더미 속에 함께 들어가 빛이 새는 좁은 틈만 남겨. 어둑한 속에서 둘만의 비밀을 번갈아 말해 줘. 심장이 빨라지면 잠시 멈춰 줘.",
+      "pt": "Enfujem juntos numa pilha de travesseiros, deixando só uma fenda fina para a luz. Na penumbra, contem um segredo só de vocês, um de cada vez — parem quando o coração acelerar.",
+      "zh_tw": "兩人一起鑽進抱枕堆裡，只留一條縫隙透光；在昏暗裡輪流講一個只屬於你們的祕密，講到心跳加速時停一下。"
+    }
+  },
+  {
+    "id": "pq_cushion_15",
+    "propKey": "cushion",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "让对方靠在抱枕上，你坐到他身侧，用手背沿着枕边慢慢划过，偶尔碰到他的手；用这种若即若离的距离逗他。",
+      "en": "Let your partner lean on the cushion while you sit beside them, slowly tracing the pillow's edge with the back of your hand, now and then brushing theirs. Tease them with that near-and-far distance.",
+      "es": "Tu pareja se recuesta en el cojín y tú, a su lado, recorres su borde con el dorso de la mano. Juega con una distancia que va y viene, rozando a veces la suya.",
+      "fr": "Votre partenaire s'appuie sur le coussin pendant que vous êtes à ses côtés. Effleurez le bord du dos de la main, frôlant parfois la sienne. Jouez de cette distance qui va et vient.",
+      "ja": "相手にクッションでもたれてもらい、あなたは横に座って、手の甲で枕の縁をゆっくりなぞって、ときどき相手の手に触れる。近づいたり離れたりする距離でからかって。",
+      "ko": "상대가 쿠션에 기대게 하고, 넌 옆에 앉아 손등으로 베개 가장자리를 천천히 따라가며 가끔 상대 손을 스쳐. 가까워졌다 멀어지는 그 거리로 살짝 놀려 줘.",
+      "pt": "Deixe seu parceiro encostar no travesseiro enquanto você senta ao lado, traçando devagar a borda com o dorso da mão, roçando a dele de vez em quando. Brinque com essa distância que chega e recua.",
+      "zh_tw": "讓對方靠在抱枕上，你坐到他身側，用手背沿著枕邊慢慢劃過，偶爾碰到他的手；用這種若即若離的距離逗他。"
+    }
+  },
+  {
+    "id": "pq_cushion_16",
+    "propKey": "cushion",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "用抱枕把对方轻轻拢过来，让两人一起陷进软里；额头相抵时慢慢收紧手臂，把这个拥抱压成一个完整的句号。",
+      "en": "Use the cushion to draw your partner gently closer until you both sink into the softness. Foreheads touching, tighten your arms slowly and turn the embrace into a full stop.",
+      "es": "Usa el cojín para atraer suavemente a tu pareja hasta que ambos se hundan en la suavidad. Frente contra frente, estrecha los brazos poco a poco y convierte el abrazo en un punto final.",
+      "fr": "Attirez doucement votre partenaire avec le coussin jusqu'à ce que vous vous enfonciez tous deux dans la douceur. Front contre front, resserrez lentement vos bras et faites de l'étreinte un point final.",
+      "ja": "クッションで相手をそっと引き寄せ、二人で柔らかさに沈み込んで。額を合わせて、ゆっくり腕を締めて、その抱擁を完全な終止符にして。",
+      "ko": "쿠션으로 상대를 살짝 끌어당겨 둘 다 부드러움 속에 빠지게 해 줘. 이마를 맞대고 천천히 팔을 조여, 그 포옹을 온전한 마침표로 만들어 줘.",
+      "pt": "Use o travesseiro para puxar seu parceiro suavemente até vocês dois afundarem na maciez. Testas encostadas, aperte os braços devagar e transforme o abraço num ponto final.",
+      "zh_tw": "用抱枕把對方輕輕攏過來，讓兩人一起陷進軟裡；額頭相抵時慢慢收緊手臂，把這個擁抱壓成一個完整的句號。"
+    }
+  },
+  {
+    "id": "pq_cushion_17",
+    "propKey": "cushion",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "枕着同一个抱枕躺着，关掉灯聊到深夜；把嘴贴近对方耳边说一句“明天见”，再让抱枕替你守住这个温度。",
+      "en": "Lie down with your head on the same cushion, turn off the light, and talk into the night. Whisper 'see you tomorrow' close to their ear and let the pillow keep that warmth for you.",
+      "es": "Acuéstate con la cabeza en el mismo cojín, apaga la luz y habla hasta la madrugada. Susurra «nos vemos mañana» junto a su oído y deja que la almohada guarde ese calor.",
+      "fr": "Allongez-vous la tête sur le même coussin, éteignez la lumière et parlez jusqu'au bout de la nuit. Chuchotez « à demain » près de son oreille et laissez l'oreiller garder cette chaleur.",
+      "ja": "同じクッションに頭をのけて横になり、電気を消して夜更けまで話して。耳元で「また明日」とささやいて、その温もりを枕に預けておいて。",
+      "ko": "같은 쿠션에 머리를 누이고 누워 불을 끄고 새벽까지 이야기해. 귓가에 '내일 또 보자'라고 속삭이고, 그 온기를 베개에 맡겨 둬.",
+      "pt": "Deite com a cabeça no mesmo travesseiro, apague a luz e converse até de madrugada. Sussurre 'até amanhã' perto do ouvido dele e deixe o travesseiro guardar esse calor.",
+      "zh_tw": "枕著同一個抱枕躺著，關掉燈聊到深夜；把嘴貼近對方耳邊說一句「明天見」，再讓抱枕替你守住這個溫度。"
+    }
+  },
+  {
+    "id": "pq_cushion_18",
+    "propKey": "cushion",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "让对方的头舒服地埋在抱枕里，你从侧面沿着他的发际线落下一串轻吻，每一下都停在枕头边缘；像在数花瓣。",
+      "en": "Let your partner's head settle comfortably into the cushion while you place a trail of soft kisses along their hairline from the side, each one stopping at the pillow's edge — like counting petals.",
+      "es": "Deja que la cabeza de tu pareja se hunda en el cojín y deposita una hilera de besos por su línea del cabello; cada uno se detiene en el borde, como contando pétalos.",
+      "fr": "Laissez la tête de votre partenaire s'enfoncer dans le coussin et déposez une ligne de baisers le long de ses cheveux, chacun s'arrêtant au bord — comme si vous comptiez des pétales.",
+      "ja": "相手の頭がクッションに気持ちよく沈むようにして、横から髪の生え際に沿って小さなキスを並べて。ひとつひとつ枕の縁で止めて、花びらを数えるみたいに。",
+      "ko": "상대의 머리가 쿠션에 편하게 묻히게 하고, 옆에서 머리카락 경계를 따라 살짝 키스를 이어 가. 하나하나 베개 가장자리에서 멈춰, 꽃잎을 세는 것처럼.",
+      "pt": "Deixe a cabeça do seu parceiro afundar confortavelmente no travesseiro e deposite uma fileira de beijos ao longo da linha do cabelo, cada um parando na borda — como contar pétalas.",
+      "zh_tw": "讓對方的頭舒服地埋在抱枕裡，你從側面沿著他的髮際線落下一串輕吻，每一下都停在枕頭邊緣；像在數花瓣。"
+    }
+  },
+  {
+    "id": "pq_cushion_19",
+    "propKey": "cushion",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "physical_light",
+      "playful"
+    ],
+    "texts": {
+      "zh": "把抱枕一个个盖到对方身上，只露出眼睛，再在露出的地方找一个吻；每掀开一个，就发现一处想停留的理由。",
+      "en": "Cover your partner with cushions one by one until only their eyes show, then find a kiss on whatever is still visible. Each one you lift away reveals another place you want to linger.",
+      "es": "Cubre a tu pareja con cojines uno a uno hasta que solo se vean sus ojos y busca un beso en lo que queda al descubierto. Cada uno que retires revela otro lugar donde quedarte.",
+      "fr": "Couvrez votre partenaire de coussins jusqu'à ce que seuls ses yeux restent visibles, puis trouvez un baiser sur ce qui dépasse. Chaque coussin retiré révèle un endroit où vous voulez rester.",
+      "ja": "クッションをひとつずつ相手にかぶせて、目だけを見せた状態にして、見えている場所にキスをして。ひとつめくるたび、また留まりたい場所が見つかる。",
+      "ko": "쿠션을 하나씩 상대에게 덮어 눈만 남기고, 드러난 곳에 입맞춤을 찾아 줘. 하나씩 걷어낼 때마다 머물고 싶은 곳이 또 나타나.",
+      "pt": "Cubra seu parceiro com travesseiros um a um até só os olhos aparecerem, então encontre um beijo no que ficou visível. Cada um que você tira revela outro lugar onde você quer ficar.",
+      "zh_tw": "把抱枕一個個蓋到對方身上，只露出眼睛，再在露出的地方找一個吻；每掀開一個，就發現一處想停留的理由。"
+    }
+  },
+  {
+    "id": "pq_cushion_20",
+    "propKey": "cushion",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "eye_contact",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "把抱枕抱在两人中间，约定往后再吵架也要留一个这样软的地方给对方；说完看着他的眼睛，轻轻把脸贴上去。",
+      "en": "Hold the cushion between you and promise that even after future arguments, you'll leave a soft place like this for each other. Then look into their eyes and press your cheek gently against it.",
+      "es": "Abraza el cojín entre los dos y promete que, incluso después de futuras discusiones, dejarás un lugar blando así para el otro. Luego míralo a los ojos y apoya tu mejilla suavemente.",
+      "fr": "Serrez le coussin entre vous et promettez que, même après les disputes à venir, vous laisserez une place douce comme celle-ci à l'autre. Puis regardez-le dans les yeux et appuyez votre joue dessus.",
+      "ja": "クッションを二人の間に抱えて、これから言い争っても、こんな柔らかい場所を相手に残すと約束して。それから目を見て、そっと頬を寄せて。",
+      "ko": "쿠션을 두 사람 사이에 안고, 앞으로 다툼이 있어도 이런 부드러운 자리를 상대에게 남겨 주겠다고 약속해. 그리고 눈을 보며 살짝 볼을 기대 줘.",
+      "pt": "Segure o travesseiro entre vocês e prometa que, mesmo depois de futuras discussões, você deixará um lugar macio assim para o outro. Depois olhe nos olhos dele e encoste o rosto de leve.",
+      "zh_tw": "把抱枕抱在兩人中間，約定往後再吵架也要留一個這樣軟的地方給對方；說完看著他的眼睛，輕輕把臉貼上去。"
+    }
+  }
+]

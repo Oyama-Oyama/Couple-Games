@@ -1,0 +1,404 @@
+[
+  {
+    "id": "pq_flower_01",
+    "propKey": "flower",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": [
+      "indoor",
+      "playful"
+    ],
+    "texts": {
+      "zh": "我把花藏在身后，让你闭着眼摸一摸花瓣。只凭触感，猜猜这是玫瑰、康乃馨，还是雏菊？猜对了，花就归你。",
+      "en": "I'll hide a flower behind my back and let you touch its petals with eyes closed. Guess by feel alone: rose, carnation, or daisy? Get it right and the flower is yours.",
+      "es": "Esconderé una flor a la espalda y dejaré que toques sus pétalos con los ojos cerrados. Adivina solo al tacto: ¿rosa, clavel o margarita? Si aciertas, la flor es tuya.",
+      "fr": "Je cacherai une fleur derrière moi et tu en toucheras les pétales les yeux fermés. Devine au toucher : rose, œillet ou marguerite ? Si tu trouves, la fleur est à toi.",
+      "ja": "花を背中に隠して、目を閉じたまま花びらを触らせるね。触覚だけで当てて——バラ？カーネーション？それともデイジー？当てたらあげる。",
+      "ko": "꽃을 등 뒤에 숨기고 눈 감은 채 꽃잎을 만져보게 할게. 촉감만으로 맞혀봐 — 장미, 카네이션, 데이지 중 뭐야? 맞히면 꽃은 네 거야.",
+      "pt": "Vou esconder uma flor atrás de mim e deixar você tocar as pétalas de olhos fechados. Adivinhe só pelo tato: rosa, cravo ou margarida? Se acertar, a flor é sua.",
+      "zh_tw": "我把花藏在身後，讓你閉著眼摸一摸花瓣。只憑觸感，猜猜這是玫瑰、康乃馨，還是雛菊？猜對了，花就歸你。"
+    }
+  },
+  {
+    "id": "pq_flower_02",
+    "propKey": "flower",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": [
+      "indoor",
+      "eye_contact"
+    ],
+    "texts": {
+      "zh": "我把这朵花递到你手里，握着你的手，看着你的眼睛。今天你像这朵花——你猜我说的是哪一种美？",
+      "en": "I'll place this flower in your hand, keep holding yours, and look into your eyes. Today you seem to me like this flower — can you guess which kind of beauty I mean?",
+      "es": "Te pondré esta flor en la mano, seguiré sosteniendo la tuya y miraré tus ojos. Hoy me recuerdas a esta flor: ¿adivinas qué belleza quiero decir?",
+      "fr": "Je poserai cette fleur dans ta main, je garderai la tienne et je regarderai tes yeux. Aujourd'hui, tu me fais penser à cette fleur — devines-tu quelle beauté je veux dire ?",
+      "ja": "この花を手に渡して、手を離さず目を見つめるよ。今日のあなたはこの花みたい——どんな美しさだと思う？",
+      "ko": "이 꽃을 네 손에 쥐여주고, 손을 놓지 않은 채 눈을 볼게. 오늘 네가 이 꽃 같아 — 내가 말하는 아름다움 뭔지 맞혀봐.",
+      "pt": "Vou colocar esta flor na sua mão, continuar segurando a sua e olhar nos seus olhos. Hoje você me lembra esta flor — adivinha que tipo de beleza eu quero dizer?",
+      "zh_tw": "我把這朵花遞到你手裡，握著你的手，看著你的眼睛。今天你像這朵花——你猜我說的是哪一種美？"
+    }
+  },
+  {
+    "id": "pq_flower_03",
+    "propKey": "flower",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "eye_contact"
+    ],
+    "texts": {
+      "zh": "你拿着花，给我讲讲这辈子收到的第一束花。是谁送的？你当时几岁？讲完，把花轻轻贴在心口，替那时的自己收下。",
+      "en": "Holding the flower, tell me about the first bouquet you ever received. Who gave it, and how old were you? When you finish, press it to your heart — for your younger self.",
+      "es": "Sosteniendo la flor, cuéntame el primer ramo que recibiste en tu vida. ¿Quién te lo dio y cuántos años tenías? Al terminar, pégala al pecho: recíbelo por tu yo de entonces.",
+      "fr": "En tenant la fleur, raconte-moi le premier bouquet que tu aies jamais reçu. Qui te l'a offert, et quel âge avais-tu ? À la fin, presse-le contre ton cœur — accepte-le pour ton moi d'alors.",
+      "ja": "花を持って、人生で初めてもらった花束の話をして。誰がくれた？何歳だった？話し終わったら、花を胸にそっと当てて——あ時の自分に受け取ってもらおう。",
+      "ko": "꽃을 든 채, 평생 처음 받았던 꽃다발 이야기를 해줘. 누가 줬어? 몇 살이었어? 다 말하면 꽃을 가슴에 살짝 대줘 — 그때의 너가 받는 거야.",
+      "pt": "Segurando a flor, conte o primeiro buquê que você recebeu na vida. Quem te deu e quantos anos você tinha? Ao terminar, pressione-o ao peito — aceite-o por você mesma naquele tempo.",
+      "zh_tw": "你拿著花，給我講講這輩子收到的第一束花。是誰送的？你當時幾歲？講完，把花輕輕貼在心口，替那時的自己收下。"
+    }
+  },
+  {
+    "id": "pq_flower_04",
+    "propKey": "flower",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": [
+      "indoor",
+      "playful"
+    ],
+    "texts": {
+      "zh": "我们一起数这朵花的花瓣，一片一片数到最后。数到那片时，你问我一个藏了很久的问题——我保证认真回答。",
+      "en": "Let's count this flower's petals together, one by one, until the last. When we reach it, ask me a question you've held for a long time — I promise an honest answer.",
+      "es": "Contemos juntos los pétalos de esta flor, uno por uno, hasta el último. Al llegar, pregúntame eso que has guardado tanto tiempo: te responderé con sinceridad.",
+      "fr": "Comptons ensemble les pétales de cette fleur, un à un, jusqu'au dernier. Quand on y sera, tu me poseras une question que tu gardes depuis longtemps — je te répondrai honnêtement.",
+      "ja": "この花びらを一緒に一枚ずつ数えて、最後の一枚まで行こう。そこで、ずっとしまってた質問をしてね——ちゃんと答えるから。",
+      "ko": "이 꽃잎을 같이 하나씩 세어서 마지막 장까지 가자. 거기서 오래 간직해 둔 질문을 해줘 — 성실하게 대답할게.",
+      "pt": "Vamos contar as pétalas desta flor juntos, uma a uma, até a última. Quando chegarmos lá, pergunte o que você guarda há tanto tempo — prometo responder com sinceridade.",
+      "zh_tw": "我們一起數這朵花的花瓣，一片一片數到最後。數到那片時，你問我一個藏了很久的問題——我保證認真回答。"
+    }
+  },
+  {
+    "id": "pq_flower_05",
+    "propKey": "flower",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "eye_contact"
+    ],
+    "texts": {
+      "zh": "我举两样东西让你选：一朵完美的花，还是一把野花。拿着选中的，告诉我为什么——答案没有对错，听听你的理由。",
+      "en": "I'll hold up two choices: one perfect flower, or a whole armful of wildflowers. Take the one you choose and tell me why — there's no wrong answer; I just want to hear your reason.",
+      "es": "Te mostraré dos opciones: una flor perfecta o un montón de flores silvestres. Toma la que elijas y dime por qué: no hay respuesta errónea, solo quiero oírte.",
+      "fr": "Je te présenterai deux choix : une fleur parfaite ou un gros bouquet des champs. Prends celle que tu choisis et dis-moi pourquoi — pas de mauvaise réponse, je veux juste t'écouter.",
+      "ja": "二つを見せて選んでもらうよ。完璧な一輪か、野花の一大束か。選んだほうを持って理由を話して——正解はないから、ただあなたの考えが聞きたい。",
+      "ko": "두 가지를 보여줄게. 완벽한 한 송이 아니면 들꽃 한 아름. 골라서 이유를 말해줘 — 정답은 없어, 그저 네 생각이 듣고 싶어.",
+      "pt": "Vou mostrar duas escolhas: uma flor perfeita ou um braço de flores silvestres. Pegue a que escolher e diga por quê — não há resposta errada, quero só ouvir você.",
+      "zh_tw": "我舉兩樣東西讓你選：一朵完美的花，還是一把野花。拿著選中的，告訴我為什麼——答案沒有對錯，聽聽你的理由。"
+    }
+  },
+  {
+    "id": "pq_flower_06",
+    "propKey": "flower",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "我用一片花瓣，从你的耳垂轻轻擦到锁骨。告诉我，这一下像什么——像羽毛，像呼吸，还是像一句话没说完？",
+      "en": "With a single petal, I'll brush from your earlobe down to your collarbone. Tell me what it feels like — a feather, a breath, or a sentence left unfinished?",
+      "es": "Con un solo pétalo, te rozaré desde el lóbulo de la oreja hasta la clavícula. Dime qué se siente: ¿una pluma, un suspiro o una frase sin terminar?",
+      "fr": "Avec un seul pétale, j'effleurerai de ton lobe d'oreille à ta clavicule. Dis-moi ce que ça fait : une plume, un souffle, ou une phrase inachevée ?",
+      "ja": "花びら一枚で、耳たぶから鎖骨までそっと撫でるよ。この感じ、何みたい？羽？息？それとも言いかけた言葉？",
+      "ko": "꽃잎 하나로 귓불에서 쇄골까지 살짝 스쳐줄게. 이게 뭐 같아? 깃털, 숨결, 아니면 채 못 끝낸 말?",
+      "pt": "Com uma única pétala, vou roçar da sua orelha até a clavícula. Diga o que parece — uma pena, um suspiro ou uma frase pela metade?",
+      "zh_tw": "我用一片花瓣，從你的耳垂輕輕擦到鎖骨。告訴我，這一下像什麼——像羽毛，像呼吸，還是像一句話沒說完？"
+    }
+  },
+  {
+    "id": "pq_flower_07",
+    "propKey": "flower",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "playful"
+    ],
+    "texts": {
+      "zh": "把花凑到你鼻尖，闭上眼，深深吸一口气。这个香味把你带到了哪里？是某个夏天，还是某个人的院子？说给我听。",
+      "en": "Bring the flower to your nose, close your eyes, and breathe in deeply. Where does this scent carry you — a certain summer, or someone's garden? Tell me about it.",
+      "es": "Acerca la flor a tu nariz, cierra los ojos y respira hondo. ¿A dónde te lleva este aroma: a un verano, al jardín de alguien? Cuéntamelo.",
+      "fr": "Approche la fleur de ton nez, ferme les yeux et respire à plein. Où ce parfum t'emmène-t-il — un été, le jardin de quelqu'un ? Raconte-le-moi.",
+      "ja": "花を鼻に近づけて、目を閉じて深呼吸して。この香りはどこへ連れてってくれる？ある夏？誰かの庭？話してね。",
+      "ko": "꽃을 코에 가져다대고 눈 감고 깊게 숨 들이마셔. 이 향기가 어디로 데려가? 어떤 여름, 누군가의 정원? 들려줘.",
+      "pt": "Chegue a flor ao nariz, feche os olhos e respire fundo. Onde esse cheiro te leva — a um verão, ao jardim de alguém? Me conte.",
+      "zh_tw": "把花湊到你鼻尖，閉上眼，深深吸一口氣。這個香味把你帶到了哪裡？是某個夏天，還是某個人的院子？說給我聽。"
+    }
+  },
+  {
+    "id": "pq_flower_08",
+    "propKey": "flower",
+    "tier": 2,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "我用花茎在你掌心慢慢写，你闭着眼猜我写的是哪个字。写完了把花递给你，让你亲自摸一遍茎上的小刺。",
+      "en": "I'll write slowly on your palm with the flower's stem, and you guess the character with eyes closed. When I'm done, I'll hand you the flower so you can feel the little thorns yourself.",
+      "es": "Escribiré despacio en tu palma con el tallo de la flor y tú adivinarás la letra con los ojos cerrados. Al terminar, te daré la flor para que toques las espinitas del tallo.",
+      "fr": "J'écrirai lentement dans ta paume avec la tige de la fleur et tu devineras la lettre les yeux fermés. Ensuite, je te donnerai la fleur pour que tu sentes les petites épines.",
+      "ja": "花の茎で手のひらにゆっくり書くから、目を閉じて何の字か当ててね。書き終わったら花を渡すから、茎の小さなとげを自分で触ってみて。",
+      "ko": "꽃줄기로 손바닥에 천천히 써줄게, 눈 감고 무슨 글자인지 맞혀봐. 다 쓰면 꽃을 네게 줄게 — 줄기의 작은 가시를 직접 만져봐.",
+      "pt": "Vou escrever devagar na sua palma com o caule da flor, e você adivinha a letra de olhos fechados. Depois entrego a flor para você sentir os espinhos pequenos.",
+      "zh_tw": "我用花莖在你掌心慢慢寫，你閉著眼猜我寫的是哪個字。寫完了把花遞給你，讓你親自摸一遍莖上的小刺。"
+    }
+  },
+  {
+    "id": "pq_flower_09",
+    "propKey": "flower",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "playful"
+    ],
+    "texts": {
+      "zh": "我们各摘一片花瓣，比一比谁的边缘更柔。输的人要把自己的花瓣放在对方耳边，轻轻说一句赞美。",
+      "en": "We each pluck a petal and compare whose edge is softer. Whoever loses places their petal by the other's ear and whispers a compliment.",
+      "es": "Cada uno arranca un pétalo y comparamos cuál tiene el borde más suave. Quien pierde pone su pétalo junto a la oreja del otro y le susurra un halago.",
+      "fr": "On cueille chacun un pétale et on compare celui dont le bord est le plus doux. Le perdant pose son pétale près de l'oreille de l'autre et lui chuchote un compliment.",
+      "ja": "花びらを一枚ずつ取って、どっちの縁がやわらかいか比べよう。負けた人は自分の花びらを相手の耳元に置いて、褒め言葉を囁くね。",
+      "ko": "꽃잎을 하나씩 따서 누구 것 가장자리가 더 부드러운지 겨루자. 진 사람은 자기 꽃잎을 상대 귓가에 놓고 칭찬 한마디 속삭여줘.",
+      "pt": "Cada um colhe uma pétala e comparamos qual tem a borda mais macia. Quem perder coloca sua pétala perto da orelha do outro e sussurra um elogio.",
+      "zh_tw": "我們各摘一片花瓣，比一比誰的邊緣更柔。輸的人要把自己的花瓣放在對方耳邊，輕輕說一句讚美。"
+    }
+  },
+  {
+    "id": "pq_flower_10",
+    "propKey": "flower",
+    "tier": 2,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "playful"
+    ],
+    "texts": {
+      "zh": "花各有话要说。你挑一朵，想着送我的意思，让我猜是“想念”还是“勇气”。猜错了，告诉我真正的原因。",
+      "en": "Flowers speak different things. Pick one and think of a message you'd give me; let me guess whether it means “missing you” or “courage.” If I'm wrong, you tell me the real reason.",
+      "es": "Las flores dicen cosas distintas. Elige una y piensa en un mensaje para mí: adivina si significa «te extraño» o «coraje». Si fallo, tú me dices la verdadera razón.",
+      "fr": "Les fleurs disent des choses différentes. Choisis-en une, pense à ton message ; devine : « tu me manques » ou « courage » ? Si je me trompe, dis-moi la vraie raison.",
+      "ja": "花はそれぞれ違う言葉を持ってる。ひとつ選んで、私への気持ちを込めて——「会いたい」か「勇気」か当ててみるね。外れたら本当の理由を教えて。",
+      "ko": "꽃마다 다른 말을 해. 하나 골라 나에게 전할 마음을 담아 — '보고 싶다'인지 '용기'인지 내가 맞혀볼게. 틀리면 진짜 이유를 말해줘.",
+      "pt": "Cada flor diz uma coisa diferente. Escolha uma e pense numa mensagem para mim; deixe eu adivinhar se significa “saudade” ou “coragem”. Se eu errar, você me diz o verdadeiro motivo.",
+      "zh_tw": "花各有話要說。你挑一朵，想著送我的意思，讓我猜是「想念」還是「勇氣」。猜錯了，告訴我真正的原因。"
+    }
+  },
+  {
+    "id": "pq_flower_11",
+    "propKey": "flower",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "我把一片花瓣含在唇间，然后吻你。花瓣会落在你唇上——不用急着拿掉，让它停一会儿，就像我还没说完的话。",
+      "en": "I'll hold a petal between my lips, then kiss you. It will land on your lips — don't rush to remove it; let it rest a while, like something I haven't finished saying.",
+      "es": "Tendré un pétalo entre los labios y luego te besaré. Caerá sobre tus labios: no te apresures a quitarlo, déjalo un rato, como algo que aún no termino de decir.",
+      "fr": "Je garderai un pétale entre mes lèvres, puis je t'embrasserai. Il restera sur tes lèvres — ne te presse pas de l'enlever, laisse-le un instant, comme un mot que je n'ai pas fini de dire.",
+      "ja": "花びらを唇に挟んで、キスするよ。花びらはあなたの唇に残る——急いで取らずに、少し置いておいて。言いかけの言葉みたいにね。",
+      "ko": "꽃잎을 입술 사이에 물고 키스할게. 꽃잎이 네 입술에 남을 거야 — 서둘러 떼지 말고 조금 두자. 다 못 한 말처럼.",
+      "pt": "Vou segurar uma pétala entre os lábios e depois beijar você. Ela ficará nos seus lábios — não se apresse em tirar; deixe um pouco, como algo que ainda não terminei de dizer.",
+      "zh_tw": "我把一片花瓣含在唇間，然後吻你。花瓣會落在你唇上——不用急著拿掉，讓它停一會兒，就像我還沒說完的話。"
+    }
+  },
+  {
+    "id": "pq_flower_12",
+    "propKey": "flower",
+    "tier": 3,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "blindfold",
+      "playful"
+    ],
+    "texts": {
+      "zh": "我用丝帕松松蒙住你的眼（随时可摘）。花瓣在你皮肤上点一下——手心、脸颊还是锁骨？猜对了，我就多停一会儿。",
+      "en": "I'll cover your eyes loosely with a scarf — remove it anytime. A petal will touch your skin once: palm, cheek, or collarbone? Guess right and I'll linger there a little longer.",
+      "es": "Te cubriré los ojos con un pañuelo sin apretar (quítalo cuando quieras). Un pétalo tocará tu piel una vez: ¿palma, mejilla o clavícula? Si aciertas, me quedo un poco más.",
+      "fr": "Je te banderai les yeux avec un foulard sans serrer — enlève-le quand tu veux. Un pétale touchera ta peau une fois : paume, joue ou clavicule ? Si tu devines, je m'attarderai un peu.",
+      "ja": "スカーフで目をゆるく覆うね（いつでも外していいよ）。花びらが肌に一度だけ触れる——手のひら、頬、鎖骨？当てたら、そこにもう少し留まるね。",
+      "ko": "스카프로 눈을 헐렁하게 가려줄게 (언제든 빼도 돼). 꽃잎이 피부에 한 번 닿을 거야 — 손바닥, 볼, 쇄골? 맞히면 그곳에 조금 더 있을게.",
+      "pt": "Vou cobrir seus olhos com um lenço frouxamente (tire quando quiser). Uma pétala tocará sua pele uma vez: palma, bochecha ou clavícula? Se acertar, ficarei um pouco mais ali.",
+      "zh_tw": "我用絲帕鬆鬆矇住你的眼（隨時可摘）。花瓣在你皮膚上點一下——手心、臉頰還是鎖骨？猜對了，我就多停一會兒。"
+    }
+  },
+  {
+    "id": "pq_flower_13",
+    "propKey": "flower",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "我握着你的手，用花茎从手腕沿掌纹画到指尖。画到尽头，低头吻一下那个终点，像给承诺盖章。",
+      "en": "Holding your hand, I'll trace the stem from your wrist along your palm lines to the fingertip. At the end, I'll bow and kiss that spot — like sealing a small promise.",
+      "es": "Sosteniendo tu mano, recorreré el tallo desde tu muñeca por las líneas de tu palma hasta la yema. Al final, me inclinaré y besaré ese punto, como sellando una pequeña promesa.",
+      "fr": "En tenant ta main, je suivrai la tige du poignet aux lignes de ta paume jusqu'au bout du doigt. À la fin, je pencherai et embrasserai cet endroit — comme sceller une promesse.",
+      "ja": "手を握って、手首から手相に沿って花の茎を指先までなぞるよ。最後にその場所にキスをして——小さな約束に印をつけるみたいに。",
+      "ko": "네 손을 잡고 손목에서 손금을 따라 꽃줄기를 손끝까지 그릴게. 끝에서 그 자리에 키스할게 — 작은 약속에 도장을 찍는 것처럼.",
+      "pt": "Segurando sua mão, vou traçar o caule do pulso pelas linhas da palma até a ponta do dedo. No fim, vou me inclinar e beijar esse ponto — como selar uma pequena promessa.",
+      "zh_tw": "我握著你的手，用花莖從手腕沿掌紋畫到指尖。畫到盡頭，低頭吻一下那個終點，像給承諾蓋章。"
+    }
+  },
+  {
+    "id": "pq_flower_14",
+    "propKey": "flower",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "我把小花别在你耳后，动作很慢，让你有时间拒绝——摇头我就停。别好了，凑近看看，顺便吻一下花瓣旁的皮肤。",
+      "en": "I'll tuck a small flower behind your ear, slowly enough that you can refuse — shake your head and I'll stop. Then I'll lean in and kiss the skin beside the petals.",
+      "es": "Te colocaré una flor pequeña detrás de la oreja, despacio para que puedas negarte: si niegas con la cabeza, paro. Ya puesta, me acercaré a mirar y besaré la piel junto a los pétalos.",
+      "fr": "Je glisserai une fleur derrière ton oreille, assez lentement pour que tu refuses — secoue la tête et j'arrête. Puis je me pencherai et embrasserai la peau près des pétales.",
+      "ja": "小さな花を耳の後ろにそっと挿すね。ゆっくりだから、嫌なら首を振って——すぐ止めるよ。挿したら、覗き込んで、花びらの横の肌にキスをする。",
+      "ko": "작은 꽃을 귀 뒤에 살짝 꽂아줄게. 천천히 할 테니 싫으면 고개를 저어 — 바로 멈출게. 꽂으면 가까이 들여다보고 꽃잎 옆 피부에 키스할게.",
+      "pt": "Vou prender uma flor pequena atrás da sua orelha, devagar o suficiente para você recusar — balance a cabeça e eu paro. Depois, chegarei para olhar e beijarei a pele ao lado das pétalas.",
+      "zh_tw": "我把小花別在你耳後，動作很慢，讓你有時間拒絕——搖頭我就停。別好了，湊近看看，順便吻一下花瓣旁的皮膚。"
+    }
+  },
+  {
+    "id": "pq_flower_15",
+    "propKey": "flower",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "我把花瓣一片片排成一条线，从你的手背排到手肘。然后顺着这条线，一路轻吻过去——每片花瓣都对应一个吻。",
+      "en": "I'll lay petals in a line from the back of your hand to your elbow, then follow that line with light kisses — one kiss for every petal.",
+      "es": "Alinearé pétalos desde el dorso de tu mano hasta el codo y seguiré la línea con besos ligeros: un beso por cada pétalo.",
+      "fr": "Je disposerai des pétales en ligne du dos de ta main jusqu'au coude, puis je suivrai cette ligne de baisers légers — un baiser pour chaque pétale.",
+      "ja": "手の甲からひじまで花びらを一列に並べて、その線に沿って軽いキスを重ねていくよ。花びら一枚にキスひとつ。",
+      "ko": "손등에서 팔꿈치까지 꽃잎을 일렬로 놓고, 그 선을 따라 가벼운 키스를 쌓아줄게. 꽃잎 하나마다 키스 하나씩.",
+      "pt": "Vou alinhar pétalas do dorso da sua mão até o cotovelo e seguir a linha com beijos leves — um beijo para cada pétala.",
+      "zh_tw": "我把花瓣一片片排成一條線，從你的手背排到手肘。然後順著這條線，一路輕吻過去——每片花瓣都對應一個吻。"
+    }
+  },
+  {
+    "id": "pq_flower_16",
+    "propKey": "flower",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "eye_contact"
+    ],
+    "texts": {
+      "zh": "我把整束花抱在我们之间，让你靠过来。花瓣扫过肩膀时，我在你耳边说一句只属于此刻的话——花会谢，这句不会。",
+      "en": "I'll hold the whole bouquet between us and let you lean in. As the petals brush your shoulder, I'll whisper something that belongs only to this moment — flowers fade, but this won't.",
+      "es": "Tendré el ramo entero entre los dos y dejaré que te acerques. Cuando los pétalos rocen tu hombro, te susurraré algo que solo pertenece a este instante: las flores se marchitan, esto no.",
+      "fr": "Je tiendrai le bouquet entier entre nous et tu pourras te pencher. Quand les pétales effleureront ton épaule, je te chuchoterai quelque chose qui n'appartient qu'à cet instant — les fleurs fanent, pas ces mots.",
+      "ja": "花束を二人の間に抱えて、あなたも寄り添って。花びらが肩を撫でるとき、今この瞬間だけの言葉を囁くよ。花は枯れても、この言葉は残る。",
+      "ko": "꽃다발을 우리 사이에 안고 네가 기대게 할게. 꽃잎이 어깨를 스칠 때, 지금 이 순간만의 말을 속삭일게 — 꽃은 지지만 이 말은 남아.",
+      "pt": "Vou segurar o buquê inteiro entre nós e deixar você se encostar. Quando as pétalas roçarem seu ombro, sussurrarei algo que só pertence a este instante — as flores murcham, isto não.",
+      "zh_tw": "我把整束花抱在我們之間，讓你靠過來。花瓣掃過肩膀時，我在你耳邊說一句只屬於此刻的話——花會謝，這句不會。"
+    }
+  },
+  {
+    "id": "pq_flower_17",
+    "propKey": "flower",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "blindfold",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "我再用花瓣松松蒙住你的眼（随时可摘）。从手背到脖颈，用花一下下点过去——最后一下换成吻。你猜得到是哪下吗？",
+      "en": "I'll cover your eyes loosely with petals again — remove them anytime. From your hand to your neck, I'll dot you with the flower — the last touch becomes a kiss. Can you tell which?",
+      "es": "Volveré a cubrirte los ojos con pétalos sin apretar (quítalos cuando quieras). De la mano al cuello, te iré tocando con la flor, toque por toque; el último será un beso. ¿Lo notas?",
+      "fr": "Je te banderai les yeux avec des pétales sans serrer — enlève-les quand tu veux. De la main au cou, je te toucherai avec la fleur ; le dernier sera un baiser. Le sens-tu ?",
+      "ja": "花びらで目をゆるく覆うね（いつでも外していいよ）。手から首まで、花でひとつずつ点していく——最後のひとつはキスになる。どれだかわかる？",
+      "ko": "꽃잎으로 눈을 헐렁하게 가려줄게 (언제든 빼도 돼). 손에서 목까지 꽃으로 하나씩 찍어줄게 — 마지막 하나는 키스가 돼. 어느 걸 알아챌 수 있어?",
+      "pt": "Vou cobrir seus olhos com pétalas frouxamente (tire quando quiser). Da mão ao pescoço, vou tocando você com a flor, toque por toque — o último vira um beijo. Você percebe qual?",
+      "zh_tw": "我再用花瓣鬆鬆矇住你的眼（隨時可摘）。從手背到脖頸，用花一下下點過去——最後一下換成吻。你猜得到是哪下嗎？"
+    }
+  },
+  {
+    "id": "pq_flower_18",
+    "propKey": "flower",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "我把花瓣放在你的锁骨上，随着呼吸轻轻起伏。每次落下，我就吻掉它——再放一片，直到你叫出我的名字。",
+      "en": "I'll place a petal on your collarbone; it rises and falls with your breath. Each time it settles, I'll kiss it away — and place another, until you say my name.",
+      "es": "Pondré un pétalo en tu clavícula; sube y baja con tu respiración. Cada vez que se asienta, lo beso para quitarlo, y pongo otro, hasta que digas mi nombre.",
+      "fr": "Je poserai un pétale sur ta clavicule ; il monte et descend avec ton souffle. À chaque pose, je l'embrasse pour l'enlever, puis j'en remets un — jusqu'à ce que tu dises mon prénom.",
+      "ja": "鎖骨に花びらを一枚置くよ。息に合わせて上下する。落ち着くたびにキスで取り除いて、また置く——あなたが私の名前を呼ぶまでね。",
+      "ko": "쇄골에 꽃잎 하나를 올려줄게. 숨을 따라 오르내려. 가라앉을 때마다 키스로 없애고 또 올려 — 네가 내 이름을 부를 때까지.",
+      "pt": "Vou colocar uma pétala na sua clavícula; ela sobe e desce com sua respiração. Cada vez que assenta, beijo para tirar e coloco outra — até você dizer meu nome.",
+      "zh_tw": "我把花瓣放在你的鎖骨上，隨著呼吸輕輕起伏。每次落下，我就吻掉它——再放一片，直到你叫出我的名字。"
+    }
+  },
+  {
+    "id": "pq_flower_19",
+    "propKey": "flower",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "eye_contact"
+    ],
+    "texts": {
+      "zh": "我们各握住花茎一端，手挨得很近。我把另一只手覆上去，和你握着，说出从没讲过的愿望——花茎微微发烫。",
+      "en": "We each hold an end of the stem, our hands close. I'll lay my other hand over yours and slowly speak a wish I've never told — the stem warms slightly in our hands.",
+      "es": "Cada uno sostiene un extremo del tallo, con las manos juntas. Pondré mi otra mano sobre la tuya y diré despacio un deseo nunca contado: el tallo se calienta en nuestras manos.",
+      "fr": "On tient chacun un bout de la tige, nos mains sont proches. Je poserai mon autre main sur la tienne et dirai lentement un vœu jamais raconté — la tige tiédit dans nos mains.",
+      "ja": "茎の端をひとつずつ握って、手を寄せ合う。もう片方の手をあなたの上に重ねて、一緒に握って、今まで言わなかった願いをゆっくり話す——茎が手の中で少し温かくなる。",
+      "ko": "줄기 끝을 하나씩 잡고 손을 바짝 붙여. 다른 손을 네 손 위에 포개어 함께 쥐고, 지금까지 말 안 한 소원을 천천히 말할게 — 줄기가 손안에서 조금 따뜻해져.",
+      "pt": "Cada um segura uma ponta do caule, com as mãos próximas. Vou colocar minha outra mão sobre a sua e dizer devagar um desejo nunca contado — o caule esquenta em nossas mãos.",
+      "zh_tw": "我們各握住花莖一端，手挨得很近。我把另一隻手覆上去，和你握著，說出從沒講過的願望——花莖微微發燙。"
+    }
+  },
+  {
+    "id": "pq_flower_20",
+    "propKey": "flower",
+    "tier": 4,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "eye_contact"
+    ],
+    "texts": {
+      "zh": "最后，我用双手把这朵花正式送给你，然后吻你。吻完，把花放在你心口，掌心轻压——今晚，它替我留在你身边。",
+      "en": "Finally, I'll give you this flower with both hands, then kiss you. Afterward, I'll lay it on your heart and press my palm — tonight, it stays with you in my place.",
+      "es": "Al final, te regalaré esta flor con las dos manos y luego te beso. Después, la pondré sobre tu corazón y apretaré: esta noche se queda contigo en mi lugar.",
+      "fr": "Enfin, je te donnerai cette fleur de mes deux mains, puis je t'embrasserai. Ensuite, je la poserai sur ton cœur et presserai ma paume — ce soir, elle reste avec toi à ma place.",
+      "ja": "最後に、この花をきちんと贈るよ。両手で渡して、キスする。終わったら胸に置いて、手のひらでそっと押さえる——今夜は、私の代わりにあなたのそばにいてね。",
+      "ko": "마지막으로 이 꽃을 제대로 선물할게. 두 손으로 건네고 키스해. 끝나면 가슴에 놓고 손바닥으로 살짝 눌러줄게 — 오늘 밤은 내 대신 네 곁에 있어.",
+      "pt": "Por fim, vou te dar esta flor com as duas mãos e beijar você. Depois, vou colocá-la sobre seu coração e pressionar a palma — hoje, ela fica com você no meu lugar.",
+      "zh_tw": "最後，我用雙手把這朵花正式送給你，然後吻你。吻完，把花放在你心口，掌心輕壓——今晚，它替我留在你身邊。"
+    }
+  }
+]

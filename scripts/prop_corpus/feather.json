@@ -1,0 +1,342 @@
+[
+  {
+    "id": "pq_feather_01",
+    "propKey": "feather",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "把羽毛在彼此指尖轻轻传递，闭眼感受它扫过皮肤的触感，用一个词形容这种轻，再说说像什么。",
+      "en": "Pass the feather lightly between your fingertips, close your eyes and feel how it sweeps the skin; name the softness in one word, then say what it reminds you of.",
+      "es": "Pasen la pluma suavemente entre sus dedos, cierren los ojos y sientan cómo roza la piel; nombren esa suavidad con una palabra y digan qué les recuerda.",
+      "fr": "Faites passer la plume entre vos doigts, fermez les yeux et sentez comme elle effleure la peau; nommez cette douceur d'un mot, puis dites ce qu'elle vous rappelle.",
+      "ja": "羽根を指先で優しく渡し合い、目を閉じて肌を撫でる感触を感じてみて。その柔らかさを一言で表し、何に似ているか話して。",
+      "ko": "깃털을 손끝으로 조심스레 주고받으며 눈을 감고 피부를 스치는 느낌을 만져 보세요. 그 부드러움을 한 단어로 표현하고 떠오르는 것을 말해 보세요.",
+      "pt": "Passem a pena levemente entre os dedos, fechem os olhos e sintam como ela roça a pele; digam essa suavidade numa palavra e contem o que ela lembra.",
+      "zh_tw": "把羽毛在彼此指尖輕輕傳遞，閉眼感受它掃過皮膚的觸感，用一個詞形容這種輕，再說說像什麼。"
+    }
+  },
+  {
+    "id": "pq_feather_02",
+    "propKey": "feather",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": ["indoor", "playful", "eye_contact"],
+    "texts": {
+      "zh": "一起把羽毛吹向空中，想办法让它多停留几秒，过程中看着对方的眼睛，看谁先把羽毛稳稳接住。",
+      "en": "Blow the feather into the air together and try to keep it floating a few extra seconds while meeting each other's eyes; see who catches it first.",
+      "es": "Soplen juntos la pluma hacia arriba y procuren que flote unos segundos más mientras se miran a los ojos; vean quién la atrapa primero.",
+      "fr": "Soufflez ensemble la plume en l'air et essayez de la maintenir quelques secondes de plus en vous regardant dans les yeux; voyez qui l'attrape en premier.",
+      "ja": "一緒に羽根を吹き上げ、目を見つめ合いながら少しでも長く空中に留めてみて。先に羽根を上手に受け止めた人の勝ち。",
+      "ko": "함께 깃털을 위로 불어 눈을 맞추면서 몇 초라도 더 오래 떠 있게 해 보세요. 먼저 깃털을 잘 잡는 사람이 이겨요.",
+      "pt": "Soprem a pena para o alto juntos e tentem mantê-la flutuando mais alguns segundos enquanto se olham nos olhos; vejam quem a pega primeiro.",
+      "zh_tw": "一起把羽毛吹向空中，想辦法讓它多停留幾秒，過程中看著對方的眼睛，看誰先把羽毛穩穩接住。"
+    }
+  },
+  {
+    "id": "pq_feather_03",
+    "propKey": "feather",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": ["indoor", "playful"],
+    "texts": {
+      "zh": "轮流讲一个和羽毛有关的小故事，可以是一只鸟、一顶帽子或某个柔软的瞬间，讲完让对方猜哪部分最打动你。",
+      "en": "Take turns telling a little story connected to a feather, a bird, a hat, or a soft moment; then let your partner guess which part moved you most.",
+      "es": "Por turnos, cuenten una historieta ligada a una pluma: un pájaro, un sombrero o un instante suave; luego dejen que el otro adivine qué parte les conmovió más.",
+      "fr": "À tour de rôle, racontez une petite histoire liée à une plume : un oiseau, un chapeau ou un moment doux ; puis laissez l'autre deviner quelle partie vous a le plus ému.",
+      "ja": "羽根にまつわる小さな話を交代でして。鳥でも帽子でも、柔らかい瞬間でもいい。話したあと、どの部分が一番心に響いたか相手に当ててもらって。",
+      "ko": "깃털과 관련된 작은 이야기를 번갈아 해 보세요. 새일 수도, 모자일 수도, 부드러운 순간일 수도 있어요. 다 말하면 어느 부분이 가장 마음에 남았는지 상대가 맞혀 보게 하세요.",
+      "pt": "Contem, um por vez, uma historinha ligada à pena: um pássaro, um chapéu ou um momento suave; depois deixem o outro adivinhar qual parte mais os emocionou.",
+      "zh_tw": "輪流講一個和羽毛有關的小故事，可以是一隻鳥、一頂帽子或某個柔軟的瞬間，講完讓對方猜哪部分最打動你。"
+    }
+  },
+  {
+    "id": "pq_feather_04",
+    "propKey": "feather",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": ["indoor", "playful"],
+    "texts": {
+      "zh": "看着手里的羽毛，各自说出它让你想到的一个画面，比如云朵、羽毛笔或轻风，再看看两人的答案有什么不同。",
+      "en": "Look at the feather in your hand and each name one image it brings to mind, a cloud, a quill, a breeze; then see how your two answers differ.",
+      "es": "Miren la pluma que tienen en la mano y nombren cada uno una imagen que les evoque: una nube, una pluma de escribir, una brisa; luego vean cómo difieren.",
+      "fr": "Regardez la plume dans votre main et nommez chacun une image qu'elle évoque : un nuage, une plume d'oie, une brise ; puis voyez en quoi vos réponses diffèrent.",
+      "ja": "手の中の羽根を見て、それぞれが思い浮かべる場面を一つ言ってみて。雲でも羽ペンでもそよ風でも。それから二人の答えの違いを見てみて。",
+      "ko": "손에 든 깃털을 보며 각자 떠오르는 이미지 하나를 말해 보세요. 구름일 수도, 깃펜일 수도, 산들바람일 수도 있어요. 그다음 두 사람의 답이 어떻게 다른지 보세요.",
+      "pt": "Olhem a pena na mão e digam, cada um, uma imagem que ela evoca: uma nuvem, uma pena de escrever, uma brisa; depois vejam como as respostas diferem.",
+      "zh_tw": "看著手裡的羽毛，各自說出它讓你想到的一個畫面，例如雲朵、羽毛筆或微風，再看看兩人的答案有什麼不同。"
+    }
+  },
+  {
+    "id": "pq_feather_05",
+    "propKey": "feather",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": ["indoor", "playful"],
+    "texts": {
+      "zh": "两人同时松开羽毛看它缓缓飘落，谁先猜中它会落在桌子的哪个位置就获胜，再换由对方来抛。",
+      "en": "Both release the feather at once and watch it drift down; whoever guesses first where on the table it will land wins, then let the other throw it.",
+      "es": "Suelten la pluma a la vez y mírenla caer; quien adivine primero en qué punto de la mesa caerá gana, y luego deja que el otro la lance.",
+      "fr": "Relâchez la plume en même temps et regardez-la descendre; celui qui devine en premier où elle atterrira sur la table gagne, puis laissez l'autre la lancer.",
+      "ja": "二人で同時に羽根を離して、ゆっくり落ちるのを見て。テーブルのどこに着くか先に当てた人が勝ち。それから相手が投げてみて。",
+      "ko": "둘이 동시에 깃털을 놓아 천천히 떨어지는 모습을 보세요. 탁자 어디에 떨어질지 먼저 맞힌 사람이 이기고, 그다음 상대가 던져 보게 하세요.",
+      "pt": "Soltem a pena ao mesmo tempo e vejam-na descer; quem adivinhar primeiro onde ela vai cair na mesa ganha, e depois deixem o outro jogá-la.",
+      "zh_tw": "兩人同時鬆開羽毛看它緩緩飄落，誰先猜中它會落在桌子的哪個位置就獲勝，再換由對方來拋。"
+    }
+  },
+  {
+    "id": "pq_feather_06",
+    "propKey": "feather",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": ["indoor", "blindfold", "physical_light"],
+    "texts": {
+      "zh": "蒙住眼睛，让对方用羽毛在你手背、手腕或指缝轻轻扫过，你猜扫过的是哪里，猜中后交换角色。",
+      "en": "Blindfolded, have your partner sweep the feather lightly over your hand, wrist or between your fingers; guess where it passed, then swap roles.",
+      "es": "Con los ojos vendados, tu pareja pasa la pluma suavemente por tu mano, muñeca o entre los dedos; adivina dónde pasó y luego cambien.",
+      "fr": "Yeux bandés, faites passer la plume par votre partenaire sur votre main, votre poignet ou entre vos doigts; devinez où elle est passée, puis échangez.",
+      "ja": "目隠しをして、相手が手の甲、手首、指の間を羽根でそっと掃いて。どこを通ったか当ててみて。当てたら役割を交代。",
+      "ko": "눈을 가린 채 연인이 깃털로 손등, 손목, 손가락 사이를 살짝 쓸게 하세요. 어디를 지나갔는지 맞히고, 그다음 역할을 바꿔 보세요.",
+      "pt": "De olhos vendados, peça ao parceiro para passar a pena levemente na sua mão, no pulso ou entre os dedos; adivinhe onde ela passou e depois troquem.",
+      "zh_tw": "矇住眼睛，讓對方用羽毛在你手背、手腕或指縫輕輕掃過，你猜掃過的是哪裡，猜中後交換角色。"
+    }
+  },
+  {
+    "id": "pq_feather_07",
+    "propKey": "feather",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": ["indoor", "blindfold", "physical_light"],
+    "texts": {
+      "zh": "闭上眼，让对方用羽毛在你掌心画一条线，从手心往手腕或从手腕往手心，你猜方向对不对，再换你来画。",
+      "en": "Close your eyes while your partner draws a feather line across your palm, either toward your wrist or toward your fingers; guess the direction, then take turns drawing.",
+      "es": "Cierra los ojos mientras tu pareja traza con la pluma una línea en tu palma, hacia la muñeca o hacia los dedos; adivina la dirección y luego intercambien.",
+      "fr": "Fermez les yeux pendant que votre partenaire trace une ligne de plume dans votre paume, vers le poignet ou vers les doigts; devinez la direction, puis échangez.",
+      "ja": "目を閉じて、相手が手のひらに羽根で線を引いて。手首に向かうか指先に向かうか、方向を当ててみて。それから交代で描いて。",
+      "ko": "눈을 감고 연인이 깃털로 손바닥에 선을 그려 주세요. 손목 쪽인지 손가락 쪽인지 방향을 맞히고, 번갈아 그려 보세요.",
+      "pt": "Feche os olhos enquanto seu parceiro traça uma linha com a pena na sua palma, em direção ao pulso ou aos dedos; adivinhe a direção e depois troquem.",
+      "zh_tw": "閉上眼，讓對方用羽毛在你掌心畫一條線，從手心往手腕或從手腕往手心，你猜方向對不對，再換你來畫。"
+    }
+  },
+  {
+    "id": "pq_feather_08",
+    "propKey": "feather",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": ["indoor", "playful", "physical_light"],
+    "texts": {
+      "zh": "约定一个轻柔的暗号，一人用羽毛轻轻挠对方的脖颈或脚踝，看谁先忍不住笑出声，笑的人下一轮来挠。",
+      "en": "Agree on a gentle signal, then one lightly tickles the other's neck or ankle with the feather; whoever laughs first takes the tickling role next round.",
+      "es": "Acuerden una señal suave y uno hace cosquillas suavemente en el cuello o tobillo del otro con la pluma; quien se ría primero hará las cosquillas en la siguiente ronda.",
+      "fr": "Convenez d'un signal doux, puis l'un chatouille légèrement le cou ou la cheville de l'autre avec la plume; celui qui rit le premier chatouillera au tour suivant.",
+      "ja": "優しい合図を決めてから、一人が羽根で相手の首や足首をくすぐって。先に笑った人が次の番にくすぐる役になります。",
+      "ko": "부드러운 신호를 정한 뒤 한 사람이 깃털로 상대의 목이나 발목을 살짝 간지럽히세요. 먼저 웃는 사람이 다음 라운드에서 간지럽히는 역할을 해요.",
+      "pt": "Combinem um sinal suave e um faça cócegas leves no pescoço ou tornozelo do outro com a pena; quem rir primeiro fará as cócegas na próxima rodada.",
+      "zh_tw": "約定一個輕柔的暗號，一人用羽毛輕輕撓對方的脖頸或腳踝，看誰先忍不住笑出聲，笑的人下一輪來撓。"
+    }
+  },
+  {
+    "id": "pq_feather_09",
+    "propKey": "feather",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": ["indoor", "blindfold", "physical_light"],
+    "texts": {
+      "zh": "蒙住眼睛，让对方用羽毛在你掌心慢慢写一个字母或一个字，你猜写的是什么，猜中后交换来写。",
+      "en": "Blindfolded, have your partner slowly trace a letter or character on your palm with the feather; guess what it was, then swap who writes.",
+      "es": "Con los ojos vendados, tu pareja traza despacio una letra o un carácter en tu palma con la pluma; adivina qué era y luego cambien quién escribe.",
+      "fr": "Yeux bandés, faites tracer lentement une lettre ou un caractère dans votre paume avec la plume par votre partenaire; devinez ce que c'était, puis échangez.",
+      "ja": "目隠しをして、相手が羽根で手のひらに文字をゆっくり書いて。何と書いたか当ててみて。当てたら書き手を交代して。",
+      "ko": "눈을 가린 채 연인이 깃털로 손바닥에 글자를 천천히 써 주세요. 무엇을 썼는지 맞히고, 그다음 쓰는 사람을 바꿔 보세요.",
+      "pt": "De olhos vendados, peça ao parceiro para traçar devagar uma letra ou caractere na sua palma com a pena; adivinhe o que era e depois troquem quem escreve.",
+      "zh_tw": "矇住眼睛，讓對方用羽毛在你掌心慢慢寫一個字母或一個字，你猜寫的是什麼，猜中後交換來寫。"
+    }
+  },
+  {
+    "id": "pq_feather_10",
+    "propKey": "feather",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": ["indoor", "playful"],
+    "texts": {
+      "zh": "把羽毛抛起，两人轮流吹气让它不落地，一起数能坚持多少秒，然后互相为对方的纪录鼓掌。",
+      "en": "Toss the feather up and take turns blowing to keep it off the floor, counting the seconds together; then applaud each other's record.",
+      "es": "Lancen la pluma hacia arriba y por turnos soplen para que no toque el suelo, contando los segundos juntos; luego aplaudan el récord del otro.",
+      "fr": "Lancez la plume en l'air et soufflez à tour de rôle pour l'empêcher de tomber, en comptant les secondes ensemble; puis applaudissez le record de l'autre.",
+      "ja": "羽根を上に投げて、交代で息を吹きかけて床に落とさないようにし、何秒続いたか一緒に数えて。それから互いの記録に拍手を。",
+      "ko": "깃털을 위로 던지고 번갈아 불어 바닥에 떨어지지 않게 하면서 몇 초 버텼는지 함께 세어 보세요. 그다음 서로의 기록에 박수를 보내세요.",
+      "pt": "Joguem a pena para o alto e, de vez em quando, soprem para impedir que ela caia no chão, contando os segundos juntos; depois aplaudam o recorde um do outro.",
+      "zh_tw": "把羽毛拋起，兩人輪流吹氣讓它不落地，一起數能堅持多少秒，然後互相為對方的紀錄鼓掌。"
+    }
+  },
+  {
+    "id": "pq_feather_11",
+    "propKey": "feather",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "physical_light", "blindfold"],
+    "texts": {
+      "zh": "闭上眼，让对方用羽毛从你的耳后轻轻扫到脸颊，你只凭触感形容这一路像风还是像水，再换你来扫。",
+      "en": "Close your eyes while your partner sweeps the feather from behind your ear to your cheek; describe from touch alone whether it felt like wind or water, then swap.",
+      "es": "Cierra los ojos mientras tu pareja pasa la pluma desde detrás de tu oreja hasta tu mejilla; describe solo con el tacto si pareció viento o agua, y luego cambien.",
+      "fr": "Fermez les yeux pendant que votre partenaire fait glisser la plume de derrière votre oreille à votre joue; décrivez au seul toucher si cela faisait penser au vent ou à l'eau, puis échangez.",
+      "ja": "目を閉じて、相手が耳の裏から頬へ羽根をそっと滑らせて。触った感じだけで、風のようか水のようか表してみて。それから交代して。",
+      "ko": "눈을 감고 연인이 깃털로 귀 뒤에서 볼까지 살짝 쓸어 주세요. 촉감만으로 바람 같은지 물 같은지 표현해 보고, 그다음 바꿔 보세요.",
+      "pt": "Feche os olhos enquanto seu parceiro passa a pena de trás da orelha até a bochecha; descreva só pelo toque se parecia vento ou água, e depois troquem.",
+      "zh_tw": "閉上眼，讓對方用羽毛從你的耳後輕輕掃到臉頰，你只憑觸感形容這一路像風還是像水，再換你來掃。"
+    }
+  },
+  {
+    "id": "pq_feather_12",
+    "propKey": "feather",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "bite_lick", "physical_light"],
+    "texts": {
+      "zh": "两人看着彼此，一人用羽毛轻轻描过对方的唇形，描完后放下羽毛，用一个吻接住刚才的触感，再交换。",
+      "en": "Look at each other while one traces the other's lips lightly with the feather; set it down and catch that sensation with a kiss, then switch.",
+      "es": "Mírense mientras uno recorre suavemente los labios del otro con la pluma; déjenla a un lado y recojan esa sensación con un beso, luego cambien.",
+      "fr": "Regardez-vous pendant que l'un suit doucement les lèvres de l'autre avec la plume; posez-la puis recueillez cette sensation par un baiser, et inversez.",
+      "ja": "見つめ合いながら、一人が羽根で相手の唇の形をそっとなぞって。羽根を置いて、その感触をキスで受け止めてみて。それから交代。",
+      "ko": "서로 바라보며 한 사람이 깃털로 상대의 입술 윤곽을 살짝 따라 그리세요. 깃털을 내려놓고 그 느낌을 키스로 받아 안고, 그다음 바꿔 보세요.",
+      "pt": "Olhem-se enquanto um traça levemente os lábios do outro com a pena; deixem-na de lado e recolham essa sensação com um beijo, depois troquem.",
+      "zh_tw": "兩人看著彼此，一人用羽毛輕輕描過對方的唇形，描完後放下羽毛，用一個吻接住剛才的觸感，再交換。"
+    }
+  },
+  {
+    "id": "pq_feather_13",
+    "propKey": "feather",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "bite_lick", "physical_light"],
+    "texts": {
+      "zh": "让对方用羽毛在你肩头画一道细细的路，你闭着眼，用指尖沿着它轻轻跟一遍，最后用唇落在终点，再换人。",
+      "en": "Have your partner draw a thin path with the feather across your shoulder; eyes closed, follow it lightly with your fingertips and land your lips at the end, then swap.",
+      "es": "Tu pareja dibuja un camino fino con la pluma en tu hombro; con los ojos cerrados, síguelo con las yemas y deposita tus labios al final, luego cambien.",
+      "fr": "Faites tracer un fin chemin de plume sur votre épaule par votre partenaire; yeux fermés, suivez-le du bout des doigts et posez vos lèvres au bout, puis échangez.",
+      "ja": "相手が羽根で肩に細い道を描いてくれたら、目を閉じて指先でその道をそっとたどり、最後に唇を置いてみて。それから役割を交代。",
+      "ko": "연인이 깃털로 어깨에 가는 길을 그려 주면 눈을 감고 손끝으로 그 길을 살짝 따라가 마지막에 입술을 얹어 보세요. 그다음 바꿔 보세요.",
+      "pt": "Peça ao parceiro para desenhar um caminho fino com a pena no seu ombro; de olhos fechados, siga-o com as pontas dos dedos e pouse os lábios no fim, depois troquem.",
+      "zh_tw": "讓對方用羽毛在你肩頭畫一道細細的路，你閉著眼，用指尖沿著它輕輕跟一遍，最後用唇落在終點，再換人。"
+    }
+  },
+  {
+    "id": "pq_feather_14",
+    "propKey": "feather",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "两人一起捏住羽毛的两端，面对面坐着，同时用羽毛轻轻刷过对方的手背，动作要慢，看看谁先把羽毛让给对方。",
+      "en": "Hold opposite ends of the feather together and sit facing each other, brushing each other's hands lightly at the same time, slowly, and see who yields the feather first.",
+      "es": "Sostengan juntos los extremos de la pluma y siéntense frente a frente, cepillando las manos del otro al mismo tiempo y despacio; vean quién cede primero la pluma.",
+      "fr": "Tenez ensemble les extrémités de la plume et asseyez-vous face à face, brossant doucement les mains de l'autre en même temps; voyez qui cède la plume en premier.",
+      "ja": "二人で羽根の両端を持って向かい合い、同時に相手の手の甲をゆっくり撫でてみて。先に羽根を相手に譲った人の勝ち。",
+      "ko": "두 사람이 깃털의 양 끝을 함께 잡고 마주 앉아, 동시에 상대의 손등을 천천히 쓸어 주세요. 먼저 깃털을 상대에게 넘겨주는 사람이 이겨요.",
+      "pt": "Segurem juntos as extremidades da pena e sentem-se frente a frente, escovando as mãos um do outro ao mesmo tempo, devagar; vejam quem cede a pena primeiro.",
+      "zh_tw": "兩人一起捏住羽毛的兩端，面對面坐著，同時用羽毛輕輕刷過對方的手背，動作要慢，看看誰先把羽毛讓給對方。"
+    }
+  },
+  {
+    "id": "pq_feather_15",
+    "propKey": "feather",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "playful", "eye_contact"],
+    "texts": {
+      "zh": "一人用羽毛在对方掌心轻轻画圈，另一人看着眼睛小声说一个甜词，说完换人，看看哪种轻更像心跳。",
+      "en": "One draws slow circles with the feather in the other's palm while they look into your eyes and whisper a sweet word; then swap and see which softness feels more like a heartbeat.",
+      "es": "Uno dibuja círculos lentos con la pluma en la palma del otro, que mira a los ojos y susurra una palabra dulce; luego cambien y vean qué suavidad se siente más como un latido.",
+      "fr": "L'un dessine de lents cercles de plume dans la paume de l'autre, qui regarde dans les yeux et murmure un mot doux; échangez puis voyez quelle douceur ressemble le plus à un battement de cœur.",
+      "ja": "一人が羽根で相手の手のひらにゆっくり円を描き、もう一人は目を見て甘い言葉をささやいて。交代して、どちらの柔らかさがより鼓動に近いか感じてみて。",
+      "ko": "한 사람이 깃털로 상대의 손바닥에 천천히 원을 그리면, 다른 사람은 눈을 보며 달콤한 단어를 속삭여 주세요. 바꿔 가며 어느 쪽이 더 심장 박동 같게 느껴지는지 알아보세요.",
+      "pt": "Um desenha círculos lentos com a pena na palma do outro, que olha nos olhos e sussurra uma palavra doce; troquem e vejam qual suavidade parece mais um batimento cardíaco.",
+      "zh_tw": "一人用羽毛在對方掌心輕輕畫圈，另一人看著眼睛小聲說一個甜詞，說完換人，看看哪種輕更像心跳。"
+    }
+  },
+  {
+    "id": "pq_feather_16",
+    "propKey": "feather",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "bite_lick", "blindfold"],
+    "texts": {
+      "zh": "蒙住眼睛，让对方用羽毛从你的肩胛慢慢划到腰间，再用吻沿着同一条路跟下来，到终点时给对方一个拥抱。",
+      "en": "Blindfolded, have your partner trail the feather slowly from your shoulder blade to your waist, then follow the same path with kisses; embrace at the end.",
+      "es": "Con los ojos vendados, tu pareja desliza la pluma despacio desde tu omóplato hasta tu cintura y luego sigue el mismo camino con besos; abrácense al final.",
+      "fr": "Yeux bandés, faites glisser la plume de votre omoplate à votre taille par votre partenaire, puis suivez le même chemin de baisers; serrez-vous à la fin.",
+      "ja": "目隠しをして、相手が羽根を肩甲骨から腰へゆっくり滑らせ、その同じ道をキスでたどってきて。最後に抱きしめて。",
+      "ko": "눈을 가린 채 연인이 깃털로 어깨뼈에서 허리까지 천천히 쓸고, 같은 길을 키스로 따라와 주게 하세요. 마지막에 안아 주세요.",
+      "pt": "De olhos vendados, peça ao parceiro para deslizar a pena da escápula até a cintura e depois seguir o mesmo caminho com beijos; abrace-o no fim.",
+      "zh_tw": "矇住眼睛，讓對方用羽毛從你的肩胛慢慢劃到腰間，再用吻沿著同一條路跟下來，到終點時給對方一個擁抱。"
+    }
+  },
+  {
+    "id": "pq_feather_17",
+    "propKey": "feather",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "physical_light", "eye_contact"],
+    "texts": {
+      "zh": "一人用羽毛在你锁骨轻轻来回，另一只手覆在你心口，两人看着彼此，说出这一刻身体最想留住的感觉。",
+      "en": "One moves the feather gently back and forth across your collarbone while resting a hand over your heart; look at each other and name the feeling your body most wants to keep.",
+      "es": "Uno mueve la pluma suavemente sobre tu clavícula mientras apoya una mano en tu corazón; mírense y nombren la sensación que el cuerpo más quiere conservar.",
+      "fr": "L'un fait aller et venir la plume sur votre clavicule en posant une main sur votre cœur; regardez-vous et nommez la sensation que votre corps veut le plus garder.",
+      "ja": "一人が羽根で鎖骨の上を優しく往復させ、もう一方の手を胸に添えて。見つめ合って、今いちばん身体に残したい感覚を言ってみて。",
+      "ko": "한 사람이 깃털로 쇄골 위를 부드럽게 오가며 다른 손을 가슴에 얹으세요. 서로 바라보며 몸이 가장 간직하고 싶은 느낌을 말해 보세요.",
+      "pt": "Um move a pena suavemente sobre a clavícula do outro enquanto apoia uma mão no coração; olhem-se e digam a sensação que o corpo mais quer guardar.",
+      "zh_tw": "一人用羽毛在你鎖骨輕輕來回，另一隻手覆在你心口，兩人看著彼此，說出這一刻身體最想留住的感覺。"
+    }
+  },
+  {
+    "id": "pq_feather_18",
+    "propKey": "feather",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "bite_lick", "physical_light"],
+    "texts": {
+      "zh": "让对方用羽毛在你手背上写一个你名字的首字，再从那个字开始，用唇轻轻印到你的指尖，一边描一边吻。",
+      "en": "Have your partner write the first letter of your name on the back of your hand with the feather, then follow from that letter to your fingertip with soft kisses.",
+      "es": "Tu pareja escribe la primera letra de tu nombre en el dorso de tu mano con la pluma y después sigue desde esa letra hasta tu dedo con besos suaves.",
+      "fr": "Faites écrire la première lettre de votre prénom sur le dos de votre main avec la plume par votre partenaire, puis suivez de cette lettre à votre doigt avec de doux baisers.",
+      "ja": "相手が羽根で手の甲にあなたの名前の最初の文字を書き、その文字から指先へ向かって優しいキスを重ねてみて。",
+      "ko": "연인이 깃털로 손등에 당신 이름의 첫 글자를 쓰고, 그 글자에서 손가락 끝까지 부드러운 키스를 이어 가게 하세요.",
+      "pt": "Peça ao parceiro para escrever a primeira letra do seu nome no dorso da mão com a pena e depois seguir dessa letra até o dedo com beijos suaves.",
+      "zh_tw": "讓對方用羽毛在你手背上寫一個你名字的首字，再從那個字開始，用唇輕輕印到你的指尖，一邊描一邊吻。"
+    }
+  },
+  {
+    "id": "pq_feather_19",
+    "propKey": "feather",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "blindfold", "bite_lick"],
+    "texts": {
+      "zh": "蒙住眼睛，让对方用羽毛点在你的手肘、膝盖或后颈，你凭触感猜是哪一处，猜中就用轻轻的吻作为感谢。",
+      "en": "Blindfolded, have your partner touch the feather to your elbow, knee or nape; guess the spot from touch alone and thank them with a gentle kiss when you are right.",
+      "es": "Con los ojos vendados, tu pareja toca con la pluma tu codo, rodilla o nuca; adivina el lugar solo con el tacto y agradécelo con un beso suave si aciertas.",
+      "fr": "Yeux bandés, faites toucher la plume par votre partenaire à votre coude, genou ou nuque; devinez l'endroit au seul toucher et remerciez d'un doux baiser si vous avez raison.",
+      "ja": "目隠しをして、相手が羽根でひじ、ひざ、首のうしろに触れて。触った感じだけでどこか当てて、正解したら優しいキスで感謝を伝えて。",
+      "ko": "눈을 가린 채 연인이 깃털로 팔꿈치, 무릎, 목 뒤에 닿게 하세요. 촉감만으로 어디인지 맞히고, 맞으면 다정한 키스로 고맙다고 해 주세요.",
+      "pt": "De olhos vendados, peça ao parceiro para tocar a pena no seu cotovelo, joelho ou nuca; adivinhe o local só pelo toque e agradeça com um beijo suave se acertar.",
+      "zh_tw": "矇住眼睛，讓對方用羽毛點在你的手肘、膝蓋或後頸，你憑觸感猜是哪一處，猜中就用輕輕的吻作為感謝。"
+    }
+  },
+  {
+    "id": "pq_feather_20",
+    "propKey": "feather",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "physical_light", "eye_contact"],
+    "texts": {
+      "zh": "两人共握一根羽毛，闭上眼，轮流用它轻轻拂过对方的眉眼和手背，最后睁开眼看彼此，只说一个词，然后相拥。",
+      "en": "Hold one feather together, close your eyes, and take turns brushing it lightly over each other's brows and hands; then open your eyes, say just one word, and hold each other close.",
+      "es": "Sostengan juntos una pluma, cierren los ojos y por turnos rocen suavemente las cejas y las manos del otro; luego ábranlos, digan una sola palabra y abrácense fuerte.",
+      "fr": "Tenez ensemble une plume, fermez les yeux et, à tour de rôle, effleurez doucement les sourcils et les mains de l'autre; rouvrez les yeux, dites un seul mot et serrez-vous fort.",
+      "ja": "一本の羽根を二人で持ち、目を閉じて、交代で相手の眉や手の甲をそっと撫でて。最後に目を開けて見つめ合い、一言だけ言って、しっかり抱きしめて。",
+      "ko": "깃털 하나를 함께 잡고 눈을 감고, 번갈아 상대의 눈썹과 손등을 살짝 쓸어 주세요. 마지막에 눈을 떠 서로 바라보고 한 단어만 말한 뒤 꼭 안아 주세요.",
+      "pt": "Segurem juntos uma pena, fechem os olhos e, de vez em quando, rocem levemente as sobrancelhas e as mãos um do outro; abram os olhos, digam uma única palavra e apertem-se num abraço.",
+      "zh_tw": "兩人共握一根羽毛，閉上眼，輪流用它輕輕拂過對方的眉眼和手背，最後睜開眼看彼此，只說一個詞，然後相擁。"
+    }
+  }
+]

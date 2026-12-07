@@ -3,6 +3,7 @@ package com.velvet.couplesgame.core.engine;
 import static org.junit.Assert.assertEquals;
 import static org.junit.Assert.assertFalse;
 import static org.junit.Assert.assertNotNull;
+import static org.junit.Assert.assertNull;
 import static org.junit.Assert.assertTrue;
 
 import com.velvet.couplesgame.core.billing.FeatureGate;
@@ -99,6 +100,22 @@ public class Phase10ExtremeModesTest {
         PropChallengeDto drawn = engine.drawNextChallenge();
         assertNotNull(drawn);
         assertEquals("ice", drawn.propKey);
+    }
+
+    @Test
+    public void propLabNeverFallsBackAboveTheSelectedIntensityLimit() {
+        PropChallengeDto boldIce = new PropChallengeDto();
+        boldIce.id = "bold_ice";
+        boldIce.propKey = "ice";
+        boldIce.tier = 4;
+        boldIce.tags = Collections.singletonList("physical_light");
+        boldIce.text = "A bold ice challenge";
+
+        PropLabEngine engine = new PropLabEngine(new Random(5));
+        engine.loadChallenges(Collections.singletonList(boldIce), new ConsentFilter(), 1);
+
+        assertNull("No card is safer than showing one above the selected limit",
+                engine.drawNextChallenge());
     }
 
     @Test

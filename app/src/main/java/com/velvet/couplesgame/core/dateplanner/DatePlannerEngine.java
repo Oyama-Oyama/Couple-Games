@@ -4,6 +4,7 @@ import java.util.ArrayList;
 import java.util.Collections;
 import java.util.LinkedHashSet;
 import java.util.List;
+import java.util.Random;
 import java.util.Set;
 
 /**
@@ -57,6 +58,15 @@ public class DatePlannerEngine {
 
     private final List<Activity> pool = new ArrayList<>();
     private final List<Activity> shortlist = new ArrayList<>();
+    private final Random random;
+
+    public DatePlannerEngine() {
+        this(new Random());
+    }
+
+    DatePlannerEngine(Random random) {
+        this.random = random;
+    }
     private final Set<String> pickedByA = new LinkedHashSet<>();
     private final Set<String> pickedByB = new LinkedHashSet<>();
 
@@ -100,27 +110,19 @@ public class DatePlannerEngine {
         return cursor;
     }
 
-    /**
-     * Build the candidate shortlist both partners will vote on.
-     * Deterministic given the same pool order: takes the first N activities
-     * that respect the player's tier ceiling.
-     */
+    /** Build a random candidate shortlist both partners will vote on. */
     public void buildShortlist(int size, int maxTier) {
         shortlist.clear();
         int ceiling = Math.max(1, Math.min(4, maxTier));
+        List<Activity> eligible = new ArrayList<>();
         for (Activity a : pool) {
-            if (a.tier <= ceiling) {
-                shortlist.add(a);
-            }
-            if (shortlist.size() >= size) break;
+            if (a.tier <= ceiling) eligible.add(a);
         }
-        // If the tier filter was too strict, fall back to whatever is available.
-        if (shortlist.isEmpty()) {
-            for (Activity a : pool) {
-                shortlist.add(a);
-                if (shortlist.size() >= size) break;
-            }
-        }
+        // If the tier filter was too strict, fall back to the full pool.
+        if (eligible.isEmpty()) eligible.addAll(pool);
+        Collections.shuffle(eligible, random);
+        int shortlistSize = Math.min(Math.max(0, size), eligible.size());
+        shortlist.addAll(eligible.subList(0, shortlistSize));
         pickedByA.clear();
         pickedByB.clear();
         cursor = 0;

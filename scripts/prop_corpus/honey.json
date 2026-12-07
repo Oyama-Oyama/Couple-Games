@@ -1,0 +1,342 @@
+[
+  {
+    "id": "pq_honey_01",
+    "propKey": "honey",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": ["indoor", "eye_contact"],
+    "texts": {
+      "zh": "把蜂蜜罐轻轻递到彼此手心，闭上眼，用一句话形容你闻到的第一缕甜香，再交换感受。",
+      "en": "Pass the honey jar gently between your palms, close your eyes, and describe the first sweet note you smell in a single sentence, then share.",
+      "es": "Pasen el tarro de miel de mano en mano, cierren los ojos y describan en una frase la primera nota dulce que huelan; luego comparten.",
+      "fr": "Faites passer le pot de miel dans vos paumes, fermez les yeux et décrivez en une phrase la première note sucrée que vous sentez, puis partagez.",
+      "ja": "蜂蜜の瓶を手のひらで優しく渡し合い、目を閉じて、最初に感じた甘い香りを一言で表してから、感想を伝え合って。",
+      "ko": "꿀 항아리를 손바닥으로 주고받으며 눈을 감고, 처음 맡은 달콤한 향을 한 문장으로 표현한 뒤 서로 나눠 보세요.",
+      "pt": "Passem o pote de mel de mão em mão, fechem os olhos e descrevam numa frase a primeira nota doce que sentiram; depois compartilhem.",
+      "zh_tw": "把蜂蜜罐輕輕在彼此掌心傳來傳去，閉上眼，用一句話形容你聞到的第一縷甜香，再交換感受。"
+    }
+  },
+  {
+    "id": "pq_honey_02",
+    "propKey": "honey",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": ["indoor", "eye_contact"],
+    "texts": {
+      "zh": "舀一勺蜂蜜，慢慢让它拉丝落下，全程看着对方的眼睛，看谁先忍不住笑出声。",
+      "en": "Lift a spoon of honey and let it fall in a slow golden thread while holding your partner's gaze; see who smiles first.",
+      "es": "Levanten una cucharada de miel y dejen que caiga en un hilo dorado mientras se miran a los ojos; vean quién sonríe primero.",
+      "fr": "Soulevez une cuillère de miel et laissez-la tomber en un fil doré en regardant votre partenaire dans les yeux; qui sourira le premier ?",
+      "ja": "蜂蜜をスプーンですくい、黄金の糸のようにゆっくり落としながら、目を見つめ合って。先に笑った人の負け。",
+      "ko": "꿀을 숟가락으로 떠서 황금 실처럼 아주 천천히 떨어뜨리며 서로 눈을 맞추세요. 먼저 웃는 사람이 지는 거예요.",
+      "pt": "Levem uma colher de mel e deixem-no cair num fio dourado enquanto se olham nos olhos; vejam quem sorri primeiro.",
+      "zh_tw": "舀一勺蜂蜜，慢慢讓它拉絲落下，全程看著對方的眼睛，看誰先忍不住笑了出來。"
+    }
+  },
+  {
+    "id": "pq_honey_03",
+    "propKey": "honey",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": ["indoor", "playful"],
+    "texts": {
+      "zh": "轮流讲一个和第一次尝到蜂蜜有关的小故事，可以真实也可以想象，讲完问问对方想起了什么画面。",
+      "en": "Take turns telling a small story about the first time you tasted honey, real or imagined, then ask what picture it brought to mind.",
+      "es": "Por turnos, cuenten una pequeña historia sobre la primera vez que probaron miel, real o imaginada, y pregunten qué imagen les evocó.",
+      "fr": "À tour de rôle, racontez une petite histoire sur la première fois où vous avez goûté le miel, réelle ou inventée, puis demandez quelle image cela a évoquée.",
+      "ja": "初めて蜂蜜を味わったときの小さな話を交代で語って。実話でも空想でもいいので、語り終えたら相手が思い浮かべた場面を聞いてみて。",
+      "ko": "처음 꿀을 맛본 순간에 관한 짧은 이야기를 번갈아 해 보세요. 실제든 상상이든 상관없이, 끝나면 떠오른 장면을 서로 물어보세요.",
+      "pt": "Contem, um de cada vez, uma historinha sobre a primeira vez que provaram mel, real ou imaginada, e perguntem qual imagem isso evocou.",
+      "zh_tw": "輪流說一個和第一次嚐到蜂蜜有關的小故事，真實或想像皆可，說完問問對方想起了什麼畫面。"
+    }
+  },
+  {
+    "id": "pq_honey_04",
+    "propKey": "honey",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": ["indoor", "blindfold", "playful"],
+    "texts": {
+      "zh": "蒙上眼睛，让对方喂你尝两小勺不同的蜂蜜，猜猜哪一勺较清爽、哪一勺较浓郁，再交换角色。",
+      "en": "Blindfolded, let your partner feed you two small spoons of different honey and guess which is lighter and which is richer; then swap roles.",
+      "es": "Con los ojos vendados, dejen que su pareja les dé a probar dos cucharaditas de miel distinta y adivinen cuál es más ligera y cuál más intensa; luego cambien de rol.",
+      "fr": "Les yeux bandés, laissez votre partenaire vous donner deux petites cuillères de miels différents et devinez lequel est plus léger, lequel plus corsé; puis échangez les rôles.",
+      "ja": "目隠しをして、相手から二種類の蜂蜜を少しずつ口に運んでもらい、どちらが軽やかでどちらが濃厚か当ててみて。終わったら役割を交代。",
+      "ko": "눈을 가리고 연인이 두 종류의 꿀을 조금씩 맛보게 해 주세요. 어느 쪽이 더 가볍고 어느 쪽이 더 진한지 맞힌 뒤 역할을 바꿔 보세요.",
+      "pt": "De olhos vendados, deixe seu parceiro lhe dar duas colherinhas de méis diferentes e adivinhe qual é mais leve e qual é mais encorpado; depois troquem os papéis.",
+      "zh_tw": "矇上眼睛，讓對方餵你品嚐兩小勺不同的蜂蜜，猜猜哪一勺較清爽、哪一勺較濃郁，猜完再交換角色。"
+    }
+  },
+  {
+    "id": "pq_honey_05",
+    "propKey": "honey",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": ["indoor", "playful"],
+    "texts": {
+      "zh": "由一个人先说，蜂蜜让你想起的某个甜蜜瞬间，另一个人接龙，最后一起给这个瞬间起个名字。",
+      "en": "One of you starts with a sweet moment honey reminds you of, the other continues the chain, and together you name that moment.",
+      "es": "Uno empieza con un momento dulce que la miel le recuerda, el otro continúa la cadena y juntos le ponen nombre a ese instante.",
+      "fr": "L'un commence par un moment doux que le miel lui rappelle, l'autre enchaîne, puis vous nommez ensemble cet instant.",
+      "ja": "蜂蜜が思い出させる甘い瞬間を一人が話し始め、もう一人がつなげて、最後にその瞬間に二人で名前をつけてみて。",
+      "ko": "꿀이 떠올리게 하는 달콤한 순간을 한 사람이 먼저 말하고, 다른 사람이 이어서 이야기한 뒤 그 순간에 함께 이름을 붙여 보세요.",
+      "pt": "Um começa com um momento doce que o mel lembra, o outro continua a sequência e vocês dão um nome juntos a esse instante.",
+      "zh_tw": "由一個人先說，蜂蜜讓你想起的某個甜蜜瞬間，另一個人接龍，最後一起為這個瞬間取個名字。"
+    }
+  },
+  {
+    "id": "pq_honey_06",
+    "propKey": "honey",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": ["indoor", "blindfold", "physical_light"],
+    "texts": {
+      "zh": "蒙住眼睛，让对方在你手背滴一小滴蜂蜜，猜猜它落在哪个位置，再换手让对方猜，猜中率最高的人获胜。",
+      "en": "With your eyes covered, have your partner place a drop of honey on the back of your hand and guess exactly where it landed; then switch hands and see who guesses best.",
+      "es": "Con los ojos cubiertos, pide a tu pareja que deje una gota de miel en el dorso de tu mano y adivina dónde cayó; luego cambien de mano y vean quién acierta más.",
+      "fr": "Yeux couverts, faites déposer une goutte de miel sur le dos de votre main par votre partenaire et devinez où elle est tombée; changez de main et voyez qui devine le mieux.",
+      "ja": "目を覆って、相手に手の甲へ蜂蜜を一滴落としてもらい、どこに落ちたか当ててみて。手を替えて、誰がいちばん当てられるか競って。",
+      "ko": "눈을 가린 채 연인이 손등에 꿀 한 방울을 떨어뜨리면 어디에 떨어졌는지 맞혀 보세요. 손을 바꿔 가며 누가 더 잘 맞히는지 겨뤄 보세요.",
+      "pt": "De olhos cobertos, peça ao parceiro para deixar uma gota de mel no dorso da sua mão e adivinhe onde caiu; troquem de mão e vejam quem acerta mais.",
+      "zh_tw": "矇住眼睛，讓對方在你手背滴一小滴蜂蜜，猜猜它落在哪個位置，再換手讓對方猜，猜中率最高的人獲勝。"
+    }
+  },
+  {
+    "id": "pq_honey_07",
+    "propKey": "honey",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": ["indoor", "playful", "bite_lick"],
+    "texts": {
+      "zh": "对方指尖沾一点蜂蜜，数到三时一起凑过去尝掉，看谁的动作更轻更慢，然后交换谁来喂。",
+      "en": "Your partner dips a fingertip in honey, and on the count of three you both lean in to taste it together; notice whose movement is softer, then swap who feeds whom.",
+      "es": "Tu pareja moja un dedo en miel y, al contar hasta tres, los dos se acercan a probarla a la vez; noten quién se mueve con más suavidad y cambien quién alimenta a quién.",
+      "fr": "Votre partenaire trempe un doigt dans le miel et, à trois, vous vous penchez ensemble pour le goûter; remarquez qui bouge avec le plus de douceur, puis inversez les rôles.",
+      "ja": "相手が指先に蜂蜜をつけ、三つ数えたら二人で一緒に口に運んで。誰の動きがより優しいか感じてから、役割を交代して。",
+      "ko": "연인이 손가락 끝에 꿀을 묻히고, 셋을 센 뒤 함께 다가가 맛보세요. 누가 더 부드럽게 움직이는지 느껴 본 뒤 주고받는 역할을 바꿔 보세요.",
+      "pt": "Seu parceiro molha a ponta do dedo no mel e, ao contar até três, vocês se aproximam juntos para provar; percebam quem se move com mais suavidade e invertam os papéis.",
+      "zh_tw": "對方指尖沾一點蜂蜜，數到三時一起湊過去嚐掉，看誰的動作更輕更慢，然後交換誰來餵。"
+    }
+  },
+  {
+    "id": "pq_honey_08",
+    "propKey": "honey",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": ["indoor", "blindfold", "physical_light"],
+    "texts": {
+      "zh": "闭上眼，让对方用沾了蜂蜜的指尖在你掌心画一个简单图形，你猜是心形、圆圈还是星星，再互换来画。",
+      "en": "Close your eyes while your partner traces a simple shape on your palm with a honey-coated fingertip; guess whether it is a heart, a circle or a star, then take turns drawing.",
+      "es": "Cierra los ojos mientras tu pareja dibuja una forma sencilla en tu palma con la yema mojada en miel; adivina si es un corazón, un círculo o una estrella, y luego intercambien.",
+      "fr": "Fermez les yeux pendant que votre partenaire trace une forme simple dans votre paume avec un doigt enduit de miel; devinez si c'est un cœur, un cercle ou une étoile, puis échangez.",
+      "ja": "目を閉じて、相手が蜂蜜をつけた指先で手のひらに簡単な形を描いてもらって。ハートか丸か星か当ててみて、それから交代で描いて。",
+      "ko": "눈을 감고 연인이 꿀을 묻힌 손가락으로 손바닥에 간단한 모양을 그려 주세요. 하트인지 동그라미인지 별인지 맞히고, 번갈아 그려 보세요.",
+      "pt": "Feche os olhos enquanto seu parceiro desenha uma forma simples na sua palma com o dedo molhado em mel; adivinhe se é um coração, um círculo ou uma estrela, e depois troquem.",
+      "zh_tw": "閉上眼，讓對方用沾了蜂蜜的指尖在你掌心畫一個簡單圖形，你猜是心形、圓圈還是星星，再互換來畫。"
+    }
+  },
+  {
+    "id": "pq_honey_09",
+    "propKey": "honey",
+    "tier": 2,
+    "durationSec": 30,
+    "tags": ["indoor", "playful"],
+    "texts": {
+      "zh": "关灯静下来，让对方把蜂蜜缓缓倒进小勺，你只听声音来形容它，比如像慢歌还是像细雨，再换你来倒。",
+      "en": "Turn down the lights and listen as your partner slowly pours honey into a spoon; describe only the sound, is it like a slow song or soft rain? Then switch who pours.",
+      "es": "Baja la luz y escucha cómo tu pareja vierte miel despacio en una cuchara; describe solo el sonido: ¿parece una canción lenta o una lluvia fina? Luego cambien.",
+      "fr": "Baissez la lumière et écoutez votre partenaire verser doucement du miel dans une cuillère; décrivez seulement le son : est-ce comme une chanson lente ou une pluie fine ? Puis inversez.",
+      "ja": "明かりを落として、相手が蜂蜜をスプーンへゆっくり注ぐ音だけを聞いて表現してみて。ゆっくりな歌のよう？それとも小雨のよう？終わったら交代。",
+      "ko": "불을 낮추고 연인이 숟가락에 꿀을 천천히 붓는 소리만 들어 보세요. 느린 노래 같나요, 아니면 가랑비 같나요? 그다음 역할을 바꿔 보세요.",
+      "pt": "Abaixe a luz e ouça seu parceiro despejar mel devagar numa colher; descreva só o som: parece uma música lenta ou uma chuva miúda? Depois troquem.",
+      "zh_tw": "把燈調暗，聽對方把蜂蜜緩緩倒進小勺，你只形容聲音，像慢歌還是像細雨，再換你來倒。"
+    }
+  },
+  {
+    "id": "pq_honey_10",
+    "propKey": "honey",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": ["indoor", "playful", "bite_lick"],
+    "texts": {
+      "zh": "勺子里盛满蜂蜜，一起数五秒，看谁能在滴落前舔干净自己的小勺，输的人给对方再添一勺。",
+      "en": "Fill two spoons with honey and, on your mark, count five seconds together; see who can lick their spoon clean before it drips, and the loser adds another spoon for their partner.",
+      "es": "Llenen dos cucharas de miel y, a una señal, cuenten cinco segundos juntos; vean quién lame su cuchara antes de que gotee, y quien pierde le sirve otra a su pareja.",
+      "fr": "Remplissez deux cuillères de miel et, sur un signal, comptez cinq secondes ; qui lèche sa cuillère avant qu'elle ne dégouline ? Le perdant en ressert une à l'autre.",
+      "ja": "スプーン二枚に蜂蜜をいっぱいに入れ、合図で五秒数えて。垂れる前に自分のスプーンを舐め切れるか競って、負けた人が相手にもう一杯足して。",
+      "ko": "숟가락 두 개에 꿀을 가득 담고 신호를 주고 오 초를 함께 세어 보세요. 떨어지기 전에 다 핥는 사람이 이기고, 진 사람이 상대에게 한 숟갈 더 떠 주세요.",
+      "pt": "Enchem duas colheres de mel e, ao sinal, contem cinco segundos juntos; vejam quem lambe a colher antes de escorrer, e quem perde serve outra para o parceiro.",
+      "zh_tw": "勺子裡盛滿蜂蜜，一起數五秒，看誰能在滴落前舔乾淨自己的小勺，輸的人幫對方再添一勺。"
+    }
+  },
+  {
+    "id": "pq_honey_11",
+    "propKey": "honey",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "bite_lick", "eye_contact"],
+    "texts": {
+      "zh": "彼此在唇上抹一点蜂蜜，慢慢靠近，用一个温柔的吻尝到它的甜，分开后看着对方的眼睛，再说一次味道。",
+      "en": "Each of you smooths a little honey onto your lips, then lean in slowly and taste its sweetness with one gentle kiss; part, look into each other's eyes, and name the taste again.",
+      "es": "Cada uno unta un poco de miel en sus labios, se acercan despacio y prueban su dulzor con un beso tierno; se separan, se miran a los ojos y vuelven a nombrar el sabor.",
+      "fr": "Chacun étale un peu de miel sur ses lèvres, puis vous vous approchez doucement et goûtez sa douceur d'un tendre baiser; écartez-vous, regardez-vous dans les yeux et redites le goût.",
+      "ja": "互いの唇に蜂蜜を少し塗り、ゆっくり近づいて優しいキスでその甘さを味わって。離れたら目を見つめ合い、もう一度その味を言葉にして。",
+      "ko": "서로 입술에 꿀을 조금 바르고 천천히 가까이 가서 다정한 키스로 단맛을 맛보세요. 떨어져서 눈을 맞추고, 그 맛을 다시 한 번 말해 보세요.",
+      "pt": "Cada um espalha um pouco de mel nos lábios, chega devagar e prova a doçura com um beijo carinhoso; afastem-se, olhem-se nos olhos e digam o sabor de novo.",
+      "zh_tw": "彼此在唇上抹一點蜂蜜，慢慢靠近，用一個溫柔的吻嚐到它的甜，分開後看著對方的眼睛，再說一次味道。"
+    }
+  },
+  {
+    "id": "pq_honey_12",
+    "propKey": "honey",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "bite_lick", "physical_light"],
+    "texts": {
+      "zh": "让对方把温热的蜂蜜轻轻淋在你肩头，再由你或对方沿着那条线慢慢尝下去，边尝边说出此刻想到的一句话。",
+      "en": "Let your partner drizzle warm honey lightly over your shoulder, then slowly taste along that line together; as you do, each of you says one thought that comes to mind.",
+      "es": "Deja que tu pareja vierta miel templada sobre tu hombro y luego prueba despacio por esa línea; mientras lo hacen, digan cada uno un pensamiento que les venga.",
+      "fr": "Laissez votre partenaire verser du miel tiède sur votre épaule, puis goûtez lentement le long de cette ligne; chacun dit alors une pensée qui lui vient.",
+      "ja": "相手に温めた蜂蜜を肩へそっと垂らしてもらい、その線を二人でゆっくり辿って味わって。味わいながら、今思いついた言葉を一言ずつ言って。",
+      "ko": "연인이 따뜻한 꿀을 어깨에 살짝 흘려 주면, 그 선을 따라 천천히 맛보세요. 맛보면서 떠오르는 생각을 한마디씩 나눠 보세요.",
+      "pt": "Deixe seu parceiro derramar mel morno levemente sobre o seu ombro e então provem devagar ao longo dessa linha; enquanto provam, cada um diz um pensamento que vem à mente.",
+      "zh_tw": "讓對方把溫熱的蜂蜜輕輕淋在你肩頭，再由你或對方沿著那條線慢慢嚐下去，邊嚐邊說出此刻想到的一句話。"
+    }
+  },
+  {
+    "id": "pq_honey_13",
+    "propKey": "honey",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "两人手心都抹上蜂蜜，面对面坐好，一个先动，另一个像照镜子一样跟着做同样的动作，之后交换带路的角色。",
+      "en": "Smooth honey over both palms and sit facing each other; one moves first while the other mirrors the same motion exactly, then swap who leads.",
+      "es": "Unte miel en ambas palmas y siéntense frente a frente; uno se mueve primero y el otro imita el mismo gesto como un espejo, luego cambian quién guía.",
+      "fr": "Étalez du miel sur vos deux paumes et asseyez-vous face à face; l'un bouge d'abord, l'autre reproduit le même geste comme un miroir, puis inversez les rôles.",
+      "ja": "両手のひらに蜂蜜を塗り、向かい合って座って。一人が先に動き、もう一人が鏡のように同じ動きを真似して、リード役を交代して。",
+      "ko": "두 손바닥에 꿀을 바르고 마주 앉으세요. 한 사람이 먼저 움직이면 다른 사람이 거울처럼 같은 동작을 따라 하고, 리드하는 역할을 바꿔 보세요.",
+      "pt": "Espalhe mel nas duas palmas e sentem-se frente a frente; um se move primeiro e o outro replica o mesmo gesto como um espelho, depois troquem quem lidera.",
+      "zh_tw": "兩人手心都抹上蜂蜜，面對面坐好，一個先動，另一個像照鏡子一樣跟著做同樣的動作，之後交換帶路的角色。"
+    }
+  },
+  {
+    "id": "pq_honey_14",
+    "propKey": "honey",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "bite_lick"],
+    "texts": {
+      "zh": "两人指尖都沾上蜂蜜，轮流用嘴唇含住对方指尖，慢慢尝到甜意，尝完夸一句对方今天最让你心动的地方。",
+      "en": "Dip both your fingertips in honey and take turns letting the other's lips close around a fingertip, tasting slowly; afterward, tell them one thing about them that moved you most today.",
+      "es": "Mojen la yema de los dedos en miel y por turnos dejen que los labios del otro rodeen un dedo, probando despacio; luego digan qué les conmovió más de esa persona hoy.",
+      "fr": "Trempez vos doigts dans le miel et, à tour de rôle, laissez les lèvres de l'autre enserrer un doigt en goûtant doucement; dites ensuite ce qui vous a le plus touché chez eux aujourd'hui.",
+      "ja": "両方の指先に蜂蜜をつけ、交互に相手の指先を唇で包み込んでゆっくり味わって。味わったあと、今日いちばん心を動かされた相手の一面を伝えて。",
+      "ko": "두 사람 손가락 끝에 꿀을 묻히고 번갈아 상대의 손가락 끝을 입술로 감싸 천천히 맛보세요. 다 맛본 뒤 오늘 가장 마음이 움직였던 상대의 모습을 말해 주세요.",
+      "pt": "Mergulhem os dedos no mel e, de vez em quando, deixem os lábios do outro envolver um dedo, provando devagar; depois digam o que mais os emocionou hoje naquela pessoa.",
+      "zh_tw": "兩人指尖都沾上蜂蜜，輪流用嘴唇含住對方指尖，慢慢嚐到甜意，嚐完誇一句對方今天最讓你心動的地方。"
+    }
+  },
+  {
+    "id": "pq_honey_15",
+    "propKey": "honey",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "eye_contact", "bite_lick"],
+    "texts": {
+      "zh": "一人用勺子喂对方一小口蜂蜜，另一人凑近耳边轻声说一个甜甜的词，然后交换，看看哪个词让两人笑得最久。",
+      "en": "One feeds the other a small spoon of honey while the receiver leans close and whispers a sweet word in their ear; then swap and see which word makes you both smile longest.",
+      "es": "Uno da a probar una cucharadita de miel al otro, que se acerca al oído y susurra una palabra dulce; luego cambien y vean qué palabra hace que sonrían más tiempo.",
+      "fr": "L'un donne une petite cuillère de miel à l'autre, qui se penche à son oreille et murmure un mot doux; échangez puis voyez quel mot vous fait sourire le plus longtemps.",
+      "ja": "一人がスプーンで蜂蜜を一口食べさせてもう一人が耳元で甘い言葉をささやいて。役割を替えて、どの言葉が一番長く笑わせたか見てみて。",
+      "ko": "한 사람이 숟가락으로 꿀을 한 숟갈 먹여 주면 다른 사람이 귓가에 달콤한 단어를 속삭여 주세요. 바꿔 가며 어떤 단어가 가장 오래 웃게 하는지 확인해 보세요.",
+      "pt": "Um dá uma colheradinha de mel ao outro, que se aproxima do ouvido e sussurra uma palavra doce; troquem e vejam qual palavra faz vocês sorrirem por mais tempo.",
+      "zh_tw": "一人用勺子餵對方一小口蜂蜜，另一人湊近耳邊輕聲說一個甜甜的詞，然後交換，看看哪個詞讓兩人笑得最久。"
+    }
+  },
+  {
+    "id": "pq_honey_16",
+    "propKey": "honey",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "bite_lick", "physical_light"],
+    "texts": {
+      "zh": "让对方在你颈侧画一道蜂蜜的细线，你闭着眼，用一连串的吻沿着它慢慢跟过去，到终点时给对方一个拥抱。",
+      "en": "Have your partner trace a thin line of honey along your neck; eyes closed, follow it slowly with a trail of soft kisses, and when you reach the end, pull them into an embrace.",
+      "es": "Pide a tu pareja que trace una línea fina de miel en tu cuello; con los ojos cerrados, síguela despacio con una serie de besos suaves y, al llegar al final, abrázalos.",
+      "fr": "Faites tracer une fine ligne de miel sur votre cou par votre partenaire; yeux fermés, suivez-la doucement d'une série de baisers légers et, au bout, serrez-le dans vos bras.",
+      "ja": "相手に首元へ蜂蜜の細い線を描いてもらい、目を閉じて、その線を優しいキスを連ねてゆっくり辿って。終点に着いたら抱きしめて。",
+      "ko": "연인이 목에 꿀로 가는 선을 그려 주면 눈을 감고 그 선을 부드러운 키스로 천천히 따라가세요. 끝에 닿으면 상대를 안아 주세요.",
+      "pt": "Peça ao parceiro para traçar uma linha fina de mel no seu pescoço; de olhos fechados, siga-a devagar com uma série de beijos suaves e, no fim, puxe-o para um abraço.",
+      "zh_tw": "讓對方在你頸側畫一道蜂蜜的細線，你閉著眼，用一連串輕輕的吻沿著它慢慢跟過去，到終點時給對方一個擁抱。"
+    }
+  },
+  {
+    "id": "pq_honey_17",
+    "propKey": "honey",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "blindfold", "bite_lick"],
+    "texts": {
+      "zh": "蒙住眼睛，让对方在你手腕、耳后或脸颊点一滴蜂蜜，你只用嘴唇去找、去尝，猜中位置就轻轻回吻一下作为奖励。",
+      "en": "Blindfolded, have your partner place honey on your wrist, behind your ear or on your cheek; find it using only your lips and, when you guess right, reward them with a gentle kiss.",
+      "es": "Con los ojos vendados, pide a tu pareja que deje miel en tu muñeca, detrás de la oreja o en la mejilla; encuéntrala solo con los labios y, si aciertas, premialos con un beso suave.",
+      "fr": "Yeux bandés, faites poser une goutte de miel sur votre poignet, derrière votre oreille ou sur votre joue; trouvez-la avec vos seules lèvres et, si vous devinez, récompensez-le d'un doux baiser.",
+      "ja": "目隠しをして、相手が手首、耳の裏、頬のどこかに蜂蜜を一滴置いて。唇だけで探して味わい、当てたら優しいキスでごほうびを。",
+      "ko": "눈을 가린 채 연인이 손목, 귀 뒤, 볼 중 한 곳에 꿀 한 방울을 놓게 하세요. 입술만으로 찾아 맛보고, 맞히면 다정한 키스로 보상해 주세요.",
+      "pt": "De olhos vendados, peça ao parceiro para colocar uma gota de mel no seu pulso, atrás da orelha ou na bochecha; encontre só com os lábios e, se acertar, recompense-o com um beijo suave.",
+      "zh_tw": "矇住眼睛，讓對方在你手腕、耳後或臉頰點一滴蜂蜜，你只用嘴唇去找、去嚐，猜中位置就輕輕回吻一下作為獎勵。"
+    }
+  },
+  {
+    "id": "pq_honey_18",
+    "propKey": "honey",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "bite_lick", "eye_contact"],
+    "texts": {
+      "zh": "两人唇上抹上蜂蜜，这次用一个绵长的吻分享，结束后不急着说话，先静静看着对方，再由一人说出此刻的心情。",
+      "en": "Smooth honey on your lips and share it in one long, unhurried kiss; when you part, do not rush to speak, hold each other's gaze, then let one of you name the feeling.",
+      "es": "Unte miel en sus labios de nuevo y esta vez compártanla en un beso largo y sin prisa; al separarse, no corran a hablar: mírense fijamente y dejen que uno nombre lo que siente.",
+      "fr": "Remettez du miel sur vos lèvres et partagez-le cette fois dans un long baiser sans hâte; en vous écartant, ne vous précipitez pas à parler : regardez-vous, puis laissez l'un dire ce qu'il ressent.",
+      "ja": "もう一度唇に蜂蜜を塗り、今度は長く、急がずにキスで分かち合って。離れてもすぐに言葉を出さず、見つめ合ってから、どちらかが今の気持ちを言葉にして。",
+      "ko": "다시 입술에 꿀을 바르고 이번에는 길고 서두르지 않는 키스로 나눠 보세요. 떨어진 뒤 바로 말하지 말고 서로 바라보다가, 한 사람이 지금의 마음을 말해 주세요.",
+      "pt": "Espalhem mel nos lábios de novo e desta vez compartilhem num beijo longo, sem pressa; ao se afastarem, não corram a falar — olhem-se, e deixem um dizer o que sente.",
+      "zh_tw": "兩人唇上再抹上蜂蜜，這次用一個綿長的吻慢慢分享，結束後不急著說話，先靜靜看著對方，再由一人說出此刻的心情。"
+    }
+  },
+  {
+    "id": "pq_honey_19",
+    "propKey": "honey",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "blindfold", "bite_lick"],
+    "texts": {
+      "zh": "蒙住眼睛，让对方把温热蜂蜜点在锁骨或手背上，你凭温度和气味找到它，尝掉，再交换，看谁找得又准又温柔。",
+      "en": "Blindfolded, have your partner place warm honey on your collarbone or the back of your hand; find it by warmth and scent, taste it slowly, then swap and see who is both accurate and gentle.",
+      "es": "Con los ojos vendados, tu pareja pone miel templada en tu clavícula o en el dorso de la mano; encuéntrala por calor y aroma, pruébala despacio y cambien para ver quién es preciso y tierno.",
+      "fr": "Yeux bandés, faites poser du miel tiède sur votre clavicule ou le dos de votre main; trouvez-le par la chaleur et le parfum, goûtez-le doucement, puis échangez pour voir qui est précis et tendre.",
+      "ja": "目隠しをして、相手が温めた蜂蜜を鎖骨や手の甲に置いて。温もりと香りで探してゆっくり味わい、交代して正確さと優しさを競って。",
+      "ko": "눈을 가린 채 연인이 따뜻한 꿀을 쇄골이나 손등에 놓게 하세요. 온기와 향기로 찾아 천천히 맛본 뒤 바꿔 가며 정확하고 다정한 사람을 가려 보세요.",
+      "pt": "De olhos vendados, peça ao parceiro para colocar mel morno na sua clavícula ou no dorso da mão; encontre pelo calor e aroma, prove devagar, e troquem para ver quem é preciso e carinhoso.",
+      "zh_tw": "矇住眼睛，讓對方把溫熱蜂蜜點在鎖骨或手背上，你憑溫度和氣味找到它，慢慢嚐掉，再交換，看誰找得又準又溫柔。"
+    }
+  },
+  {
+    "id": "pq_honey_20",
+    "propKey": "honey",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "eye_contact", "physical_light"],
+    "texts": {
+      "zh": "指尖沾一点蜂蜜，闭上眼，轮流用指腹描过对方的唇形和眉眼，描完后睁开眼看着彼此，只说一个词，然后相拥。",
+      "en": "Dip a fingertip in honey, close your eyes, and take turns tracing your partner's lips and brows; when you finish, open your eyes, hold their gaze, say one word, and hold each other close.",
+      "es": "Mojen un dedo en miel, cierren los ojos y por turnos recorran suavemente con la yema los labios y las cejas del otro; al terminar, ábranlos, mírense, digan una sola palabra y abrácense fuerte.",
+      "fr": "Trempez un doigt dans le miel, fermez les yeux et, à tour de rôle, suivez doucement les lèvres et les sourcils de l'autre; rouvrez les yeux, regardez-vous, dites un mot et serrez-vous fort.",
+      "ja": "指先に蜂蜜をつけ、目を閉じて、交互に相手の唇や眉を指先でそっと辿って。終わったら目を開けて見つめ合い、一言だけ言って、しっかり抱きしめて。",
+      "ko": "손가락 끝에 꿀을 묻히고 눈을 감고, 번갈아 상대의 입술과 눈썹을 손끝으로 살짝 그려 보세요. 끝나면 눈을 떠 서로 바라보고 한 단어만 말한 뒤 꼭 안아 주세요.",
+      "pt": "Molhe a ponta do dedo no mel, feche os olhos e, por turnos, trace levemente os lábios e as sobrancelhas do parceiro; ao terminar, abram os olhos, olhem-se, digam uma palavra e apertem-se num abraço.",
+      "zh_tw": "指尖沾一點蜂蜜，閉上眼，輪流用指腹輕輕描過對方的唇形和眉眼，描完後睜開眼看著彼此，只說一個詞，然後緊緊相擁。"
+    }
+  }
+]

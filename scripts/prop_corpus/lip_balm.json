@@ -1,0 +1,342 @@
+[
+  {
+    "id": "pq_lip_balm_01",
+    "propKey": "lip_balm",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": ["indoor", "eye_contact"],
+    "texts": {
+      "zh": "拿起润唇膏，隔着一段距离与TA对视，轮流说出你觉得它会是什么味道，再猜猜对方心里的答案。",
+      "en": "Hold the balm at a distance and meet your partner's gaze. Take turns guessing its flavor out loud, then reveal what each of you secretly imagined.",
+      "es": "Sostén el bálsamo a cierta distancia y mírate a los ojos con tu pareja. Por turnos, adivinen su sabor en voz alta y luego revelen lo que cada uno imaginaba.",
+      "fr": "Tiens le baume à distance et croise le regard de ton partenaire. À tour de rôle, devinez son goût à voix haute, puis révélez ce que chacun imaginait.",
+      "ja": "リップバームを手に持ち、少し離れて目を合わせる。交互に「どんな味だと思う？」と言い当て、最後に思っていた答えを言い合おう。",
+      "ko": "립밤을 손에 들고 조금 떨어져서 눈을 맞춰요. 번갈아 가며 향과 맛을 맞혀 보고, 각자 속으로 생각한 답을 털어놓으세요.",
+      "pt": "Segure o bálsamo a uma distância e encare seu parceiro. Alternem palpites sobre o sabor em voz alta e depois contem o que cada um imaginou.",
+      "zh_tw": "拿起護唇膏，隔著一段距離與對方對望，輪流說出你覺得它會是什麼味道，最後再一起揭曉彼此心裡的答案。"
+    }
+  },
+  {
+    "id": "pq_lip_balm_02",
+    "propKey": "lip_balm",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": ["indoor", "blindfold"],
+    "texts": {
+      "zh": "蒙上眼睛，让TA把润唇膏靠近你的鼻尖，只凭气味猜它是果香、花香还是薄荷味，再凑近闻一次。",
+      "en": "Close your eyes and let your partner hold the balm near your nose. Guess from the scent alone whether it's fruity, floral, or mint — then breathe in again.",
+      "es": "Cierra los ojos y deja que tu pareja acerque el bálsamo a tu nariz. Adivina solo por el aroma si es afrutado, floral o mentolado, y vuelve a oler.",
+      "fr": "Ferme les yeux et laisse ton partenaire approcher le baume de ton nez. Devine à l'odeur s'il est fruité, floral ou mentholé, puis renifle encore.",
+      "ja": "目を閉じて、パートナーにバームを鼻先へ近づけてもらう。香りだけを頼りに、フルーツ系か花系かミント系かを当ててみて。",
+      "ko": "눈을 감고 파트너가 립밤을 코끝에 가까이 대게 하세요. 향기만으로 과일·꽃·민트 중 무엇인지 맞혀 보세요.",
+      "pt": "Feche os olhos e peça ao seu parceiro para aproximar o bálsamo do seu nariz. Adivinhe só pelo cheiro se é frutado, floral ou mentolado.",
+      "zh_tw": "矇上眼睛，讓對方把護唇膏靠近你的鼻尖，只憑氣味猜測是果香、花香還是薄荷味，然後再湊近聞一次。"
+    }
+  },
+  {
+    "id": "pq_lip_balm_03",
+    "propKey": "lip_balm",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": ["indoor", "eye_contact"],
+    "texts": {
+      "zh": "把润唇膏放在两人中间，轮流讲个和它有关的小故事：第一次涂唇膏的年纪，或让你想起甜味的某个午后。",
+      "en": "Set the balm between you and take turns telling a small story tied to it — how old you were when you first wore lip balm, or an afternoon that tasted sweet.",
+      "es": "Dejen el bálsamo entre los dos y por turnos cuenten una historia ligada a él: la edad en que lo usaron por primera vez o una tarde que supo a dulce.",
+      "fr": "Posez le baume entre vous et racontez à tour de rôle un souvenir lié à lui : l'âge de votre premier baume, ou un après-midi au goût sucré.",
+      "ja": "バームを二人の間に置いて、それにまつわる小さな話を交互にしよう。初めてリップをつけた頃のこと、甘い味を思い出す午後のこと。",
+      "ko": "립밤을 두 사람 사이에 놓고 관련된 짧은 이야기를 번갈아 해요. 처음 립밤을 바른 나이, 혹은 단맛을 떠올리게 하는 오후.",
+      "pt": "Coloquem o bálsamo entre vocês e contem, cada um, uma historinha ligada a ele: a idade em que usaram pela primeira vez ou uma tarde com gosto de doce.",
+      "zh_tw": "把護唇膏放在兩人之間，輪流說個跟它有關的小故事：第一次擦唇膏的年紀，或是讓你想起甜味的某個午後。"
+    }
+  },
+  {
+    "id": "pq_lip_balm_04",
+    "propKey": "lip_balm",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": ["indoor", "eye_contact", "playful"],
+    "texts": {
+      "zh": "并肩站在镜前，同时打开润唇膏涂在唇上，透过镜子看彼此的动作，谁先忍不住笑出声就算输了这场默契游戏。",
+      "en": "Stand side by side at the mirror and apply the balm at the same time. Watch each other's reflection — the first to giggle loses this little game of sync.",
+      "es": "Pónganse lado a lado frente al espejo y apliquen el bálsamo a la vez. Mírense reflejados: quien se ría primero pierde este juego de sincronía.",
+      "fr": "Tenez-vous côte à côte devant le miroir et appliquez le baume en même temps. Observez-vous dans le reflet : le premier qui rit perd ce petit jeu de synchronie.",
+      "ja": "鏡の前で並び、同時にリップを塗ってみて。映る姿を見合い、先に吹き出したほうが負けという小さなゲームを楽しもう。",
+      "ko": "거울 앞에 나란히 서서 동시에 립밤을 발라요. 비친 모습을 보며 먼저 웃음이 터진 사람이 지는 작은 호흡 맞추기 게임이에요.",
+      "pt": "Fiquem lado a lado diante do espelho e apliquem o bálsamo ao mesmo tempo. Observem o reflexo um do outro — quem rir primeiro perde essa brincadeira de sincronia.",
+      "zh_tw": "並肩站在鏡子前，同時打開護唇膏塗在唇上，透過鏡子看彼此的動作，誰先忍不住笑出來就輸了這場默契遊戲。"
+    }
+  },
+  {
+    "id": "pq_lip_balm_05",
+    "propKey": "lip_balm",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": ["indoor", "eye_contact", "playful"],
+    "texts": {
+      "zh": "轮流用一个词形容涂完润唇膏的嘴唇，但不能重复对方说过的词，从柔软开始，看看能接出多少个形容。",
+      "en": "Take turns naming one word that describes your lips after the balm, without repeating your partner's word. Start with 'soft' and see how far the chain goes.",
+      "es": "Por turnos, digan una palabra que describa sus labios tras el bálsamo sin repetir la del otro. Empiecen con «suave» y vean hasta dónde llega la cadena.",
+      "fr": "À tour de rôle, trouvez un mot qui décrit vos lèvres après le baume, sans répéter celui de l'autre. Commencez par « douces » et voyez jusqu'où va la chaîne.",
+      "ja": "バームを塗った唇をひとことずつ表す。同じ言葉は使わず、「やわらかい」から始めて、どこまで続くか競ってみよう。",
+      "ko": "립밤 바른 입술을 한 단어로 표현해요. 상대가 쓴 말은 반복하지 말고 '부드럽다'로 시작해 줄이 얼마나 이어지는지 해 보세요.",
+      "pt": "Alternem uma palavra que descreva seus lábios depois do bálsamo, sem repetir a do parceiro. Comecem com 'macio' e vejam até onde a corrente chega.",
+      "zh_tw": "輪流用一個詞形容擦完護唇膏的嘴唇，不能重複對方說過的詞，從「柔軟」開始，看這串形容能接多長。"
+    }
+  },
+  {
+    "id": "pq_lip_balm_06",
+    "propKey": "lip_balm",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "两人各涂一次润唇膏，然后一起倒数三十秒，静静等它渗进唇纹，时间到就凑近让对方看看谁更水润。",
+      "en": "Each apply one swipe, then count down thirty seconds together, letting the balm settle into the fine lines. When time is up, lean in and compare the shine.",
+      "es": "Apliquen una pasada cada uno y cuenten hasta treinta juntos, dejando que el bálsamo se asiente. Al terminar, acérquense para comparar el brillo.",
+      "fr": "Appliquez chacun une couche, puis comptez jusqu'à trente ensemble en laissant le baume pénétrer. À la fin, penchez-vous pour comparer l'éclat.",
+      "ja": "一人一回ずつ塗って、三十秒一緒に数えよう。バームが唇の細かい線になじむのを待って、時間がきたら顔を寄せてつやを比べる。",
+      "ko": "각자 한 번씩 바른 뒤 함께 30초를 세어요. 립밤이 입술 주름에 스며들도록 기다렸다가, 시간이 끝나면 가까이 다가가 광택을 비교해요.",
+      "pt": "Apliquem uma camada cada um e contem até trinta juntos, deixando o bálsamo assentar. Ao fim, cheguem perto para comparar o brilho.",
+      "zh_tw": "兩人各擦一次護唇膏，然後一起倒數三十秒，等它滲進唇紋，時間到就湊近讓對方看看誰更水潤。"
+    }
+  },
+  {
+    "id": "pq_lip_balm_07",
+    "propKey": "lip_balm",
+    "tier": 2,
+    "durationSec": 30,
+    "tags": ["indoor", "blindfold", "physical_light"],
+    "texts": {
+      "zh": "蒙住眼，让TA把一点润唇膏抹在你指尖，靠触觉猜是哪一款，再用指尖轻碰对方的唇，记住这份丝滑。",
+      "en": "With your eyes covered, let your partner smear a dab on your fingertip. Guess the variant by touch alone, then lightly brush your finger across their lips to remember the silkiness.",
+      "es": "Con los ojos vendados, deja que tu pareja ponga un poco en tu dedo. Adivina cuál es solo al tacto y luego roza levemente sus labios para recordar la suavidad.",
+      "fr": "Yeux bandés, laisse ton partenaire déposer un peu de baume sur ton doigt. Devine lequel au toucher, puis effleure ses lèvres pour retenir la douceur.",
+      "ja": "目隠しをして、指先に少しバームをのせてもらう。触った感じだけでどの種類か当て、その指で相手の唇をそっと撫でて、なめらかさを覚えよう。",
+      "ko": "눈을 가리고 손끝에 립밤을 조금 묻혀 보세요. 만지는 느낌만으로 어떤 제품인지 맞힌 뒤, 그 손끝으로 상대의 입술을 살짝 스쳐 매끄러움을 기억하세요.",
+      "pt": "Com os olhos vendados, deixe seu parceiro passar um pouco no seu dedo. Adivinhe qual é só pelo toque, depois passe levemente nos lábios dele para guardar a maciez.",
+      "zh_tw": "矇住眼，讓對方把一點護唇膏抹在你指尖，靠觸覺猜是哪一款，再用指尖輕碰對方的唇，記住這份絲滑。"
+    }
+  },
+  {
+    "id": "pq_lip_balm_08",
+    "propKey": "lip_balm",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": ["indoor", "blindfold", "physical_light"],
+    "texts": {
+      "zh": "闭上眼，让TA替你把润唇膏慢慢涂开，你只管放松嘴唇感受那份轻柔，结束后告诉TA你猜涂了多久。",
+      "en": "Close your eyes and let your partner smooth the balm onto your lips slowly. Just relax and feel the gentle pressure, then tell them how long you think it took.",
+      "es": "Cierra los ojos y deja que tu pareja extienda el bálsamo despacio sobre tus labios. Relájalos y siente la ternura, luego dime cuánto tiempo crees que tardó.",
+      "fr": "Ferme les yeux et laisse ton partenaire étaler doucement le baume sur tes lèvres. Détends-les et sens la douceur, puis dis-lui combien de temps cela t'a semblé durer.",
+      "ja": "目を閉じて、相手にバームをゆっくり唇へ広げてもらう。力を抜いてそのやさしさを感じ、終わったら「何秒だったと思う？」と答えて。",
+      "ko": "눈을 감고 파트너가 립밤을 천천히 입술에 펴 바르게 하세요. 힘을 빼고 그 부드러움을 느낀 뒤, 얼마나 걸렸을지 맞혀 보세요.",
+      "pt": "Feche os olhos e deixe seu parceiro espalhar o bálsamo devagar nos seus lábios. Relaxe e sinta a delicadeza, depois diga quanto tempo você acha que durou.",
+      "zh_tw": "閉上眼，讓對方慢慢把護唇膏抹在你唇上，放鬆感受那份輕柔，結束後告訴對方你猜過了多久。"
+    }
+  },
+  {
+    "id": "pq_lip_balm_09",
+    "propKey": "lip_balm",
+    "tier": 2,
+    "durationSec": 30,
+    "tags": ["indoor", "blindfold", "playful"],
+    "texts": {
+      "zh": "蒙眼听TA开合润唇膏的盖子，只凭那声咔哒猜是第几次拧开，再让TA把膏体旋出一点，闻香确认。",
+      "en": "Blindfolded, listen as your partner opens and closes the balm cap. Guess which twist you heard from the click alone, then let them expose the stick and confirm by scent.",
+      "es": "Vendado, escucha cómo tu pareja abre y cierra la tapa del bálsamo. Adivina en qué giro estás por el clic, luego deja que descubra la barra y confirma por el aroma.",
+      "fr": "Bandé, écoute ton partenaire ouvrir et fermer le bouchon. Devine à quel tour tu es d'après le clic, puis laisse-le dévoiler le stick et confirme par l'odeur.",
+      "ja": "目隠しをして、相手がキャップを開け閉めする音を聞く。カチッという音だけで何回目か当て、次にスティックを出してもらい香りで確認して。",
+      "ko": "눈을 가리고 파트너가 뚜껑을 여닫는 소리를 들어요. 딱 소리만으로 몇 번째인지 맞힌 뒤, 립밤을 꺼내 향으로 확인해 보세요.",
+      "pt": "Vendado, ouça seu parceiro abrir e fechar a tampa do bálsamo. Adivinhe qual giro você ouviu pelo clique, depois deixe mostrar o bastão e confirme pelo cheiro.",
+      "zh_tw": "矇眼聽對方開關護唇膏的蓋子，只憑那聲「咔」猜是第幾次轉開，再讓對方轉出一點膏體，用香味確認。"
+    }
+  },
+  {
+    "id": "pq_lip_balm_10",
+    "propKey": "lip_balm",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": ["indoor", "playful", "physical_light"],
+    "texts": {
+      "zh": "用润唇膏在对方掌心画个只有你们懂的小符号，让TA闭眼猜是什么，再交换，把这份秘密藏在手心。",
+      "en": "Use the balm to draw a tiny secret symbol on your partner's palm. Have them close their eyes and guess what you traced, then swap — hiding the secret in your hands.",
+      "es": "Dibuja con el bálsamo un pequeño símbolo secreto en la palma de tu pareja. Pídele que cierre los ojos y adivine qué trazaste, luego intercambien.",
+      "fr": "Dessine avec le baume un petit symbole secret dans la paume de ton partenaire. Demande-lui de fermer les yeux et de deviner, puis échangez vos rôles.",
+      "ja": "バームで相手の手のひらに、二人だけが知る小さな記号を描く。目を閉じて何を描いたか当ててもらい、今度は役を交代しよう。",
+      "ko": "립밤으로 상대의 손바닥에 둘만 아는 작은 기호를 그려요. 눈 감고 무엇을 그렸는지 맞혀 보게 한 뒤, 역할을 바꿔 해 보세요.",
+      "pt": "Use o bálsamo para desenhar um pequeno símbolo secreto na palma do seu parceiro. Peça para ele fechar os olhos e adivinhar, depois troquem os papéis.",
+      "zh_tw": "用護唇膏在對方掌心畫個只有你倆懂的小符號，讓對方閉眼猜是什麼，再交換，把這份秘密藏在手心。"
+    }
+  },
+  {
+    "id": "pq_lip_balm_11",
+    "propKey": "lip_balm",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "用指腹沾一点润唇膏，轻轻抹在对方唇上，从唇角到中央慢慢描一遍，再低头轻吻，让它融进唇纹。",
+      "en": "Dab a little balm on your fingertip and glide it across your partner's lips, from corner to center. Then lean down and kiss gently, letting it melt into every line.",
+      "es": "Toma un poco de bálsamo con la yema del dedo y deslízalo por los labios de tu pareja, de la comisura al centro. Luego inclínate y besa suavemente.",
+      "fr": "Prends un peu de baume sur ton doigt et glisse-le sur les lèvres de ton partenaire, du coin vers le centre. Puis penche-toi et embrasse doucement.",
+      "ja": "指先にバームを少し取り、相手の唇に口元から中央へ向かってゆっくり塗る。そして顔を寄せて、やさしくキスしてなじませて。",
+      "ko": "손끝에 립밤을 조금 묻혀 파트너의 입술에 입가에서 가운데로 천천히 발라요. 그리고 고개를 숙여 부드럽게 입맞추며 스며들게 하세요.",
+      "pt": "Pegue um pouco de bálsamo na ponta do dedo e passe nos lábios do seu parceiro, do canto ao centro. Depois incline-se e beije com carinho.",
+      "zh_tw": "用指腹沾一點護唇膏，輕輕抹在對方唇上，從唇角到中央慢慢描一遍，再低頭輕吻，讓它融進唇紋。"
+    }
+  },
+  {
+    "id": "pq_lip_balm_12",
+    "propKey": "lip_balm",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "physical_light", "eye_contact"],
+    "texts": {
+      "zh": "相对而坐，各自涂好润唇膏，然后同时倾身，把刚涂的那份柔软印在对方唇上，像照镜子一样重复三次。",
+      "en": "Sit facing each other, each apply the balm, then lean in at the same time and press your freshly coated lips against theirs. Mirror the motion three times.",
+      "es": "Siéntense frente a frente, apliquen el bálsamo cada uno y luego inclínense a la vez para unir sus labios recién cubiertos. Repitan el gesto tres veces como un espejo.",
+      "fr": "Asseyez-vous face à face, appliquez le baume chacun, puis penchez-vous en même temps pour poser vos lèvres lisses contre les siennes. Répétez le geste trois fois.",
+      "ja": "向かい合って座り、それぞれバームを塗ってから、同時に顔を寄せて塗りたての唇を重ねる。鏡のようにその動きを三度くり返そう。",
+      "ko": "마주 앉아 각자 립밤을 바른 뒤, 동시에 상대에게 다가가 방금 바른 입술을 맞대요. 거울처럼 그 동작을 세 번 반복해 보세요.",
+      "pt": "Sentem-se frente a frente, apliquem o bálsamo cada um e então inclinem-se ao mesmo tempo, encostando os lábios recém-hidratados. Repitam o gesto três vezes.",
+      "zh_tw": "相對而坐，各自擦好護唇膏，然後同時傾身，把剛塗的那份柔軟印在對方唇上，像照鏡子一樣重複三次。"
+    }
+  },
+  {
+    "id": "pq_lip_balm_13",
+    "propKey": "lip_balm",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "涂好润唇膏后轻吻对方，让TA闭上眼分辨唇上留下的是什么味道，再交换角色，看你们记住的甜是否一样。",
+      "en": "After applying the balm, kiss your partner and ask them to close their eyes and name the taste left on their lips. Swap roles and see if you remember the same sweetness.",
+      "es": "Tras aplicar el bálsamo, besa a tu pareja y pídele que cierre los ojos y nombre el sabor que quedó en sus labios. Intercambien y comparen la dulzura recordada.",
+      "fr": "Après avoir appliqué le baume, embrasse ton partenaire et demande-lui de fermer les yeux pour nommer le goût resté sur ses lèvres. Échangez et comparez votre souvenir sucré.",
+      "ja": "バームを塗ったあと相手にキスをして、目を閉じてもらった唇に残った味を当ててもらう。役を交代して、覚えた甘さが同じか比べよう。",
+      "ko": "립밤을 바른 뒤 파트너에게 입맞추고, 눈을 감은 상태로 입술에 남은 맛을 맞혀 보게 하세요. 역할을 바꿔 기억한 단맛이 같은지 비교해요.",
+      "pt": "Depois de aplicar o bálsamo, beije seu parceiro e peça para ele fechar os olhos e dizer o gosto que ficou nos lábios. Troquem e comparem a doçura lembrada.",
+      "zh_tw": "擦好護唇膏後輕吻對方，讓對方閉眼分辨唇上留下的味道，再交換角色，看你們記住的甜是否一樣。"
+    }
+  },
+  {
+    "id": "pq_lip_balm_14",
+    "propKey": "lip_balm",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "blindfold", "physical_light"],
+    "texts": {
+      "zh": "把润唇膏夹在指间捂热几秒，再沿对方唇形慢慢描画，热度混着柔滑，让TA闭眼猜你描到第几笔了。",
+      "en": "Warm the balm between your fingertips for a few seconds, then trace your partner's lip shape slowly. The heat blends with the silk — have them guess which stroke you're on.",
+      "es": "Calienta el bálsamo entre los dedos unos segundos y recorre despacio la forma de los labios de tu pareja. El calor se mezcla con la suavidad: pídele que adivine el trazo.",
+      "fr": "Réchauffe le baume entre tes doigts quelques secondes, puis suit lentement le contour des lèvres de ton partenaire. La chaleur et la douceur se mêlent : devine le trait.",
+      "ja": "指の間でバームを数秒あたため、相手の唇の形をゆっくりなぞる。熱と滑らかさが混ざって、何画目かを当ててもらおう。",
+      "ko": "손가락 사이에서 립밤을 몇 초간 데운 뒤, 파트너의 입술선을 천천히 따라 그려요. 따뜻함과 매끄러움이 어우러져 몇 번째 획인지 맞혀 보게 하세요.",
+      "pt": "Aqueça o bálsamo entre os dedos por alguns segundos e contorne os lábios do seu parceiro devagar. O calor se mistura à maciez — peça para ele adivinhar o traço.",
+      "zh_tw": "把護唇膏夾在指間捂熱幾秒，再沿對方唇形慢慢描畫，熱度混著柔滑，讓對方閉眼猜你描到第幾筆了。"
+    }
+  },
+  {
+    "id": "pq_lip_balm_15",
+    "propKey": "lip_balm",
+    "tier": 3,
+    "durationSec": 90,
+    "tags": ["indoor", "physical_light", "playful"],
+    "texts": {
+      "zh": "涂好润唇膏，从对方指尖一路轻吻到手腕内侧，每停一处就补一点膏体，让TA数你印了几个吻。",
+      "en": "With balm on your lips, kiss a trail from your partner's fingertip to the inside of their wrist, adding a fresh dab at each stop. Have them count the kisses you left.",
+      "es": "Con bálsamo en los labios, besa un camino desde la punta del dedo de tu pareja hasta la muñeca, añadiendo una capa en cada parada. Pídele que cuente los besos.",
+      "fr": "Avec du baume sur les lèvres, embrasse un chemin du bout du doigt de ton partenaire jusqu'au poignet, en rajoutant une couche à chaque étape. Compte les baisers.",
+      "ja": "唇にバームをつけて、相手の指先から手首の内側へとキスを連ねる。止まるたびに少しずつ塗り足し、何回キスしたか数えてもらおう。",
+      "ko": "입술에 립밤을 묻힌 채 파트너의 손끝에서 손목 안쪽까지 키스로 길을 만들어요. 멈출 때마다 조금씩 덧바르고, 몇 번의 키스였는지 세어 보게 하세요.",
+      "pt": "Com bálsamo nos lábios, beije um caminho da ponta do dedo do seu parceiro até o interior do pulso, aplicando uma camada extra a cada parada. Peça para contar os beijos.",
+      "zh_tw": "擦好護唇膏，從對方指尖一路輕吻到手腕內側，每停一處就補一點膏體，讓對方數你印了幾個吻。"
+    }
+  },
+  {
+    "id": "pq_lip_balm_16",
+    "propKey": "lip_balm",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "两人各涂一层润唇膏，然后给一个漫长而不着急的吻，用唇齿轻轻摩挲，直到有一方先说出甜味何时淡去。",
+      "en": "Each apply a layer of balm, then share a long, unhurried kiss, letting your lips linger and brush. See who first notices the moment the sweetness begins to fade.",
+      "es": "Apliquen cada uno una capa de bálsamo y compartan un beso largo y sin prisa, dejando que los labios se rocen. Uno dirá cuándo empieza a desvanecerse el dulzor.",
+      "fr": "Appliquez chacun une couche de baume, puis partagez un long baiser sans hâte, laissez vos lèvres s'attarder. Dites qui remarque en premier que la douceur s'efface.",
+      "ja": "二人ともバームを塗って、急がず長いキスを交わそう。唇をゆっくり重ねて、甘さが消え始めた瞬間に気づいたほうから声に出して。",
+      "ko": "두 사람 모두 립밤을 바르고 서두르지 않는 긴 입맞춤을 나눠요. 입술을 천천히 맞대고, 단맛이 사라지기 시작하는 순간을 먼저 알아차린 사람이 말해 보세요.",
+      "pt": "Apliquem cada um uma camada de bálsamo e dividam um beijo longo, sem pressa, deixando os lábios se demorarem. Digam quem percebe primeiro quando a doçura começa a sumir.",
+      "zh_tw": "兩人各擦一層護唇膏，然後給一個漫長而不著急的吻，讓唇瓣輕輕磨蹭，直到有一方先說出甜味何時淡去。"
+    }
+  },
+  {
+    "id": "pq_lip_balm_17",
+    "propKey": "lip_balm",
+    "tier": 4,
+    "durationSec": 60,
+    "tags": ["indoor", "physical_light", "playful"],
+    "texts": {
+      "zh": "涂好润唇膏后贴近对方唇边说一个词，让TA凭说话时嘴唇的触感去猜，猜中就把它当今晚的暗号。",
+      "en": "After applying the balm, whisper one word against your partner's lips. Let them guess it from the movement of your mouth — if they succeed, keep it as your code tonight.",
+      "es": "Tras aplicar el bálsamo, susurra una palabra contra los labios de tu pareja. Deja que la adivine por el movimiento de tu boca; si acierta, guárdenla como código.",
+      "fr": "Après avoir appliqué le baume, murmure un mot contre les lèvres de ton partenaire. Laisse-le deviner par le mouvement de ta bouche — s'il trouve, gardez-le comme code.",
+      "ja": "バームを塗ったあと、相手の唇に向かってひとこと囁く。口の動きだけでその言葉を当ててもらい、当たったら今夜の合言葉にしよう。",
+      "ko": "립밤을 바른 뒤 파트너의 입술 쪽으로 한 단어를 속삭여요. 입술 움직임만으로 그 말을 맞히게 하고, 맞히면 오늘 밤의 암호로 삼아요.",
+      "pt": "Depois de aplicar o bálsamo, sussurre uma palavra junto aos lábios do seu parceiro. Deixe que ele adivinhe pelo movimento da sua boca — se acertar, guardem como código.",
+      "zh_tw": "擦好護唇膏後貼近對方唇邊說一個詞，讓對方憑嘴唇的觸感去猜，猜中就把那個詞當今晚的暗號。"
+    }
+  },
+  {
+    "id": "pq_lip_balm_18",
+    "propKey": "lip_balm",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "用沾了润唇膏的唇，从对方唇角吻到耳后与颈侧，每换一处补一点膏体，让TA循着气味回想你留下的痕迹。",
+      "en": "With balm-coated lips, kiss a path from your partner's mouth corner to behind the ear and down the neck, reapplying at each stop. Let them follow the scent to recall each trace.",
+      "es": "Con los labios cubiertos de bálsamo, besa un camino desde la comisura de tu pareja hasta detrás de la oreja y el cuello, reaplicando en cada parada. Que siga el aroma.",
+      "fr": "Avec les lèvres enduites de baume, embrasse un chemin du coin de la bouche de ton partenaire jusqu'à l'oreille et au cou, en rajoutant à chaque étape. Laisse-le suivre le parfum.",
+      "ja": "バームを塗った唇で、相手の口元から耳のうしろ、首筋へとキスを重ねる。移動するたびに塗り足して、香りをたどって痕を思い出してもらう。",
+      "ko": "립밤을 묻힌 입술로 파트너의 입가에서 귀 뒤, 목선까지 키스의 자취를 남겨요. 옮길 때마다 덧바르고, 향을 따라가며 자국을 떠올리게 하세요.",
+      "pt": "Com lábios cobertos de bálsamo, beije um caminho do canto da boca do seu parceiro até atrás da orelha e o pescoço, reaplicando a cada parada. Deixe-o seguir o aroma.",
+      "zh_tw": "用沾了護唇膏的唇，從對方唇角吻到耳後與頸側，每換一處補一點膏體，讓對方循著氣味回想你留下的痕跡。"
+    }
+  },
+  {
+    "id": "pq_lip_balm_19",
+    "propKey": "lip_balm",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "把润唇膏在双唇间捂热，再与对方深深相吻，让TA把手贴在你心口数十下，看结束时心跳有没有变快。",
+      "en": "Warm the balm between your lips, then kiss your partner deeply. Have them place a hand on your chest and count ten heartbeats — see if your pulse quickens by the end.",
+      "es": "Calienta el bálsamo entre tus labios y besa profundamente a tu pareja. Pídele que ponga una mano en tu pecho y cuente diez latidos: ¿tu pulso se acelera al final?",
+      "fr": "Réchauffe le baume entre tes lèvres, puis embrasse ton partenaire profondément. Demande-lui de poser une main sur ta poitrine et de compter dix battements.",
+      "ja": "唇の間でバームをあたため、相手と深くキスを交わす。相手に胸へ手を当てて心拍を十数えてもらい、終わりごろに速くなったか確かめて。",
+      "ko": "입술 사이에서 립밤을 데운 뒤 파트너와 깊게 입맞춰요. 파트너가 가슴에 손을 얹고 심장박동 열 번을 세게 해서, 끝무렵 빨라졌는지 확인해 보세요.",
+      "pt": "Aqueça o bálsamo entre os lábios e beije seu parceiro profundamente. Peça para ele colocar a mão no seu peito e contar dez batimentos — veja se o pulso acelera.",
+      "zh_tw": "把護唇膏在雙唇間捂熱，再與對方深深相吻，讓對方把手貼在你心口數十下，看結束時心跳有沒有變快。"
+    }
+  },
+  {
+    "id": "pq_lip_balm_20",
+    "propKey": "lip_balm",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "最后两人各涂厚厚一层，给彼此一个长长的吻，谁先感觉到膏体变薄就轻轻说淡了，把这一夜收进温柔里。",
+      "en": "For the finale, each apply a generous layer and give one long kiss. Whoever first feels the balm thinning whispers 'faded' — closing the night inside that softness.",
+      "es": "Para el final, apliquen una capa generosa cada uno y den un beso largo. Quien primero sienta que el bálsamo se adelgaza, susurre «se fue», cerrando la noche en ternura.",
+      "fr": "Pour finir, appliquez chacun une couche généreuse et partagez un long baiser. Le premier qui sent le baume s'amincir murmure « c'est parti » — clôturant la nuit dans la douceur.",
+      "ja": "最後に二人ともたっぷり塗って、長いキスを交わそう。バームが薄くなったと感じたほうがそっと「なくなった」と言い、やさしさの中で夜を締める。",
+      "ko": "마지막으로 두 사람 모두 넉넉히 바르고 긴 입맞춤을 나눠요. 립밤이 옅어지는 걸 먼저 느낀 사람이 살짝 '다 사라졌어'라고 말하며, 다정함 속에서 밤을 마무리해요.",
+      "pt": "Para o final, apliquem uma camada generosa cada um e deem um beijo longo. Quem sentir primeiro o bálsamo afinando sussurra 'sumiu' — encerrando a noite na delicadeza.",
+      "zh_tw": "最後兩人各擦厚厚一層，給彼此一個長長的吻，誰先感覺到膏體變薄就輕輕說「淡了」，把這一夜收進溫柔裡。"
+    }
+  }
+]

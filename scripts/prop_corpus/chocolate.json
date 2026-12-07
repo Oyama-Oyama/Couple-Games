@@ -1,0 +1,407 @@
+[
+  {
+    "id": "pq_chocolate_01",
+    "propKey": "chocolate",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": [
+      "indoor",
+      "eye_contact"
+    ],
+    "texts": {
+      "zh": "两人对视，把一块巧克力举在彼此之间，轮流说出它让你想到的第一个画面或回忆。",
+      "en": "Hold a square of chocolate between you and keep eye contact. Take turns describing the first image or memory the taste brings to mind.",
+      "es": "Sostengan un cuadrado de chocolate entre los dos y mírense a los ojos. Por turnos, describan la primera imagen o recuerdo que les trae el sabor.",
+      "fr": "Tenez un carré de chocolat entre vous et regardez-vous dans les yeux. À tour de rôle, décrivez la première image ou le premier souvenir que ce goût évoque.",
+      "ja": "チョコレートを一欠片二人の間で持ち、目を合わせて。味が運んでくる最初のイメージや思い出を、順番に語り合って。",
+      "ko": "초콜릿 한 조각을 둘 사이에 들고 눈을 맞추세요. 그 맛이 떠올리게 하는 첫 장면이나 추억을 번갈아 말해보세요.",
+      "pt": "Segurem um quadrado de chocolate entre os dois e olhem um para o outro. Por vez, descrevam a primeira imagem ou lembrança que o sabor traz.",
+      "zh_tw": "兩人對望，把一塊巧克力舉在彼此之間，輪流說出它讓你浮現的第一個畫面或回憶。"
+    }
+  },
+  {
+    "id": "pq_chocolate_02",
+    "propKey": "chocolate",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": [
+      "indoor",
+      "playful"
+    ],
+    "texts": {
+      "zh": "互相讲讲你最早关于巧克力的记忆：是谁送的、当时在哪里、那份甜让你有什么感觉。",
+      "en": "Tell each other the story of your earliest chocolate memory: who gave it to you, where you were, and how it made you feel.",
+      "es": "Cuéntense la historia de su primer recuerdo con chocolate: quién se lo dio, dónde estaban y cómo se sintieron.",
+      "fr": "Racontez-vous votre plus vieux souvenir de chocolat : qui vous l'a donné, où vous étiez et ce que vous avez ressenti.",
+      "ja": "最初のチョコレートの思い出を語り合って。誰がくれたか、どこにいたか、その甘さでどう感じたか。",
+      "ko": "가장 오래된 초콜릿 추억을 들려주세요. 누가 줬는지, 어디에 있었는지, 그 달콤함에 어떤 기분이 들었는지.",
+      "pt": "Contem um ao outro a história da sua primeira lembrança com chocolate: quem deu, onde você estava e como se sentiu.",
+      "zh_tw": "互相說說你最早關於巧克力的記憶：是誰送的、當時在哪裡、那份甜帶給你什麼感受。"
+    }
+  },
+  {
+    "id": "pq_chocolate_03",
+    "propKey": "chocolate",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": [
+      "indoor",
+      "playful"
+    ],
+    "texts": {
+      "zh": "把一条巧克力掰成大小不等的两块，不言不语地在心里决定谁吃大的那半，然后同时揭晓。",
+      "en": "Break a chocolate bar into two uneven pieces. Without speaking, decide who gets the bigger half, then reveal your choice together.",
+      "es": "Rompan una tableta de chocolate en dos partes desiguales. Sin hablar, decidan quién se queda con la más grande y revelen su elección a la vez.",
+      "fr": "Cassez une tablette de chocolat en deux morceaux inégaux. Sans parler, décidez qui aura le plus gros, puis révélez votre choix en même temps.",
+      "ja": "チョコレートの板を大小二つに割り、言葉なしでどちらが大きい方を取るか決め、同時に見せ合って。",
+      "ko": "초콜릿 바를 크기가 다른 두 조각으로 부수세요. 말없이 누가 큰 쪽을 가질지 정한 뒤, 동시에 선택을 공개하세요.",
+      "pt": "Quebrem uma barra de chocolate em dois pedaços desiguais. Sem falar, decidam quem fica com o maior e revelem a escolha juntos.",
+      "zh_tw": "把一條巧克力掰成大小不等的兩塊，不說話地決定誰吃大的那半，再同時揭曉。"
+    }
+  },
+  {
+    "id": "pq_chocolate_04",
+    "propKey": "chocolate",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "playful"
+    ],
+    "texts": {
+      "zh": "闭上眼，把巧克力凑近鼻尖，缓缓吸气，说出你闻到的第一缕香气是什么。",
+      "en": "Close your eyes and hold the chocolate near your nose. Breathe in slowly, then name the very first scent note you notice.",
+      "es": "Cierren los ojos y acerquen el chocolate a la nariz. Inhalen despacio y nombren la primera nota de aroma que perciban.",
+      "fr": "Fermez les yeux et approchez le chocolat de votre nez. Inspirez lentement, puis nommez la toute première note de parfum que vous percevez.",
+      "ja": "目を閉じてチョコレートを鼻元に近づけ、ゆっくり息を吸って。最初に感じた香りを言ってみて。",
+      "ko": "눈을 감고 초콜릿을 코에 가까이 대세요. 천천히 숨을 들이마시고, 가장 먼저 느껴지는 향을 말해보세요.",
+      "pt": "Fechem os olhos e cheguem o chocolate ao nariz. Inspirem devagar e digam a primeira nota de aroma que perceberem.",
+      "zh_tw": "閉上眼，把巧克力湊近鼻尖，緩緩吸氣，說出你聞到的第一縷香氣是什麼。"
+    }
+  },
+  {
+    "id": "pq_chocolate_05",
+    "propKey": "chocolate",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "playful"
+    ],
+    "texts": {
+      "zh": "说说你心中完美的巧克力甜点是什么样，再猜猜对方会为你选哪一种，看看猜得准不准。",
+      "en": "Describe your idea of the perfect chocolate dessert. Then guess what your partner would choose for you, and check if you are right.",
+      "es": "Describe cómo sería el postre de chocolate perfecto para ti. Luego adivina cuál elegiría tu pareja para ti y comprueba si acertaste.",
+      "fr": "Décrivez le dessert au chocolat parfait pour vous. Puis devinez ce que votre partenaire choisirait pour vous et vérifiez si vous avez raison.",
+      "ja": "理想のチョコレートデザートを描写して。次に、相手が自分にどれを選ぶか当ててみて。",
+      "ko": "당신이 생각하는 완벽한 초콜릿 디저트를 묘사해보세요. 그리고 상대가 당신에게 어떤 걸 골라줄지 맞혀보세요.",
+      "pt": "Descreva como seria a sobremesa de chocolate perfeita para você. Depois adivinhe qual seu parceiro escolheria para você e veja se acertou.",
+      "zh_tw": "說說你心中完美的巧克力甜點是什麼樣，再猜猜對方會為你選哪一種，看看猜得準不準。"
+    }
+  },
+  {
+    "id": "pq_chocolate_06",
+    "propKey": "chocolate",
+    "tier": 2,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "blindfold"
+    ],
+    "texts": {
+      "zh": "蒙眼品尝：让对方喂你一块，仅凭味道猜出是黑巧克力、牛奶巧克力还是白巧克力。",
+      "en": "Blindfolded tasting: let your partner feed you a square, and guess whether it is dark, milk, or white chocolate from the flavor alone.",
+      "es": "Prueba con los ojos vendados: deja que tu pareja te dé un cuadrado y adivina si es chocolate oscuro, con leche o blanco solo por el sabor.",
+      "fr": "Dégustation les yeux bandés : laissez votre partenaire vous donner un carré et devinez s'il est noir, au lait ou blanc au goût seulement.",
+      "ja": "目隠しで味わって。相手に一口与えてもらい、味だけでダーク・ミルク・ホワイトのどれか当てて。",
+      "ko": "눈을 가리고 시식해보세요. 상대가 한 조각을 먹여주면, 맛만으로 다크·밀크·화이트 중 무엇인지 맞혀보세요.",
+      "pt": "Degustação com os olhos vendados: deixe seu parceiro te dar um quadrado e adivinhe se é chocolate amargo, ao leite ou branco só pelo sabor.",
+      "zh_tw": "蒙眼品嘗：讓對方餵你一塊，僅憑味道猜出是黑巧克力、牛奶巧克力還是白巧克力。"
+    }
+  },
+  {
+    "id": "pq_chocolate_07",
+    "propKey": "chocolate",
+    "tier": 2,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "慢慢喂对方吃巧克力，一小块一小块地，仔细看它在舌尖渐渐变软、融化的样子。",
+      "en": "Feed your partner a square of chocolate slowly, piece by piece. Watch closely as it softens and melts on their tongue.",
+      "es": "Alimenta a tu pareja con un cuadrado de chocolate, poco a poco. Obsérvalo mientras se ablanda y se derrite en su lengua.",
+      "fr": "Nourrissez votre partenaire d'un carré de chocolat, lentement, morceau par morceau. Regardez-le s'adoucir et fondre sur sa langue.",
+      "ja": "チョコレートを少しずつゆっくり相手に食べさせて。舌の上で柔らかく溶けていく様子を眺めて。",
+      "ko": "초콜릿을 조금씩 천천히 상대에게 먹여주세요. 혀 위에서 부드러워지고 녹아가는 모습을 지켜보세요.",
+      "pt": "Alimente seu parceiro com um quadrado de chocolate, devagar, pedacinho por pedacinho. Observe enquanto ele amolece e derrete na língua.",
+      "zh_tw": "慢慢餵對方吃巧克力，一小塊一小塊地，仔細看它在舌尖漸漸變軟、融化的樣子。"
+    }
+  },
+  {
+    "id": "pq_chocolate_08",
+    "propKey": "chocolate",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "playful"
+    ],
+    "texts": {
+      "zh": "计时挑战：三十秒内，看谁能一颗一颗夹起最多巧克力豆，互相加油打气。",
+      "en": "Timed challenge: see how many chocolate chips you can pick up one at a time in thirty seconds. Cheer each other on.",
+      "es": "Reto cronometrado: cuántas virutas de chocolate puedes recoger de una en una en treinta segundos. Anímense mutuamente.",
+      "fr": "Défi chronométré : combien de pépites de chocolat pouvez-vous ramasser une par une en trente secondes. Encouragez-vous.",
+      "ja": "時間制限チャレンジ：三十秒で一粒ずつ拾えるチョコチップの数を競って。互いに声をかけ合って。",
+      "ko": "시간 제한 도전: 30초 동안 알갱이 하나씩 집을 수 있는 초콜릿 칩의 수를 겨뤄보세요. 서로 응원하세요.",
+      "pt": "Desafio cronometrado: quantas gotinhas de chocolate você consegue pegar uma por uma em trinta segundos. Torçam um pelo outro.",
+      "zh_tw": "計時挑戰：三十秒內，看誰能一顆一顆夾起最多巧克力豆，互相加油打氣。"
+    }
+  },
+  {
+    "id": "pq_chocolate_09",
+    "propKey": "chocolate",
+    "tier": 2,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "playful"
+    ],
+    "texts": {
+      "zh": "让一块巧克力在舌上不咀嚼地慢慢融化，描述它的口感和味道从第一秒到最后有什么变化。",
+      "en": "Let a piece of chocolate melt on your tongue without chewing. Describe how the texture and flavor shift from the first second to the last.",
+      "es": "Deja que un trozo de chocolate se derrita en tu lengua sin masticar. Describe cómo cambian la textura y el sabor del primer segundo al último.",
+      "fr": "Laissez un morceau de chocolat fondre sur votre langue sans le mâcher. Décrivez comment la texture et le goût évoluent de la première à la dernière seconde.",
+      "ja": "チョコレートを噛まずに舌で溶かして。最初の瞬間から最後まで、食感と味がどう変わるか描写して。",
+      "ko": "초콜릿을 씹지 않고 혀 위에서 녹여보세요. 첫 순간부터 마지막까지 식감과 맛이 어떻게 변하는지 묘사해보세요.",
+      "pt": "Deixe um pedaço de chocolate derreter na língua sem mastigar. Descreva como a textura e o sabor mudam do primeiro ao último segundo.",
+      "zh_tw": "讓一塊巧克力在舌上不咀嚼地慢慢融化，描述它的口感和味道從第一秒到最後有什麼變化。"
+    }
+  },
+  {
+    "id": "pq_chocolate_10",
+    "propKey": "chocolate",
+    "tier": 2,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "playful"
+    ],
+    "texts": {
+      "zh": "安静地依次品尝两种不同的巧克力，然后不说出名字，描述它们余味的差别。",
+      "en": "Taste two different chocolates in silence, one after the other. Then describe, without naming them, how their aftertaste differs.",
+      "es": "Prueba dos chocolates distintos en silencio, uno tras otro. Luego describe, sin nombrarlos, cómo difiere su regusto.",
+      "fr": "Goûtez deux chocolats différents en silence, l'un après l'autre. Puis décrivez, sans les nommer, en quoi leur arrière-goût diffère.",
+      "ja": "二種類のチョコレートを黙って順に味わって。名前を言わずに、後味の違いを描写して。",
+      "ko": "서로 다른 초콜릿 두 개를 조용히 하나씩 맛보세요. 이름을 말하지 않고 여운의 차이를 묘사해보세요.",
+      "pt": "Prove dois chocolates diferentes em silêncio, um após o outro. Depois descreva, sem dizer os nomes, como o retrogosto difere.",
+      "zh_tw": "安靜地依次品嘗兩種不同的巧克力，然後不說出名字，描述它們餘味的差別。"
+    }
+  },
+  {
+    "id": "pq_chocolate_11",
+    "propKey": "chocolate",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "喂对方吃一块巧克力，再用一个绵长的吻道谢，让舌尖的甜意延续到唇上。",
+      "en": "Feed your partner a square of chocolate, then thank them with a slow, lingering kiss. Let the sweetness carry over from the taste to the touch.",
+      "es": "Alimenta a tu pareja con un cuadrado de chocolate y luego agradécele con un beso lento y prolongado. Deja que la dulzura pase del sabor al tacto.",
+      "fr": "Nourrissez votre partenaire d'un carré de chocolat, puis remerciez-le d'un baiser lent et prolongé. Laissez la douceur passer du goût au toucher.",
+      "ja": "チョコレートを一口食べさせて、ゆっくり長いキスで感謝を伝えて。甘さを味から触れ合いへとつなげて。",
+      "ko": "초콜릿 한 조각을 먹여준 뒤, 느리고 오래 지속되는 키스로 고마움을 전하세요. 단맛이 맛에서 접촉으로 이어지게 하세요.",
+      "pt": "Alimente seu parceiro com um quadrado de chocolate e agradeça com um beijo lento e demorado. Deixe a doçura passar do sabor ao toque.",
+      "zh_tw": "餵對方吃一塊巧克力，再用一個綿長的吻道謝，讓舌尖的甜意延續到唇上。"
+    }
+  },
+  {
+    "id": "pq_chocolate_12",
+    "propKey": "chocolate",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "用指尖蘸一点融化的巧克力，在对方掌心画一个小图案，比如爱心或螺旋，让对方猜你画了什么。",
+      "en": "Dip a fingertip into melted chocolate and trace a small shape, a heart or a spiral, on your partner's palm. Ask them to guess what you drew.",
+      "es": "Mete la yema de un dedo en chocolate derretido y dibuja una pequeña forma, un corazón o una espiral, en la palma de tu pareja. Pídele que adivine.",
+      "fr": "Trempez un doigt dans du chocolat fondu et tracez une petite forme, un cœur ou une spirale, dans la paume de votre partenaire. Demandez-lui de deviner.",
+      "ja": "指先を溶かしたチョコレートに浸し、相手の手のひらにハートや渦などの小さな形を描いて。何を描いたか当ててもらって。",
+      "ko": "손가락 끝을 녹인 초콜릿에 담그고, 상대의 손바닥에 하트나 나선 같은 작은 모양을 그려보세요. 무엇을 그렸는지 맞혀보게 하세요.",
+      "pt": "Mergulhe a ponta do dedo no chocolate derretido e desenhe uma pequena forma, um coração ou uma espiral, na palma do seu parceiro. Peça para adivinhar.",
+      "zh_tw": "用指尖蘸一點融化的巧克力，在對方掌心畫一個小圖案，例如愛心或螺旋，讓對方猜你畫了什麼。"
+    }
+  },
+  {
+    "id": "pq_chocolate_13",
+    "propKey": "chocolate",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "bite_lick",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "在对方唇上点一点巧克力，再慢慢把它吻掉。轮流来，让每一次的甜都比上一次停留得更久一些。",
+      "en": "Place a tiny bit of chocolate on your partner's lips, then slowly kiss it away. Take turns, letting each taste linger a little longer than the last.",
+      "es": "Pon un poco de chocolate en los labios de tu pareja y bésalo lentamente para quitarlo. Turnen y dejen que cada sabor dure un poco más.",
+      "fr": "Déposez un peu de chocolat sur les lèvres de votre partenaire, puis embrassez lentement pour l'enlever. Alternez, en laissant chaque goût durer un peu plus.",
+      "ja": "相手の唇に少しチョコレートを置き、ゆっくりキスして取り去って。交代で、味わいが少しずつ長く残るように。",
+      "ko": "상대의 입술에 초콜릿을 조금 묻힌 뒤, 천천히 키스로 지워주세요. 번갈아 하면서 맛이 조금씩 더 오래 남게 해보세요.",
+      "pt": "Coloque um pouquinho de chocolate nos lábios do seu parceiro e beije devagar para tirá-lo. Alterne, deixando cada sabor durar um pouco mais.",
+      "zh_tw": "在對方唇上點一點巧克力，再慢慢把它吻掉。輪流來，讓每一次的甜都比上一次停留得更久一些。"
+    }
+  },
+  {
+    "id": "pq_chocolate_14",
+    "propKey": "chocolate",
+    "tier": 3,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "紧挨着坐，一口一口互相喂巧克力。每喂一块，就悄悄说一句你喜欢对方的地方。",
+      "en": "Sit close together and feed each other chocolate bite by bite. With each piece, whisper one thing you love about the person feeding you.",
+      "es": "Siéntense juntos y aliméntense chocolate bocado a bocado. Con cada trozo, susurra algo que ames de quien te alimenta.",
+      "fr": "Asseyez-vous serrés l'un contre l'autre et nourrissez-vous de chocolat bouchée par bouchée. À chaque morceau, chuchotez ce que vous aimez chez l'autre.",
+      "ja": "寄り添って座り、一口ずつチョコレートを食べ合わせて。一口ごとに、相手の好きなところをささやいて。",
+      "ko": "바짝 붙어 앉아 한 입씩 초콜릿을 주고받으세요. 한 조각마다 먹여준 상대의 좋아하는 점을 속삭여주세요.",
+      "pt": "Sentem-se bem juntos e alimentem-se de chocolate boca por boca. A cada pedaço, sussurre algo que você ama em quem te alimenta.",
+      "zh_tw": "緊挨著坐，一口一口互相餵巧克力。每餵一塊，就悄悄說一句你喜歡對方的地方。"
+    }
+  },
+  {
+    "id": "pq_chocolate_15",
+    "propKey": "chocolate",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "blindfold",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "蒙上眼，让对方把巧克力送到你唇边。信任对方的节奏，在它碰到舌尖前猜出是什么口味。",
+      "en": "Blindfolded, let your partner guide a square of chocolate to your lips. Trust their timing, and try to guess the flavor before it touches your tongue.",
+      "es": "Con los ojos vendados, deja que tu pareja guíe un cuadrado de chocolate a tus labios. Confía en su ritmo y adivina el sabor antes de que toque tu lengua.",
+      "fr": "Les yeux bandés, laissez votre partenaire guider un carré de chocolat vers vos lèvres. Fiez-vous à son rythme et devinez la saveur avant qu'il touche votre langue.",
+      "ja": "目隠しをして、相手にチョコレートを唇まで導いてもらって。相手の間を信じて、舌に触れる前に味を当てて。",
+      "ko": "눈을 가린 채, 상대가 초콜릿을 입술까지 이끌어주게 하세요. 상대의 타이밍을 믿고, 혀에 닿기 전에 맛을 맞혀보세요.",
+      "pt": "Com os olhos vendados, deixe seu parceiro guiar um quadrado de chocolate até seus lábios. Confie no ritmo e adivinhe o sabor antes de tocar a língua.",
+      "zh_tw": "蒙上眼，讓對方把巧克力送到你唇邊。信任對方的節奏，在它碰到舌尖前猜出是什麼口味。"
+    }
+  },
+  {
+    "id": "pq_chocolate_16",
+    "propKey": "chocolate",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "physical_light",
+      "playful"
+    ],
+    "texts": {
+      "zh": "准备一份两人的巧克力火锅，蘸着草莓或水果，慢慢喂给对方，让温热与甜蜜停留得久一些。",
+      "en": "Prepare a chocolate fondue for two. Dip strawberries or fruit, then feed each other slowly, letting the warmth and sweetness linger.",
+      "es": "Prepara una fondue de chocolate para dos. Moja fresas o fruta y aliméntense lentamente, dejando que el calor y la dulzura perduren.",
+      "fr": "Préparez une fondue au chocolat à deux. Trempez des fraises ou des fruits, puis nourrissez-vous lentement, en laissant la chaleur et la douceur durer.",
+      "ja": "二人分のチョコレートフォンデュを用意して。イチゴや果物を浸し、温かさと甘さを味わいながらゆっくり食べさせて。",
+      "ko": "두 사람용 초콜릿 퐁듀를 준비하세요. 딸기나 과일을 찍어 천천히 먹여주며, 따뜻함과 달콤함이 오래 머물게 하세요.",
+      "pt": "Prepare um fondue de chocolate para dois. Mergulhe morangos ou frutas e alimentem-se devagar, deixando o calor e a doçura permanecerem.",
+      "zh_tw": "準備一份兩人的巧克力鍋，蘸著草莓或水果，慢慢餵給對方，讓溫熱與甜蜜停留得久一些。"
+    }
+  },
+  {
+    "id": "pq_chocolate_17",
+    "propKey": "chocolate",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "把融化的巧克力在掌心捂热，然后轻轻为对方按摩双手和手指，慢慢来，动作温柔。",
+      "en": "Warm a little melted chocolate between your palms, then gently massage your partner's hands and fingers with it. Take your time and be tender.",
+      "es": "Calienta un poco de chocolate derretido entre tus palmas y masajea suavemente las manos y los dedos de tu pareja. Tómate tu tiempo y sé tierno.",
+      "fr": "Réchauffez un peu de chocolat fondu entre vos paumes, puis massez doucement les mains et les doigts de votre partenaire. Prenez votre temps et soyez tendre.",
+      "ja": "溶かしたチョコレートを手のひらで温め、相手の手や指をやさしくマッサージして。時間をかけて、優しく。",
+      "ko": "녹인 초콜릿을 손바닥 사이에 데운 뒤, 상대의 손과 손가락을 부드럽게 마사지해주세요. 천천히, 다정하게.",
+      "pt": "Aqueci um pouco de chocolate derretido entre as palmas e massageie suavemente as mãos e os dedos do seu parceiro. Vá com calma e seja carinhoso.",
+      "zh_tw": "把融化的巧克力在掌心捂熱，然後輕輕為對方按摩雙手和手指，慢慢來，動作溫柔。"
+    }
+  },
+  {
+    "id": "pq_chocolate_18",
+    "propKey": "chocolate",
+    "tier": 4,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "bite_lick",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "两人各咬同一块巧克力的两端，同时下口，让唇在巧克力消失时几乎相触。",
+      "en": "Hold one square of chocolate between you, and each take a bite from the same piece at the same time. Let your lips nearly meet as the chocolate disappears.",
+      "es": "Sostengan un cuadrado de chocolate entre los dos y muerdan el mismo trozo a la vez. Dejen que sus labios casi se toquen al desaparecer.",
+      "fr": "Tenez un carré de chocolat entre vous et mordez tous les deux le même morceau en même temps. Laissez vos lèvres presque se toucher quand il disparaît.",
+      "ja": "一欠片のチョコレートを二人で挟み、同時に同じ欠片をかじって。消える瞬間に唇が触れそうになるまで近づけて。",
+      "ko": "초콜릿 한 조각을 둘 사이에 두고 동시에 같은 조각을 베어무세요. 사라질 때 입술이 거의 닿을 만큼 가까워지게 하세요.",
+      "pt": "Segurem um quadrado de chocolate entre os dois e mordam o mesmo pedaço ao mesmo tempo. Deixem os lábios quase se tocarem quando ele desaparecer.",
+      "zh_tw": "兩人各咬同一塊巧克力的兩端，同時下口，讓唇在巧克力消失時幾乎相觸。"
+    }
+  },
+  {
+    "id": "pq_chocolate_19",
+    "propKey": "chocolate",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "闭上眼，完全信任对方的节奏，让对方喂你吃巧克力。然后交换角色，再把巧克力送到对方唇边。",
+      "en": "Close your eyes and let your partner feed you chocolate, trusting their rhythm completely. Then switch roles and guide the piece to their lips in return.",
+      "es": "Cierra los ojos y deja que tu pareja te alimente con chocolate, confiando por completo en su ritmo. Luego cambien y guía el trozo a sus labios.",
+      "fr": "Fermez les yeux et laissez votre partenaire vous nourrir de chocolat, en vous fiant entièrement à son rythme. Puis inversez les rôles et guiiez le morceau vers ses lèvres.",
+      "ja": "目を閉じて、相手のリズムを完全に信じてチョコレートを食べさせて。次は役割を入れ替えて、相手の唇まで運んで。",
+      "ko": "눈을 감고 상대의 리듬을 완전히 믿으며 초콜릿을 먹여주세요. 그다음 역할을 바꿔 조각을 상대의 입술까지 이끌어주세요.",
+      "pt": "Feche os olhos e deixe seu parceiro te alimentar com chocolate, confiando completamente no ritmo. Depois troquem e guie o pedaço até os lábios dele.",
+      "zh_tw": "閉上眼，完全信任對方的節奏，讓對方餵你吃巧克力。然後交換角色，再把巧克力送到對方唇邊。"
+    }
+  },
+  {
+    "id": "pq_chocolate_20",
+    "propKey": "chocolate",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "physical_light",
+      "bite_lick"
+    ],
+    "texts": {
+      "zh": "定一个慢尝的仪式：每人一块，每吃一口之间留一个轻吻，直到整条巧克力吃完，一起珍惜每一刻。",
+      "en": "Create a slow tasting ritual: one square each, and a gentle kiss between every bite. Continue until the bar is finished, savoring every moment together.",
+      "es": "Crea un ritual de cata lenta: un cuadrado cada uno y un beso tierno entre cada bocado. Sigan hasta terminar la tableta, saboreando cada momento juntos.",
+      "fr": "Créez un rituel de dégustation lente : un carré chacun et un baiser tendre entre chaque bouchée. Continuez jusqu'à la fin de la tablette, en savourant chaque instant.",
+      "ja": "ゆっくり味わう儀式を。一人一欠片、一口ごとにやさしいキスを。板がなくなるまで、一瞬一瞬を二人で味わって。",
+      "ko": "천천히 음미하는 의식을 만들어보세요. 한 조각씩, 한 입마다 다정한 키스를. 바가 다 없어질 때까지 함께 모든 순간을 음미하세요.",
+      "pt": "Crie um ritual de degustação lenta: um quadrado para cada um e um beijo carinhoso entre cada mordida. Continuem até acabar a barra, saboreando cada momento.",
+      "zh_tw": "定一個慢嚐的儀式：每人一塊，每吃一口之間留一個輕吻，直到整條巧克力吃完，一起珍惜每一刻。"
+    }
+  }
+]

@@ -638,7 +638,7 @@
             "timed"
           ],
           "durationSec": 25,
-          "text": "\"Let me take one shy soft kiss…\" soft kiss my fingertip or lower lip, then immediately soothe it with soft kisses (25s)."
+          "text": "\"Let me take one shy soft kiss…\" kiss my fingertip or lower lip, then immediately soothe it with soft kisses (25s)."
         },
         {
           "id": "playful_v2_05",
@@ -1337,7 +1337,7 @@
             "physical_light"
           ],
           "durationSec": 30,
-          "text": "Move to the couch armrest, keep keeping wrists pressed together, slowly warmly massage their collarbone (30s), and share one detail you adore."
+          "text": "Move to the couch armrest, keeping wrists pressed together, slowly warmly massage their collarbone (30s), and share one detail you adore."
         },
         {
           "id": "sp_v21_t1c_006",
@@ -1348,7 +1348,7 @@
             "physical_light"
           ],
           "durationSec": 30,
-          "text": "Move to behind the sheer curtains, keep keeping your fingers interlocked, slowly leave lingering kisses along their inner wrist (30s), and share one detail you adore."
+          "text": "Move to behind the sheer curtains, keeping your fingers interlocked, slowly leave lingering kisses along their inner wrist (30s), and share one detail you adore."
         },
         {
           "id": "sp_v21_t1c_007",
@@ -1469,7 +1469,7 @@
             "physical_light"
           ],
           "durationSec": 30,
-          "text": "Move to a dim hallway doorway, keep keeping wrists pressed together, slowly warmly massage their corner of the mouth (30s), and share one detail you adore."
+          "text": "Move to a dim hallway doorway, keeping wrists pressed together, slowly warmly massage their corner of the mouth (30s), and share one detail you adore."
         },
         {
           "id": "sp_v21_t1c_018",
@@ -1480,7 +1480,7 @@
             "physical_light"
           ],
           "durationSec": 30,
-          "text": "Move to the foot of the bed, keep keeping your fingers interlocked, slowly leave lingering kisses along their tip of the chin (30s), and share one detail you adore."
+          "text": "Move to the foot of the bed, keeping your fingers interlocked, slowly leave lingering kisses along their tip of the chin (30s), and share one detail you adore."
         },
         {
           "id": "sp_v21_t1c_019",
@@ -1601,7 +1601,7 @@
             "physical_light"
           ],
           "durationSec": 30,
-          "text": "Move to the edge of the bed, keep keeping wrists pressed together, slowly warmly massage their outer collarbone (30s), and share one detail you adore."
+          "text": "Move to the edge of the bed, keeping wrists pressed together, slowly warmly massage their outer collarbone (30s), and share one detail you adore."
         },
         {
           "id": "sp_v21_t1c_030",
@@ -1612,7 +1612,7 @@
             "physical_light"
           ],
           "durationSec": 30,
-          "text": "Move to the candlelit bedroom rug, keep keeping your fingers interlocked, slowly leave lingering kisses along their temple and brow (30s), and share one detail you adore."
+          "text": "Move to the candlelit bedroom rug, keeping your fingers interlocked, slowly leave lingering kisses along their temple and brow (30s), and share one detail you adore."
         },
         {
           "id": "sp_v21_t1c_031",
@@ -2526,6 +2526,17 @@
           ],
           "durationSec": 35,
           "text": "Pull your partner to the bedroom wall, follow 'freeze for 3 seconds every time they gasp', and slowly feather-trace with your fingertips along from lower back dimples to shoulder (35s)."
+        },
+        {
+          "id": "ai_dk_001",
+          "tier": 1,
+          "type": "TRUTH",
+          "tags": [
+            "playful",
+            "indoor"
+          ],
+          "text": "If tonight had a soundtrack, which song would be playing when I lean in for the first kiss?",
+          "durationSec": 0
         }
       ]
     },
@@ -3196,6 +3207,17 @@
           ],
           "durationSec": 40,
           "text": "Late-night voice dare: narrate your ideal checking into a penthouse suite under fake names in a hush, tracing from lower back dimples down to hip bone (40s).  Only us here — say the word and we stop."
+        },
+        {
+          "id": "ai_dk_002",
+          "tier": 2,
+          "type": "CONNECTION",
+          "tags": [
+            "deep_talk",
+            "indoor"
+          ],
+          "text": "Send me a voice note about the first thing you will do when we are finally in the same room. Be specific.",
+          "durationSec": 45
         }
       ]
     },
@@ -3404,7 +3426,7 @@
             "indoor"
           ],
           "durationSec": 30,
-          "text": "soft kiss your partner's earlobe and trail slow warm breaths down their neck for 30 seconds.  Only us here — say the word and we stop."
+          "text": "kiss your partner's earlobe and trail slow warm breaths down their neck for 30 seconds.  Only us here — say the word and we stop."
         },
         {
           "id": "hot_002",
@@ -3490,7 +3512,7 @@
             "indoor"
           ],
           "durationSec": 40,
-          "text": "Trace slow kisses and light soft kiss along your partner's inner thigh or waist for 40 seconds—stop just when they gasp.  The rest can wait; stop whenever you want."
+          "text": "Trace slow kisses and light kiss along your partner's inner thigh or waist for 40 seconds—stop just when they gasp.  The rest can wait; stop whenever you want."
         },
         {
           "id": "hot_009",
@@ -3515,7 +3537,7 @@
             "indoor"
           ],
           "durationSec": 0,
-          "text": "Midnight Sip: Put a drop of your drink or sweet syrup on your partner's collarbone or neck—and soft kiss it completely clean.  The rest can wait; stop whenever you want."
+          "text": "Midnight Sip: Put a drop of your drink or sweet syrup on your partner's collarbone or neck—and kiss it completely clean.  The rest can wait; stop whenever you want."
         },
         {
           "id": "hot_011",
@@ -3721,7 +3743,7 @@
             "indoor"
           ],
           "durationSec": 45,
-          "text": "Pin hands held gently in view while you soft kiss, soft kiss, and kiss their throat and chest line (45s).  Only us here — say the word and we stop."
+          "text": "If you both agree beforehand, hold their hands gently in view while you brush warm breath, feather-light kisses, and slow kisses along their throat and chest line (45s). Only us here — say the word and we stop."
         },
         {
           "id": "hot_014",
@@ -3920,7 +3942,7 @@
             "timed"
           ],
           "durationSec": 35,
-          "text": "\"Don't pull away…\" Softly soft kiss my earlobe, then trail slow soft, lingering kisses down my neck to my collarbone (35s).  The rest can wait; stop whenever you want."
+          "text": "\"Don't pull away…\" Softly kiss my earlobe, then trail slow soft, lingering kisses down my neck to my collarbone (35s).  The rest can wait; stop whenever you want."
         },
         {
           "id": "flirty_v2_02",
@@ -3967,7 +3989,7 @@
             "indoor"
           ],
           "durationSec": 30,
-          "text": "\"Tipsy privilege…\" Place a drop of wine or sweet drink on my collarbone, soft kiss it clean, then claim a slow kiss.  Only us here — say the word and we stop."
+          "text": "\"Tipsy privilege…\" Place a drop of wine or sweet drink on my collarbone, kiss it clean, then claim a slow kiss.  Only us here — say the word and we stop."
         },
         {
           "id": "flirty_v2_06",
@@ -4119,7 +4141,7 @@
             "timed"
           ],
           "durationSec": 45,
-          "text": "\"How are you paying for overtime?\" 45s roleplay: start by loosening a collar or tie, then slip into soft kiss my ear and neck.  Only us here — say the word and we stop."
+          "text": "\"How are you paying for overtime?\" 45s roleplay: start by loosening a collar or tie, then slip into kiss my ear and neck.  Only us here — say the word and we stop."
         },
         {
           "id": "flirty_v2_19",
@@ -4554,7 +4576,7 @@
             "timed"
           ],
           "durationSec": 50,
-          "text": "\"Don't soft kiss your lip—let me hear you…\" Slip off your top and linger with slow, soft, lingering kisses along your chest and ribs for 50s.  Only us here — say the word and we stop."
+          "text": "\"Don't kiss your lip—let me hear you…\" Slip off your top and linger with slow, soft, lingering kisses along your chest and ribs for 50s.  Only us here — say the word and we stop."
         },
         {
           "id": "hot_v2_28",
@@ -4757,7 +4779,7 @@
             "indoor"
           ],
           "durationSec": 45,
-          "text": "Draw close beside the closet mirror: use pausing a breath away, then a soft kiss as you soft kiss from nape of the neck to waistline, obeying 'let the eye contact stay as long as it feels good' (45s).  Only us here — say the word and we stop."
+          "text": "Draw close beside the closet mirror: use pausing a breath away, then a soft kiss as you kiss from nape of the neck to waistline, obeying 'let the eye contact stay as long as it feels good' (45s).  Only us here — say the word and we stop."
         },
         {
           "id": "ad_v21_t3d_005",
@@ -4853,7 +4875,7 @@
             "indoor"
           ],
           "durationSec": 45,
-          "text": "Draw close at the kitchen counter: use pausing a breath away, then a soft kiss as you soft kiss from nape of the neck to neck, obeying 'freeze for 3 seconds every time they gasp' (45s).  Only us here — say the word and we stop."
+          "text": "Draw close at the kitchen counter: use pausing a breath away, then a soft kiss as you kiss from nape of the neck to neck, obeying 'freeze for 3 seconds every time they gasp' (45s).  Only us here — say the word and we stop."
         },
         {
           "id": "ad_v21_t3d_013",
@@ -4949,7 +4971,7 @@
             "indoor"
           ],
           "durationSec": 45,
-          "text": "Draw close beside the closet mirror: use pausing a breath away, then a soft kiss as you soft kiss from nape of the neck to chest and ribcage, obeying 'alternate feather-light strokes with firm pressure' (45s).  Only us here — say the word and we stop."
+          "text": "Draw close beside the closet mirror: use pausing a breath away, then a soft kiss as you kiss from nape of the neck to chest and ribcage, obeying 'alternate feather-light strokes with firm pressure' (45s).  Only us here — say the word and we stop."
         },
         {
           "id": "ad_v21_t3d_021",
@@ -5045,7 +5067,7 @@
             "indoor"
           ],
           "durationSec": 45,
-          "text": "Draw close at the kitchen counter: use pausing a breath away, then a soft kiss as you soft kiss from nape of the neck to hip bone, obeying 'let the eye contact stay as long as it feels good' (45s).  Only us here — say the word and we stop."
+          "text": "Draw close at the kitchen counter: use pausing a breath away, then a soft kiss as you kiss from nape of the neck to hip bone, obeying 'let the eye contact stay as long as it feels good' (45s).  Only us here — say the word and we stop."
         },
         {
           "id": "ad_v21_t3d_029",
@@ -5141,7 +5163,7 @@
             "indoor"
           ],
           "durationSec": 45,
-          "text": "Draw close beside the closet mirror: use pausing a breath away, then a soft kiss as you soft kiss from nape of the neck to spine, obeying 'freeze for 3 seconds every time they gasp' (45s).  Only us here — say the word and we stop."
+          "text": "Draw close beside the closet mirror: use pausing a breath away, then a soft kiss as you kiss from nape of the neck to spine, obeying 'freeze for 3 seconds every time they gasp' (45s).  Only us here — say the word and we stop."
         },
         {
           "id": "ad_v21_t3d_037",
@@ -5237,7 +5259,7 @@
             "indoor"
           ],
           "durationSec": 45,
-          "text": "Draw close at the kitchen counter: use pausing a breath away, then a soft kiss as you soft kiss from nape of the neck to waistline, obeying 'alternate feather-light strokes with firm pressure' (45s).  Only us here — say the word and we stop."
+          "text": "Draw close at the kitchen counter: use pausing a breath away, then a soft kiss as you kiss from nape of the neck to waistline, obeying 'alternate feather-light strokes with firm pressure' (45s).  Only us here — say the word and we stop."
         },
         {
           "id": "ad_v21_t3d_045",
@@ -5333,7 +5355,7 @@
             "indoor"
           ],
           "durationSec": 45,
-          "text": "Draw close beside the closet mirror: use pausing a breath away, then a soft kiss as you soft kiss from nape of the neck to neck, obeying 'let the eye contact stay as long as it feels good' (45s).  Only us here — say the word and we stop."
+          "text": "Draw close beside the closet mirror: use pausing a breath away, then a soft kiss as you kiss from nape of the neck to neck, obeying 'let the eye contact stay as long as it feels good' (45s).  Only us here — say the word and we stop."
         },
         {
           "id": "ad_v21_t3d_053",
@@ -5429,7 +5451,7 @@
             "indoor"
           ],
           "durationSec": 45,
-          "text": "Draw close at the kitchen counter: use pausing a breath away, then a soft kiss as you soft kiss from nape of the neck to chest and ribcage, obeying 'freeze for 3 seconds every time they gasp' (45s).  Only us here — say the word and we stop."
+          "text": "Draw close at the kitchen counter: use pausing a breath away, then a soft kiss as you kiss from nape of the neck to chest and ribcage, obeying 'freeze for 3 seconds every time they gasp' (45s).  Only us here — say the word and we stop."
         },
         {
           "id": "ad_v21_t3d_061",
@@ -5525,7 +5547,7 @@
             "indoor"
           ],
           "durationSec": 45,
-          "text": "Draw close beside the closet mirror: use pausing a breath away, then a soft kiss as you soft kiss from nape of the neck to hip bone, obeying 'alternate feather-light strokes with firm pressure' (45s).  Only us here — say the word and we stop."
+          "text": "Draw close beside the closet mirror: use pausing a breath away, then a soft kiss as you kiss from nape of the neck to hip bone, obeying 'alternate feather-light strokes with firm pressure' (45s).  Only us here — say the word and we stop."
         },
         {
           "id": "ad_v21_t3d_069",
@@ -5621,7 +5643,7 @@
             "indoor"
           ],
           "durationSec": 45,
-          "text": "Draw close at the kitchen counter: use pausing a breath away, then a soft kiss as you soft kiss from nape of the neck to spine, obeying 'let the eye contact stay as long as it feels good' (45s).  Only us here — say the word and we stop."
+          "text": "Draw close at the kitchen counter: use pausing a breath away, then a soft kiss as you kiss from nape of the neck to spine, obeying 'let the eye contact stay as long as it feels good' (45s).  Only us here — say the word and we stop."
         },
         {
           "id": "ad_v21_t3d_077",
@@ -5717,7 +5739,7 @@
             "indoor"
           ],
           "durationSec": 45,
-          "text": "Draw close beside the closet mirror: use pausing a breath away, then a soft kiss as you soft kiss from nape of the neck to waistline, obeying 'freeze for 3 seconds every time they gasp' (45s).  Only us here — say the word and we stop."
+          "text": "Draw close beside the closet mirror: use pausing a breath away, then a soft kiss as you kiss from nape of the neck to waistline, obeying 'freeze for 3 seconds every time they gasp' (45s).  Only us here — say the word and we stop."
         },
         {
           "id": "ad_v21_t3d_085",
@@ -5813,7 +5835,7 @@
             "indoor"
           ],
           "durationSec": 45,
-          "text": "Draw close at the kitchen counter: use pausing a breath away, then a soft kiss as you soft kiss from nape of the neck to neck, obeying 'alternate feather-light strokes with firm pressure' (45s).  Only us here — say the word and we stop."
+          "text": "Draw close at the kitchen counter: use pausing a breath away, then a soft kiss as you kiss from nape of the neck to neck, obeying 'alternate feather-light strokes with firm pressure' (45s).  Only us here — say the word and we stop."
         },
         {
           "id": "ad_v21_t3d_093",
@@ -5915,7 +5937,7 @@
             "roleplay"
           ],
           "durationSec": 0,
-          "text": "Be honest: during a midnight blindfold tasting where only touch is allowed at the kitchen counter, how badly do you want me to soft kiss your neck? Describe it."
+          "text": "Be honest: during a midnight blindfold tasting where only touch is allowed at the kitchen counter, how badly do you want me to kiss your neck? Describe it."
         },
         {
           "id": "ad_v21_t3t_007",
@@ -6003,7 +6025,7 @@
             "roleplay"
           ],
           "durationSec": 0,
-          "text": "Be honest: during a private fitting room behind a velvet curtain beside the closet mirror, how badly do you want me to soft kiss your chest and ribcage? Describe it."
+          "text": "Be honest: during a private fitting room behind a velvet curtain beside the closet mirror, how badly do you want me to kiss your chest and ribcage? Describe it."
         },
         {
           "id": "ad_v21_t3t_015",
@@ -6091,7 +6113,7 @@
             "roleplay"
           ],
           "durationSec": 0,
-          "text": "Be honest: during two strangers who lock eyes at a midnight hotel bar at the kitchen counter, how badly do you want me to soft kiss your hip bone? Describe it."
+          "text": "Be honest: during two strangers who lock eyes at a midnight hotel bar at the kitchen counter, how badly do you want me to kiss your hip bone? Describe it."
         },
         {
           "id": "ad_v21_t3t_023",
@@ -6179,7 +6201,7 @@
             "roleplay"
           ],
           "durationSec": 0,
-          "text": "Be honest: during checking into a penthouse suite under fake names beside the closet mirror, how badly do you want me to soft kiss your spine? Describe it."
+          "text": "Be honest: during checking into a penthouse suite under fake names beside the closet mirror, how badly do you want me to kiss your spine? Describe it."
         },
         {
           "id": "ad_v21_t3t_031",
@@ -7760,6 +7782,17 @@
           ],
           "durationSec": 0,
           "text": "Midnight confession: if you surrendered at the dim entryway under a comfortable, hands-free pose with room to move, what exact move on hollow of the spine would undo you?"
+        },
+        {
+          "id": "ai_dk_003",
+          "tier": 3,
+          "type": "DARE",
+          "tags": [
+            "physical_light",
+            "eye_contact"
+          ],
+          "text": "Kneel close, hold my gaze, and trace one slow line from my collarbone to my wrist without saying a word (30s).",
+          "durationSec": 30
         }
       ]
     },
@@ -7933,7 +7966,7 @@
             "indoor"
           ],
           "durationSec": 40,
-          "text": "A slow neck, collarbone, and inner-thigh soft kiss & kiss session with zero rushing to the finish."
+          "text": "A slow neck, collarbone, and inner-thigh kiss & kiss session with zero rushing to the finish."
         },
         {
           "id": "dm_016",
@@ -8171,7 +8204,7 @@
             "indoor"
           ],
           "durationSec": 40,
-          "text": "Breathe hot air on each other's earlobes, soft kiss softly, and kiss down the throat to the collarbone."
+          "text": "Breathe hot air on each other's earlobes, kiss softly, and kiss down the throat to the collarbone."
         },
         {
           "id": "dm_v2_07",
@@ -8281,7 +8314,7 @@
             "physical_light"
           ],
           "durationSec": 50,
-          "text": "A 15-minute unhurried foreplay trail—kissing and soft kiss from ears and collarbones down to inner thighs."
+          "text": "A 15-minute unhurried foreplay trail—kissing and kiss from ears and collarbones down to inner thighs."
         },
         {
           "id": "dm_v2_17",
@@ -8864,7 +8897,7 @@
             "playful"
           ],
           "durationSec": 50,
-          "text": "Build tension beside the closet mirror using pausing a breath away, then a soft kiss from nape of the neck to inner forearm while staying completely silent."
+          "text": "Build tension beside the closet mirror using pausing a breath away, then a kiss from nape of the neck to inner forearm while staying completely silent."
         },
         {
           "id": "dm_v21_t2_005",
@@ -8908,7 +8941,7 @@
             "playful"
           ],
           "durationSec": 35,
-          "text": "Build tension at the bedroom wall using pausing a breath away, then a soft kiss from lower back dimples to shoulder while holding matching each other's breathing."
+          "text": "Build tension at the bedroom wall using pausing a breath away, then a kiss from lower back dimples to shoulder while holding matching each other's breathing."
         },
         {
           "id": "dm_v21_t2_009",
@@ -8952,7 +8985,7 @@
             "playful"
           ],
           "durationSec": 60,
-          "text": "Build tension at the kitchen counter using pausing a breath away, then a soft kiss from nape of the neck to upper back while holding slowing your breath to match theirs."
+          "text": "Build tension at the kitchen counter using pausing a breath away, then a kiss from nape of the neck to upper back while holding slowing your breath to match theirs."
         },
         {
           "id": "dm_v21_t2_013",
@@ -8996,7 +9029,7 @@
             "playful"
           ],
           "durationSec": 40,
-          "text": "Build tension at the lamp-lit window seat using pausing a breath away, then a soft kiss from lower back dimples to knuckles and thumb while staying completely silent."
+          "text": "Build tension at the lamp-lit window seat using pausing a breath away, then a kiss from lower back dimples to knuckles and thumb while staying completely silent."
         },
         {
           "id": "dm_v21_t2_017",
@@ -9040,7 +9073,7 @@
             "playful"
           ],
           "durationSec": 25,
-          "text": "Build tension beside the closet mirror using pausing a breath away, then a soft kiss from nape of the neck to inner forearm while holding matching each other's breathing."
+          "text": "Build tension beside the closet mirror using pausing a breath away, then a kiss from nape of the neck to inner forearm while holding matching each other's breathing."
         },
         {
           "id": "dm_v21_t2_021",
@@ -9084,7 +9117,7 @@
             "playful"
           ],
           "durationSec": 45,
-          "text": "Build tension at the bedroom wall using pausing a breath away, then a soft kiss from lower back dimples to shoulder while holding slowing your breath to match theirs."
+          "text": "Build tension at the bedroom wall using pausing a breath away, then a kiss from lower back dimples to shoulder while holding slowing your breath to match theirs."
         },
         {
           "id": "dm_v21_t2_025",
@@ -9128,7 +9161,7 @@
             "playful"
           ],
           "durationSec": 30,
-          "text": "Build tension at the kitchen counter using pausing a breath away, then a soft kiss from nape of the neck to upper back while staying completely silent."
+          "text": "Build tension at the kitchen counter using pausing a breath away, then a kiss from nape of the neck to upper back while staying completely silent."
         },
         {
           "id": "dm_v21_t2_029",
@@ -9172,7 +9205,7 @@
             "playful"
           ],
           "durationSec": 50,
-          "text": "Build tension at the lamp-lit window seat using pausing a breath away, then a soft kiss from lower back dimples to knuckles and thumb while holding matching each other's breathing."
+          "text": "Build tension at the lamp-lit window seat using pausing a breath away, then a kiss from lower back dimples to knuckles and thumb while holding matching each other's breathing."
         },
         {
           "id": "dm_v21_t2_033",
@@ -9976,6 +10009,17 @@
           ],
           "durationSec": 45,
           "text": "Explore 'pressed softly against the bedroom wall' at the couch armrest with Hold their resting quietly at their sides their back, using the back of your knuckles first, then your mouth past two shirt buttons toward chest and ribcage."
+        },
+        {
+          "id": "ai_dk_004",
+          "tier": 2,
+          "type": "DESIRE_MATCH",
+          "tags": [
+            "deep_talk",
+            "roleplay"
+          ],
+          "text": "Which do you crave more tonight: being undressed slowly, or undressing me slowly?",
+          "durationSec": 0
         }
       ]
     }

@@ -1026,7 +1026,7 @@
         {
           "actTitle": "Act II · Rising Tension",
           "durationSec": 55,
-          "direction": "{lead} trades warm breath with leave unhurried, lingering kisses across across {partner}'s nape of the neck, obeying 'alternate feather-light strokes with firm pressure'.",
+          "direction": "{lead} trades warm breath with leave unhurried, lingering kisses across {partner}'s nape of the neck, obeying 'alternate feather-light strokes with firm pressure'.",
           "whisperLine": "'Admit it—this exact spot undoes you every time.'"
         },
         {
@@ -1090,13 +1090,13 @@
         {
           "actTitle": "Act II · Rising Tension",
           "durationSec": 55,
-          "direction": "{lead} trades warm breath with soft kiss across {partner}'s inner thigh, obeying 'alternate feather-light strokes with firm pressure'.",
+          "direction": "{lead} trades warm breath with kiss across {partner}'s inner thigh, obeying 'alternate feather-light strokes with firm pressure'.",
           "whisperLine": "'Admit it—this exact spot undoes you every time.'"
         },
         {
           "actTitle": "Act III · Midnight Finale",
           "durationSec": 65,
-          "direction": "Pressed close at the foot of the bed, {lead} trails soft kiss between behind the ear and inner thigh.",
+          "direction": "Pressed close at the foot of the bed, {lead} trails kiss between behind the ear and inner thigh.",
           "whisperLine": "'No holding back tonight—just let go.'"
         }
       ]
@@ -1561,7 +1561,10 @@
     {
       "id": "rp_v22_01",
       "tier": 2,
-      "tags": ["roleplay", "deep_talk"],
+      "tags": [
+        "roleplay",
+        "deep_talk"
+      ],
       "title": "The Last Bookshop",
       "subtitle": "A quiet after-hours encounter built from glances and shared stories.",
       "leadRole": "The Bookseller",
@@ -1590,7 +1593,11 @@
     {
       "id": "rp_v22_02",
       "tier": 2,
-      "tags": ["roleplay", "deep_talk", "physical_light"],
+      "tags": [
+        "roleplay",
+        "deep_talk",
+        "physical_light"
+      ],
       "title": "Rain Check on the Rooftop",
       "subtitle": "A delayed reservation becomes a candlelit imaginary date, at your own pace.",
       "leadRole": "The Host",
@@ -1613,6 +1620,38 @@
           "durationSec": 60,
           "direction": "Share one small idea for a future date. Choose together whether to finish with a kiss, an embrace, or a spoken compliment; either person can pass.",
           "whisperLine": "Let us save a little anticipation for next time."
+        }
+      ]
+    },
+    {
+      "id": "ai_rp_hand",
+      "title": "The Last Train Home",
+      "subtitle": "A quiet carriage, one empty row, and a secret you have been saving",
+      "leadRole": "The One Who Leans In",
+      "partnerRole": "The One Who Listens",
+      "tier": 2,
+      "tags": [
+        "roleplay",
+        "public_space"
+      ],
+      "acts": [
+        {
+          "actTitle": "Act I · The Empty Row",
+          "durationSec": 45,
+          "direction": "{lead} sits close enough that your knees touch, then asks {partner} to guess where you would kiss first.",
+          "whisperLine": "No one else is getting off at this stop."
+        },
+        {
+          "actTitle": "Act II · Between Stops",
+          "durationSec": 60,
+          "direction": "{lead} keeps one hand on {partner}'s knee and whispers the answer, slowly.",
+          "whisperLine": "You have until the next station."
+        },
+        {
+          "actTitle": "Act III · The Last Stop",
+          "durationSec": 60,
+          "direction": "{lead} stands, offers a hand, and leads {partner} out into the quiet night.",
+          "whisperLine": "We are not going home yet."
         }
       ]
     }

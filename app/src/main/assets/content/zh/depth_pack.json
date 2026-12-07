@@ -1,0 +1,794 @@
+{
+  "ideas": [
+    {
+      "id": "zh_d001",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "如果明天只能保留我们之间的一件小事，你希望留下哪一件？"
+    },
+    {
+      "id": "zh_d002",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "最近一次你觉得被我真正听懂，是什么时候？"
+    },
+    {
+      "id": "zh_d003",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "你希望我在你压力大的时候做什么，而不是说什么？"
+    },
+    {
+      "id": "zh_d004",
+      "tier": 1,
+      "tags": [
+        "deep_talk",
+        "playful"
+      ],
+      "text": "用三个词形容我们现在的关系，再解释其中一个。"
+    },
+    {
+      "id": "zh_d005",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "哪件我以为你不在意、其实你很在意的事？"
+    },
+    {
+      "id": "zh_d006",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "如果我们一起请一天假，你想怎么过，不许提工作。"
+    },
+    {
+      "id": "zh_d007",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "你最想被我记住的一个优点是什么？"
+    },
+    {
+      "id": "zh_d008",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "有没有一句你一直想对我说、但觉得时机不对的话？"
+    },
+    {
+      "id": "zh_d009",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "我们之间哪一个习惯，你希望明年还在？"
+    },
+    {
+      "id": "zh_d010",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "回想我们第一次单独相处，你当时真正在想什么？"
+    },
+    {
+      "id": "zh_d011",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "哪一种道歉方式对你最有用：承认、弥补，还是以后不再做？"
+    },
+    {
+      "id": "zh_d012",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "如果只能教我一件让你舒服的事，你会教什么？"
+    },
+    {
+      "id": "zh_d013",
+      "tier": 1,
+      "tags": [
+        "playful",
+        "deep_talk"
+      ],
+      "text": "选一首歌代表我们现在，再选一首代表你希望的明年。"
+    },
+    {
+      "id": "zh_d014",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "你觉得我们花钱最值得的一件共同经历是什么？"
+    },
+    {
+      "id": "zh_d015",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "什么时候你会想一个人待着，希望我怎么配合？"
+    },
+    {
+      "id": "zh_d016",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "我们家（或未来的家）里，你最想有的一个角落是什么样？"
+    },
+    {
+      "id": "zh_d017",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "哪次旅行或散步，你现在还想再走一遍？"
+    },
+    {
+      "id": "zh_d018",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "你希望纪念日怎么过：热闹、安静，还是完全不提？"
+    },
+    {
+      "id": "zh_d019",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "如果把我们的关系写成一封短信，你会写哪一句？"
+    },
+    {
+      "id": "zh_d020",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "最近我做的哪件小事，其实对你影响很大？"
+    },
+    {
+      "id": "zh_d021",
+      "tier": 2,
+      "tags": [
+        "playful",
+        "indoor"
+      ],
+      "text": "轮流说出一个只属于我们的暗号，看对方能不能接上。"
+    },
+    {
+      "id": "zh_d022",
+      "tier": 2,
+      "tags": [
+        "playful"
+      ],
+      "text": "各自写下一个今晚想被夸的点，交换后当面说出来。"
+    },
+    {
+      "id": "zh_d023",
+      "tier": 2,
+      "tags": [
+        "eye_contact"
+      ],
+      "text": "对视二十秒，不许笑场；笑场的人先讲一个真心话。"
+    },
+    {
+      "id": "zh_d024",
+      "tier": 2,
+      "tags": [
+        "playful",
+        "deep_talk"
+      ],
+      "text": "用对方的语气，模仿一次他/她安慰你的方式。"
+    },
+    {
+      "id": "zh_d025",
+      "tier": 2,
+      "tags": [
+        "indoor",
+        "playful"
+      ],
+      "text": "关灯只留一盏，轮流讲今天最开心的三十秒。"
+    },
+    {
+      "id": "zh_d026",
+      "tier": 2,
+      "tags": [
+        "playful"
+      ],
+      "text": "各自选一件对方穿过、你很喜欢的衣服，说明原因。"
+    },
+    {
+      "id": "zh_d027",
+      "tier": 2,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "如果重来一次告白，你会改哪一句，哪一句一定保留？"
+    },
+    {
+      "id": "zh_d028",
+      "tier": 2,
+      "tags": [
+        "playful",
+        "indoor"
+      ],
+      "text": "一起列三件「下周可以一起做、不超过一小时」的事。"
+    },
+    {
+      "id": "zh_d029",
+      "tier": 2,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "你觉得我误解你最深的一件事是什么？"
+    },
+    {
+      "id": "zh_d030",
+      "tier": 2,
+      "tags": [
+        "playful"
+      ],
+      "text": "互换手机壁纸一分钟，讲讲你为什么选这张。"
+    },
+    {
+      "id": "zh_d031",
+      "tier": 2,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "有没有哪种身体接触会让你放松？说说就好，不用演示。"
+    },
+    {
+      "id": "zh_d032",
+      "tier": 2,
+      "tags": [
+        "eye_contact",
+        "playful"
+      ],
+      "text": "一人说「我想要」，另一人只能接「可以」或「换一个」，连玩五轮。"
+    },
+    {
+      "id": "zh_d033",
+      "tier": 2,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "我们吵架后，你最需要的第一句话是什么？"
+    },
+    {
+      "id": "zh_d034",
+      "tier": 2,
+      "tags": [
+        "playful",
+        "indoor"
+      ],
+      "text": "一起给今晚起一个电影名，再给它写一句海报文案。"
+    },
+    {
+      "id": "zh_d035",
+      "tier": 2,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "如果只能保留一种约会，你选吃饭、走路，还是待在家里？"
+    },
+    {
+      "id": "zh_d036",
+      "tier": 2,
+      "tags": [
+        "playful"
+      ],
+      "text": "轮流指出对方今天一个好看的细节，不能重复。"
+    },
+    {
+      "id": "zh_d037",
+      "tier": 2,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "你希望我更主动的一件事，和你希望我少做的一件事。"
+    },
+    {
+      "id": "zh_d038",
+      "tier": 2,
+      "tags": [
+        "indoor",
+        "playful"
+      ],
+      "text": "用厨房里现有的东西，十分钟做一份两人份点心。"
+    },
+    {
+      "id": "zh_d039",
+      "tier": 2,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "哪段我们一起听过的对话，你现在还记得原句？"
+    },
+    {
+      "id": "zh_d040",
+      "tier": 2,
+      "tags": [
+        "playful",
+        "deep_talk"
+      ],
+      "text": "各自写一个「以后想一起学」的技能，重合就定下来。"
+    },
+    {
+      "id": "zh_d041",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "你小时候的家，有哪个味道或声音你希望我也能体会？"
+    },
+    {
+      "id": "zh_d042",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "如果朋友问「你们怎么还在一起」，你希望我怎么回答？"
+    },
+    {
+      "id": "zh_d043",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "哪件事你做了但没被感谢，其实你很想被看见？"
+    },
+    {
+      "id": "zh_d044",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "我们的关系里，你最有安全感的一个场景是什么？"
+    },
+    {
+      "id": "zh_d045",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "如果今年只完成一个共同目标，你希望是哪一个？"
+    },
+    {
+      "id": "zh_d046",
+      "tier": 2,
+      "tags": [
+        "playful",
+        "indoor"
+      ],
+      "text": "把沙发让出来，在地板上并排坐十分钟，只聊不看屏幕。"
+    },
+    {
+      "id": "zh_d047",
+      "tier": 2,
+      "tags": [
+        "eye_contact"
+      ],
+      "text": "看着对方的眼睛，说一句你平时不好意思说的喜欢。"
+    },
+    {
+      "id": "zh_d048",
+      "tier": 2,
+      "tags": [
+        "playful"
+      ],
+      "text": "各自模仿对方最有标志性的一个小动作。"
+    },
+    {
+      "id": "zh_d049",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "你希望我怎么介绍你给新朋友：头衔、性格，还是我们的故事？"
+    },
+    {
+      "id": "zh_d050",
+      "tier": 2,
+      "tags": [
+        "deep_talk",
+        "playful"
+      ],
+      "text": "互换一个「我以为你讨厌、其实你不讨厌」的猜测，当场验证。"
+    },
+    {
+      "id": "zh_d051",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "哪一种沉默是舒服的，哪一种沉默你希望我先开口？"
+    },
+    {
+      "id": "zh_d052",
+      "tier": 2,
+      "tags": [
+        "indoor",
+        "playful"
+      ],
+      "text": "一起整理一张只放我们照片的相册页，每张只许写一行字。"
+    },
+    {
+      "id": "zh_d053",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "哪些事让你觉得可以信任我？还有什么是我能做的，让这份信任更稳一些？"
+    },
+    {
+      "id": "zh_d054",
+      "tier": 2,
+      "tags": [
+        "playful"
+      ],
+      "text": "轮流用一句话夸对方，夸到有人笑场为止。"
+    },
+    {
+      "id": "zh_d055",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "你最不想在这段关系里重复的一种旧模式是什么？"
+    },
+    {
+      "id": "zh_d056",
+      "tier": 2,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "讲一个你还没告诉我的、无伤大雅的小秘密。"
+    },
+    {
+      "id": "zh_d057",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "当我说「没事」的时候，你希望我实际上怎么做？"
+    },
+    {
+      "id": "zh_d058",
+      "tier": 2,
+      "tags": [
+        "playful",
+        "indoor"
+      ],
+      "text": "选一部两人都没看完的电影，今晚只看二十分钟，然后交换感受。"
+    },
+    {
+      "id": "zh_d059",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "你希望我们的朋友怎么形容我们？"
+    },
+    {
+      "id": "zh_d060",
+      "tier": 2,
+      "tags": [
+        "eye_contact",
+        "playful"
+      ],
+      "text": "手掌贴手掌三十秒，谁先缩回去谁讲一个今天的小事。"
+    },
+    {
+      "id": "ai_dp_001",
+      "tier": 1,
+      "tags": [
+        "deep_talk"
+      ],
+      "text": "我做的哪一件小事，会让你在很普通的日子里也觉得自己被选择？"
+    },
+    {
+      "id": "ai_dp_002",
+      "tier": 2,
+      "tags": [
+        "deep_talk",
+        "indoor"
+      ],
+      "text": "你什么时候觉得离我最近——是在做爱的时候、结束之后，还是中间安静的那几分钟？"
+    }
+  ],
+  "dates": [
+    {
+      "id": "zh_dp_c01",
+      "category": "ritual",
+      "tier": 1,
+      "durationMin": 40,
+      "tags": [
+        "indoor",
+        "deep_talk"
+      ],
+      "title": "把今年的三件好事写在同一张纸上",
+      "detail": "各写三件，读给对方听，最后圈出一件明年还想再做的。"
+    },
+    {
+      "id": "zh_dp_c02",
+      "category": "indoor",
+      "tier": 1,
+      "durationMin": 60,
+      "tags": [
+        "indoor",
+        "playful"
+      ],
+      "title": "只用家里现有食材做一顿「不能点外卖」的晚饭",
+      "detail": "先一起看冰箱，再分工。做砸了也算这顿约会。"
+    },
+    {
+      "id": "zh_dp_c03",
+      "category": "outdoor",
+      "tier": 1,
+      "durationMin": 50,
+      "tags": [
+        "outdoor",
+        "deep_talk"
+      ],
+      "title": "走一条平时下班不会走的路",
+      "detail": "不赶时间。走到想停的地方就停，讲一件今天没说的事。"
+    },
+    {
+      "id": "zh_dp_c04",
+      "category": "culture",
+      "tier": 1,
+      "durationMin": 70,
+      "tags": [
+        "indoor",
+        "playful"
+      ],
+      "title": "互相给对方做一张「使用说明书」",
+      "detail": "写下喜欢被怎样问候、怎样安慰、什么时候需要空间。"
+    },
+    {
+      "id": "zh_dp_c05",
+      "category": "ritual",
+      "tier": 1,
+      "durationMin": 30,
+      "tags": [
+        "indoor",
+        "eye_contact"
+      ],
+      "title": "关通知三十分钟，只喝一杯热饮",
+      "detail": "手机扣在桌上。谁先拿起来，谁负责下一杯。"
+    },
+    {
+      "id": "zh_dp_c06",
+      "category": "getaway",
+      "tier": 2,
+      "durationMin": 180,
+      "tags": [
+        "outdoor",
+        "playful"
+      ],
+      "title": "去一个一小时能到的地方，不提前查攻略",
+      "detail": "到了再决定吃什么。迷路也算行程的一部分。"
+    },
+    {
+      "id": "zh_dp_c07",
+      "category": "dining",
+      "tier": 1,
+      "durationMin": 80,
+      "tags": [
+        "indoor",
+        "deep_talk"
+      ],
+      "title": "复刻对方小时候爱吃的一道菜",
+      "detail": "让对方只负责口述味道，你负责试。"
+    },
+    {
+      "id": "zh_dp_c08",
+      "category": "culture",
+      "tier": 2,
+      "durationMin": 90,
+      "tags": [
+        "indoor",
+        "playful"
+      ],
+      "title": "交换彼此的「人生片单」前五名",
+      "detail": "各推一部，今晚只看其中一部的开头。"
+    },
+    {
+      "id": "zh_dp_c09",
+      "category": "ritual",
+      "tier": 1,
+      "durationMin": 25,
+      "tags": [
+        "indoor",
+        "deep_talk"
+      ],
+      "title": "给明年的我们写一段话，封好，下个纪念日再拆",
+      "detail": "不互相检查内容。写完就收进同一个地方。"
+    },
+    {
+      "id": "zh_dp_c10",
+      "category": "outdoor",
+      "tier": 1,
+      "durationMin": 45,
+      "tags": [
+        "outdoor",
+        "playful"
+      ],
+      "title": "一起去买一束不贵的花，回家只插进一个杯子",
+      "detail": "由另一方选颜色。路上不许看手机。"
+    },
+    {
+      "id": "zh_dp_c11",
+      "category": "indoor",
+      "tier": 2,
+      "durationMin": 50,
+      "tags": [
+        "indoor",
+        "playful"
+      ],
+      "title": "用一张毯子在客厅搭一个临时营地",
+      "detail": "只带枕头、一盏灯和两个人的零食。"
+    },
+    {
+      "id": "zh_dp_c12",
+      "category": "dining",
+      "tier": 2,
+      "durationMin": 100,
+      "tags": [
+        "indoor",
+        "deep_talk"
+      ],
+      "title": "做一顿「对方点菜、你下厨」的晚饭",
+      "detail": "菜单不超过三样。做完交换一句真心评价。"
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "zh_rp_c01",
+      "tier": 1,
+      "tags": [
+        "roleplay",
+        "deep_talk"
+      ],
+      "title": "雨夜的末班书店",
+      "subtitle": "快打烊了，店员和最后一位读者都不急着走",
+      "leadRole": "值班店员",
+      "partnerRole": "避雨的读者",
+      "acts": [
+        {
+          "actTitle": "第一幕 · 门将落锁",
+          "durationSec": 40,
+          "direction": "{lead} 告诉 {partner} 还有十分钟打烊，但可以帮对方找一本今晚想读的书。",
+          "whisperLine": "「外面还在下雨。你要是不急，我可以晚一点锁门。」"
+        },
+        {
+          "actTitle": "第二幕 · 同一页",
+          "durationSec": 40,
+          "direction": "两人靠在同一排书架，{lead} 读出对方随手翻到的一句。",
+          "whisperLine": "「这一句，像不像我们还没说出口的那句？」"
+        },
+        {
+          "actTitle": "第三幕 · 借书卡",
+          "durationSec": 30,
+          "direction": "{partner} 决定要不要留下联系方式，只许用一句台词。",
+          "whisperLine": "「这本书你先拿着。下次下雨，还来还我。」"
+        }
+      ]
+    },
+    {
+      "id": "zh_rp_c02",
+      "tier": 2,
+      "tags": [
+        "roleplay",
+        "playful",
+        "indoor"
+      ],
+      "title": "只接待一对客人的小餐馆",
+      "subtitle": "今晚的菜单由主厨和唯一的客人一起写",
+      "leadRole": "主厨",
+      "partnerRole": "唯一的客人",
+      "acts": [
+        {
+          "actTitle": "第一幕 · 点单",
+          "durationSec": 40,
+          "direction": "{lead} 请 {partner} 用三个词点一道不存在的菜。",
+          "whisperLine": "「菜单上没有。但你说得出名字，我就做。」"
+        },
+        {
+          "actTitle": "第二幕 · 试味",
+          "durationSec": 40,
+          "direction": "{lead} 让对方闭眼试一口真实的零食或水果，猜是什么。",
+          "whisperLine": "「猜错也可以。猜错的人要讲一件今天的好事。」"
+        },
+        {
+          "actTitle": "第三幕 · 打烊",
+          "durationSec": 30,
+          "direction": "两人一起收拾，决定这顿算不算约会。",
+          "whisperLine": "「明天还来吗？位子我给你留着。」"
+        }
+      ]
+    },
+    {
+      "id": "zh_rp_c03",
+      "tier": 1,
+      "tags": [
+        "roleplay",
+        "deep_talk"
+      ],
+      "title": "错拿了对方行李箱",
+      "subtitle": "机场到达厅，两只看起来一样的箱子",
+      "leadRole": "刚落地的旅客",
+      "partnerRole": "同样刚落地的旅客",
+      "acts": [
+        {
+          "actTitle": "第一幕 · 拿错的箱子",
+          "durationSec": 35,
+          "direction": "{lead} 礼貌确认箱子，发现拉链里是对方的一本书或一件衣服（用身边真实物品代替）。",
+          "whisperLine": "「这不是我的。但我想知道，这本书你看到哪一页了？」"
+        },
+        {
+          "actTitle": "第二幕 · 等同一班车",
+          "durationSec": 40,
+          "direction": "两人坐在一起等「下一班」，各讲一个此行最期待的事。",
+          "whisperLine": "「如果你也是一个人，要不要先一起喝杯热的？」"
+        },
+        {
+          "actTitle": "第三幕 · 还箱子",
+          "durationSec": 30,
+          "direction": "{partner} 把箱子「还」回去，并决定要不要交换一个下次见面的约定。",
+          "whisperLine": "「箱子还你。名字，你要是想给，我接着。」"
+        }
+      ]
+    },
+    {
+      "id": "zh_rp_c04",
+      "tier": 2,
+      "tags": [
+        "roleplay",
+        "indoor",
+        "playful"
+      ],
+      "title": "邻居来借糖",
+      "subtitle": "楼道灯坏了，只借三分钟",
+      "leadRole": "来借糖的邻居",
+      "partnerRole": "刚下班的住户",
+      "acts": [
+        {
+          "actTitle": "第一幕 · 敲门",
+          "durationSec": 30,
+          "direction": "{lead} 站在「门口」，说明自己只是来借一样厨房里真的有的东西。",
+          "whisperLine": "「灯坏了。我保证只待三分钟，除非你邀请我。」"
+        },
+        {
+          "actTitle": "第二幕 · 厨房",
+          "durationSec": 40,
+          "direction": "{partner} 带对方去厨房，顺手讲一件今天的小事。",
+          "whisperLine": "「糖在这儿。你要是还不走，至少把今天过得怎样告诉我。」"
+        },
+        {
+          "actTitle": "第三幕 · 还东西",
+          "durationSec": 30,
+          "direction": "约定一个「下次还糖」的时间，必须是真实可执行的。",
+          "whisperLine": "「那就周末。我带点心来，不当借糖了。」"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,422 @@
+[
+  {
+    "id": "pq_wine_01",
+    "propKey": "wine",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": [
+      "indoor",
+      "alcohol",
+      "eye_contact"
+    ],
+    "texts": {
+      "zh": "斟满两杯，轻轻碰杯并对视，第一口前一起许个无声的愿。不喝酒的话，冰镇葡萄汁也一样好。",
+      "en": "Fill two glasses and clink them gently, looking into each other's eyes. Make a silent wish together before the first sip. If you prefer, chilled grape juice works just as well.",
+      "es": "Llenen dos copas y choquenlas suavemente mirándose a los ojos. Pidan un deseo en silencio antes del primer sorbo. Si prefieren, el jugo de uva frío funciona igual.",
+      "fr": "Remplissez deux verres et choquez-les doucement en vous regardant. Formez un vœu silencieux avant la première gorgée. Si vous préférez, du jus de raisin frais convient aussi.",
+      "ja": "二杯注いで目を合わせ、優しくグラスを合わせて。一口前に黙って願いを込めて。お酒が苦手なら冷えたぶどう汁でも同じように。",
+      "ko": "두 잔을 채우고 눈을 맞추며 부드럽게 잔을 부딪히세요. 첫 모금 전에 함께 조용히 소원을 빌어보세요. 술이 부담되면 차가운 포도주스도 좋아요.",
+      "pt": "Encha duas taças e brinde suavemente olhando um para o outro. Façam um desejo silencioso antes do primeiro gole. Se preferirem, suco de uva gelado funciona igual.",
+      "zh_tw": "斟滿兩杯，輕輕碰杯並對視，第一口前一起許個無聲的願。不喝酒的話，冰鎮葡萄汁也一樣好。"
+    }
+  },
+  {
+    "id": "pq_wine_02",
+    "propKey": "wine",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": [
+      "indoor",
+      "alcohol",
+      "playful"
+    ],
+    "texts": {
+      "zh": "把酒杯举到光下，描述酒液的颜色——宝石红、琥珀还是深紫，说说这颜色让你想到什么。葡萄汁也能玩这个。",
+      "en": "Hold a glass up to the light and describe the wine's color, ruby, amber, or deep violet. Tell what the shade reminds you of. Grape juice can join this game too.",
+      "es": "Levanten una copa a la luz y describan el color del vino: rubí, ámbar o violeta profundo. Digan qué les recuerda el tono. El jugo de uva también sirve.",
+      "fr": "Levez un verre vers la lumière et décrivez la couleur du vin : rubis, ambre ou violet profond. Dites ce que cette teinte vous évoque. Le jus de raisin convient aussi.",
+      "ja": "グラスを光にかざして、ワインの色を描写して——ルビー、琥珀、それとも濃い紫。その色が何を思わせるか話して。ぶどう汁でも遊べます。",
+      "ko": "잔을 빛에 비춰 와인 색을 묘사해보세요. 루비, 호박, 짙은 보라 중 어떤가요. 그 색이 떠올리게 하는 것을 말해보세요. 포도주스도 가능해요.",
+      "pt": "Levante a taça à luz e descreva a cor do vinho: rubi, âmbar ou violeta profundo. Diga o que o tom lembra. Suco de uva também serve.",
+      "zh_tw": "把酒杯舉到光下，描述酒液的顏色——寶石紅、琥珀還是深紫，說說這顏色讓你想到什麼。葡萄汁也能玩這個。"
+    }
+  },
+  {
+    "id": "pq_wine_03",
+    "propKey": "wine",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": [
+      "indoor",
+      "alcohol",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "把冰凉的酒杯轻轻贴在对方脸颊上，感受皮肤上的凉意，再交换。冰过的果汁杯也有一样的感觉。",
+      "en": "Press the cool glass gently against your partner's cheek and notice the chill on their skin. Switch and compare. A chilled juice glass gives the same sensation.",
+      "es": "Apoya suavemente la copa fría en la mejilla de tu pareja y nota el frescor en su piel. Cambien y comparen. Un vaso de jugo frío da la misma sensación.",
+      "fr": "Appuyez doucement le verre frais sur la joue de votre partenaire et sentez le froid sur sa peau. Échangez et comparez. Un verre de jus frais donne la même sensation.",
+      "ja": "冷えたグラスを相手の頬にそっと当て、肌の冷たさを感じて。交代して比べて。冷やしたジュースのグラスでも同じ感覚。",
+      "ko": "차가운 잔을 상대의 뺨에 부드럽게 대고 피부의 서늘함을 느껴보세요. 바꿔서 비교해보세요. 차가운 주스 잔도 같은 느낌이에요.",
+      "pt": "Apoie suavemente a taça fria na bochecha do seu parceiro e sinta o frescor na pele. Troquem e comparem. Um copo de suco gelado dá a mesma sensação.",
+      "zh_tw": "把冰涼的酒杯輕輕貼在對方臉頰上，感受皮膚上的涼意，再交換。冰過的果汁杯也有一樣的感覺。"
+    }
+  },
+  {
+    "id": "pq_wine_04",
+    "propKey": "wine",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "alcohol",
+      "playful"
+    ],
+    "texts": {
+      "zh": "轻轻摇晃杯中的酒，闻一闻香气，说出你找到的前三种味道——水果、花香还是香料。葡萄汁也有自己的香气可探索。",
+      "en": "Swirl the wine gently in the glass, then breathe in the aromas. Name the first three scents you find, fruit, flowers, or spice. Grape juice has its own bouquet to explore.",
+      "es": "Gira el vino suavemente en la copa y aspira los aromas. Nombra las tres primeras esencias que encuentres: fruta, flores o especias. El jugo de uva también tiene su bouquet.",
+      "fr": "Faites tourner le vin dans le verre, puis respirez les arômes. Nommez les trois premières senteurs : fruit, fleurs ou épices. Le jus de raisin a aussi son bouquet.",
+      "ja": "グラスの中でワインをゆっくり回し、香りを吸い込んで。見つけた最初の三つの香りを言って——果物、花、スパイス。ぶどう汁にも香りがあります。",
+      "ko": "잔 안에서 와인을 부드럽게 돌리고 향을 맡아보세요. 처음 떠오르는 향 세 가지를 말해보세요. 과일, 꽃, 향신료. 포도주스에도 향이 있어요.",
+      "pt": "Gire o vinho suavemente na taça e aspire os aromas. Diga as três primeiras essências que encontrar: fruta, flores ou especiarias. Suco de uva também tem seu buquê.",
+      "zh_tw": "輕輕搖晃杯中的酒，聞一聞香氣，說出你找到的前三種味道——水果、花香還是香料。葡萄汁也有自己的香氣可探索。"
+    }
+  },
+  {
+    "id": "pq_wine_05",
+    "propKey": "wine",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "alcohol",
+      "playful"
+    ],
+    "texts": {
+      "zh": "讲讲你分享过的最美好的一杯酒——和谁、在哪里、为什么难忘。若不喝酒，换成任何你喜欢的饮料来讲也可以。",
+      "en": "Tell the story of the best glass of wine you ever shared, who with, where, and what made it memorable. If you do not drink, tell the same story with any favorite drink.",
+      "es": "Cuéntame la historia de la mejor copa de vino que compartiste: con quién, dónde y qué la hizo inolvidable. Si no bebes, usa cualquier bebida favorita.",
+      "fr": "Racontez la meilleure coupe de vin que vous avez partagée : avec qui, où et pourquoi elle reste inoubliable. Sans alcool, choisissez votre boisson préférée.",
+      "ja": "これまでで一番心に残ったワインの共有を語って。誰と、どこで、なぜ忘れられないか。お酒でなければ好きな飲み物でOK。",
+      "ko": "가장 기억에 남는 와인 한 잔을 나눈 이야기를 들려주세요. 누구와, 어디서, 왜 특별했는지. 술이 아니어도 좋아하는 음료로 말해도 돼요.",
+      "pt": "Conte a história da melhor taça de vinho que você dividiu: com quem, onde e o que a tornou inesquecível. Se não bebe, use qualquer bebida favorita.",
+      "zh_tw": "講講你分享過最美好的一杯酒——和誰、在哪裡、為什麼難忘。若不喝酒，換成任何你喜歡的飲料來講也可以。"
+    }
+  },
+  {
+    "id": "pq_wine_06",
+    "propKey": "wine",
+    "tier": 2,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "alcohol",
+      "blindfold"
+    ],
+    "texts": {
+      "zh": "蒙上眼，让对方递一杯给你闻，仅凭香气猜是哪种酒。也可以换成葡萄汁或气泡水来玩。",
+      "en": "Blindfolded, let your partner hand you a glass to sniff. Guess which wine it is by aroma alone. Try the same game with grape juice or sparkling water.",
+      "es": "Con los ojos vendados, deja que tu pareja te acerque una copa para oler y adivina el vino solo por el aroma. Juega igual con jugo de uva o agua con gas.",
+      "fr": "Les yeux bandés, laissez votre partenaire vous présenter un verre à sentir et devinez le vin au seul parfum. Essayez aussi avec du jus de raisin ou de l'eau pétillante.",
+      "ja": "目隠しで、相手が差し出したグラスの香りを嗅ぎ、ワインの種類を当てて。ぶどう汁や炭酸水でも同じゲームができます。",
+      "ko": "눈을 가리고 상대가 건네는 잔의 향을 맡고, 와인 종류를 맞혀보세요. 포도주스나 탄산수로도 같은 게임을 할 수 있어요.",
+      "pt": "Com os olhos vendados, deixe seu parceiro chegar uma taça para você sentir e adivinhe o vinho só pelo aroma. Teste também com suco de uva ou água com gás.",
+      "zh_tw": "蒙上眼，讓對方遞一杯給你聞，僅憑香氣猜是哪種酒。也可以換成葡萄汁或氣泡水來玩。"
+    }
+  },
+  {
+    "id": "pq_wine_07",
+    "propKey": "wine",
+    "tier": 2,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "alcohol",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "先小酌一口，再把杯子递给对方，从你刚喝过的位置喝。感受这份共享的亲密。葡萄汁也能这样玩。",
+      "en": "Take a small sip, then pass the glass to your partner, who drinks from the same spot you did. Notice how the shared moment feels. Grape juice works for this too.",
+      "es": "Da un pequeño sorbo y pasa la copa a tu pareja, que beberá del mismo sitio. Noten cómo se siente compartirlo. El jugo de uva sirve igual.",
+      "fr": "Prenez une petite gorgée, puis passez le verre à votre partenaire qui boira au même endroit. Sentez la tendresse de ce geste partagé. Le jus de raisin convient aussi.",
+      "ja": "少し飲んでから、同じ場所から相手にも飲んでもらって。その共有の感覚を味わって。ぶどう汁でもできます。",
+      "ko": "한 모금 마신 뒤 같은 자리로 상대에게 잔을 건네주세요. 함께 나누는 느낌을 음미해보세요. 포도주스도 괜찮아요.",
+      "pt": "Dê um pequeno gole e passe a taça ao seu parceiro, que beberá do mesmo ponto. Sintam a intimidade desse gesto. Suco de uva também serve.",
+      "zh_tw": "先小酌一口，再把杯子遞給對方，從你剛喝過的位置喝。感受這份共享的親密。葡萄汁也能這樣玩。"
+    }
+  },
+  {
+    "id": "pq_wine_08",
+    "propKey": "wine",
+    "tier": 2,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "alcohol",
+      "playful"
+    ],
+    "texts": {
+      "zh": "轮流为对方说一句简短的祝酒词，然后碰杯饮下，一句比一句俏皮。用果汁祝酒也一样好。",
+      "en": "Take turns proposing a short toast to each other, then clink your glasses and drink. Make each toast more playful than the last. Juice works just as well for toasting.",
+      "es": "Por turnos, brinden el uno por el otro con una frase breve, choquen las copas y beban. Hagan cada brindis más juguetón. El jugo sirve igual.",
+      "fr": "À tour de rôle, portez un toast court à l'autre, choquez les verres et buvez. Rendez chaque toast plus espiègle. Le jus convient tout autant.",
+      "ja": "順番に相手へ短い乾杯の言葉を述べ、グラスを合わせて飲んで。だんだん遊び心を込めて。ジュースでも乾杯できます。",
+      "ko": "번갈아 상대에게 짧은 축배사를 하고 잔을 부딪혀 마시세요. 점점 더 장난기 있게 해보세요. 주스로도 충분해요.",
+      "pt": "Por vez, façam um brinde curto um ao outro, batam as taças e bebam. Deixem cada brinde mais brincalhão. Suco serve muito bem.",
+      "zh_tw": "輪流為對方說一句簡短的祝酒詞，然後碰杯飲下，一句比一句俏皮。用果汁祝酒也一樣好。"
+    }
+  },
+  {
+    "id": "pq_wine_09",
+    "propKey": "wine",
+    "tier": 2,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "alcohol",
+      "playful"
+    ],
+    "texts": {
+      "zh": "比较两杯酒：一杯被掌心捂暖，一杯冰镇。分别品尝，描述温度如何改变味道。果汁也能这么玩。",
+      "en": "Compare two glasses: one warmed in your palm, one chilled. Taste each and describe how temperature changes the flavor. The same trick works with juice.",
+      "es": "Compara dos copas: una tibia por el calor de tu mano y otra fría. Prueba cada una y describe cómo la temperatura cambia el sabor. Con jugo también funciona.",
+      "fr": "Comparez deux verres : un réchauffé dans la paume, un autre frais. Goûtez chacun et décrivez comment la température change le goût. Le jus fonctionne aussi.",
+      "ja": "二杯比べて。片方は手のひらで温め、もう片方は冷やしておく。それぞれ味わい、温度で味がどう変わるか描写して。ジュースでもOK。",
+      "ko": "두 잔을 비교해보세요. 하나는 손바닥으로 데우고, 하나는 차갑게. 각각 맛보고 온도가 맛을 어떻게 바꾸는지 묘사해보세요. 주스도 가능해요.",
+      "pt": "Compare duas taças: uma aquecida na palma, outra gelada. Prove cada uma e descreva como a temperatura muda o sabor. Com suco também funciona.",
+      "zh_tw": "比較兩杯酒：一杯被掌心捂暖，一杯冰鎮。分別品嘗，描述溫度如何改變味道。果汁也能這麼玩。"
+    }
+  },
+  {
+    "id": "pq_wine_10",
+    "propKey": "wine",
+    "tier": 2,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "alcohol",
+      "blindfold"
+    ],
+    "texts": {
+      "zh": "蒙眼品尝对方喂的一小口，猜是甜酒还是干酒，揭晓后交换。也可用甜果汁和无糖果汁来玩。",
+      "en": "Blindfolded, taste a sip your partner gives you and guess whether it is a sweet or dry wine. Reveal and switch roles. Try it with sweet and unsweetened juice.",
+      "es": "Con los ojos vendados, prueba un sorbo que te dé tu pareja y adivina si es dulce o seco. Revelen y cambien. Prueben con jugo dulce y sin azúcar.",
+      "fr": "Les yeux bandés, goûtez une gorgée donnée par votre partenaire et devinez si le vin est doux ou sec. Révélez puis échangez. Essayez avec du jus sucré et non sucré.",
+      "ja": "目隠しで相手がくれた一口を味わい、甘口か辛口か当てて。答え合わせして交代。甘いジュースと無糖でも試して。",
+      "ko": "눈을 가리고 상대가 주는 한 모금을 맛보고 달콤한지 드라이한지 맞혀보세요. 확인하고 역할을 바꾸세요. 단맛 있는 주스와 무가당으로도 해보세요.",
+      "pt": "Com os olhos vendados, prove um gole que seu parceiro te der e adivinhe se é doce ou seco. Revelem e troquem. Teste com suco doce e sem açúcar.",
+      "zh_tw": "蒙眼品嘗對方餵的一小口，猜是甜酒還是乾酒，揭曉後交換。也可用甜果汁和無糖果汁來玩。"
+    }
+  },
+  {
+    "id": "pq_wine_11",
+    "propKey": "wine",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "alcohol",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "用酒杯喂对方一小口酒，再以一个绵长的吻道谢，让祝酒的暖意留在唇间。",
+      "en": "Feed your partner a sip of wine from the glass, then thank them with a slow kiss. Let the warmth of the toast linger on your lips.",
+      "es": "Dale a tu pareja un sorbo de vino de la copa y agradécele con un beso lento. Deja que la calidez del brinde permanezca en tus labios.",
+      "fr": "Donnez à votre partenaire une gorgée de vin du verre, puis remerciez-le d'un baiser lent. Laissez la chaleur du toast rester sur vos lèvres.",
+      "ja": "グラスから相手に一口飲ませて、ゆっくりキスでお礼を。乾杯の温もりを唇に残して。",
+      "ko": "잔에서 상대에게 한 모금을 먹여준 뒤, 느린 키스로 고마움을 전하세요. 축배의 온기를 입술에 남겨두세요.",
+      "pt": "Dê ao seu parceiro um gole da taça e agradeça com um beijo lento. Deixe o calor do brinde permanecer nos lábios.",
+      "zh_tw": "用酒杯餵對方一小口酒，再以一個綿長的吻道謝，讓祝酒的暖意留在唇間。"
+    }
+  },
+  {
+    "id": "pq_wine_12",
+    "propKey": "wine",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "alcohol",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "用冰凉的杯沿沿着对方的手和手腕轻轻划过，再用温热的掌心盖住那处，感受触摸下冷热的变化。",
+      "en": "Trace the cool rim of the glass along your partner's hand and wrist, then cover the spot with your warm palm. Notice the contrast under your touch.",
+      "es": "Recorre el borde frío de la copa por la mano y la muñeca de tu pareja, y luego cubre ese lugar con tu palma cálida. Nota el contraste bajo tu tacto.",
+      "fr": "Faites glisser le bord frais du verre sur la main et le poignet de votre partenaire, puis couvrez l'endroit de votre paume chaude. Sentez le contraste sous vos doigts.",
+      "ja": "冷たいグラスの縁を相手の手や手首に沿って滑らせ、温かい手のひらで覆って。触れている下の冷たさと温かさを感じて。",
+      "ko": "차가운 잔 테두리를 상대의 손과 손목을 따라 그은 뒤, 따뜻한 손바닥으로 덮어주세요. 손끝 아래의 온도 차를 느껴보세요.",
+      "pt": "Deslize a borda fria da taça pela mão e pulso do seu parceiro e cubra o local com a palma quente. Sinta o contraste sob o toque.",
+      "zh_tw": "用冰涼的杯沿沿著對方的手和手腕輕輕劃過，再用溫熱的掌心蓋住那處，感受觸摸下冷熱的變化。"
+    }
+  },
+  {
+    "id": "pq_wine_13",
+    "propKey": "wine",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "alcohol",
+      "bite_lick"
+    ],
+    "texts": {
+      "zh": "让一滴酒落在对方唇上，再一口一口慢慢把它吻去。轮流来，让味道在你们之间传递。",
+      "en": "Let a drop of wine touch your partner's lips, then slowly kiss it away, sip by sip. Take turns and let the taste pass between you.",
+      "es": "Deja que una gota de vino toque los labios de tu pareja y bésala lentamente, sorbo a sorbo. Turnen y dejen que el sabor pase de uno a otro.",
+      "fr": "Laissez une goutte de vin toucher les lèvres de votre partenaire, puis embrassez lentement, gorgée par gorgée. Alternez et laissez le goût passer de l'un à l'autre.",
+      "ja": "ワインの一滴を相手の唇に落とし、一口ずつゆっくりキスで取り去って。交代して、味を二人の間で伝えて。",
+      "ko": "와인 한 방울을 상대의 입술에 묻힌 뒤, 한 모금씩 천천히 키스로 지워주세요. 번갈아 하며 맛이 서로에게 전해지게 하세요.",
+      "pt": "Deixe uma gota de vinho tocar os lábios do seu parceiro e beije devagar, gole por gole. Alterne e deixe o sabor passar de um para o outro.",
+      "zh_tw": "讓一滴酒落在對方唇上，再一口一口慢慢把它吻去。輪流來，讓味道在你們之間傳遞。"
+    }
+  },
+  {
+    "id": "pq_wine_14",
+    "propKey": "wine",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "alcohol",
+      "eye_contact"
+    ],
+    "texts": {
+      "zh": "端着酒杯靠近，注视对方眼睛，在耳边低声说一句祝酒词，然后不移开目光地一起饮下。",
+      "en": "Hold your glasses and lean close. Whisper a toast into your partner's ear while looking into their eyes, then drink together without breaking the gaze.",
+      "es": "Sostengan las copas y acérquense. Susurra un brindis al oído de tu pareja mirándole a los ojos y beban juntos sin apartar la mirada.",
+      "fr": "Tenez vos verres et penchez-vous l'un vers l'autre. Chuchotez un toast à l'oreille de votre partenaire en le regardant, puis buvez sans quitter le regard.",
+      "ja": "グラスを持って寄り添い、目を見つめながら耳元で乾杯の言葉をささやいて。視線を逸らさず一緒に飲んで。",
+      "ko": "잔을 들고 가까이 다가가세요. 눈을 맞추며 상대 귀에 축배사를 속삭이고, 시선을 떼지 않고 함께 마시세요.",
+      "pt": "Segurem as taças e aproximem-se. Sussurre um brinde ao ouvido do seu parceiro olhando em seus olhos, e bebam juntos sem desviar o olhar.",
+      "zh_tw": "端著酒杯靠近，注視對方眼睛，在耳邊低聲說一句祝酒詞，然後不移開目光地一起飲下。"
+    }
+  },
+  {
+    "id": "pq_wine_15",
+    "propKey": "wine",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "alcohol",
+      "blindfold"
+    ],
+    "texts": {
+      "zh": "蒙上眼，让对方喂你一口，猜是红酒还是白酒。完全信任对方的手和节奏。",
+      "en": "Blindfolded, let your partner feed you a sip and guess whether it is red or white wine. Trust their hand and their timing completely.",
+      "es": "Con los ojos vendados, deja que tu pareja te dé un sorbo y adivina si es vino tinto o blanco. Confía por completo en su mano y su ritmo.",
+      "fr": "Les yeux bandés, laissez votre partenaire vous donner une gorgée et devinez s'il est rouge ou blanc. Fiez-vous entièrement à sa main et à son rythme.",
+      "ja": "目隠しで相手に一口飲ませてもらい、赤ワインか白ワインか当てて。相手の手と間を完全に信じて。",
+      "ko": "눈을 가리고 상대가 한 모금을 먹여주면 레드인지 화이트인지 맞혀보세요. 상대의 손과 타이밍을 완전히 믿으세요.",
+      "pt": "Com os olhos vendados, deixe seu parceiro te dar um gole e adivinhe se é tinto ou branco. Confie completamente na mão e no ritmo dele.",
+      "zh_tw": "蒙上眼，讓對方餵你一口，猜是紅酒還是白酒。完全信任對方的手和節奏。"
+    }
+  },
+  {
+    "id": "pq_wine_16",
+    "propKey": "wine",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "alcohol",
+      "eye_contact"
+    ],
+    "texts": {
+      "zh": "定一个慢祝酒的仪式：对视、碰杯、小酌，再给一个轻吻。重复直到瓶底渐空。",
+      "en": "Create a slow toast ritual: look into each other's eyes, clink, take a sip, then share a gentle kiss. Repeat until the bottle is nearly empty.",
+      "es": "Crea un ritual de brindis lento: mírense a los ojos, choquen las copas, den un sorbo y compartan un beso tierno. Repitan hasta que la botella esté casi vacía.",
+      "fr": "Créez un rituel de toast lent : regardez-vous, choquez les verres, buvez une gorgée, puis partagez un baiser tendre. Répétez jusqu'à ce que la bouteille soit presque vide.",
+      "ja": "ゆっくり乾杯の儀式を。目を合わせ、杯を合わせ、一口飲み、やさしいキスを。ボトルが空になるまで繰り返して。",
+      "ko": "천천히 축배 의식을 만들어보세요. 눈을 맞추고, 잔을 부딪히고, 한 모금 마신 뒤 다정한 키스를. 병이 거의 비길 때까지 반복하세요.",
+      "pt": "Crie um ritual de brinde lento: olhem um para o outro, batam as taças, dê um gole e compartilhem um beijo carinhoso. Repitam até a garrafa quase esvaziar.",
+      "zh_tw": "定一個慢祝酒的儀式：對視、碰杯、小酌，再給一個輕吻。重複直到瓶底漸空。"
+    }
+  },
+  {
+    "id": "pq_wine_17",
+    "propKey": "wine",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "alcohol",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "闭着眼为对方倒酒，信任对方的手把酒倒得刚刚好。睁眼后为洒出的几滴或完美的酒量干杯。",
+      "en": "Pour the wine for each other with your eyes closed, trusting the other's hand to fill the glass just right. Open your eyes and toast the small spill or the perfect pour.",
+      "es": "Sírvanse vino mutuamente con los ojos cerrados, confiando en la mano del otro para llenar la copa justo. Al abrir los ojos, brinden por el pequeño derrame o el trago perfecto.",
+      "fr": "Versez-vous le vin les yeux fermés, en confiant à l'autre le soin de remplir le verre juste. Rouvrez les yeux et trinquez pour le petit débordement ou le versé parfait.",
+      "ja": "目を閉じて互いにワインを注いで。相手の手を信じて適量を。目を開けたら、こぼれた一滴にも完璧な注ぎにも乾杯。",
+      "ko": "눈을 감고 서로 와인을 따라주세요. 상대의 손을 믿고 알맞게 따르게 하세요. 눈을 뜬 뒤 흘린 방울이나 완벽한 따르기에 건배하세요.",
+      "pt": "Sirvam o vinho um para o outro de olhos fechados, confiando na mão do outro para encher a taça exatamente. Ao abrir os olhos, brindem pelo pequeno derramamento ou pelo ponto perfeito.",
+      "zh_tw": "閉著眼為對方倒酒，信任對方的手把酒倒得剛剛好。睜眼後為灑出的幾滴或完美的酒量乾杯。"
+    }
+  },
+  {
+    "id": "pq_wine_18",
+    "propKey": "wine",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "alcohol",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "把冰凉的酒杯在对方颈侧和脸颊贴一会儿，然后放下杯子，用一个缓慢温热的吻取代那份凉意。",
+      "en": "Hold the chilled glass against your partner's neck and cheek for a moment, then set it down and replace the cool touch with a slow, warm kiss.",
+      "es": "Apoya la copa fría en el cuello y la mejilla de tu pareja un momento, y luego déjala y reemplaza el frío con un beso lento y cálido.",
+      "fr": "Appuyez le verre frais contre le cou et la joue de votre partenaire un instant, puis posez-le et remplacez le froid par un baiser lent et chaud.",
+      "ja": "冷えたグラスを相手の首や頬に少しの間当て、それから置いて、冷たさをゆっくり温かいキスで置き換えて。",
+      "ko": "차가운 잔을 상대의 목과 뺨에 잠시 대고 있다가 내려놓은 뒤, 그 서늘함을 느리고 따뜻한 키스로 바꿔주세요.",
+      "pt": "Apoie a taça fria no pescoço e na bochecha do seu parceiro por um instante, depois a ponha de lado e substitua o frio por um beijo lento e quente.",
+      "zh_tw": "把冰涼的酒杯在對方頸側和臉頰貼一會兒，然後放下杯子，用一個緩慢溫熱的吻取代那份涼意。"
+    }
+  },
+  {
+    "id": "pq_wine_19",
+    "propKey": "wine",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "alcohol",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "共饮一杯，一口酒一个吻地交替，直到饮尽。让节奏慢下来，细细品味每一次交换。",
+      "en": "Share a single glass between you, alternating a sip and a kiss until it is empty. Let the rhythm become slow and unhurried, savoring each exchange.",
+      "es": "Compartan una sola copa, alternando un sorbo y un beso hasta vaciarla. Dejen que el ritmo sea lento y tranquilo, saboreando cada intercambio.",
+      "fr": "Partagez un seul verre, en alternant gorgée et baiser jusqu'à le vider. Laissez le rythme devenir lent et paisible, en savourant chaque échange.",
+      "ja": "一つのグラスを二人で分け合い、一口とキスを交互に、空になるまで。ゆっくりした間で、そのたびを味わって。",
+      "ko": "한 잔을 함께 나눠 마시며, 한 모금과 키스를 번갈아 가며 비울 때까지. 느긋한 리듬으로 그 순간순간을 음미하세요.",
+      "pt": "Compartilhem uma única taça, alternando um gole e um beijo até esvaziá-la. Deixem o ritmo ficar lento e tranquilo, saboreando cada troca.",
+      "zh_tw": "共飲一杯，一口酒一個吻地交替，直到飲盡。讓節奏慢下來，細細品味每一次交換。"
+    }
+  },
+  {
+    "id": "pq_wine_20",
+    "propKey": "wine",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "alcohol",
+      "eye_contact"
+    ],
+    "texts": {
+      "zh": "最后的祝酒，看着对方说出一件你珍视对方的事，然后碰杯，用一个绵长温柔的吻为这句话落印。",
+      "en": "For a final toast, look at each other and say one thing you cherish about the other. Then clink your glasses and seal the words with a long, tender kiss.",
+      "es": "Para el último brindis, mírense y digan algo que valoren del otro. Choquen las copas y sellen las palabras con un beso largo y tierno.",
+      "fr": "Pour le dernier toast, regardez-vous et dites une chose que vous chérissez chez l'autre. Choquez les verres et scellez ces mots d'un baiser long et tendre.",
+      "ja": "最後の乾杯に、相手を見て大切に思う点を一つ言って。グラスを合わせ、その言葉を長く優しいキスで閉じ込めて。",
+      "ko": "마지막 축배로 서로를 보며 소중히 여기는 점 하나를 말하세요. 잔을 부딪히고 그 말을 길고 다정한 키스로 마무리하세요.",
+      "pt": "Para o brinde final, olhem um para o outro e digam algo que você preza no outro. Batam as taças e selam as palavras com um beijo longo e carinhoso.",
+      "zh_tw": "最後的祝酒，看著對方說出一件你珍視對方的事，然後碰杯，用一個綿長溫柔的吻為這句話落印。"
+    }
+  }
+]

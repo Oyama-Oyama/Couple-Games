@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Yellow sticky note with a folded bottom-right corner -->
+    <path
+        android:fillColor="#FBBC04"
+        android:pathData="M37,30 H71 A6,6 0 0 1 77,36 V63 L63,77 H37 A6,6 0 0 1 31,71 V36 A6,6 0 0 1 37,30 Z" />
+    <path
+        android:fillColor="#F29900"
+        android:pathData="M63,77 L77,63 H63 Z" />
+    <!-- Ruled lines -->
+    <path
+        android:pathData="M39,44 H63 M39,53 H63 M39,62 H52"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.2" />
+</vector>

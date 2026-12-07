@@ -2,6 +2,8 @@ package com.velvet.couplesgame.core.i18n;
 
 import android.content.Context;
 import com.google.gson.Gson;
+import com.velvet.couplesgame.core.ai.AiMixPolicy;
+import com.velvet.couplesgame.core.ai.LocalAiQuestionEngine;
 import com.velvet.couplesgame.core.model.BoardTheme;
 import com.velvet.couplesgame.core.model.DeckMeta;
 import com.velvet.couplesgame.core.model.DrawWord;
@@ -25,6 +27,7 @@ public class AssetContentLoader {
 
     private final Context appContext;
     private final Gson gson = new Gson();
+    private final LocalAiQuestionEngine aiEngine;
 
     private final Map<String, List<DeckMeta>> decksCache = new ConcurrentHashMap<>();
     private final Map<String, List<BoardTheme>> themesCache = new ConcurrentHashMap<>();
@@ -39,9 +42,12 @@ public class AssetContentLoader {
     private final Map<String, ExtremeModesBundleDto> extremeModesCache = new ConcurrentHashMap<>();
     private final Map<String, DatePlannerRootDto> datePlannerCache = new ConcurrentHashMap<>();
     private final Map<String, SealedLetterBundleDto> sealedLetterCache = new ConcurrentHashMap<>();
+    private final Map<String, DepthPackDto> depthPackCache = new ConcurrentHashMap<>();
+    private final Map<String, GrowthHubRootDto> growthHubCache = new ConcurrentHashMap<>();
 
     public AssetContentLoader(Context context) {
         this.appContext = context.getApplicationContext();
+        this.aiEngine = new LocalAiQuestionEngine(this::readAssetText);
     }
 
     public List<DeckMeta> loadDecks() {
@@ -89,7 +95,53 @@ public class AssetContentLoader {
         for (DeckMeta deck : loadDecks()) {
             all.addAll(deck.cards);
         }
+        all.addAll(loadDepthCards());
         return all;
+    }
+
+    /** Extra offline prompts (Spicer-style depth). Missing files fall back to English. */
+    public List<TaskCard> loadDepthCards() {
+        DepthPackDto pack = loadDepthPack();
+        if (pack.ideas == null || pack.ideas.isEmpty()) return Collections.emptyList();
+        List<TaskCard> cards = new ArrayList<>();
+        for (DepthIdeaDto idea : pack.ideas) {
+            if (idea == null || idea.id == null || idea.text == null) continue;
+            cards.add(new TaskCard(
+                    idea.id,
+                    "depth_pack",
+                    idea.tier <= 0 ? 1 : idea.tier,
+                    "TRUTH",
+                    idea.tags,
+                    0,
+                    idea.text,
+                    false,
+                    false
+            ));
+        }
+        return cards;
+    }
+
+    public DepthPackDto loadDepthPack() {
+        return loadDepthPack(LocaleManager.resolveAssetLangDir());
+    }
+
+    public DepthPackDto loadDepthPack(String langDir) {
+        return depthPackCache.computeIfAbsent(langDir, lang -> {
+            DepthPackDto dto = readJsonWithFallback(lang, "depth_pack.json", DepthPackDto.class);
+            return dto != null ? dto : new DepthPackDto();
+        });
+    }
+
+    /** Relationship check-in + short courses shown in the growth hub. */
+    public GrowthHubRootDto loadGrowthHub() {
+        return loadGrowthHub(LocaleManager.resolveAssetLangDir());
+    }
+
+    public GrowthHubRootDto loadGrowthHub(String langDir) {
+        return growthHubCache.computeIfAbsent(langDir, lang -> {
+            GrowthHubRootDto dto = readJsonWithFallback(lang, "growth_hub.json", GrowthHubRootDto.class);
+            return dto != null ? dto : new GrowthHubRootDto();
+        });
     }
 
     public List<BoardTheme> loadBoardThemes() {
@@ -129,10 +181,36 @@ public class AssetContentLoader {
     }
 
     public GeneratorBundleDto loadGeneratorBundle(String langDir) {
-        return generatorCache.computeIfAbsent(langDir, lang -> {
-            GeneratorBundleDto dto = readJsonWithFallback(lang, "generator_templates.json", GeneratorBundleDto.class);
-            return dto != null ? dto : new GeneratorBundleDto();
-        });
+        GeneratorBundleDto cached = generatorCache.get(langDir);
+        if (cached != null) return cached;
+        // Build outside the map's computeIfAbsent: on-device enrichment can take a moment and
+        // holding a ConcurrentHashMap bin lock would stall every other content load sharing
+        // the IO executor.
+        GeneratorBundleDto dto = readJsonWithFallback(
+                langDir, "generator_templates.json", GeneratorBundleDto.class);
+        if (dto == null) dto = new GeneratorBundleDto();
+        // Offline on-device generation: extend the curated bundle with AI-born templates.
+        aiEngine.enrich(dto, langDir);
+        GeneratorBundleDto existing = generatorCache.putIfAbsent(langDir, dto);
+        return existing != null ? existing : dto;
+    }
+
+    /** Fresh AI-generated quiz questions for the active locale (empty on any failure). */
+    public java.util.List<QuizQuestionDto> generateAiQuizQuestions(int max) {
+        return aiEngine.generateQuizQuestions(LocaleManager.resolveAssetLangDir(), max);
+    }
+
+    /**
+     * Sets how much of the mixed pool may come from offline generation (0 = curated only,
+     * 0.5 = half). Clears the cached generator bundle so the next load re-mixes.
+     */
+    public void setAiMixShare(float share) {
+        AiMixPolicy.setAiShare(share);
+        generatorCache.clear();
+    }
+
+    public float getAiMixShare() {
+        return AiMixPolicy.getAiShare();
     }
 
     public FateCubesBundleDto loadFateCubesBundle() {
@@ -248,6 +326,10 @@ public class AssetContentLoader {
         extremeModesCache.clear();
         datePlannerCache.clear();
         sealedLetterCache.clear();
+        depthPackCache.clear();
+        growthHubCache.clear();
+        // Language switch must rebuild the offline AI templates from the new locale's corpus.
+        aiEngine.clearCache();
     }
 
     private <T> T readJsonWithFallback(String langDir, String fileName, Class<T> clazz) {
@@ -257,6 +339,22 @@ public class AssetContentLoader {
             return readJsonOrNull("content/" + DEFAULT_LANG + "/" + fileName, clazz);
         }
         return null;
+    }
+
+    /** Raw UTF-8 asset reader used by the offline generation engine. */
+    private String readAssetText(String assetPath) {
+        try (InputStream is = appContext.getAssets().open(assetPath);
+             InputStreamReader reader = new InputStreamReader(is, StandardCharsets.UTF_8)) {
+            StringBuilder sb = new StringBuilder();
+            char[] buffer = new char[8192];
+            int read;
+            while ((read = reader.read(buffer)) > 0) {
+                sb.append(buffer, 0, read);
+            }
+            return sb.toString();
+        } catch (IOException ex) {
+            return null;
+        }
     }
 
     private <T> T readJsonOrNull(String assetPath, Class<T> clazz) {
@@ -320,6 +418,8 @@ public class AssetContentLoader {
         public List<TemplateDto> templates = Collections.emptyList();
         public Map<String, List<String>> slots = Collections.emptyMap();
         public Map<String, List<ModeTemplateDto>> modeTemplates = Collections.emptyMap();
+        /** Runtime-only guard so offline generation enriches each bundle exactly once. */
+        public transient boolean aiEnriched;
     }
 
     public static class ModeTemplateDto {
@@ -480,6 +580,19 @@ public class AssetContentLoader {
         public List<DateActivityDto> activities = Collections.emptyList();
     }
 
+    public static class DepthPackDto {
+        public List<DepthIdeaDto> ideas = Collections.emptyList();
+        public List<DateActivityDto> dates = Collections.emptyList();
+        public List<RoleplayScenarioDto> scenarios = Collections.emptyList();
+    }
+
+    public static class DepthIdeaDto {
+        public String id;
+        public int tier;
+        public List<String> tags;
+        public String text;
+    }
+
     public static class DateActivityDto {
         public String id;
         public String category;
@@ -570,5 +683,61 @@ public class AssetContentLoader {
         public List<String> tags;
         public int durationSec;
         public String pattern;
+    }
+
+    // ---- Relationship growth DTOs ----
+
+    public static class GrowthHubRootDto {
+        public int version = 2;
+        public List<AssessmentOptionDto> options = Collections.emptyList();
+        public List<DimensionDto> dimensions = Collections.emptyList();
+        public List<BandDto> bands = Collections.emptyList();
+        public List<GrowthSetDto> sets = Collections.emptyList();
+    }
+
+    public static class GrowthSetDto {
+        public String id;
+        public String title;
+        public String subtitle;
+        public String intro;
+        public List<AssessmentQuestionDto> questions = Collections.emptyList();
+        public List<CourseDto> courses = Collections.emptyList();
+    }
+
+    public static class AssessmentOptionDto {
+        public String label;
+        public int score;
+    }
+
+    public static class DimensionDto {
+        public String id;
+        public String label;
+    }
+
+    public static class AssessmentQuestionDto {
+        public String id;
+        public String dimension;
+        public String text;
+    }
+
+    public static class BandDto {
+        public int minScore;
+        public String title;
+        public String body;
+    }
+
+    public static class CourseDto {
+        public String id;
+        public String title;
+        public String subtitle;
+        public int minutes;
+        public List<LessonDto> lessons = Collections.emptyList();
+    }
+
+    public static class LessonDto {
+        public String id;
+        public String title;
+        public String body;
+        public String action;
     }
 }

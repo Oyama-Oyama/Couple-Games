@@ -1,0 +1,342 @@
+[
+  {
+    "id": "pq_blindfold_01",
+    "propKey": "blindfold",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": ["indoor", "blindfold", "eye_contact"],
+    "texts": {
+      "zh": "把眼罩轻轻搭在掌心，和我对视，说说如果此刻看不见，你最想先触摸我哪里。",
+      "en": "Rest the blindfold lightly in your palm and meet my gaze. Tell me: if you couldn't see right now, where would you most want to touch me first?",
+      "es": "Deja el antifaz descansar en tu palma y mírame a los ojos. Dime: si no pudieras ver ahora, ¿dónde querrías tocarme primero?",
+      "fr": "Pose le bandeau légèrement dans ta paume et regarde-moi. Dis-moi : si tu ne voyais rien maintenant, où voudrais-tu me toucher en premier ?",
+      "ja": "目隠しを手のひらにそっと置いて、私と目を合わせて。今見えなかったら、どこを最初に触れたい？",
+      "ko": "안대를 손바닥에 살짝 올리고 내 눈을 봐줘. 지금 볼 수 없다면, 어디를 제일 먼저 만지고 싶어?",
+      "pt": "Deixe a venda descansar levemente na palma e olhe nos meus olhos. Me diga: se você não visse agora, onde gostaria de me tocar primeiro?",
+      "zh_tw": "把眼罩輕輕搭在掌心，和我對視，說說如果此刻看不見，你最想先觸摸我哪裡。"
+    }
+  },
+  {
+    "id": "pq_blindfold_02",
+    "propKey": "blindfold",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": ["indoor", "blindfold", "playful"],
+    "texts": {
+      "zh": "蒙上眼罩前，先闭眼摸摸它的布料，猜猜它是丝绸还是棉，再睁眼看看你猜对没有。",
+      "en": "Before putting on the blindfold, close your eyes and feel its fabric—guess whether it's silk or cotton, then open them to check.",
+      "es": "Antes de ponerte el antifaz, cierra los ojos y palpa su tela: adivina si es seda o algodón, luego abre para comprobarlo.",
+      "fr": "Avant de mettre le bandeau, ferme les yeux et touche son tissu—devine si c'est de la soie ou du coton, puis ouvre pour vérifier.",
+      "ja": "目隠しをつける前に、目を閉じて布の感触を確かめて。シルクかコットンか当ててから、目を開けて確認して。",
+      "ko": "안대를 쓰기 전에 눈 감고 천의 감촉을 만져봐. 실크인지 면인지 맞힌 다음, 눈 떠서 확인해.",
+      "pt": "Antes de colocar a venda, feche os olhos e sinta o tecido—adivinhe se é seda ou algodão, depois abra para conferir.",
+      "zh_tw": "蒙上眼罩前，先閉眼摸摸它的布料，猜猜它是絲綢還是棉，再睜眼看看你猜對沒有。"
+    }
+  },
+  {
+    "id": "pq_blindfold_03",
+    "propKey": "blindfold",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": ["indoor", "blindfold", "physical_light"],
+    "texts": {
+      "zh": "戴好眼罩，静静数到十，把这段时间听到的每一个声音说给我听，哪怕只是呼吸。",
+      "en": "Put on the blindfold, count slowly to ten, and tell me every sound you hear in that time—even just your breathing.",
+      "es": "Ponte el antifaz, cuenta despacio hasta diez y dime cada sonido que oigas en ese tiempo, aunque sea tu respiración.",
+      "fr": "Mets le bandeau, compte lentement jusqu'à dix et dis-moi chaque son que tu entendras—même ta simple respiration.",
+      "ja": "目隠しをして、ゆっくり十まで数えて。その間に聞こえた音をぜんぶ教えて。息の音だけでも。",
+      "ko": "안대를 쓰고 천천히 열까지 세어봐. 그동안 들리는 소리를 다 말해줘. 숨소리만이라도.",
+      "pt": "Coloque a venda, conte devagar até dez e me diga todos os sons que ouvir—mesmo que seja só a sua respiração.",
+      "zh_tw": "戴好眼罩，靜靜數到十，把這段時間聽到的每一個聲音說給我聽，哪怕只是呼吸。"
+    }
+  },
+  {
+    "id": "pq_blindfold_04",
+    "propKey": "blindfold",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": ["indoor", "blindfold", "eye_contact"],
+    "texts": {
+      "zh": "握着眼罩讲一个小故事：等我把它摘下的那刻，你第一眼最想看到我做什么，慢慢说。",
+      "en": "Hold the blindfold and tell me a little story: when I take it off, what's the first thing you'd want to see me do? Take your time.",
+      "es": "Sostén el antifaz y cuéntame una historieta: cuando te lo quite, ¿qué te gustaría verme hacer primero? Tómate tu tiempo.",
+      "fr": "Tiens le bandeau et raconte-moi une petite histoire : quand je te l'enlèverai, qu'aimerais-tu me voir faire en premier ? Prends ton temps.",
+      "ja": "目隠しを持って、小さな物語を話して。外した瞬間、私が何をするのを一番見たい？ゆっくりでいいよ。",
+      "ko": "안대를 쥐고 짧은 이야기를 해줘. 벗겨줄 때, 내가 뭘 하는 걸 제일 먼저 보고 싶어? 천천히 말해도 돼.",
+      "pt": "Segure a venda e me conte uma historinha: quando eu tirar, o que você mais gostaria de me ver fazer primeiro? Vá com calma.",
+      "zh_tw": "握著眼罩講一個小故事：等我把它摘下的那刻，你第一眼最想看到我做什麼，慢慢說。"
+    }
+  },
+  {
+    "id": "pq_blindfold_05",
+    "propKey": "blindfold",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": ["indoor", "blindfold", "playful"],
+    "texts": {
+      "zh": "把眼罩半遮着眼，像玩捉迷藏一样跟我扮鬼脸，我猜你在笑还是在撒娇，猜错你赢。",
+      "en": "Hold the blindfold half over your eyes and make a face at me like we're playing peekaboo. I'll guess if you're laughing or pouting—if I'm wrong, you win.",
+      "es": "Sostén el antifaz a media ojos y hazme una mueca como si jugáramos al escondite. Adivinaré si te ríes o haces pucheros; si fallo, ganas tú.",
+      "fr": "Garde le bandeau à moitié sur les yeux et fais-moi une grimace comme à cache-cache. Je devinerai si tu ris ou si tu boudes—si je me trompe, tu gagnes.",
+      "ja": "目隠しを半分かぶって、かくれんぼみたいに顔を作って。笑ってるか甘えてるか当てるね。外したらあなたの勝ち。",
+      "ko": "안대를 반쯤 쓰고 숨바꼭질처럼 표정을 지어줘. 웃는 건지 응석인지 내가 맞힐게. 틀리면 네가 이겨.",
+      "pt": "Segure a venda meio sobre os olhos e faça uma cara pra mim como se fosse esconde-esconde. Adivinho se você está rindo ou fazendo birra—se eu errar, você ganha.",
+      "zh_tw": "把眼罩半遮著眼，像玩捉迷藏一樣跟我扮鬼臉，我猜你在笑還是撒嬌，猜錯你贏。"
+    }
+  },
+  {
+    "id": "pq_blindfold_06",
+    "propKey": "blindfold",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": ["indoor", "blindfold", "physical_light"],
+    "texts": {
+      "zh": "戴好眼罩，让我牵起你的手，你用指尖慢慢摸我的手背，猜猜哪根手指是我故意蜷起的。",
+      "en": "With the blindfold on, let me take your hand. Feel the back of mine slowly with your fingertips and guess which finger I've curled away.",
+      "es": "Con el antifaz puesto, déjame tomar tu mano. Palpa el dorso de la mía despacio con los dedos y adivina qué dedo he escondido.",
+      "fr": "Avec le bandeau, laisse-moi prendre ta main. Sens le dos de la mienne doucement du bout des doigts et devine quel doigt j'ai replié.",
+      "ja": "目隠しをしたまま、手を取らせて。指先で私の手の甲をゆっくり触って、どの指を曲げて隠したか当てて。",
+      "ko": "안대를 쓴 채로 내가 네 손을 잡게 해줘. 손끝으로 내 손등을 천천히 만지면서, 어느 손가락을 접었는지 맞혀봐.",
+      "pt": "Com a venda, deixe-me pegar sua mão. Sinta o dorso da minha devagar com os dedos e adivinhe qual dedo escondi.",
+      "zh_tw": "戴好眼罩，讓我牽起你的手，你用指尖慢慢摸我的手背，猜猜哪根手指是我故意蜷起的。"
+    }
+  },
+  {
+    "id": "pq_blindfold_07",
+    "propKey": "blindfold",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": ["indoor", "blindfold", "playful"],
+    "texts": {
+      "zh": "蒙着眼听我拍手或打响指，猜我用的是哪只手；猜对就换你出声让我猜，轮流来。",
+      "en": "Blindfolded, listen as I clap or snap—guess which hand I used. If you're right, you make a sound for me to guess. Take turns.",
+      "es": "Con los ojos vendados, escucha si aplaudo o chasqueo: adivina qué mano usé. Si aciertas, tú haces un sonido para mí. Por turnos.",
+      "fr": "Les yeux bandés, écoute si je tape des mains ou si je claque des doigts—devine quelle main j'ai utilisée. Si tu as raison, fais un son à ton tour.",
+      "ja": "目隠しをして、手拍子か指鳴らしを聞いて、どちらの手か当てて。当たったら今度はあなたが音を出して、交互に。",
+      "ko": "안대를 쓰고 내가 박수 치는 소리나 손가락 튕는 소리를 듣고 어느 손인지 맞혀봐. 맞으면 네가 소리를 내고 차례를 바꾸자.",
+      "pt": "De olhos vendados, ouça se eu bato palmas ou estalo os dedos—adivinhe qual mão usei. Se acertar, faça um som para mim. Alternem.",
+      "zh_tw": "蒙著眼聽我拍手或打響指，猜我用的是哪隻手；猜對就換你出聲讓我猜，輪流來。"
+    }
+  },
+  {
+    "id": "pq_blindfold_08",
+    "propKey": "blindfold",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": ["indoor", "blindfold", "playful"],
+    "texts": {
+      "zh": "戴着眼罩闻一闻我递来的香橙或香草，猜是哪一种，再说说这味道让你想起哪个地方。",
+      "en": "Blindfolded, smell the orange or vanilla I hold out and guess which it is. Then tell me what place that scent takes you back to.",
+      "es": "Con el antifaz, huele la naranja o la vainilla que te acerque y adivina cuál es. Luego dime a qué lugar te lleva ese aroma.",
+      "fr": "Les yeux bandés, sens l'orange ou la vanille que je te présente et devine laquelle c'est. Puis dis-moi dans quel lieu ce parfum te ramène.",
+      "ja": "目隠しをして、差し出したオレンジかバニラの香りをかいでどちらか当てて。その香りがどこを思い出させるかも教えて。",
+      "ko": "안대를 쓰고 내가 내미는 오렌지나 바닐라 향을 맡아 어느 쪽인지 맞혀봐. 그 향이 어디를 떠올리게 하는지도 말해줘.",
+      "pt": "De olhos vendados, sinta o cheiro de laranja ou baunilha que aproximo e adivinhe qual é. Depois me diga a qual lugar esse aroma te leva.",
+      "zh_tw": "戴著眼罩聞一聞我遞來的香橙或香草，猜是哪一種，再說說這味道讓你想起哪個地方。"
+    }
+  },
+  {
+    "id": "pq_blindfold_09",
+    "propKey": "blindfold",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": ["indoor", "blindfold", "physical_light"],
+    "texts": {
+      "zh": "蒙住眼，把三样小东西依次放进你手心——钥匙、花瓣、纽扣，摸完按顺序说出来。",
+      "en": "Blindfolded, I'll place three small things in your palm in turn—a key, a petal, a button. Feel them and name them in order.",
+      "es": "Con los ojos vendados, pondré tres cositas en tu palma por turnos: una llave, un pétalo, un botón. Tócalas y nómbralas en orden.",
+      "fr": "Les yeux bandés, je poserai trois petites choses dans ta paume à tour de rôle—une clé, un pétale, un bouton. Touche-les et nomme-les dans l'ordre.",
+      "ja": "目隠しをして、鍵、花びら、ボタンを順に手のひらにのせるよ。触って、順番に何か言って。",
+      "ko": "안대를 쓰고 열쇠, 꽃잎, 단추를 차례로 손바닥에 올려줄게. 만져보고 순서대로 이름을 말해줘.",
+      "pt": "De olhos vendados, vou colocar três coisinhas na sua palma em vez—uma chave, uma pétala, um botão. Aponte e diga na ordem.",
+      "zh_tw": "蒙住眼，把三樣小東西依次放進你手心——鑰匙、花瓣、紐扣，摸完按順序說出來。"
+    }
+  },
+  {
+    "id": "pq_blindfold_10",
+    "propKey": "blindfold",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": ["indoor", "blindfold", "playful"],
+    "texts": {
+      "zh": "戴着眼罩，让我用指尖轻点你手背，你猜我什么时候停下；喊停的那一刻最接近才算赢。",
+      "en": "Blindfolded, feel me tap your hand lightly and guess the moment I stop. You win only if your call lands on that exact beat.",
+      "es": "Con el antifaz, siente cómo te toco la mano y adivina cuándo paro. Solo ganas si tu grito coincide con ese instante.",
+      "fr": "Les yeux bandés, sens mes doigts tapoter ta main et devine quand je m'arrête. Tu ne gagnes que si ton cri tombe juste à ce moment.",
+      "ja": "目隠しをして、指先で手を軽くつまむのを感じて、止める瞬間を当てて。ぴったりなら勝ち。",
+      "ko": "안대를 쓰고 손끝으로 손을 톡톡 두드리는 걸 느끼며, 언제 멈추는지 맞혀봐. 정확히 맞으면 이겨.",
+      "pt": "De olhos vendados, sinta meus dedos tocando sua mão e adivinhe quando paro. Você só ganha se o palpite cair exatamente nesse instante.",
+      "zh_tw": "戴著眼罩，讓我用指尖輕點你手背，你猜我什麼時候停下；喊停的那一刻最接近才算贏。"
+    }
+  },
+  {
+    "id": "pq_blindfold_11",
+    "propKey": "blindfold",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "blindfold", "bite_lick"],
+    "texts": {
+      "zh": "戴好眼罩，我会轻轻吻你脸上一处，你猜是额头、脸颊还是嘴角；猜对换你来吻我。",
+      "en": "With the blindfold on, I'll kiss one spot on your face—guess whether it's your forehead, cheek, or lip corner. If you're right, you kiss me.",
+      "es": "Con el antifaz puesto, te besaré un punto de la cara: adivina si es la frente, la mejilla o la comisura. Si aciertas, tú me besas.",
+      "fr": "Avec le bandeau, je poserai un baiser sur ton visage—devine si c'est le front, la joue ou le coin des lèvres. Si tu as raison, embrasse-moi.",
+      "ja": "目隠しをして、顔のどこかにキスするね。額、頬、口元のどれか当てて。当たったら今度はあなたがキスして。",
+      "ko": "안대를 쓰고 얼굴 한 곳에 키스할게. 이마인지 볼인지 입가인지 맞혀봐. 맞으면 네가 나에게 키스해.",
+      "pt": "Com a venda, vou beijar um ponto do seu rosto—adivinhe se é a testa, a bochecha ou o canto da boca. Se acertar, beije-me você.",
+      "zh_tw": "戴好眼罩，我會輕輕吻你臉上一處，你猜是額頭、臉頰還是嘴角；猜對換你來吻我。"
+    }
+  },
+  {
+    "id": "pq_blindfold_12",
+    "propKey": "blindfold",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "blindfold", "physical_light"],
+    "texts": {
+      "zh": "蒙住眼，让我用掌心慢慢抚过你的手臂，边感受边告诉我，这一下像羽毛还是像暖流。",
+      "en": "Blindfolded, let my palm travel slowly down your arm. As you feel it, tell me whether it's more like a feather or a wave of warmth.",
+      "es": "Con los ojos vendados, deja que mi palma recorra despacio tu brazo. Mientras lo sientes, dime si es más pluma o una ola de calor.",
+      "fr": "Les yeux bandés, laisse ma paume glisser lentement sur ton bras. En la sentant, dis-moi si c'est plutôt une plume ou une vague de chaleur.",
+      "ja": "目隠しをして、手のひらで腕をゆっくり撫でるね。感じながら、羽根みたいか温かい波みたいか教えて。",
+      "ko": "안대를 쓰고 손바닥으로 팔을 천천히 쓸어줄게. 느끼면서 깃털 같은지 따뜻한 물결 같은지 말해줘.",
+      "pt": "De olhos vendados, deixe minha palma deslizar devagar pelo seu braço. Enquanto sente, me diga se parece mais com uma pena ou com uma onda de calor.",
+      "zh_tw": "蒙住眼，讓我用掌心慢慢撫過你的手臂，邊感受邊告訴我，這一下像羽毛還是像暖流。"
+    }
+  },
+  {
+    "id": "pq_blindfold_13",
+    "propKey": "blindfold",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "blindfold", "physical_light"],
+    "texts": {
+      "zh": "两人都戴眼罩，伸出双手在空气里寻找对方，找到后十指相扣，看谁先认出那是我的手。",
+      "en": "We both wear blindfolds. Reach out and find each other in the air, then interlace our fingers—first to know it's my hand wins.",
+      "es": "Los dos llevamos antifaz. Extiendan las manos y búsquense en el aire, luego entrelacen los dedos: quien reconozca mi mano primero gana.",
+      "fr": "Nous portons tous deux un bandeau. Tendez les mains et cherchez-vous dans l'air, puis enlacez vos doigts—premier qui reconnaît ma main gagne.",
+      "ja": "二人とも目隠しをして、手を伸ばして空中で相手を探して。見つけたら指を組んで、先に私の手だと気づいた方が勝ち。",
+      "ko": "둘 다 안대를 쓰고 손을 내밀어 공기 중에서 상대를 찾아봐. 찾으면 손가락을 끼우고, 내 손인지 먼저 알아챈 사람이 이겨.",
+      "pt": "Os dois estamos de venda. Estenda as mãos e se encontre no ar, depois entrelace os dedos—quem reconhecer minha mão primeiro ganha.",
+      "zh_tw": "兩人都戴眼罩，伸出雙手在空氣裡尋找對方，找到後十指相扣，看誰先認出那是我的手。"
+    }
+  },
+  {
+    "id": "pq_blindfold_14",
+    "propKey": "blindfold",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "blindfold", "playful"],
+    "texts": {
+      "zh": "蒙着眼，我从房间不同角落轻声叫你的名字，你指出声音来自哪边，连续三次都中才算赢。",
+      "en": "Blindfolded, I'll whisper your name from different corners of the room. Point to where the sound comes from—three in a row to win.",
+      "es": "Con los ojos vendados, susurraré tu nombre desde distintos rincones. Señala de dónde viene el sonido: tres seguidos y ganas.",
+      "fr": "Les yeux bandés, je murmurerai ton nom depuis différents coins de la pièce. Désigne d'où vient le son—trois fois de suite pour gagner.",
+      "ja": "目隠しをして、部屋の色んな角から名前をそっと呼ぶよ。声の来る方を指して。三回続けて当てたら勝ち。",
+      "ko": "안대를 쓰고 방의 여러 구석에서 네 이름을 속삭일게. 소리가 나는 쪽을 가리켜봐. 세 번 연속 맞추면 이겨.",
+      "pt": "De olhos vendados, vou sussurrar seu nome de diferentes cantos do quarto. Aponte de onde vem o som—três seguidos para ganhar.",
+      "zh_tw": "蒙著眼，我從房間不同角落輕聲叫你的名字，你指出聲音來自哪邊，連續三次都中才算贏。"
+    }
+  },
+  {
+    "id": "pq_blindfold_15",
+    "propKey": "blindfold",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "blindfold", "physical_light"],
+    "texts": {
+      "zh": "戴好眼罩，我用手指在你掌心写“喜欢”或“想念”，你猜是哪个字，猜中我就亲一下手背。",
+      "en": "Blindfolded, I'll trace the word 'like' or 'miss' on your palm. Guess which one—if you're right, I'll kiss the back of your hand.",
+      "es": "Con el antifaz, escribiré en tu palma 'me gustas' o 'te extraño'. Adivina cuál es; si aciertas, beso el dorso de tu mano.",
+      "fr": "Les yeux bandés, je tracerai 'aimer' ou 'manquer' dans ta paume. Devine lequel—si tu as raison, j'embrasse le dos de ta main.",
+      "ja": "目隠しをして、手のひらに「好き」か「会いたい」と書くね。どちらか当てて。当たったら手の甲にキスするよ。",
+      "ko": "안대를 쓰고 손바닥에 '좋아해'나 '보고 싶어'를 써줄게. 어느 쪽인지 맞혀봐. 맞으면 손등에 키스해줄게.",
+      "pt": "De olhos vendados, vou escrever 'gosto' ou 'saudade' na sua palma. Adivinhe qual—se acertar, beijo o dorso da sua mão.",
+      "zh_tw": "戴好眼罩，我用手指在你掌心寫「喜歡」或「想念」，你猜是哪個字，猜中我就親一下手背。"
+    }
+  },
+  {
+    "id": "pq_blindfold_16",
+    "propKey": "blindfold",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "blindfold", "bite_lick"],
+    "texts": {
+      "zh": "蒙着眼，我按顺序在你颈侧、耳后、锁骨落下三个吻，你按顺序说出位置，全对我再吻你一次。",
+      "en": "Blindfolded, I'll place three kisses in turn on your neck, behind your ear, and collarbone. Name the order—if all correct, one more kiss.",
+      "es": "Con los ojos vendados, dejaré tres besos en tu cuello, detrás de la oreja y la clavícula. Di el orden; si aciertas todos, otro beso.",
+      "fr": "Les yeux bandés, je poserai trois baisers sur ton cou, derrière ton oreille et ta clavicule. Donne l'ordre—si tout est juste, un baiser de plus.",
+      "ja": "目隠しをして、首、耳の後ろ、鎖骨に順にキスするね。順番を言って。全部当たったらもう一度キス。",
+      "ko": "안대를 쓰고 목, 귀 뒤, 쇄골에 순서대로 키스할게. 순서를 말해봐. 다 맞히면 키스 한 번 더.",
+      "pt": "De olhos vendados, vou dar três beijos no seu pescoço, atrás da orelha e clavícula. Diga a ordem—se acertar todos, mais um beijo.",
+      "zh_tw": "蒙著眼，我按順序在你頸側、耳後、鎖骨落下三個吻，你按順序說出位置，全對我再吻你一次。"
+    }
+  },
+  {
+    "id": "pq_blindfold_17",
+    "propKey": "blindfold",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "blindfold", "eye_contact"],
+    "texts": {
+      "zh": "戴好眼罩，先让我轻轻摘下，保持对视三步，然后把额头贴上来，用一个吻谢谢你回到我身边。",
+      "en": "Blindfolded, let me gently remove it. Hold my gaze for three breaths, then press your forehead to mine and thank me with a kiss.",
+      "es": "Con el antifaz, deja que te lo quite despacio. Sostén mi mirada tres respiraciones, pega tu frente a la mía y dame las gracias con un beso.",
+      "fr": "Les yeux bandés, laisse-moi l'ôter doucement. Tiens mon regard trois souffles, pose ton front contre le mien et remercie-moi d'un baiser.",
+      "ja": "目隠しをして、そっと外させて。三呼吸目を合わせて、おでこをくっつけて、キスでありがとうを伝えて。",
+      "ko": "안대를 쓰고 살짝 벗겨줄게. 세 번 숨을 맞추며 눈을 마주하고, 이마를 대고 키스로 고맙다고 해줘.",
+      "pt": "De olhos vendados, deixe que eu retire devagar. Olhe nos meus olhos por três respirações, encoste a testa na minha e agradeça com um beijo.",
+      "zh_tw": "戴好眼罩，先讓我輕輕摘下，保持對視三步，然後把額頭貼上來，用一個吻謝謝你回到我身邊。"
+    }
+  },
+  {
+    "id": "pq_blindfold_18",
+    "propKey": "blindfold",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "blindfold", "bite_lick"],
+    "texts": {
+      "zh": "蒙住眼，用你的指尖沿着我的唇线慢慢描一遍，猜我此刻在微笑还是噘嘴，然后轻轻吻下来。",
+      "en": "Blindfolded, trace the line of my lips slowly with your fingertip. Guess whether I'm smiling or pouting, then lean in for a soft kiss.",
+      "es": "Con los ojos vendados, recorre despacio el contorno de mis labios con el dedo. Adivina si sonrío o hago pucheros, luego dame un beso suave.",
+      "fr": "Les yeux bandés, suit lentement le contour de mes lèvres avec ton doigt. Devine si je souris ou si je boude, puis pose un baiser doux.",
+      "ja": "目隠しをして、指先で唇の線をゆっくりなぞって。笑ってるか口をとがらせてるか当てて、それからそっとキスして。",
+      "ko": "안대를 쓰고 손끝으로 내 입술선을 천천히 따라 그려봐. 웃는지 입술을 내미는지 맞힌 다음, 살짝 키스해줘.",
+      "pt": "De olhos vendados, contorne meus lábios devagar com o dedo. Adivinhe se estou sorrindo ou fazendo biquinho, depois dê um beijo suave.",
+      "zh_tw": "蒙住眼，用你的指尖沿著我的唇線慢慢描一遍，猜我此刻在微笑還是噘嘴，然後輕輕吻下來。"
+    }
+  },
+  {
+    "id": "pq_blindfold_19",
+    "propKey": "blindfold",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "blindfold", "physical_light"],
+    "texts": {
+      "zh": "戴着眼罩，让我牵着你慢慢走几步，把你带进怀里，告诉我被这样信任地引导是什么感觉。",
+      "en": "Blindfolded, let me lead you a few slow steps and draw you into my arms. Tell me how it feels to be guided with such trust.",
+      "es": "Con el antifaz, déjame guiarte unos pasos despacio y atraerte a mis brazos. Dime cómo se siente ser guiado con esa confianza.",
+      "fr": "Les yeux bandés, laisse-moi te guider quelques pas et t'attirer dans mes bras. Dis-moi ce que ça fait d'être guidé avec une telle confiance.",
+      "ja": "目隠しをして、ゆっくり数歩連れて行って、抱きしめるね。そんなに信じて導かれるのはどんな感じ？",
+      "ko": "안대를 쓰고 천천히 몇 걸음 이끌어 안아줄게. 이렇게 믿고 이끌리는 게 어떤 느낌인지 말해줘.",
+      "pt": "De olhos vendados, deixe-me guiá-la alguns passos e puxá-la para meus braços. Me conte como é ser guiada com tanta confiança.",
+      "zh_tw": "戴著眼罩，讓我牽著你慢慢走幾步，把你帶進懷裡，告訴我被這樣信任地引導是什麼感覺。"
+    }
+  },
+  {
+    "id": "pq_blindfold_20",
+    "propKey": "blindfold",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "blindfold", "bite_lick"],
+    "texts": {
+      "zh": "戴好眼罩，给我一个绵长的吻，中途我会悄悄退开，你猜我什么时候离开；猜中再拥住我。",
+      "en": "Blindfolded, give me a long, slow kiss. Midway I'll quietly pull away—guess the moment I leave. If right, hold me close again.",
+      "es": "Con el antifaz, dame un beso largo y lento. A mitad me apartaré sin ruido: adivina cuándo me voy. Si aciertas, abrázame de nuevo.",
+      "fr": "Les yeux bandés, donne-moi un baiser long et lent. À mi-chemin, je me retirerai sans bruit—devine quand je pars. Si tu as raison, serre-moi encore.",
+      "ja": "目隠しをして、長くゆっくりキスして。途中でそっと離れるから、その瞬間を当てて。当たったらもう一度抱いて。",
+      "ko": "안대를 쓰고 길고 천천히 키스해줘. 중간에 살짝 떨어질게, 그 순간을 맞혀봐. 맞으면 다시 꽉 안아줘.",
+      "pt": "De olhos vendados, me dê um beijo longo e lento. No meio, vou me afastar em silêncio—adivinhe quando saio. Se acertar, me abrace de novo.",
+      "zh_tw": "戴好眼罩，給我一個綿長的吻，中途我會悄悄退開，你猜我什麼時候離開；猜中再擁住我。"
+    }
+  }
+]

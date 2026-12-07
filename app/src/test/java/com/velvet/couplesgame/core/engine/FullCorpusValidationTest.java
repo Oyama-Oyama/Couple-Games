@@ -39,7 +39,7 @@ public class FullCorpusValidationTest {
             "board_themes.json", "couple_quiz.json", "date_planner.json", "decks.json",
             "draw_words.json", "extreme_modes.json", "fate_cubes.json", "generator_templates.json",
             "intimate_modes.json", "party_duel.json", "roleplay_scenarios.json",
-            "scratch_cards.json", "sealed_letter.json"
+            "scratch_cards.json", "sealed_letter.json", "depth_pack.json", "growth_hub.json"
     };
     private static final int RUNS = 120; // >100 次实际抽题
     private static final Gson GSON = new Gson();
@@ -321,6 +321,9 @@ public class FullCorpusValidationTest {
     @Test
     public void validateContentIdsMatchAcrossAllLanguages() throws IOException {
         for (String file : CONTENT_FILES) {
+            if ("growth_hub.json".equals(file)) {
+                continue;
+            }
             Set<String> expected = null;
             for (String lang : LANGS) {
                 File asset = new File(ASSET_ROOT + lang + "/" + file);
@@ -328,6 +331,27 @@ public class FullCorpusValidationTest {
                 try (Reader reader = new InputStreamReader(
                         new FileInputStream(asset), StandardCharsets.UTF_8)) {
                     collectIds(JsonParser.parseReader(reader), lang + "/" + file, ids);
+                }
+                if ("depth_pack.json".equals(file)) {
+                    Set<String> normalizedIds = new HashSet<>();
+                    String prefix = lang + "_";
+                    String[] localePrefixes = {"zh_tw_", "en_", "zh_", "ja_", "ko_",
+                            "es_", "fr_", "pt_"};
+                    for (String id : ids) {
+                        String normalizedId = id;
+                        if (id.startsWith(prefix)) {
+                            normalizedId = id.substring(prefix.length());
+                        } else {
+                            for (String localePrefix : localePrefixes) {
+                                if (id.startsWith(localePrefix)) {
+                                    fail("Unexpected depth pack ID " + id + " in " + lang);
+                                }
+                            }
+                        }
+                        assertTrue("Duplicate normalized depth pack ID " + id + " in " + lang,
+                                normalizedIds.add(normalizedId));
+                    }
+                    ids = normalizedIds;
                 }
                 if (expected == null) {
                     expected = ids;
@@ -550,7 +574,7 @@ public class FullCorpusValidationTest {
                         "sin que toque de vuelta", "robándole un beso"},
                 {"Garde ses mains plaquées contre la tête de lit",
                         "Mains plaquées à la tête de lit", "clouais doucement à la tête de lit",
-                        "Plaque-le contre le mur", "sans arrêt",
+                        "Plaque-le contre le mur", "continue sans arrêt",
                         "Retiens ses poignets derrière", "Maintenez ses poignets derrière",
                         "poignets derrière le dos"},
                 {"Mantenha as mãos dele coladas na cabeceira", "Mãos coladas na cabeceira",

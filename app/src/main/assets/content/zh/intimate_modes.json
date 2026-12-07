@@ -1047,6 +1047,24 @@
         "clothing_dare"
       ],
       "text": "午夜心跳极限：保持指尖触屏的同时执行让伴侣十指交叉扣在脑后敞开身体，用滚烫吐息与温柔轻吻挑逗胸口与肋骨线条。"
+    },
+    {
+      "id": "ai_hb_001",
+      "tier": 1,
+      "tags": [
+        "eye_contact",
+        "physical_light"
+      ],
+      "text": "一根手指始终按在屏幕上，看着我的眼睛，轮流说出一个「如果灯一直亮着，你最想吻我的地方」（20 秒）。"
+    },
+    {
+      "id": "ai_hb_002",
+      "tier": 2,
+      "tags": [
+        "physical_light",
+        "playful"
+      ],
+      "text": "两人的指尖都贴在屏幕上：在彼此掌心画同一个慢圈，谁的脉搏先乱，就立刻停住。"
     }
   ],
   "bombRelays": [
@@ -2269,6 +2287,24 @@
         "clothing_dare"
       ],
       "text": "终极拆弹！立刻借用极慢的指尖轻扫小腹敏感线并配合「在羽毛般轻抚与用力抓握之间切换」，动作完成才能点传递！"
+    },
+    {
+      "id": "ai_bm_001",
+      "tier": 1,
+      "tags": [
+        "playful",
+        "timed"
+      ],
+      "text": "快传！凑到耳边说一个总能让我分神的词，然后把炸弹递出去。"
+    },
+    {
+      "id": "ai_bm_002",
+      "tier": 2,
+      "tags": [
+        "physical_light",
+        "playful"
+      ],
+      "text": "十秒——在嘴角落一个吻，保持到你传出去为止。"
     }
   ],
   "blackjackStakes": [
@@ -3253,6 +3289,31 @@
         "clothing_dare"
       ],
       "label": "轻托下巴并邀请对方对视；对方随时可以移开视线下接受 60 秒用湿润舌尖一路描摹锁骨下方"
+    },
+    {
+      "id": "ai_bj_001",
+      "tier": 2,
+      "tags": [
+        "physical_light"
+      ],
+      "label": "30 秒在耳后慢慢说话，只准用气声"
+    },
+    {
+      "id": "ai_bj_002",
+      "tier": 2,
+      "tags": [
+        "physical_light"
+      ],
+      "label": "20 秒从手腕吻到手肘，慢慢来"
+    },
+    {
+      "id": "ai_bj_003",
+      "tier": 3,
+      "tags": [
+        "clothing_dare",
+        "playful"
+      ],
+      "label": "25 秒解开对方一颗扣子，再原样扣回去"
     }
   ],
   "bodyMapZones": [
@@ -3260,7 +3321,7 @@
       "id": "z_lips",
       "label": "嘴唇",
       "nx": 0.5,
-      "ny": 0.14,
+      "ny": 0.088,
       "tier": 1,
       "tags": [
         "physical_light"
@@ -3272,8 +3333,8 @@
     {
       "id": "z_ear",
       "label": "耳垂",
-      "nx": 0.34,
-      "ny": 0.14,
+      "nx": 0.438,
+      "ny": 0.078,
       "tier": 1,
       "tags": [
         "physical_light"
@@ -3286,7 +3347,7 @@
       "id": "z_neck",
       "label": "颈侧",
       "nx": 0.5,
-      "ny": 0.25,
+      "ny": 0.15,
       "tier": 1,
       "tags": [
         "physical_light"
@@ -3299,7 +3360,7 @@
       "id": "z_collar",
       "label": "锁骨",
       "nx": 0.5,
-      "ny": 0.34,
+      "ny": 0.205,
       "tier": 2,
       "tags": [
         "physical_light"
@@ -3311,8 +3372,8 @@
     {
       "id": "z_shoulder",
       "label": "肩头",
-      "nx": 0.26,
-      "ny": 0.34,
+      "nx": 0.355,
+      "ny": 0.2,
       "tier": 1,
       "tags": [
         "physical_light"
@@ -3324,8 +3385,8 @@
     {
       "id": "z_wrist",
       "label": "手腕内侧",
-      "nx": 0.78,
-      "ny": 0.5,
+      "nx": 0.74,
+      "ny": 0.44,
       "tier": 1,
       "tags": [
         "physical_light"
@@ -3337,8 +3398,8 @@
     {
       "id": "z_waist",
       "label": "腰窝",
-      "nx": 0.32,
-      "ny": 0.55,
+      "nx": 0.375,
+      "ny": 0.36,
       "tier": 3,
       "tags": [
         "physical_light"
@@ -3350,8 +3411,8 @@
     {
       "id": "z_spine",
       "label": "脊背",
-      "nx": 0.68,
-      "ny": 0.45,
+      "nx": 0.555,
+      "ny": 0.32,
       "tier": 3,
       "tags": [
         "physical_light"
@@ -3363,8 +3424,8 @@
     {
       "id": "z_hip",
       "label": "臀腰线",
-      "nx": 0.34,
-      "ny": 0.7,
+      "nx": 0.35,
+      "ny": 0.452,
       "tier": 4,
       "tags": [
         "restraint_light"
@@ -3376,8 +3437,8 @@
     {
       "id": "z_thigh",
       "label": "大腿内侧",
-      "nx": 0.58,
-      "ny": 0.84,
+      "nx": 0.59,
+      "ny": 0.65,
       "tier": 4,
       "tags": [
         "bite_lick"
@@ -3386,12 +3447,203 @@
       "hotAction": "终极禁区命中！40 秒极致缓慢的大腿内侧轻吻与轻吻挑逗——越慢越失控。",
       "durationSec": 40
     },
-    {"id":"z_side_waist","label":"侧腰","nx":0.68,"ny":0.58,"tier":1,"tags":["physical_light"],"normalAction":"隔着衣物用指尖轻轻描过侧腰，停下来问问对方感觉如何（25秒）。","hotAction":"双方都愿意时，隔着衣物慢慢轻抚侧腰，并留意彼此的反应（30秒）。","durationSec":30},
-    {"id":"z_navel","label":"肚脐","nx":0.5,"ny":0.63,"tier":1,"tags":["physical_light"],"normalAction":"隔着衣物在肚脐周围缓缓画圈，然后停下来看看对方的反应（25秒）。","hotAction":"对方愿意的话，隔着衣物轻柔地描画肚脐周围，并跟随对方的节奏（30秒）。","durationSec":30},
-    {"id":"z_inner_arm","label":"手臂内侧","nx":0.18,"ny":0.46,"tier":1,"tags":["physical_light"],"normalAction":"从手肘内侧轻轻滑向手腕，再问问对方想不想再来一次（25秒）。","hotAction":"用羽毛般轻柔的触感探索手臂内侧；对方提出时就停下或调整力度（30秒）。","durationSec":30},
-    {"id":"z_inner_thigh","label":"另一侧大腿内侧","nx":0.42,"ny":0.84,"tier":2,"tags":["physical_light"],"normalAction":"保持衣物穿着，沿大腿内侧缓缓描摹；继续前先确认对方愿意（25秒）。","hotAction":"双方同意后，隔着衣物轻柔抚过大腿内侧，并及时确认彼此感受（30秒）。","durationSec":30},
-    {"id":"z_ankle","label":"脚踝","nx":0.4,"ny":0.93,"tier":1,"tags":["physical_light"],"normalAction":"在脚踝上方轻轻画个圈，留意对方的反应（20秒）。","hotAction":"对方喜欢的话，温柔探索脚踝周围；收到任何信号都立刻停下（25秒）。","durationSec":25},
-    {"id":"z_toes","label":"脚趾","nx":0.6,"ny":0.93,"tier":1,"tags":["physical_light"],"normalAction":"先征得同意，再用指尖轻触脚趾；如果觉得痒或不舒服就停下（20秒）。","hotAction":"先询问对方意愿，再慢慢温柔地触碰脚趾；任何一方都可以跳过（25秒）。","durationSec":25}
+    {
+      "id": "z_side_waist",
+      "label": "侧腰",
+      "nx": 0.625,
+      "ny": 0.365,
+      "tier": 1,
+      "tags": [
+        "physical_light"
+      ],
+      "normalAction": "隔着衣物用指尖轻轻描过侧腰，停下来问问对方感觉如何（25秒）。",
+      "hotAction": "双方都愿意时，隔着衣物慢慢轻抚侧腰，并留意彼此的反应（30秒）。",
+      "durationSec": 30
+    },
+    {
+      "id": "z_navel",
+      "label": "肚脐",
+      "nx": 0.5,
+      "ny": 0.41,
+      "tier": 1,
+      "tags": [
+        "physical_light"
+      ],
+      "normalAction": "隔着衣物在肚脐周围缓缓画圈，然后停下来看看对方的反应（25秒）。",
+      "hotAction": "对方愿意的话，隔着衣物轻柔地描画肚脐周围，并跟随对方的节奏（30秒）。",
+      "durationSec": 30
+    },
+    {
+      "id": "z_inner_arm",
+      "label": "手臂内侧",
+      "nx": 0.3,
+      "ny": 0.31,
+      "tier": 1,
+      "tags": [
+        "physical_light"
+      ],
+      "normalAction": "从手肘内侧轻轻滑向手腕，再问问对方想不想再来一次（25秒）。",
+      "hotAction": "用羽毛般轻柔的触感探索手臂内侧；对方提出时就停下或调整力度（30秒）。",
+      "durationSec": 30
+    },
+    {
+      "id": "z_inner_thigh",
+      "label": "另一侧大腿内侧",
+      "nx": 0.43,
+      "ny": 0.63,
+      "tier": 2,
+      "tags": [
+        "physical_light"
+      ],
+      "normalAction": "保持衣物穿着，沿大腿内侧缓缓描摹；继续前先确认对方愿意（25秒）。",
+      "hotAction": "双方同意后，隔着衣物轻柔抚过大腿内侧，并及时确认彼此感受（30秒）。",
+      "durationSec": 30
+    },
+    {
+      "id": "z_ankle",
+      "label": "脚踝",
+      "nx": 0.338,
+      "ny": 0.872,
+      "tier": 1,
+      "tags": [
+        "physical_light"
+      ],
+      "normalAction": "在脚踝上方轻轻画个圈，留意对方的反应（20秒）。",
+      "hotAction": "对方喜欢的话，温柔探索脚踝周围；收到任何信号都立刻停下（25秒）。",
+      "durationSec": 25
+    },
+    {
+      "id": "z_toes",
+      "label": "脚趾",
+      "nx": 0.63,
+      "ny": 0.915,
+      "tier": 1,
+      "tags": [
+        "physical_light"
+      ],
+      "normalAction": "先征得同意，再用指尖轻触脚趾；如果觉得痒或不舒服就停下（20秒）。",
+      "hotAction": "先询问对方意愿，再慢慢温柔地触碰脚趾；任何一方都可以跳过（25秒）。",
+      "durationSec": 25
+    },
+    {
+      "id": "z_ai_wrist",
+      "label": "腕脉",
+      "nx": 0.26,
+      "ny": 0.44,
+      "tier": 1,
+      "tags": [
+        "physical_light"
+      ],
+      "normalAction": "把对方手心翻转朝上，用拇指在手腕内侧慢慢打圈，同时看着对方的眼睛（20 秒）。",
+      "hotAction": "把对方手腕轻轻抬到唇边，吻上脉搏跳动的位置，视线不要移开（30 秒）。",
+      "durationSec": 30
+    },
+    {
+      "id": "z_ai_lowback",
+      "label": "后腰",
+      "nx": 0.5,
+      "ny": 0.355,
+      "tier": 2,
+      "tags": [
+        "physical_light"
+      ],
+      "normalAction": "掌心贴住后腰缓慢打圈，对方不自觉靠近时就停一下（25 秒）。",
+      "hotAction": "双手探进衣摆，沿着后腰落下温热而缓慢的吻（35 秒）。",
+      "durationSec": 30
+    },
+    {
+      "id": "z_jaw",
+      "label": "下颌线",
+      "nx": 0.552,
+      "ny": 0.112,
+      "tier": 2,
+      "tags": [
+        "physical_light",
+        "bite_lick"
+      ],
+      "normalAction": "用手托住对方的下颌，沿着耳边到下巴的线条慢慢吻过去（20 秒）。",
+      "hotAction": "沿着下颌线轻轻啃咬，每一下都用吻安抚（30 秒）。",
+      "durationSec": 30
+    },
+    {
+      "id": "z_chest",
+      "label": "胸口",
+      "nx": 0.445,
+      "ny": 0.25,
+      "tier": 2,
+      "tags": [
+        "physical_light",
+        "eye_contact"
+      ],
+      "normalAction": "把手掌轻轻放在对方胸口，对视到两个人的呼吸同步（20 秒）。",
+      "hotAction": "一路吻到胸口，再抬头问一句「还要吗」（30 秒）。",
+      "durationSec": 30
+    },
+    {
+      "id": "z_ribs",
+      "label": "肋侧",
+      "nx": 0.605,
+      "ny": 0.28,
+      "tier": 2,
+      "tags": [
+        "physical_light"
+      ],
+      "normalAction": "隔着衣服在肋侧画轻轻的圈，等对方忍不住一颤（20 秒）。",
+      "hotAction": "沿着肋骨一路吻下去，每一口气都停一下（30 秒）。",
+      "durationSec": 30
+    },
+    {
+      "id": "z_belly",
+      "label": "小腹",
+      "nx": 0.5,
+      "ny": 0.452,
+      "tier": 1,
+      "tags": [
+        "physical_light"
+      ],
+      "normalAction": "在小腹慢慢画圈，同时说一件你喜欢的、关于对方身体的事（25 秒）。",
+      "hotAction": "沿着腰线以上吻出一道缓慢的线（30 秒）。",
+      "durationSec": 30
+    },
+    {
+      "id": "z_calf",
+      "label": "小腿内侧",
+      "nx": 0.37,
+      "ny": 0.8,
+      "tier": 1,
+      "tags": [
+        "physical_light"
+      ],
+      "normalAction": "用指尖从小腿内侧、从膝盖滑到脚踝（20 秒）。",
+      "hotAction": "沿小腿内侧吻上去，最后把脸贴在膝盖上（30 秒）。",
+      "durationSec": 20
+    },
+    {
+      "id": "z_knee",
+      "label": "膝盖",
+      "nx": 0.365,
+      "ny": 0.7,
+      "tier": 1,
+      "tags": [
+        "physical_light"
+      ],
+      "normalAction": "把手掌放在对方膝盖上，用拇指慢慢画圈（20 秒）。",
+      "hotAction": "在膝盖上方落一个吻，再沿着内侧吻下去（30 秒）。",
+      "durationSec": 20
+    },
+    {
+      "id": "z_instep",
+      "label": "脚背",
+      "nx": 0.375,
+      "ny": 0.922,
+      "tier": 1,
+      "tags": [
+        "physical_light"
+      ],
+      "normalAction": "用一根手指从脚踝沿着脚背划到脚趾（20 秒）。",
+      "hotAction": "托起对方的脚，沿着脚背慢慢吻过去（30 秒）。",
+      "durationSec": 20
+    }
   ],
   "auctionContracts": [
     {
@@ -4687,6 +4939,28 @@
       ],
       "title": "午夜女王/国王券 · 小腹敏感线",
       "text": "获胜者提出邀约，双方同意后最多尝试 60 秒；任何一方都可暂停：邀请对方在落地窗帘后单手把伴侣双手轻按在头顶，由你用极慢的指尖移开一件配饰加一层外衣并探索小腹敏感线。"
+    },
+    {
+      "id": "ai_auc_001",
+      "tier": 3,
+      "durationSec": 45,
+      "tags": [
+        "physical_light",
+        "timed"
+      ],
+      "title": "慢慢拆开",
+      "text": "赢家可获得 45 秒：由对方一颗扣子一颗扣子地慢慢解开，每解开一颗就落一个吻。"
+    },
+    {
+      "id": "ai_auc_002",
+      "tier": 2,
+      "durationSec": 60,
+      "tags": [
+        "roleplay",
+        "deep_talk"
+      ],
+      "title": "耳边指令",
+      "text": "赢家可获得 60 秒：让另一方用气声下达指令，不问理由，照做就好。"
     }
   ]
 }

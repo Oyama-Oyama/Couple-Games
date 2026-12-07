@@ -1,0 +1,342 @@
+[
+  {
+    "id": "pq_bell_01",
+    "propKey": "bell",
+    "tier": 1,
+    "durationSec": 60,
+    "tags": ["indoor", "playful"],
+    "texts": {
+      "zh": "轻轻摇一下小铃铛，让清脆的声音在房间里散开，请对方说说这一声响让对方想起了哪段温柔的回忆。",
+      "en": "Ring a small bell softly and let the clear sound spread through the room. Ask your partner what tender memory this single chime brings back.",
+      "es": "Haz sonar suavemente una campanita y deja que el sonido claro se expanda por la habitación. Pregunta a tu pareja qué recuerdo tierno trae consigo ese solo tañido.",
+      "fr": "Fais tinter doucement une petite cloche et laisse le son clair se répandre dans la pièce. Demande à ton partenaire quel souvenir tendre ce seul carillon lui rappelle.",
+      "ja": "小さな鈴をそっと鳴らし、澄んだ音を部屋に響かせます。その一音がどんなやさしい記憶を思い出させるか、相手に聞いてみましょう。",
+      "ko": "작은 방울을 살짝 울려 맑은 소리를 방 안에 퍼뜨리세요. 그 한 번의 울림이 어떤 다정한 추억을 떠올리게 하는지 상대에게 물어보세요.",
+      "pt": "Toque suavemente um sininho e deixe o som claro se espalhar pelo quarto. Pergunte ao seu parceiro que lembrança terna esse único toque traz de volta.",
+      "zh_tw": "輕輕搖一下小鈴鐺，讓清脆的聲音在房間裡散開，請對方說說這一聲響讓對方想起了哪段溫柔的回憶。"
+    }
+  },
+  {
+    "id": "pq_bell_02",
+    "propKey": "bell",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": ["indoor", "playful"],
+    "texts": {
+      "zh": "约定摇一下代表愿意，摇两下代表不愿意，然后轮流问对方一些小问题，比如今晚想不想靠近一点，用铃声代替回答。",
+      "en": "Agree that one ring means yes and two rings mean no, then take turns asking small affectionate questions — like whether to move a little closer — and answer with the bell instead of words.",
+      "es": "Acuerden que un toque significa sí y dos significa no; luego alternen preguntas cariñosas, como si quieren acercarse un poco, y respondan con la campana en vez de palabras.",
+      "fr": "Convenez qu'un carillon veut dire oui et deux veulent dire non, puis posez-vous à tour de rôle de petites questions tendres, comme s'approcher un peu, et répondez avec la cloche plutôt qu'avec des mots.",
+      "ja": "一回ならはい、二回ならいいえと決めて、少し近づきたいかなど小さな質問を交代で出し、言葉の代わりに鈴で答えましょう。",
+      "ko": "한 번은 응, 두 번은 아니로 정하고, 조금 가까이 가고 싶은지 같은 다정한 질문을 번갈아 하며 말 대신 방울로 대답해요.",
+      "pt": "Combinem que um toque significa sim e dois significam não, então façam perguntas carinhosas de alternância, como se querem chegar um pouco mais perto, e respondam com o sino em vez de palavras.",
+      "zh_tw": "約定搖一下代表願意，搖兩下代表不願意，然後輪流問對方一些小問題，比如今晚想不想靠近一點，用鈴聲代替回答。"
+    }
+  },
+  {
+    "id": "pq_bell_03",
+    "propKey": "bell",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": ["indoor", "eye_contact"],
+    "texts": {
+      "zh": "把铃铛藏在身后摇响，眼睛却一直看着对方，问声音是从左边还是右边来的，看对方能不能凭直觉指对方向。",
+      "en": "Hide the bell behind you and ring it while keeping your eyes on your partner. Ask whether the sound came from the left or the right and see if they can point by intuition.",
+      "es": "Esconde la campana a tu espalda y hazla sonar sin dejar de mirar a tu pareja. Pregunta si el sonido vino de la izquierda o la derecha y ve si lo señalan por intuición.",
+      "fr": "Cache la cloche derrière toi et fais-la tinter sans quitter ton partenaire des yeux. Demande si le son venait de gauche ou de droite et vois s'il le désigne à l'intuition.",
+      "ja": "鈴を背中に隠して鳴らしながら、相手から目を離さずにいます。音が左右どちらから来たか聞き、直感で当てられるか試しましょう。",
+      "ko": "방울을 등 뒤에 숨겨 울리면서도 상대에게서 눈을 떼지 마세요. 소리가 왼쪽인지 오른쪽인지 물어 보고 직감으로 맞히는지 봐요.",
+      "pt": "Esconda o sino atrás de você e toque-o sem tirar os olhos do seu parceiro. Pergunte se o som veio da esquerda ou da direita e veja se ele aponta por intuição.",
+      "zh_tw": "把鈴鐺藏在身後搖響，眼睛卻一直看著對方，問聲音是從左邊還是右邊來的，看對方能不能憑直覺指對方向。"
+    }
+  },
+  {
+    "id": "pq_bell_04",
+    "propKey": "bell",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": ["indoor", "eye_contact"],
+    "texts": {
+      "zh": "轻轻摇响铃铛，摇完后什么也不说，只是静静看着对方的眼睛，直到最后一个音消失，再一起轻轻笑出来。",
+      "en": "Ring the bell softly, then say nothing — just gaze quietly into your partner's eyes until the last note fades, and then smile together.",
+      "es": "Haz sonar suavemente la campana y luego no digas nada: mira en silencio los ojos de tu pareja hasta que se apague el último eco, y sonrían juntos.",
+      "fr": "Fais tinter doucement la cloche, puis ne dis rien : regarde silencieusement les yeux de ton partenaire jusqu'à ce que la dernière note s'éteigne, puis souriez ensemble.",
+      "ja": "鈴をそっと鳴らしたら、何も言わずに最後の響きが消えるまで相手の目を静かに見つめ、それから一緒に微笑みましょう。",
+      "ko": "방울을 살짝 울린 뒤 아무 말도 하지 말고, 마지막 울림이 사라질 때까지 상대 눈을 조용히 바라보세요. 그리고 함께 웃어요.",
+      "pt": "Toque o sino suavemente e, em seguida, não diga nada — apenas olhe silenciosamente nos olhos do seu parceiro até a última nota se apagar, e sorria junto.",
+      "zh_tw": "輕輕搖響鈴鐺，搖完後什麼也不說，只是靜靜看著對方的眼睛，直到最後一個音消失，再一起輕輕笑出來。"
+    }
+  },
+  {
+    "id": "pq_bell_05",
+    "propKey": "bell",
+    "tier": 1,
+    "durationSec": 90,
+    "tags": ["indoor", "playful"],
+    "texts": {
+      "zh": "约定每次铃声响起就轮流接一句故事，从一个小小的遇见讲起，看这串铃声能把你们带到怎样一个温柔的结局。",
+      "en": "Agree that each chime means the next person adds a line to a story. Starting from a small meeting, see where the ringing carries you to a tender ending.",
+      "es": "Acuerden que cada tañido significa que el siguiente añade una línea a una historia. Partiendo de un pequeño encuentro, vean adónde los lleva el sonido hasta un final tierno.",
+      "fr": "Convenez qu'à chaque carillon, la personne suivante ajoute une phrase à une histoire. À partir d'une petite rencontre, voyez où le son vous mène jusqu'à une fin tendre.",
+      "ja": "鈴が鳴るたびに交代で物語の一節を足すと決めます。小さな出会いから始めて、音がどんなやさしい結末へ連れて行くか見ましょう。",
+      "ko": "방울이 울릴 때마다 번갈아 이야기에 한 줄을 이어 가기로 해요. 작은 만남에서 시작해, 소리가 어떤 다정한 결말로 데려가는지 보세요.",
+      "pt": "Combinem que a cada toque a próxima pessoa acrescenta uma linha à história. Começando de um pequeno encontro, vejam para onde o som os leva até um final terno.",
+      "zh_tw": "約定每次鈴聲響起就輪流接一句故事，從一個小小的遇見講起，看這串鈴聲能把你們帶到怎樣一個溫柔的結局。"
+    }
+  },
+  {
+    "id": "pq_bell_06",
+    "propKey": "bell",
+    "tier": 2,
+    "durationSec": 60,
+    "tags": ["indoor", "blindfold", "playful"],
+    "texts": {
+      "zh": "蒙住对方的眼睛，在房间不同角落轻轻摇铃，让对方指出铃声的方向，还猜猜你离得远还是近，猜对就换个位置继续。",
+      "en": "Blindfold your partner and ring the bell from different corners of the room. Have them point to the direction and guess whether you're far or near, changing spots with each correct answer.",
+      "es": "Venda los ojos a tu pareja y haz sonar la campana desde distintos rincones. Que señale la dirección y adivine si estás lejos o cerca, cambiando de lugar con cada acierto.",
+      "fr": "Bande les yeux de ton partenaire et fais tinter la cloche depuis différents coins de la pièce. Fais-lui indiquer la direction et deviner si tu es loin ou près, en changeant de place à chaque réponse juste.",
+      "ja": "相手の目を隠し、部屋のいろんな隅で鈴を鳴らします。音の方向と、遠いか近いかを当てさせ、正解するたびに場所を変えましょう。",
+      "ko": "상대의 눈을 가리고 방의 여러 모서리에서 방울을 울려요. 소리 방향과 멀리 있는지 가까이 있는지 맞히게 하고, 맞힐 때마다 자리를 바꿔요.",
+      "pt": "Vende os olhos do seu parceiro e toque o sino de diferentes cantos do quarto. Peça que ele aponte a direção e adivinhe se você está longe ou perto, mudando de lugar a cada acerto.",
+      "zh_tw": "矇住對方的眼睛，在房間不同角落輕輕搖鈴，讓對方指出鈴聲的方向，還猜猜你離得遠還是近，猜對就換個位置繼續。"
+    }
+  },
+  {
+    "id": "pq_bell_07",
+    "propKey": "bell",
+    "tier": 2,
+    "durationSec": 60,
+    "tags": ["indoor", "playful"],
+    "texts": {
+      "zh": "用铃声敲出一小段节奏，拍两下停一下那种，请对方用拍手原样重复，再交换角色，看你们能不能把这段节奏接得一样。",
+      "en": "Tap a short rhythm on the bell, two beats and a pause, and have your partner clap it back exactly. Then swap roles and see if you can keep each other's patterns identical.",
+      "es": "Marca un ritmo corto en la campana, dos golpes y una pausa, y pide a tu pareja que lo repita con aplausos. Luego intercambien roles y vean si logran igualar el ritmo.",
+      "fr": "Tinte un court rythme à la cloche, deux battements et une pause, et fais-le reproduire exactement par des applaudissements. Puis échangez les rôles et voyez si vous gardez le même motif.",
+      "ja": "鈴で二打って一拍休むような短いリズムを刻み、相手に拍手でそのまま真似させます。役割を交代して、同じリズムを保てるか試しましょう。",
+      "ko": "방울로 두 번 치고 한 박 쉬는 짧은 리듬을 내면 상대가 박수로 그대로 따라 해요. 역할을 바꿔 같은 리듬을 유지할 수 있는지 봐요.",
+      "pt": "Toque um ritmo curto no sino, duas batidas e uma pausa, e peça que seu parceiro repita com palmas. Depois troquem de vez e vejam se conseguem manter o mesmo padrão.",
+      "zh_tw": "用鈴聲敲出一小段節奏，拍兩下停一下那種，請對方用拍手原樣重複，再交換角色，看你們能不能把這段節奏接得一樣。"
+    }
+  },
+  {
+    "id": "pq_bell_08",
+    "propKey": "bell",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": ["indoor", "playful"],
+    "texts": {
+      "zh": "在对方看不见的地方摇几下铃，让对方仔细听一共响了几声，数对了就再摇一串更轻的，让耳朵也跟着认真起来。",
+      "en": "Ring the bell a few times where your partner can't see, and have them listen closely to count the chimes. When they're right, ring a softer series so their ears have to work a little harder.",
+      "es": "Haz sonar la campana unas veces donde tu pareja no te vea y pídele que cuente los tañidos. Si acierta, toca una serie más suave para que el oído se esfuerce un poco más.",
+      "fr": "Fais tinter la cloche quelques fois hors de vue de ton partenaire et fais-lui compter les carillons. S'il a raison, joue une série plus douce pour que son oreille travaille un peu plus.",
+      "ja": "相手の見えない場所で鈴を数回鳴らし、何音聞こえたか数えさせます。正解したら、さらに柔らかい音で続け、耳を澄ませましょう。",
+      "ko": "상대가 보지 않는 곳에서 방울을 몇 번 울리고, 몇 번 들렸는지 세게 하세요. 맞히면 더 부드럽게 울려 귀를 더 기울이게 해요.",
+      "pt": "Toque o sino algumas vezes onde seu parceiro não vê e peça que ele conte os toques. Se acertar, faça uma sequência mais suave para que o ouvido trabalhe um pouco mais.",
+      "zh_tw": "在對方看不見的地方搖幾下鈴，讓對方仔細聽一共響了幾聲，數對了就再搖一串更輕的，讓耳朵也跟著認真起來。"
+    }
+  },
+  {
+    "id": "pq_bell_09",
+    "propKey": "bell",
+    "tier": 2,
+    "durationSec": 60,
+    "tags": ["indoor", "playful"],
+    "texts": {
+      "zh": "把小铃铛悄悄塞进靠垫或毯子下面，只在对方耳边轻轻摇一下作为提示，让对方顺着声音去找，找到了就归对方保管一分钟。",
+      "en": "Slip the bell under a cushion or blanket, then give a single faint ring near your partner's ear as a hint. Let them follow the sound to find it, and once found, it's theirs to keep for a minute.",
+      "es": "Esconde la campanita bajo un cojín o una manta y da un solo toque débil junto al oído de tu pareja como pista. Deja que siga el sonido para encontrarla; al hallarla, será suya por un minuto.",
+      "fr": "Glisse la cloche sous un coussin ou une couverture, puis fais un seul carillon très faible près de l'oreille de ton partenaire. Laisse-le suivre le son pour la trouver ; une fois trouvée, elle est à lui pendant une minute.",
+      "ja": "小さな鈴をクッションや毛布の下に隠し、相手の耳元で一度だけかすかに鳴らしてヒントにします。音をたどって見つけたら、一分間その子の持ち物に。",
+      "ko": "작은 방울을 쿠션이나 담요 아래에 숨기고, 상대 귓가에서 한 번만 희미하게 울려 힌트를 주세요. 소리를 따라 찾으면 1분간 그 사람 것이에요.",
+      "pt": "Esconda o sininho sob uma almofada ou manta e dê um único toque fraco perto do ouvido do seu parceiro como pista. Deixe que ele siga o som para encontrar; ao achar, é dele por um minuto.",
+      "zh_tw": "把小鈴鐺悄悄塞進靠墊或毯子下面，只在對方耳邊輕輕搖一下作為提示，讓對方順著聲音去找，找到了就歸對方保管一分鐘。"
+    }
+  },
+  {
+    "id": "pq_bell_10",
+    "propKey": "bell",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": ["indoor", "playful"],
+    "texts": {
+      "zh": "在对方耳边摇一下铃，紧接着说一句悄悄话，让对方猜这句话是贴着耳朵说的，还是在稍远的地方说的，猜对就把这句话再说一遍。",
+      "en": "Ring the bell by your partner's ear, then immediately whisper a line. Have them guess whether you whispered right against the ear or from a little farther away, and if right, say it once more.",
+      "es": "Haz sonar la campana junto al oído de tu pareja y susurra enseguida una frase. Que adivine si la dijiste pegada al oído o un poco más lejos; si acierta, repítela una vez más.",
+      "fr": "Fais tinter la cloche près de l'oreille de ton partenaire, puis murmure aussitôt une phrase. Fais-lui deviner si tu as chuchoté collé à l'oreille ou un peu plus loin ; s'il a raison, redis-la encore une fois.",
+      "ja": "相手の耳元で鈴を鳴らし、すぐに一言ささやきます。耳に密着して話したか、少し離れて話したか当てさせ、正解ならもう一度繰り返しましょう。",
+      "ko": "상대 귓가에서 방울을 울린 뒤 바로 한마디를 속삭여요. 귀에 바짝 붙여 말했는지 조금 떨어져 말했는지 맞히게 하고, 맞히면 한 번 더 말해 주세요.",
+      "pt": "Toque o sino junto ao ouvido do seu parceiro e, logo em seguida, sussurre uma frase. Peça que ele adivinhe se você sussurrou colado ao ouvido ou um pouco mais longe; se acertar, repita uma vez.",
+      "zh_tw": "在對方耳邊搖一下鈴，緊接著說一句悄悄話，讓對方猜這句話是貼著耳朵說的，還是在稍遠的地方說的，猜對就把這句話再說一遍。"
+    }
+  },
+  {
+    "id": "pq_bell_11",
+    "propKey": "bell",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "在对方耳边轻轻摇铃，让细细的声响钻进耳朵，同时把唇印落在对方的颈侧，让声音和触感一前一后地叠在一起。",
+      "en": "Ring the bell softly by your partner's ear, letting the thin sound slip in, while you press a kiss to the side of their neck, layering sound and touch one after the other.",
+      "es": "Haz sonar suavemente la campana junto al oído de tu pareja, dejando que el sonido se cuele, mientras dejas un beso en el lado de su cuello, superponiendo sonido y caricia.",
+      "fr": "Fais tinter doucement la cloche à l'oreille de ton partenaire, laissant le son fin se glisser, pendant que tu poses un baiser sur le côté de son cou, superposant le son et le toucher.",
+      "ja": "相手の耳元で鈴をそっと鳴らし、細い音を耳に染み込ませながら、首の横にキスを重ねます。音と触れ合いが前後して重なるように。",
+      "ko": "상대 귓가에서 방울을 살짝 울려 가는 소리가 스며들게 하면서, 목 옆에 입맞춤을 남겨요. 소리와 촉감이 번갈아 겹치게 해 주세요.",
+      "pt": "Toque o sino suavemente junto ao ouvido do seu parceiro, deixando o som fino entrar, enquanto pressiona um beijo no lado do pescoço, sobrepondo som e toque um após o outro.",
+      "zh_tw": "在對方耳邊輕輕搖鈴，讓細細的聲響鑽進耳朵，同時把唇印落在對方的頸側，讓聲音和觸感一前一後地疊在一起。"
+    }
+  },
+  {
+    "id": "pq_bell_12",
+    "propKey": "bell",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "physical_light", "eye_contact"],
+    "texts": {
+      "zh": "把铃铛放在两人中间，轻轻摇一下作为开始，慢慢靠近对方，等最后一个音消失时才贴上嘴唇，让铃声替你们计时。",
+      "en": "Place the bell between you and give one soft ring as the start. Draw slowly closer, and only when the last note fades do you press your lips together, letting the bell keep time.",
+      "es": "Coloca la campana entre los dos y da un toque suave como señal de inicio. Acércate despacio y solo cuando se apague el último sonido junten los labios, dejando que la campana marque el tiempo.",
+      "fr": "Pose la cloche entre vous et donne un carillon doux comme départ. Rapproche-toi lentement et, seulement quand la dernière note s'éteint, pressez vos lèvres, en laissant la cloche compter le temps.",
+      "ja": "二人の間に鈴を置き、一度やさしく鳴らして合図にします。ゆっくり近づき、最後の音が消えてから唇を重ねましょう。鈴が時間を計ってくれます。",
+      "ko": "둘 사이에 방울을 놓고 한 번 부드럽게 울려 시작 신호로 삼아요. 천천히 가까워지다가 마지막 울림이 사라질 때 입술을 맞추세요. 방울이 시간을 재 줘요.",
+      "pt": "Coloque o sino entre vocês e dê um toque suave como sinal de início. Aproxime-se devagar e, só quando a última nota se apagar, encoste os lábios, deixando o sino marcar o tempo.",
+      "zh_tw": "把鈴鐺放在兩人之間，輕輕搖一下作為開始，慢慢靠近對方，等最後一個音消失時才貼上嘴唇，讓鈴聲替你們計時。"
+    }
+  },
+  {
+    "id": "pq_bell_13",
+    "propKey": "bell",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "physical_light", "playful"],
+    "texts": {
+      "zh": "两只手一起握住小铃铛，让对方闭上眼睛猜这一声是你摇的还是自己摇的，猜对了就换成轻轻碰一下对方的鼻尖。",
+      "en": "Hold the bell together with both hands, and have your partner close their eyes and guess whether the ring came from you or from their own hand. If right, trade it for a light tap on their nose.",
+      "es": "Sostengan juntos la campana con ambas manos y pide a tu pareja que cierre los ojos y adivine si el toque fue tuyo o de su propia mano. Si acierta, cámbialo por un toque ligero en su nariz.",
+      "fr": "Tenez ensemble la cloche à deux mains et fais fermer les yeux à ton partenaire pour deviner si le carillon vient de toi ou de sa propre main. S'il a raison, remplace-le par un léger baiser sur son nez.",
+      "ja": "両手で鈴を一緒に持ち、相手に目を閉じさせて、その音が自分の鈴か相手の鈴か当てさせます。正解なら鼻先に軽いキスを。",
+      "ko": "두 손으로 방울을 함께 잡고, 상대가 눈을 감고 그 소리가 내가 울린 건지 자기 손으로 울린 건지 맞히게 하세요. 맞히면 코끝에 살짝 입맞춤을 해요.",
+      "pt": "Segure o sino junto com as duas mãos e peça que seu parceiro feche os olhos e adivinhe se o toque foi seu ou da própria mão. Se acertar, troque por um leve beijo no nariz.",
+      "zh_tw": "兩隻手一起握住小鈴鐺，讓對方閉上眼睛猜這一聲是你搖的還是自己搖的，猜對了就換成輕輕碰一下對方的鼻尖。"
+    }
+  },
+  {
+    "id": "pq_bell_14",
+    "propKey": "bell",
+    "tier": 3,
+    "durationSec": 90,
+    "tags": ["indoor", "physical_light", "playful"],
+    "texts": {
+      "zh": "把铃铛藏在一只手心里让对方猜在哪只手，猜错了就摇一下铃提示再靠近一点，猜对了就把手打开，让对方把铃连同你的掌心一起握一会儿。",
+      "en": "Hide the bell in one fist and have your partner guess which hand. If wrong, ring once as a hint to try again; if right, open your hand and let them hold the bell and your palm together for a moment.",
+      "es": "Esconde la campana en un puño y pide a tu pareja que adivine en qué mano está. Si falla, toca una vez como pista; si acierta, abre la mano y deja que sostenga la campana y tu palma juntos un momento.",
+      "fr": "Cache la cloche dans un poing et fais deviner à ton partenaire dans quelle main elle est. S'il se trompe, carillonne une fois pour l'aider ; s'il a raison, ouvre ta main et laisse-lui tenir la cloche et ta paume ensemble un instant.",
+      "ja": "鈴を片手の握りこぶしに隠し、どちらにあるか当てさせます。外れたら一度鳴らしてヒントに。当たったら手を開き、鈴と手のひらを一緒にしばらく握らせましょう。",
+      "ko": "방울을 한 주먹 안에 숨기고 어느 손에 있는지 맞히게 하세요. 틀리면 한 번 울려 힌트를 주고, 맞히면 손을 펼쳐 방울과 손바닥을 함께 잡게 해요.",
+      "pt": "Esconda o sino num punho e peça que seu parceiro adivinhe em qual mão está. Se errar, toque uma vez como pista; se acertar, abra a mão e deixe que ele segure o sino e sua palma juntos por um momento.",
+      "zh_tw": "把鈴鐺藏在一隻手心裡讓對方猜在哪隻手，猜錯了就搖一下鈴提示再靠近一點，猜對了就把手打開，讓對方把鈴連同你的掌心一起握一會兒。"
+    }
+  },
+  {
+    "id": "pq_bell_15",
+    "propKey": "bell",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "把小铃铛放进对方摊开的手心，轻轻合上对方的手指，再摇一下，让对方隔着掌心感受那一声细微的震动，然后在手背上落一个吻。",
+      "en": "Place the bell in your partner's open palm, gently close their fingers over it, and ring once so they feel the faint vibration through their hand, then leave a kiss on the back of that hand.",
+      "es": "Coloca la campana en la palma abierta de tu pareja, cierra suavemente sus dedos y hazla sonar una vez para que sienta la leve vibración, luego deja un beso en el dorso de la mano.",
+      "fr": "Pose la cloche dans la paume ouverte de ton partenaire, referme doucement ses doigts et fais-la tinter une fois pour qu'il sente la légère vibration, puis dépose un baiser sur le dos de sa main.",
+      "ja": "開いた相手の手のひらに鈴を置き、指をそっと閉じてから一度鳴らします。手越しに細かな振動を感じてもらい、手の甲にキスをしましょう。",
+      "ko": "펼쳐진 상대 손바닥에 방울을 놓고 손가락을 살짝 덮은 뒤 한 번 울려요. 손을 통해 미세한 진동을 느끼게 하고, 손등에 입맞춤을 남겨 주세요.",
+      "pt": "Coloque o sino na palma aberta do seu parceiro, feche suavemente os dedos dele e toque uma vez para que ele sinta a leve vibração pela mão, depois deixe um beijo no dorso dessa mão.",
+      "zh_tw": "把小鈴鐺放進對方攤開的手心，輕輕合上對方的手指，再搖一下，讓對方隔著掌心感受那一聲細微的震動，然後在手背上落一個吻。"
+    }
+  },
+  {
+    "id": "pq_bell_16",
+    "propKey": "bell",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "每摇一次铃，就顺着对方的手臂往上印一个吻，从手腕一路到肩头，铃声轻一声，唇就落一处，直到这条手臂布满你的痕迹。",
+      "en": "With every ring of the bell, press a kiss a little higher along your partner's arm, from wrist to shoulder, one chime one kiss, until the whole arm carries your mark.",
+      "es": "Con cada tañido de la campana, deja un beso un poco más arriba en el brazo de tu pareja, de la muñeca al hombro: un sonido, un beso, hasta que todo el brazo lleve tu huella.",
+      "fr": "À chaque carillon de la cloche, pose un baiser un peu plus haut sur le bras de ton partenaire, du poignet à l'épaule, un son un baiser, jusqu'à ce que tout le bras porte ta trace.",
+      "ja": "鈴を鳴らすたびに、相手の腕を手首から肩へと少しずつ上ってキスを重ねます。一音に一キス。腕いっぱいに痕跡を残しましょう。",
+      "ko": "방울이 울릴 때마다 상대 팔을 손목에서 어깨까지 조금씩 올라가며 입맞춤을 남겨요. 한 울림에 한 번씩, 팔 전체에 자국을 남길 때까지.",
+      "pt": "A cada toque do sino, pressione um beijo um pouco mais alto no braço do seu parceiro, do pulso ao ombro, um som um beijo, até que todo o braço leve sua marca.",
+      "zh_tw": "每搖一次鈴，就順著對方的手臂往上印一個吻，從手腕一路到肩頭，鈴聲輕一聲，唇就落一處，直到這條手臂佈滿你的痕跡。"
+    }
+  },
+  {
+    "id": "pq_bell_17",
+    "propKey": "bell",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "physical_light", "playful"],
+    "texts": {
+      "zh": "让对方把铃铛藏好并偶尔摇响，你循着声音慢慢靠近，找到铃铛的同时也就找到了对方，然后在铃声停下的地方交换一个吻。",
+      "en": "Have your partner hide the bell and ring it now and then. Follow the sound slowly, finding the bell means finding them, and trade a kiss where the ringing stops.",
+      "es": "Pide a tu pareja que esconda la campana y la haga sonar de vez en cuando. Sigue el sonido despacio: encontrar la campana es encontrarla a ella, e intercambien un beso donde cese el tañido.",
+      "fr": "Demande à ton partenaire de cacher la cloche et de la faire tinter de temps en temps. Suis le son lentement : trouver la cloche, c'est le trouver lui, et échangez un baiser là où le carillon s'arrête.",
+      "ja": "相手に鈴を隠してもらい、ときどき鳴らします。音をたどってゆっくり近づき、鈴を見つけたら相手を見つけたのと同じ。音が止まった場所でキスを交わしましょう。",
+      "ko": "상대가 방울을 숨기고 가끔 울리게 하세요. 소리를 따라 천천히 다가가면 방울을 찾는 것이 곧 상대를 찾는 것. 울림이 멈춘 자리에서 입맞춤을 나눠요.",
+      "pt": "Peça que seu parceiro esconda o sino e o toque de vez em quando. Siga o som devagar, encontrar o sino é encontrar seu parceiro, e troquem um beijo onde o toque parar.",
+      "zh_tw": "讓對方把鈴鐺藏好並偶爾搖響，你循著聲音慢慢靠近，找到鈴鐺的同時也就找到了對方，然後在鈴聲停下的地方交換一個吻。"
+    }
+  },
+  {
+    "id": "pq_bell_18",
+    "propKey": "bell",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "每响一声铃，就说出一个想和对方一起实现的小小承诺，声音越来越轻，承诺越来越深，最后一声响的时候，用亲吻代替所有还没说完的话。",
+      "en": "With each chime, make a small promise you want to keep together. The rings grow softer and the promises deeper, until the last one, when a kiss says everything still left unsaid.",
+      "es": "Con cada tañido, haz una pequeña promesa que quieras cumplir juntos. Los sonidos se suavizan y las promesas se profundizan, hasta el último, cuando un beso dice todo lo que aún no se ha dicho.",
+      "fr": "À chaque carillon, fais une petite promesse que tu veux tenir à deux. Les sons s'adoucissent et les promesses s'approfondissent, jusqu'au dernier, où un baiser dit tout ce qui reste à dire.",
+      "ja": "鈴が鳴るたびに、二人で果たしたい小さな約束を一つずつ述べます。音はだんだん柔らかく、約束はだんだん深く。最後の一音で、残りの言葉はキスに託しましょう。",
+      "ko": "방울이 울릴 때마다 함께 지키고 싶은 작은 약속을 하나씩 말해요. 소리는 점점 부드러워지고 약속은 점점 깊어져요. 마지막 울림에서 남은 말은 입맞춤으로 대신해요.",
+      "pt": "A cada toque, faça uma pequena promessa que quer cumprir junto. Os sons ficam mais suaves e as promessas mais profundas, até o último, quando um beijo diz tudo o que ainda não foi dito.",
+      "zh_tw": "每響一聲鈴，就說出一個想和對方一起實現的小小承諾，聲音愈來愈輕，承諾愈來愈深，最後一聲響的時候，用親吻代替所有還沒說完的話。"
+    }
+  },
+  {
+    "id": "pq_bell_19",
+    "propKey": "bell",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "eye_contact", "physical_light"],
+    "texts": {
+      "zh": "两人各伸出一只手共同握住铃铛，轻轻摇出细碎的声响，同时目不转睛地看着对方，让铃声和目光一起把距离慢慢缩短。",
+      "en": "Reach out with one hand each and hold the bell together, shaking out a fine, scattered sound while never looking away, letting the chime and your gaze slowly shorten the distance.",
+      "es": "Extiendan cada uno una mano y sostengan juntos la campana, sacando un sonido menudo sin dejar de mirarse, para que el tañido y la mirada acorten despacio la distancia.",
+      "fr": "Avancez chacun une main et tenez ensemble la cloche, en faisant naître un son menu sans jamais vous quitter des yeux, pour que le carillon et le regard raccourcissent lentement la distance.",
+      "ja": "それぞれ片手を伸ばして鈴を一緒に握り、細かい音を立てながら目を逸らさずにいます。音と視線が距離をゆっくり縮めていきます。",
+      "ko": "각자 한 손을 내밀어 방울을 함께 잡고, 잘게 부서지는 소리를 내며 눈을 떼지 마세요. 소리와 눈빛이 거리를 천천히 좁혀 가요.",
+      "pt": "Estenda cada um uma mão e segure o sino juntos, soltando um som miúdo sem nunca desviar o olhar, deixando o toque e o olhar encurtarem devagar a distância.",
+      "zh_tw": "兩人各伸出一隻手共同握住鈴鐺，輕輕搖出細碎的聲響，同時目不轉睛地看著對方，讓鈴聲和目光一起把距離慢慢縮短。"
+    }
+  },
+  {
+    "id": "pq_bell_20",
+    "propKey": "bell",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "physical_light", "eye_contact"],
+    "texts": {
+      "zh": "最后轻轻摇一声铃，让余音在安静里慢慢散尽，然后放下铃铛，看着对方的眼睛，用一个长长的吻为今晚所有细碎的声响画上句点。",
+      "en": "Give one last soft ring and let the echo fade into quiet. Then set the bell down, look into your partner's eyes, and let a long kiss put a period to all the small sounds of tonight.",
+      "es": "Da un último toque suave y deja que el eco se apague en el silencio. Luego deja la campana, mira a los ojos a tu pareja y deja que un beso largo ponga punto a todos los sonidos menudos de esta noche.",
+      "fr": "Donne un dernier carillon doux et laisse l'écho s'éteindre dans le silence. Puis pose la cloche, regarde ton partenaire dans les yeux et laisse un long baiser ponctuer tous les petits sons de ce soir.",
+      "ja": "最後に一度だけやさしく鈴を鳴らし、余韻が静けさに溶けるのを待ちます。そして鈴を置き、相手の目を見つめ、長いキスで今夜の細やかな音すべてに句点を打ちましょう。",
+      "ko": "마지막으로 한 번 부드럽게 방울을 울리고, 메아리가 고요 속에 사라지게 두세요. 그리고 방울을 내려놓고 상대 눈을 마주 보며, 긴 입맞춤으로 오늘 밤의 모든 작은 소리에 마침표를 찍어요.",
+      "pt": "Dê um último toque suave e deixe o eco se apagar no silêncio. Em seguida, coloque o sino, olhe nos olhos do seu parceiro e deixe um beijo longo pontuar todos os pequenos sons desta noite.",
+      "zh_tw": "最後輕輕搖一聲鈴，讓餘音在安靜裡慢慢散盡，然後放下鈴鐺，看著對方的眼睛，用一個長長的吻為今晚所有細碎的聲響畫上句點。"
+    }
+  }
+]

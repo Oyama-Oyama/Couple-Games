@@ -22,7 +22,7 @@
         <com.velvet.couplesgame.ui.bodymap.BodyMapView
             android:id="@+id/body_map_view"
             android:layout_width="match_parent"
-            android:layout_height="370dp"
+            android:layout_height="500dp"
             android:layout_marginTop="8dp"
             android:contentDescription="@string/body_map_accessibility"
             android:focusable="true" />

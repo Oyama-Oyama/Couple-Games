@@ -1,0 +1,342 @@
+[
+  {
+    "id": "pq_bracelet_01",
+    "propKey": "bracelet",
+    "tier": 1,
+    "durationSec": 60,
+    "tags": ["indoor", "playful"],
+    "texts": {
+      "zh": "托起对方戴着的手链，在灯光下仔细看一看，说说这串珠子或链节让你想到了什么，让对方也补上当初挑选它的心情。",
+      "en": "Lift your partner's wrist and study the bracelet in the light. Tell them what its beads or links remind you of, and let them add the feeling they had when choosing it.",
+      "es": "Levanta la muñeca de tu pareja y mira la pulsera bajo la luz. Cuéntale qué te recuerdan sus cuentas o eslabones y deja que añada lo que sintió al elegirla.",
+      "fr": "Soulève le poignet de ton partenaire et examine le bracelet à la lumière. Dis-lui ce que ses perles ou ses maillons te rappellent, puis laisse-le ajouter ce qu'il a ressenti en le choisissant.",
+      "ja": "相手の腕を持ち上げ、光の下でブレスレットをじっくり見ます。ビーズや鎖が何を思い出させるか話し、選んだ時の気持ちも相手に語ってもらいましょう。",
+      "ko": "상대의 손목을 들어 빛 아래에서 팔찌를 자세히 보세요. 구슬이나 고리가 무엇을 떠올리게 하는지 말하고, 고를 때의 마음도 상대가 더해 주게 하세요.",
+      "pt": "Levante o pulso do seu parceiro e examine a pulseira à luz. Conte o que as contas ou elos lembram a você, e deixe que ele acrescente o que sentiu ao escolhê-la.",
+      "zh_tw": "托起對方戴著的手鍊，在燈下仔細看一看，說說這串珠子或鍊節讓你想到了什麼，讓對方也補上當初挑選它的心情。"
+    }
+  },
+  {
+    "id": "pq_bracelet_02",
+    "propKey": "bracelet",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": ["indoor", "eye_contact"],
+    "texts": {
+      "zh": "问问对方这条手链是什么时候、在哪里送的，然后一起回忆那天穿的衣服、说过的话，看你们记不记得同一个画面。",
+      "en": "Ask when and where this bracelet was given, then recall together what you both wore and said that day, seeing if you remember the same picture.",
+      "es": "Pregunta cuándo y dónde se regaló esta pulsera y recuerden juntos qué ropa llevaban y qué dijeron ese día, vean si recuerdan la misma imagen.",
+      "fr": "Demande quand et où ce bracelet a été offert, puis rappelez-vous ensemble ce que vous portiez et disiez ce jour-là, pour voir si vous vous souvenez de la même image.",
+      "ja": "このブレスレットをいつどこで贈ったか聞き、その日の服装や交わした言葉を一緒に思い出して、同じ場面を覚えているか確かめましょう。",
+      "ko": "이 팔찌를 언제 어디서 선물했는지 묻고, 그날 입었던 옷과 나눈 말을 함께 떠올리며 같은 장면을 기억하는지 확인해요.",
+      "pt": "Pergunte quando e onde esta pulseira foi dada e lembrem juntos o que vestiam e diziam naquele dia, vendo se vocês lembram da mesma cena.",
+      "zh_tw": "問問對方這條手鍊是什麼時候、在哪裡送的，然後一起回憶那天穿的衣服、說過的話，看你們記不記得同一個畫面。"
+    }
+  },
+  {
+    "id": "pq_bracelet_03",
+    "propKey": "bracelet",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": ["indoor", "eye_contact"],
+    "texts": {
+      "zh": "不说话，两个人一起把这条手链扣好，手指碰到一起时也别移开目光，让这个小动作慢慢变成只有你们懂的仪式。",
+      "en": "Without speaking, fasten the bracelet together. When your fingers meet, don't look away — let this small gesture slowly become a ritual only the two of you understand.",
+      "es": "Sin hablar, abrochen juntos la pulsera. Cuando sus dedos se toquen, no aparten la mirada: dejen que este pequeño gesto se vuelva un ritual que solo ustedes entienden.",
+      "fr": "Sans parler, attachez ensemble le bracelet. Quand vos doigts se rencontrent, ne détournez pas le regard : laissez ce petit geste devenir un rituel que vous seuls comprenez.",
+      "ja": "言葉を交わさず、二人でブレスレットを留めます。指が触れ合っても目を逸らさず、この小さな仕草が二人だけの儀式になるのを任せましょう。",
+      "ko": "말 없이 함께 팔찌를 잠그세요. 손끝이 닿아도 눈을 돌리지 말고, 이 작은 동작이 둘만 아는 의식이 되게 하세요.",
+      "pt": "Sem falar, fechem a pulseira juntos. Quando os dedos se tocarem, não desvie o olhar — deixe que esse pequeno gesto se torne um ritual que só vocês entendem.",
+      "zh_tw": "不說話，兩個人一起把這條手鍊扣好，手指碰到一起時也別移開目光，讓這個小動作慢慢變成只有你們懂的儀式。"
+    }
+  },
+  {
+    "id": "pq_bracelet_04",
+    "propKey": "bracelet",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": ["indoor", "blindfold", "playful"],
+    "texts": {
+      "zh": "蒙住眼睛，让对方把手链放在你手心里，摸摸看是金属、珠子还是皮质，猜猜是什么材质，猜对了就把它戴回对方手腕上。",
+      "en": "Blindfolded, have your partner place the bracelet in your palm. Feel whether it's metal, beads, or leather and guess the material; if right, put it back on their wrist.",
+      "es": "Con los ojos vendados, deja que tu pareja ponga la pulsera en tu palma. Toca si es metal, cuentas o cuero y adivina el material; si aciertas, ponla de nuevo en su muñeca.",
+      "fr": "Les yeux bandés, fais poser le bracelet dans ta paume par ton partenaire. Touche s'il est en métal, en perles ou en cuir et devine la matière ; si tu as raison, remets-le à son poignet.",
+      "ja": "目隠しをして、相手にブレスレットを手のひらに置いてもらいます。金属かビーズか革か触って当て、正解なら相手の手首に着け直しましょう。",
+      "ko": "눈을 가린 상태에서 상대가 팔찌를 손바닥에 놓아 줘요. 금속인지 구슬인지 가죽인지 만져 보고 맞히면, 다시 상대 손목에 채워 주세요.",
+      "pt": "De olhos vendados, peça que seu parceiro coloque a pulseira na sua mão. Apalhe se é metal, contas ou couro e adivinhe o material; se acertar, coloque-a de volta no pulso dele.",
+      "zh_tw": "矇住眼睛，讓對方把手鍊放在你手心裡，摸摸看是金屬、珠子還是皮質，猜猜是什麼材質，猜對了就把它戴回對方手腕上。"
+    }
+  },
+  {
+    "id": "pq_bracelet_05",
+    "propKey": "bracelet",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": ["indoor", "playful"],
+    "texts": {
+      "zh": "请对方闭眼，你把手链上的珠子或链节一颗颗轻轻数过去，让对方听声音猜你数到了几，看耳朵和记忆配不配合。",
+      "en": "Have your partner close their eyes as you count the beads or links one by one with a soft touch. Let them listen and guess the number you reached, testing ear and memory together.",
+      "es": "Pide a tu pareja que cierre los ojos mientras cuentas las cuentas o eslabones uno a uno con suavidad. Que escuche y adivine hasta dónde llegaste, poniendo a prueba oído y memoria.",
+      "fr": "Fais fermer les yeux à ton partenaire pendant que tu comptes les perles ou les maillons un à un doucement. Fais-lui écouter et deviner jusqu'où tu es allé, pour éprouver l'oreille et la mémoire.",
+      "ja": "相手に目を閉じてもらい、ビーズや鎖を一つずつやさしく数えます。音を聞いてどこまで数えたか当てさせ、耳と記憶を試しましょう。",
+      "ko": "상대가 눈을 감으면 구슬이나 고리를 하나씩 부드럽게 세세요. 소리를 듣고 몇까지 셌는지 맞히게 해 귀와 기억력을 시험해요.",
+      "pt": "Peça que seu parceiro feche os olhos enquanto você conta as contas ou elos um a um com suavidade. Deixe que ele escute e adivinhe até onde você chegou, testando ouvido e memória.",
+      "zh_tw": "請對方閉眼，你把手鍊上的珠子或鍊節一顆顆輕輕數過去，讓對方聽聲音猜你數到了幾，看耳朵和記憶配不配合。"
+    }
+  },
+  {
+    "id": "pq_bracelet_06",
+    "propKey": "bracelet",
+    "tier": 2,
+    "durationSec": 60,
+    "tags": ["indoor", "blindfold", "playful"],
+    "texts": {
+      "zh": "蒙上眼睛，用指尖一段一段摸过手链的链节，描述每一段是光滑还是凹凸，然后猜哪一段是你最喜欢的，说说理由。",
+      "en": "Blindfolded, run your fingertip along the bracelet's links section by section, describing each as smooth or textured. Then guess which section is your favorite and say why.",
+      "es": "Con los ojos vendados, recorre con la yema del dedo los eslabones de la pulsera sección por sección y describe cada una como lisa o texturizada. Luego adivina cuál es tu favorita y explica por qué.",
+      "fr": "Les yeux bandés, fais courir ton doigt sur les maillons du bracelet section par section, en décrivant chacune comme lisse ou texturée. Puis devine quelle est ta préférée et dis pourquoi.",
+      "ja": "目隠しをして、指先でブレスレットの鎖を少しずつなぞり、各部分がつるつるか凹凸かを描写します。そして好きな部分を当てて理由を話しましょう。",
+      "ko": "눈을 가리고 손끝으로 팔찌 고리를 구간마다 훑으며 매끈한지 울퉁불퉁한지 묘사해요. 그리고 가장 좋아하는 구간을 골라 이유를 말해 보세요.",
+      "pt": "De olhos vendados, passe a ponta do dedo pelos elos da pulseira seção por seção, descrevendo cada uma como lisa ou texturizada. Depois adivinhe qual é sua favorita e diga por quê.",
+      "zh_tw": "矇上眼睛，用指尖一段一段摸過手鍊的鍊節，描述每一段是光滑還是凹凸，然後猜哪一段是你最喜歡的，說說理由。"
+    }
+  },
+  {
+    "id": "pq_bracelet_07",
+    "propKey": "bracelet",
+    "tier": 2,
+    "durationSec": 60,
+    "tags": ["indoor", "physical_light", "playful"],
+    "texts": {
+      "zh": "用手链沿着对方的手腕轻轻划动，写出一个简单的形状，比如圆圈或心形，让对方猜你画的是什么，猜对就换手再来。",
+      "en": "Trace a simple shape, like a circle or a heart, along your partner's wrist with the bracelet. Have them guess what you drew, then swap wrists and try again.",
+      "es": "Dibuja una forma sencilla, un círculo o un corazón, sobre la muñeca de tu pareja con la pulsera. Que adivine qué dibujaste y cambien de muñeca para repetir.",
+      "fr": "Trace une forme simple, un cercle ou un cœur, sur le poignet de ton partenaire avec le bracelet. Fais-lui deviner ce que tu as dessiné, puis changez de poignet et recommencez.",
+      "ja": "ブレスレットで相手の手首に丸やハートなど簡単な形を描きます。何を描いたか当てさせ、正解なら腕を替えてもう一度。",
+      "ko": "팔찌로 상대 손목에 동그라미나 하트 같은 간단한 모양을 그려요. 무엇을 그렸는지 맞히게 하고, 맞히면 손목을 바꿔 다시 해요.",
+      "pt": "Desenhe uma forma simples, um círculo ou um coração, no pulso do seu parceiro com a pulseira. Peça que ele adivinhe o que você desenhou e troque de pulso para repetir.",
+      "zh_tw": "用手鍊沿著對方的手腕輕輕劃動，寫出一個簡單的形狀，比如圓圈或心形，讓對方猜你畫的是什麼，猜對就換手再來。"
+    }
+  },
+  {
+    "id": "pq_bracelet_08",
+    "propKey": "bracelet",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": ["indoor", "playful"],
+    "texts": {
+      "zh": "捏住手链的一端让它轻轻摆动，让对方数它在你指间绕了几个圈，数对了就把手链绕到对方的手腕上试试。",
+      "en": "Hold one end of the bracelet and let it swing gently, having your partner count how many times it circles your fingers. If right, try slipping it onto their wrist.",
+      "es": "Sostén un extremo de la pulsera y déjala balancearse suavemente mientras tu pareja cuenta cuántas veces gira alrededor de tus dedos. Si acierta, pruébala en su muñeca.",
+      "fr": "Tiens une extrémité du bracelet et laisse-le se balancer doucement pendant que ton partenaire compte le nombre de tours autour de tes doigts. S'il a raison, essaie de le glisser à son poignet.",
+      "ja": "ブレスレットの端を持って軽く揺らし、指の周りを何回回るか相手に数えさせます。正解なら相手の手首にはめてみましょう。",
+      "ko": "팔찌 한쪽 끝을 잡고 살짝 흔들어 손가락 주위를 몇 바퀴 도는지 상대가 세게 하세요. 맞히면 상대 손목에 끼워 보세요.",
+      "pt": "Segure uma ponta da pulseira e deixe-a balançar suavemente enquanto seu parceiro conta quantas vezes ela gira em torno dos seus dedos. Se acertar, experimente colocá-la no pulso dele.",
+      "zh_tw": "捏住手鍊的一端讓它輕輕擺動，讓對方數它在你指間繞了幾個圈，數對了就把手鍊繞到對方的手腕上試試。"
+    }
+  },
+  {
+    "id": "pq_bracelet_09",
+    "propKey": "bracelet",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": ["indoor", "blindfold", "playful"],
+    "texts": {
+      "zh": "蒙住眼睛，左手和右手各放一条手链，掂一掂哪边更沉，猜猜哪条珠子更多，然后把猜对的那条轻轻戴回对方手腕。",
+      "en": "Blindfolded, hold a bracelet in each hand and weigh them, guessing which has more beads. Then slip the one you guessed right gently back onto your partner's wrist.",
+      "es": "Con los ojos vendados, sostén una pulsera en cada mano y compara su peso, adivinando cuál tiene más cuentas. Luego pon suavemente la que acertaste en la muñeca de tu pareja.",
+      "fr": "Les yeux bandés, tiens un bracelet dans chaque main et compare leur poids, en devinant lequel a le plus de perles. Puis remets doucement celui que tu as deviné juste au poignet de ton partenaire.",
+      "ja": "目隠しをして、両手にそれぞれブレスレットを持ち、重さを比べてどちらがビーズが多いか当てます。当たった方を相手の手首にそっと着けましょう。",
+      "ko": "눈을 가리고 양손에 팔찌를 하나씩 들어 무게를 비교해 구슬이 많은 쪽을 맞히세요. 맞힌 팔찌를 상대 손목에 살짝 채워 주세요.",
+      "pt": "De olhos vendados, segure uma pulseira em cada mão e compare o peso, adivinhando qual tem mais contas. Depois coloque suavemente a que você acertou no pulso do seu parceiro.",
+      "zh_tw": "矇住眼睛，左手和右手各放一條手鍊，掂一掂哪邊更沉，猜猜哪條珠子更多，然後把猜對的那條輕輕戴回對方手腕。"
+    }
+  },
+  {
+    "id": "pq_bracelet_10",
+    "propKey": "bracelet",
+    "tier": 2,
+    "durationSec": 60,
+    "tags": ["indoor", "playful"],
+    "texts": {
+      "zh": "把手链戴在对方手腕上，把一颗小莓果轻轻放在链子旁的手背上，然后拿起喂给对方，让指尖先擦过那串链节。",
+      "en": "Slide the bracelet onto your partner's wrist, rest a small berry on the back of their hand beside the chain, then lift it to their lips — letting your fingertips brush the links first.",
+      "es": "Pon la pulsera en la muñeca de tu pareja, deja una bayita en el dorso de su mano junto a la cadena y llévala a sus labios, dejando que tus dedos rocen primero los eslabones.",
+      "fr": "Glisse le bracelet au poignet de ton partenaire, pose une petite baie sur le dos de sa main près de la chaîne, puis porte-la à ses lèvres en laissant d'abord tes doigts frôler les maillons.",
+      "ja": "相手の手首にブレスレットを着け、鎖のそばの手の甲に小さなベリーを置き、指先で鎖をなぞってから唇へ運びましょう。",
+      "ko": "상대 손목에 팔찌를 채우고, 줄 옆 손등에 작은 베리를 올려 놓은 뒤 손끝으로 고리를 스친 다음 입술에 대 주세요.",
+      "pt": "Coloque a pulseira no pulso do seu parceiro, apoie uma frutinha no dorso da mão ao lado da corrente e leve-a aos lábios, deixando seus dedos roçarem os elos primeiro.",
+      "zh_tw": "把手鍊戴在對方手腕上，把一顆小莓果輕輕放在鍊子旁的手背上，然後拿起餵給對方，讓指尖先擦過那串鍊節。"
+    }
+  },
+  {
+    "id": "pq_bracelet_11",
+    "propKey": "bracelet",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "用指尖沿着手链的链节一圈圈描过对方的手腕，从扣环描到吊坠，在链子结束的地方停下，轻轻印上一个吻。",
+      "en": "Trace the bracelet's links around your partner's wrist with your fingertip, following from clasp to charm, and where the chain ends, press a soft kiss.",
+      "es": "Sigue con la yema del dedo los eslabones de la pulsera alrededor de la muñeca de tu pareja, del cierre al colgante, y donde termina la cadena deja un beso suave.",
+      "fr": "Suis du bout du doigt les maillons du bracelet autour du poignet de ton partenaire, du fermoir au pendentif, et là où la chaîne s'achève, pose un baiser doux.",
+      "ja": "指先でブレスレットの鎖を相手の手首に沿って留め金からチャームまでなぞり、鎖の終わる場所でそっとキスをします。",
+      "ko": "손끝으로 팔찌 고리를 상대 손목에 따라 잠금장치에서 펜던트까지 쓸어 내려가, 줄이 끝나는 자리에서 부드러운 입맞춤을 남겨요.",
+      "pt": "Siga com a ponta do dedo os elos da pulseira ao redor do pulso do seu parceiro, do fecho ao pingente, e onde a corrente termina, pressione um beijo suave.",
+      "zh_tw": "用指尖沿著手鍊的鍊節一圈圈描過對方的手腕，從扣環描到吊墜，在鍊子結束的地方停下，輕輕印上一個吻。"
+    }
+  },
+  {
+    "id": "pq_bracelet_12",
+    "propKey": "bracelet",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "eye_contact", "physical_light"],
+    "texts": {
+      "zh": "把自己的手链和对方的交叠戴在同一只手腕上，两只手握在一起，静静看着对方的眼睛，让这两串链子替你们说靠近。",
+      "en": "Layer your own bracelet over your partner's on the same wrist, clasp your hands together, and gaze quietly into their eyes, letting the two chains say closer for you.",
+      "es": "Superpone tu pulsera sobre la de tu pareja en la misma muñeca, entrelaza las manos y míralo en silencio a los ojos, dejando que las dos cadenas digan más cerca por ustedes.",
+      "fr": "Superpose ton bracelet sur celui de ton partenaire sur le même poignet, rejoignez vos mains et regardez-vous silencieusement aux yeux, laissant les deux chaînes dire plus près à votre place.",
+      "ja": "同じ手首に自分のブレスレットと相手のを重ねて着け、手を組み、静かに目を見つめます。二つの鎖が近づきたいを代わりに伝えてくれます。",
+      "ko": "같은 손목에 내 팔찌와 상대 팔찌를 겹쳐 끼고 손을 맞잡은 채 조용히 눈을 마주하세요. 두 줄이 대신 가까이라고 말해 줘요.",
+      "pt": "Sobreponha sua pulseira à do seu parceiro no mesmo pulso, una as mãos e olhe silenciosamente em seus olhos, deixando as duas correntes dizerem mais perto por vocês.",
+      "zh_tw": "把自己的手鍊和對方的交疊戴在同一隻手腕上，兩隻手握在一起，靜靜看著對方的眼睛，讓這兩串鍊子替你們說靠近。"
+    }
+  },
+  {
+    "id": "pq_bracelet_13",
+    "propKey": "bracelet",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "blindfold", "physical_light"],
+    "texts": {
+      "zh": "蒙住眼睛，让对方牵着你的手去摸手链上的小吊坠，猜猜它是心形、星星还是别的可爱形状，猜对了就得到一个吻。",
+      "en": "Blindfolded, have your partner guide your hand to the bracelet's little charm and guess whether it's a heart, a star, or something else sweet. Guess right and you earn a kiss.",
+      "es": "Con los ojos vendados, deja que tu pareja guíe tu mano hasta el dije de la pulsera y adivina si es un corazón, una estrella u otra forma tierna. Acierta y ganarás un beso.",
+      "fr": "Les yeux bandés, fais guider ta main par ton partenaire jusqu'au pendentif du bracelet et devine s'il est en cœur, en étoile ou d'une autre forme douce. Devine juste et tu gagnes un baiser.",
+      "ja": "目隠しをして、相手に手を案内してもらいブレスレットの小さなチャームを触ります。ハートか星か、ほかの可愛い形か当て、正解ならキスのご褒美を。",
+      "ko": "눈을 가린 채 상대가 손을 이끌어 팔찌의 작은 펜던트를 만져 보게 하세요. 하트인지 별인지 다른 귀여운 모양인지 맞히면 입맞춤을 받아요.",
+      "pt": "De olhos vendados, peça que seu parceiro guie sua mão até o pingente da pulseira e adivinhe se é um coração, uma estrela ou outra forma fofa. Acerte e ganhe um beijo.",
+      "zh_tw": "矇住眼睛，讓對方牽著你的手去摸手鍊上的小吊墜，猜猜它是心形、星星還是別的可愛形狀，猜對了就得到一個吻。"
+    }
+  },
+  {
+    "id": "pq_bracelet_14",
+    "propKey": "bracelet",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "慢慢把对方手链从手腕上褪下来，捏在指尖停一会儿，再缓缓戴到另一只手腕上，在刚刚空出来的地方落一个吻。",
+      "en": "Slowly slide the bracelet off your partner's wrist, hold it at your fingertips for a moment, then ease it onto the other wrist — and kiss the spot it just left.",
+      "es": "Desliza despacio la pulsera de la muñeca de tu pareja, sostenla un instante en la yema de los dedos y ponla suavemente en la otra muñeca, besando el lugar que acaba de dejar.",
+      "fr": "Retire lentement le bracelet du poignet de ton partenaire, tiens-le un instant au bout de tes doigts, puis glisse-le doucement à l'autre poignet, en baisant l'endroit qu'il vient de quitter.",
+      "ja": "相手の手首からブレスレットをゆっくり外し、指先で少し留めてから、もう片方の手首にそっと着け直します。空いたばかりの場所にキスを。",
+      "ko": "상대 손목에서 팔찌를 천천히 빼내 손끝에 잠시 고인 뒤, 다른 손목에 살짝 끼워 주고 방금 비워진 자리에 입맞춤을 남겨요.",
+      "pt": "Deslize devagar a pulseira do pulso do seu parceiro, segure-a por um instante na ponta dos dedos e coloque-a suavemente no outro pulso, beijando o lugar que ela acabou de deixar.",
+      "zh_tw": "慢慢把對方手鍊從手腕上褪下來，捏在指尖停一會兒，再緩緩戴到另一隻手腕上，在剛剛空出來的地方落一個吻。"
+    }
+  },
+  {
+    "id": "pq_bracelet_15",
+    "propKey": "bracelet",
+    "tier": 3,
+    "durationSec": 90,
+    "tags": ["indoor", "physical_light", "eye_contact"],
+    "texts": {
+      "zh": "把两条手链的扣环钩在一起，让两只戴着链子的手腕轻轻相贴，手指交错，安静地看对方一会儿，再用唇碰一碰相连的扣环。",
+      "en": "Hook the two bracelets' clasps together so the chained wrists touch lightly, fingers intertwined. Gaze quietly for a while, then brush your lips against the joined clasp.",
+      "es": "Enlaza los cierres de las dos pulseras para que las muñecas se rocen, con los dedos entrelazados. Mírense en silencio un rato y luego rocen los labios el cierre unido.",
+      "fr": "Accroche les fermoirs des deux bracelets pour que les poignets se frôlent, les doigts entrelacés. Regardez-vous en silence un moment, puis effleurez le fermoir uni de vos lèvres.",
+      "ja": "二つのブレスレットの留め金をかけて鎖ごと手首を寄せ、指を組みます。しばらく静かに見つめ合ってから、唇でつながった留め金に触れましょう。",
+      "ko": "두 팔찌의 잠금장치를 걸어 손목이 맞닿게 하고 손가락을 깍지 끼우세요. 잠시 조용히 마주 본 뒤, 입술로 연결된 잠금장치를 스쳐 주세요.",
+      "pt": "Prenda os fechos das duas pulseiras para que os pulsos se toquem levemente, com os dedos entrelaçados. Olhem-se em silêncio por um momento e depois rocem os lábios no fecho unido.",
+      "zh_tw": "把兩條手鍊的扣環鉤在一起，讓兩隻戴著鍊子的手腕輕輕相貼，手指交錯，安靜地看對方一會兒，再用唇碰一碰相連的扣環。"
+    }
+  },
+  {
+    "id": "pq_bracelet_16",
+    "propKey": "bracelet",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "把对方的手翻过来，在手链贴着的内侧手腕落下一个吻，然后沿着链子的方向一路往上，每寸皮肤都停一停，直到吻到扣环。",
+      "en": "Turn your partner's palm up and kiss the inner wrist where the bracelet rests, then follow the chain upward, pausing at every inch of skin until you reach the clasp.",
+      "es": "Voltea la palma de tu pareja y besa la parte interna de la muñeca donde descansa la pulsera; luego sigue la cadena hacia arriba, deteniéndote en cada centímetro de piel hasta el cierre.",
+      "fr": "Retourne la paume de ton partenaire et embrasse l'intérieur du poignet où repose le bracelet, puis remonte le long de la chaîne, en t'arrêtant à chaque centimètre de peau jusqu'au fermoir.",
+      "ja": "相手の手のひらを上に向け、ブレスレットが触れる内側の手首にキスをします。そして鎖に沿って少しずつ上へ、肌のすみずみで止まりながら留め金まで。",
+      "ko": "상대 손바닥을 뒤집어 팔찌가 닿는 안쪽 손목에 입맞춤을 남기고, 줄을 따라 위로 올라가며 피부 곳곳에 멈춤을 주다 잠금장치에 닿아요.",
+      "pt": "Vire a palma do seu parceiro para cima e beije o interior do pulso onde a pulseira repousa, depois siga a corrente para cima, pausando em cada centímetro de pele até chegar ao fecho.",
+      "zh_tw": "把對方的手翻過來，在手鍊貼著的內側手腕落下一個吻，然後沿著鍊子的方向一路往上，每寸皮膚都停一停，直到吻到扣環。"
+    }
+  },
+  {
+    "id": "pq_bracelet_17",
+    "propKey": "bracelet",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "physical_light", "blindfold"],
+    "texts": {
+      "zh": "蒙住眼睛，让对方把手链戴在你手腕上，用嘴唇沿着链子慢慢摸索，猜你什么时候碰到了吊坠，猜对了就把那条链子吻一遍。",
+      "en": "Blindfolded, have your partner fasten the bracelet on your wrist and follow the chain with your lips, guessing when you reach the charm — then kiss the whole chain if you're right.",
+      "es": "Con los ojos vendados, deja que tu pareja te ponga la pulsera y sigue la cadena con los labios, adivinando cuándo llegas al dije; si aciertas, besa toda la cadena.",
+      "fr": "Les yeux bandés, fais attacher le bracelet à ton poignet par ton partenaire et suis la chaîne avec tes lèvres, en devinant quand tu atteins le pendentif ; si tu as raison, embrasse toute la chaîne.",
+      "ja": "目隠しをして、相手にブレスレットを手首に着けてもらい、唇で鎖をゆっくりたどります。チャームに当たったと思ったら当て、正解なら鎖全体にキスを。",
+      "ko": "눈을 가리고 상대가 팔찌를 손목에 채워 주면 입술로 줄을 천천히 따라가세요. 펜던트에 닿았는지 맞히고, 맞히면 줄 전체에 입맞춤을 해요.",
+      "pt": "De olhos vendados, peça que seu parceiro prenda a pulseira no seu pulso e siga a corrente com os lábios, adivinhando quando chega ao pingente — então beije toda a corrente se acertar.",
+      "zh_tw": "矇住眼睛，讓對方把手鍊戴在你手腕上，用嘴唇沿著鍊子慢慢摸索，猜你什麼時候碰到了吊墜，猜對了就把那條鍊子吻一遍。"
+    }
+  },
+  {
+    "id": "pq_bracelet_18",
+    "propKey": "bracelet",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "手指每跨过手链上的一个链节，就说出一个想和对方一起做的小小约定，一圈走完，在扣环上停住，用一个吻把这些约定收好。",
+      "en": "Each time your finger crosses a link of the bracelet, make a small promise you want to keep together. When you complete the circle, pause at the clasp and gather the promises with a kiss.",
+      "es": "Cada vez que tu dedo cruza un eslabón de la pulsera, haz una pequeña promesa que quieras cumplir juntos. Al completar la vuelta, detente en el cierre y guarda las promesas con un beso.",
+      "fr": "À chaque maillon que ton doigt franchit sur le bracelet, fais une petite promesse à tenir ensemble. Le tour terminé, arrête-toi au fermoir et recueille les promesses par un baiser.",
+      "ja": "指がブレスレットの鎖を一つ越えるたびに、二人で果たしたい小さな約束を述べます。一周したら留め金で止まり、キスでその約束をしまいましょう。",
+      "ko": "손가락이 팔찌 고리를 하나 지날 때마다 함께 지키고 싶은 작은 약속을 말해요. 한 바퀴를 돌면 잠금장치에서 멈추고 입맞춤으로 그 약속을 간직해요.",
+      "pt": "Cada vez que seu dedo cruza um elo da pulseira, faça uma pequena promessa que quer cumprir junto. Ao completar a volta, pare no fecho e guarde as promessas com um beijo.",
+      "zh_tw": "手指每跨過手鍊上的一個鍊節，就說出一個想和對方一起做的小小約定，一圈走完，在扣環上停住，用一個吻把這些約定收好。"
+    }
+  },
+  {
+    "id": "pq_bracelet_19",
+    "propKey": "bracelet",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "eye_contact", "physical_light"],
+    "texts": {
+      "zh": "把戴着链子的手腕贴在你的脸颊上，让冰凉的链节碰到皮肤，同时看着对方的眼睛，慢慢把脸转过去，让唇刚好落在腕间。",
+      "en": "Press the chained wrist against your cheek, letting the cool links touch your skin while looking into your partner's eyes. Turn your face slowly until your lips land exactly on that wrist.",
+      "es": "Apoya la muñeca con la pulsera contra tu mejilla, dejando que los eslabones fríos toquen tu piel mientras miras a los ojos de tu pareja. Gira despacio hasta que tus labios caigan justo en esa muñeca.",
+      "fr": "Presse le poignet ceint de la chaîne contre ta joue, laissant les maillons frais toucher ta peau tout en regardant ton partenaire aux yeux. Tourne lentement le visage jusqu'à ce que tes lèvres se posent exactement sur ce poignet.",
+      "ja": "鎖のついた手首を頬に押し当て、冷たい鎖が肌に触れるのを感じながら相手の目を見つめます。ゆっくり顔を回して、唇がちょうどその手首に落ちるように。",
+      "ko": "팔찌 낀 손목을 볼에 대고 서늘한 고리가 피부에 닿는 걸 느끼며 상대 눈을 바라보세요. 천천히 고개를 돌려 입술이 바로 그 손목에 닿게 해요.",
+      "pt": "Pressione o pulso com a pulseira contra sua bochecha, deixando os elos frios tocarem sua pele enquanto olha nos olhos do seu parceiro. Vire o rosto devagar até seus lábios pousarem exatamente nesse pulso.",
+      "zh_tw": "把戴著鍊子的手腕貼在你的臉頰上，讓冰涼的鍊節碰到皮膚，同時看著對方的眼睛，慢慢把臉轉過去，讓唇剛好落在腕間。"
+    }
+  },
+  {
+    "id": "pq_bracelet_20",
+    "propKey": "bracelet",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "physical_light", "eye_contact"],
+    "texts": {
+      "zh": "把两条手链的扣环牢牢扣在一起，让两只手腕相依，抬起头看着对方的眼睛，用一个长长的吻，替今晚所有关于靠近的小小约定画上句点。",
+      "en": "Fasten the two bracelets' clasps firmly together so the wrists rest side by side. Look up into your partner's eyes and let one long kiss put a period to every small promise of closeness tonight.",
+      "es": "Abrocha firmemente los cierres de las dos pulseras para que las muñecas queden juntas. Levanta la vista a los ojos de tu pareja y deja que un beso largo ponga punto a cada pequeña promesa de cercanía de esta noche.",
+      "fr": "Attache fermement les fermoirs des deux bracelets pour que les poignets se reposent côte à côte. Lève les yeux vers ton partenaire et laisse un long baiser ponctuer chaque petite promesse de proximité de ce soir.",
+      "ja": "二つのブレスレットの留め金をしっかり留めて手首を寄せ合い、顔を上げて相手の目を見つめます。長いキスで、今夜の近づく約束すべてに句点を打ちましょう。",
+      "ko": "두 팔찌의 잠금장치를 단단히 걸어 손목을 나란히 하세요. 고개를 들어 상대 눈을 마주 보고, 긴 입맞춤으로 오늘 밤의 모든 작은 가까움의 약속에 마침표를 찍어요.",
+      "pt": "Prenda firmemente os fechos das duas pulseiras para que os pulsos fiquem lado a lado. Levante os olhos para o seu parceiro e deixe um beijo longo pontuar cada pequena promessa de proximidade desta noite.",
+      "zh_tw": "把兩條手鍊的扣環牢牢扣在一起，讓兩隻手腕相依，抬起頭看著對方的眼睛，用一個長長的吻，替今晚所有關於靠近的小小約定畫上句點。"
+    }
+  }
+]

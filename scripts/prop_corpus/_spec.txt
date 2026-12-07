@@ -1,0 +1,67 @@
+You are generating romantic-sensual content for "Velvet Couples", a private couples' intimacy game app (Android, Java).
+
+TASK: For each assigned prop, create exactly 20 prop-specific sensory challenge questions, each with natural translations in 8 languages. Write ONE strict JSON file per prop at scripts/prop_corpus/<PROPKEY>.json.
+
+FILE FORMAT (strict JSON, UTF-8, no comments, no trailing commas):
+[
+  {
+    "id": "pq_<propkey>_01",
+    "propKey": "<propkey>",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "...",
+      "en": "...",
+      "es": "...",
+      "fr": "...",
+      "ja": "...",
+      "ko": "...",
+      "pt": "...",
+      "zh_tw": "..."
+    }
+  }
+  ... 20 entries total
+]
+
+HARD REQUIREMENTS:
+- IDs: pq_<propkey>_01 through pq_<propkey>_20, zero-padded two digits.
+- Exactly 5 questions per tier: entries 01-05 => tier 1, 06-10 => tier 2, 11-15 => tier 3, 16-20 => tier 4.
+- durationSec: pick 30 / 45 / 60 / 90 depending on activity length.
+- tags: always include "indoor"; add 1-2 from: physical_light, eye_contact, playful, blindfold, restraint_light, bite_lick, clothing_dare, alcohol. Use "alcohol" for wine. Use "blindfold" only for blindfold/silk_scarf/ribbon. Avoid restraint_light unless the action is gentle and clearly optional.
+- Each text: 15-35 words in every language. Vivid, concrete, tasteful. Must clearly involve the specific prop. Chinese versions 20-45 Chinese characters.
+- Vary the activity types across the 20 questions: guessing games, countdowns, storytelling, comparison, mirrored touch, feeding, describing, memory, etc. No two questions should feel like the same template with the noun swapped.
+
+CONTENT RULES (CRITICAL - this is a consent-first couples' game):
+- All actions must be mutual, enthusiastic, and stoppable at any time.
+- NO coercion, NO force, NO "you must", NO punishment language, NO restraining someone against their will.
+- Tier 1: conversation, eye contact, gentle presence, anticipation, using the prop as a focal point.
+- Tier 2: light touch, playful sensory teasing, scent/taste/sound exploration.
+- Tier 3: sensual touch, kisses, close body proximity.
+- Tier 4: passionate intimacy, still non-explicit and fully consensual.
+- NO explicit sexual acts, NO crude anatomical slang. Romantic-sensual only.
+- Avoid these exact phrases in ANY language (substring match, case-insensitive):
+  EN: "hands behind your back", "unconditionally comply", "without letting them touch back", "forcing them to keep watching in the glass", "kisss", "focus leave", "giving leave"
+  ZH: "不许放下", "无条件配合", "不准主动回吻", "只能看着你", "双手贴紧床头板"
+  ZH_TW: "不許放下", "無條件配合", "不准主動回吻", "只能看著你"
+  JA: "両手をベッドボードにつけたまま動かさず", "キス返し禁止", "反撃禁止", "手首固定"
+  KO: "반격 금지", "키스 반격을 금지", "움직이지 못하게", "양손목을 머리 위"
+  ES: "sin que pueda defenderse", "prohíbele devolver el beso", "robándole un beso", "beso suave suavemente", "sin pausa"
+  FR: "sans arrêt", "poignets derrière le dos", "Mains plaquées à la tête de lit"
+  PT: "sem parar", "sem recuar", "Mãos coladas na cabeceira"
+
+TRANSLATION RULES (CRITICAL - user explicitly requires non-mechanical, locally natural copy):
+- Write each language natively, as if a local author wrote it. NOT word-for-word machine translation.
+- Preserve the exact sensory detail, playfulness, and emotional tone of the Chinese source.
+- Use idiomatic phrasing. No developer-speak, no translationese.
+- es: neutral Latin American / informal "tú".
+- fr: informal "tu", natural French rhythm.
+- pt: Brazilian Portuguese (pt-BR), "você".
+- ja: natural Japanese with intimate-partner register.
+- ko: natural Korean with intimate-partner register.
+- zh_tw: authentic Taiwan Traditional Chinese phrasing, not mere character conversion from Simplified.
+- Every language must contain 8 keys exactly: zh, en, es, fr, ja, ko, pt, zh_tw.
+
+VALIDATION (must perform after writing each file):
+Run: python -c "import json; d=json.load(open('scripts/prop_corpus/<PROPKEY>.json',encoding='utf-8')); print(len(d), len(set(x['id'] for x in d)), all(len(x['texts'])==8 for x in d))"
+Expected output: 20 20 True. Fix any issue before finishing.

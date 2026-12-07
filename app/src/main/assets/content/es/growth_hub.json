@@ -1,0 +1,381 @@
+{
+  "version": 2,
+  "options": [
+    {"label": "Casi nunca", "score": 0},
+    {"label": "De vez en cuando", "score": 1},
+    {"label": "A menudo", "score": 2},
+    {"label": "Casi siempre", "score": 3}
+  ],
+  "dimensions": [
+    {"id": "communication", "label": "Comunicación"},
+    {"id": "intimacy", "label": "Cercanía"},
+    {"id": "trust", "label": "Confianza"}
+  ],
+  "bands": [
+    {"minScore": 0, "title": "Espacio para respirar", "body": "Esta parte se siente un poco distante ahora mismo. No es un veredicto, solo una invitación. Elige un momento pequeño esta semana para hablar sin tener que arreglar nada."},
+    {"minScore": 7, "title": "Encontrando su ritmo", "body": "Hay una base sólida, con algunos puntos que podrían necesitar cuidado. Elige el área que hoy se sintió más baja y dale una conversación honesta."},
+    {"minScore": 13, "title": "Cálido y estable", "body": "Esta área está en buen lugar. Sigue haciendo las pequeñas cosas que los trajeron hasta aquí y protégelas cuando la vida se ponga ruidosa."}
+  ],
+  "sets": [
+    {
+      "id": "connection",
+      "title": "Mantenerse conectados",
+      "subtitle": "Qué tan cerca se sienten en los días normales.",
+      "intro": "Un vistazo rápido a qué tan conectados se han sentido últimamente: no lo ocupados que están, solo lo cerca que están.",
+      "questions": [
+        {"id": "connection_q1", "dimension": "communication", "text": "Nos contamos cómo va el día, aunque sea con un mensaje corto."},
+        {"id": "connection_q2", "dimension": "communication", "text": "Cuando estamos juntos, dejamos los teléfonos a un lado por un rato."},
+        {"id": "connection_q3", "dimension": "intimacy", "text": "Todavía tenemos pequeños rituales que son solo nuestros: un café por la mañana, una serie, un paseo."},
+        {"id": "connection_q4", "dimension": "intimacy", "text": "Siento que mi pareja me ve, incluso en los días normales."},
+        {"id": "connection_q5", "dimension": "trust", "text": "Puedo ser yo con mi pareja sin filtros."},
+        {"id": "connection_q6", "dimension": "trust", "text": "Cuando uno de los dos está callado, el otro lo nota y pregunta."}
+      ],
+      "courses": [
+        {
+          "id": "course_connection",
+          "title": "Pequeños momentos que cuentan",
+          "subtitle": "La conexión se construye en lo cotidiano.",
+          "minutes": 5,
+          "lessons": [
+            {
+              "id": "connection_l1",
+              "title": "La conexión se construye en lo cotidiano",
+              "body": "La conexión casi nunca llega con una gran conversación. Se construye en momentos pequeños y repetibles: un mensaje a la hora de comer, una mano en el hombro, una broma compartida. Esos momentos le dicen a tu pareja, sin palabras, que sigues pensando en ella. Elige un momento cotidiano esta semana y protégelo: los primeros cinco minutos después del trabajo, el camino al coche, los últimos minutos antes de dormir. Deja el teléfono y está ahí. Los momentos pequeños, repetidos, se convierten en la sensación de hogar.",
+              "action": "Elige un momento del día para estar del todo presente y mantenlo una semana."
+            },
+            {
+              "id": "connection_l2",
+              "title": "Haz una mejor pregunta",
+              "body": "«¿Qué tal tu día?» puede terminar en una sola palabra. Prueba algo más concreto: ¿qué fue lo mejor de hoy? ¿qué te dejó sin energía? ¿qué esperas con ganas para mañana? Las preguntas concretas invitan a respuestas de verdad y demuestran que estás prestando atención. Túrnense y escuchen sin saltar con consejos. No estás arreglando el día; le estás dejando sentir a tu pareja que la escuchas. Unos minutos de curiosidad real pueden lograr más que una hora de charla superficial.",
+              "action": "Esta noche, haz una pregunta concreta y deja que la respuesta fluya sin interrumpir."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "communication",
+      "title": "Hablar las cosas",
+      "subtitle": "Decir lo que de verdad sientes, aunque incomode.",
+      "intro": "¿Qué tan bien dicen los dos lo que de verdad pasa, sobre todo cuando incomoda?",
+      "questions": [
+        {"id": "communication_q1", "dimension": "communication", "text": "Puedo decirle a mi pareja cuando algo me molesta sin suavizarlo hasta que desaparezca."},
+        {"id": "communication_q2", "dimension": "communication", "text": "Terminamos las conversaciones difíciles en vez de dejarlas a medias."},
+        {"id": "communication_q3", "dimension": "intimacy", "text": "Me siento en confianza para decir con honestidad lo que quiero."},
+        {"id": "communication_q4", "dimension": "intimacy", "text": "Podemos reírnos juntos incluso cuando no estamos de acuerdo."},
+        {"id": "communication_q5", "dimension": "trust", "text": "Confío en que mi pareja me dice la verdad, aunque sea difícil."},
+        {"id": "communication_q6", "dimension": "trust", "text": "Cuando digo algo vulnerable, no se usa en mi contra después."}
+      ],
+      "courses": [
+        {
+          "id": "course_communication",
+          "title": "Dilo antes de que crezca",
+          "subtitle": "La honestidad a tiempo mantiene pequeños los problemas pequeños.",
+          "minutes": 5,
+          "lessons": [
+            {
+              "id": "communication_l1",
+              "title": "Nombra lo que sientes, no a la persona",
+              "body": "Las discusiones suelen empezar con una etiqueta sobre la otra persona: descuidado, egoísta, siempre. Las etiquetas invitan a defenderse; los sentimientos invitan a conversar. Prueba decir qué pasó, cómo te sentiste y qué necesitas, en ese orden. En vez de «tú nunca ayudas», prueba «me sentí solo con los platos esta noche y me encantaría una mano después de cenar». Es la misma petición, pero tu pareja puede escucharla sin tener que protegerse. Un sentimiento y una situación a la vez es suficiente.",
+              "action": "Usa la fórmula: qué pasó, cómo me sentí, qué necesito."
+            },
+            {
+              "id": "communication_l2",
+              "title": "No lo guardes todo",
+              "body": "Las pequeñas molestias se acumulan hasta que una tontería provoca un derrumbe. El problema no es la última gota, sino el montón. Prueba mencionar las cosas pequeñas pronto, mientras todavía son pequeñas y fáciles de hablar. Tómalo con calma: «me di cuenta de esto, se me quedó dando vueltas». Puede que tu pareja ni lo haya notado. La honestidad a tiempo evita el momento en que todo sale de golpe. No estás llevando la cuenta; estás manteniendo el aire limpio.",
+              "action": "Saca un tema pequeño esta semana antes de que se vuelva grande."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intimacy",
+      "title": "Mantener la chispa",
+      "subtitle": "Cercanía sin presión.",
+      "intro": "La cercanía no es solo física. También es sentirte deseado, visto y relajado con tu pareja.",
+      "questions": [
+        {"id": "intimacy_q1", "dimension": "communication", "text": "Podemos hablar de lo que nos gusta y lo que no sin vergüenza."},
+        {"id": "intimacy_q2", "dimension": "communication", "text": "Puedo decir que no sin que se convierta en un problema."},
+        {"id": "intimacy_q3", "dimension": "intimacy", "text": "Todavía coqueteamos, aunque sea en pequeño."},
+        {"id": "intimacy_q4", "dimension": "intimacy", "text": "Hacemos tiempo para el contacto que no tiene que llevar a nada."},
+        {"id": "intimacy_q5", "dimension": "trust", "text": "Me siento seguro siendo plenamente yo en los momentos íntimos."},
+        {"id": "intimacy_q6", "dimension": "trust", "text": "Confío en que mi pareja respeta un límite desde la primera vez."}
+      ],
+      "courses": [
+        {
+          "id": "course_intimacy",
+          "title": "Cercanía sin presión",
+          "subtitle": "Que el contacto vuelva a ser fácil.",
+          "minutes": 5,
+          "lessons": [
+            {
+              "id": "intimacy_l1",
+              "title": "El contacto no necesita un destino",
+              "body": "Cuando se espera que cada contacto lleve a algo, cuesta relajarse. Quita la presión haciendo que el contacto vuelva a ser algo cotidiano: una mano en la espalda, un abrazo de unos segundos, sentarse cerca en el sofá. Estos contactos pequeños y sin exigencias reconstruyen la seguridad y el calor. Dicen «me gusta estar cerca de ti, sin ninguna intención». Con el tiempo, esa soltura es la que hace posible que el deseo vuelva. Empieza con un contacto que no pida nada y mira qué crece a partir de ahí.",
+              "action": "Hoy, da un contacto que no espere nada a cambio."
+            },
+            {
+              "id": "intimacy_l2",
+              "title": "Di lo que te gusta",
+              "body": "Muchas parejas esperan que el otro adivine. Pero adivinar es un juego con muchos fallos. Decirle a tu pareja qué disfrutas —un ritmo más lento, un lugar concreto, una palabra— no es una exigencia. Es un mapa que hace más fácil encontrarte. Compártelo cuando los dos estén relajados, no en medio del momento. Hazlo con juego: «me encanta cuando...». Tu pareja recibe información útil y tú tienes más posibilidades de que te encuentren.",
+              "action": "Comparte algo que disfrutas usando «me encanta cuando...»."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trust",
+      "title": "Construir confianza",
+      "subtitle": "Pequeñas promesas cumplidas.",
+      "intro": "La confianza se construye en las promesas pequeñas y aburridas tanto como en las grandes.",
+      "questions": [
+        {"id": "trust_q1", "dimension": "communication", "text": "Nos decimos la verdad, aunque sea incómoda."},
+        {"id": "trust_q2", "dimension": "communication", "text": "Si algo no está claro, preguntamos en vez de suponer."},
+        {"id": "trust_q3", "dimension": "intimacy", "text": "Puedo mostrar mi lado desordenado sin miedo a que me juzguen."},
+        {"id": "trust_q4", "dimension": "intimacy", "text": "Nos sentimos como compañeros de equipo, no como rivales."},
+        {"id": "trust_q5", "dimension": "trust", "text": "Mi pareja hace lo que dice que va a hacer."},
+        {"id": "trust_q6", "dimension": "trust", "text": "No necesito vigilar a mi pareja para sentirme seguro."}
+      ],
+      "courses": [
+        {
+          "id": "course_trust",
+          "title": "Pequeñas promesas cumplidas",
+          "subtitle": "Cumplir es una forma de amor.",
+          "minutes": 5,
+          "lessons": [
+            {
+              "id": "trust_l1",
+              "title": "Cumple las promesas mínimas",
+              "body": "La confianza no se trata solo de las grandes promesas. Se construye cuando dices «te llamo a la hora de comer» y lo haces, o «llego a casa a las siete» y llegas. Cada promesa pequeña cumplida es un pequeño ingreso; cada una incumplida, un retiro. No tienes que ser perfecto, pero sí darte cuenta. Si no puedes cumplir una promesa, dilo a tiempo y haz una nueva. La constancia en lo pequeño es lo que hace que lo grande se sienta seguro.",
+              "action": "Elige una promesa pequeña esta semana y cúmplela tal cual."
+            },
+            {
+              "id": "trust_l2",
+              "title": "Supone menos, pregunta más",
+              "body": "Cuando nos sentimos inseguros, solemos llenar el hueco con una historia: me está ignorando, no le importo. La historia puede parecer un hecho, pero normalmente es una suposición. Antes de reaccionar, haz una pregunta sencilla: «noté que estabas callado esta noche, ¿todo bien?». La curiosidad le da a tu pareja la oportunidad de explicarse y a ti la de estar equivocado. La confianza crece cuando revisamos nuestras historias en vez de defenderlas.",
+              "action": "La próxima vez que sientas que se forma una historia, haz primero una pregunta."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repair",
+      "title": "Después de una pelea",
+      "subtitle": "Volver a encontrarse, no solo calmarse.",
+      "intro": "Todas las parejas discuten. Lo que importa es cómo vuelven después.",
+      "questions": [
+        {"id": "repair_q1", "dimension": "communication", "text": "Podemos poner una pausa en una pelea antes de que se vuelva cruel."},
+        {"id": "repair_q2", "dimension": "communication", "text": "Después de un desacuerdo, hablamos de lo que pasó."},
+        {"id": "repair_q3", "dimension": "intimacy", "text": "Puedo estar molesto con mi pareja y aun así sentirme cerca."},
+        {"id": "repair_q4", "dimension": "intimacy", "text": "Podemos reírnos de una pelea una vez que pasa la tormenta."},
+        {"id": "repair_q5", "dimension": "trust", "text": "Confío en que intentamos resolver el problema, no ganar."},
+        {"id": "repair_q6", "dimension": "trust", "text": "Puedo pedir perdón sin sentirme humillado."}
+      ],
+      "courses": [
+        {
+          "id": "course_repair",
+          "title": "Volver juntos",
+          "subtitle": "La reparación es lo que cuenta.",
+          "minutes": 5,
+          "lessons": [
+            {
+              "id": "repair_l1",
+              "title": "Pide una pausa de verdad",
+              "body": "Cuando una pelea se calienta, el cuerpo entra en modo de alarma y la parte amable y pensante del cerebro se retira. Una pausa no es huir. Es una promesa: «necesito veinte minutos y vuelvo». Di cuándo vas a volver y vuelve. Sal a caminar, respira, bebe agua. El objetivo no es ganar en tu cabeza, sino enfriarte lo suficiente para escucharos. Volver es lo que hace que la pausa sea segura y no un abandono.",
+              "action": "Acuerden una frase de pausa que ambos puedan usar."
+            },
+            {
+              "id": "repair_l2",
+              "title": "Reparar es ganar",
+              "body": "Las parejas que duran no son las que nunca pelean, sino las que reparan. Reparar puede ser pequeño: una mano en el brazo, una broma que acierta, un sincero «perdón por haber reaccionado así». No borra el desacuerdo, pero dice que la conexión importa más que tener razón. Cuando las cosas se calmen, pregunta qué lo detonó, qué necesitaba cada uno y qué ayudaría la próxima vez. Hazlo con curiosidad, no como un juicio.",
+              "action": "Después de su próximo desacuerdo, pregunta qué habría ayudado en ese momento."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boundaries",
+      "title": "Espacio y cercanía",
+      "subtitle": "Estar cerca sin dejar de ser tú.",
+      "intro": "Estar cerca no significa no tener espacio. Significa confiar el uno en el otro con él.",
+      "questions": [
+        {"id": "boundaries_q1", "dimension": "communication", "text": "Podemos pedir espacio sin que el otro se lo tome a pecho."},
+        {"id": "boundaries_q2", "dimension": "communication", "text": "Hablamos de lo que necesitamos antes de acumular resentimiento."},
+        {"id": "boundaries_q3", "dimension": "intimacy", "text": "Cada uno tiene partes de su vida que son solo suyas, y eso está bien."},
+        {"id": "boundaries_q4", "dimension": "intimacy", "text": "Estar separados un tiempo hace que volver sea más dulce."},
+        {"id": "boundaries_q5", "dimension": "trust", "text": "Puedo decirle que no a mi pareja sin miedo."},
+        {"id": "boundaries_q6", "dimension": "trust", "text": "Mi pareja respeta mis límites desde el primer no."}
+      ],
+      "courses": [
+        {
+          "id": "course_boundaries",
+          "title": "Estar cerca sin dejar de ser tú",
+          "subtitle": "El espacio es parte del estar juntos.",
+          "minutes": 5,
+          "lessons": [
+            {
+              "id": "boundaries_l1",
+              "title": "El espacio es parte de la cercanía",
+              "body": "Algunas parejas ven el tiempo a solas como una señal de alarma. Pero un poco de espacio no es una amenaza; es lo que permite que cada uno siga siendo una persona completa. Una noche con amigos, una hora tranquila a solas, un pasatiempo que nadie más comparte: no son retiradas de la relación, son formas de recargarse. La clave es decir lo que necesitas con claridad y volver con cariño. El tiempo separados, elegido y confiado, hace que el tiempo juntos se sienta como una elección y no como una obligación.",
+              "action": "Planifica un pequeño rato a solas esta semana, sin culpa."
+            },
+            {
+              "id": "boundaries_l2",
+              "title": "Un no es una frase completa",
+              "body": "Una relación sana necesita espacio para el no. No a un plan, no a un contacto, no a una conversación en este momento. Un no no es un rechazo a la persona; es información sobre el momento. Practica decirlo con amabilidad y claridad, y practica escucharlo sin convertirlo en una herida. Si el no siempre está permitido, el sí que viene después es de verdad. Las parejas que pueden decirse no con seguridad suelen sentirse más cerca, no más lejos.",
+              "action": "Practica un no amable esta semana y un sí cálido después."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "play",
+      "title": "Jugar juntos",
+      "subtitle": "La diversión tonta y sin planear.",
+      "intro": "¿Cuánto se divierten todavía juntos, del modo tonto y sin planear?",
+      "questions": [
+        {"id": "play_q1", "dimension": "communication", "text": "Podemos bromear entre nosotros sin que se vuelva hiriente."},
+        {"id": "play_q2", "dimension": "communication", "text": "Hacemos planes solo por diversión, no solo para recados."},
+        {"id": "play_q3", "dimension": "intimacy", "text": "Todavía sentimos curiosidad el uno por el otro."},
+        {"id": "play_q4", "dimension": "intimacy", "text": "Tenemos algo que a los dos nos parece realmente tonto y aun así nos encanta."},
+        {"id": "play_q5", "dimension": "trust", "text": "Puedo ser juguetón sin sentir vergüenza."},
+        {"id": "play_q6", "dimension": "trust", "text": "Mi pareja es una de las personas con las que más me gusta pasar tiempo."}
+      ],
+      "courses": [
+        {
+          "id": "course_play",
+          "title": "Haz espacio para lo tonto",
+          "subtitle": "La diversión también necesita un poco de plan.",
+          "minutes": 4,
+          "lessons": [
+            {
+              "id": "play_l1",
+              "title": "Agenda lo poco serio",
+              "body": "La diversión no siempre ocurre por sí sola. La vida se llena y el juego queda en último lugar. Trátalo como cualquier otra cosa que te importe y dale un hueco: una noche de juegos, un paseo sin destino, una serie absurda que a los dos les encanta. El punto no es la actividad, sino el ánimo compartido: la sensación de estar en el mismo equipo, no de gestionar una lista. Un poco de tontería planeada protege la espontánea.",
+              "action": "Pon un plan divertido en el calendario esta semana."
+            },
+            {
+              "id": "play_l2",
+              "title": "Haz una pregunta con curiosidad",
+              "body": "Las parejas que llevan tiempo juntas pueden dejar de hacerse preguntas porque creen que ya conocen las respuestas. Pero las personas siguen cambiando. Prueba algo pequeño: ¿en qué has cambiado de opinión últimamente? ¿qué cosa mínima te hizo feliz hoy? ¿qué te encantaba de niño? Pregunta porque te interesa, no para ponerlo a prueba. La curiosidad es una forma de atención, y la atención evita que una relación se vuelva rutina.",
+              "action": "Hoy, hazle a tu pareja una pregunta curiosa y nada práctica."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "support",
+      "title": "Días difíciles",
+      "subtitle": "Cómo están cuando uno de los dos la está pasando mal.",
+      "intro": "Cuando uno de los dos la está pasando mal, ¿qué tan bien está el otro?",
+      "questions": [
+        {"id": "support_q1", "dimension": "communication", "text": "Puedo decirle a mi pareja cuando no estoy bien."},
+        {"id": "support_q2", "dimension": "communication", "text": "Nos preguntamos qué tipo de apoyo quiere el otro antes de darlo."},
+        {"id": "support_q3", "dimension": "intimacy", "text": "Me siento menos solo cuando estoy pasando un mal momento."},
+        {"id": "support_q4", "dimension": "intimacy", "text": "Podemos estar en silencio juntos sin que resulte incómodo."},
+        {"id": "support_q5", "dimension": "trust", "text": "Confío en que mi pareja estará ahí en un mal día."},
+        {"id": "support_q6", "dimension": "trust", "text": "No tengo que fingir que estoy bien con mi pareja."}
+      ],
+      "courses": [
+        {
+          "id": "course_support",
+          "title": "Sostenerse mutuamente",
+          "subtitle": "Apoyo sin arreglar.",
+          "minutes": 5,
+          "lessons": [
+            {
+              "id": "support_l1",
+              "title": "Pregunta antes de arreglar",
+              "body": "Cuando alguien a quien queremos la está pasando mal, queremos resolverlo. Pero los consejos pueden sentirse como distancia. Prueba preguntar primero: «¿quieres ideas o solo necesitas desahogarte?». Las dos respuestas son válidas. Si quiere desahogarse, escucha sin preparar tu respuesta. Si quiere ideas, dáselas con suavidad. Esta sola pregunta evita mucha frustración, porque deja que tu pareja elija cómo quiere que la ayuden. El apoyo no es solo hacer; a veces es estar.",
+              "action": "Pregunta qué tipo de apoyo quiere antes de dar consejos."
+            },
+            {
+              "id": "support_l2",
+              "title": "Estar ahí en los malos días normales",
+              "body": "El apoyo no es solo para las emergencias. También es para los días grises, cansados y sin nada especial. Una taza de té, una tarde más tranquila, un mensaje que diga «estoy pensando en ti», quitarle una cosa de encima sin que lo pida. Estos gestos pequeños dicen «veo que estás cargando con algo». No necesitas arreglar el ánimo; solo estar de su lado mientras lo atraviesa.",
+              "action": "Haz una cosa pequeña por tu pareja esta semana, sin que la pida."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "future",
+      "title": "Mirar hacia adelante",
+      "subtitle": "Hablar de lo que viene, con calma.",
+      "intro": "¿Hablan de lo que viene de un modo que se sienta compartido y tranquilo?",
+      "questions": [
+        {"id": "future_q1", "dimension": "communication", "text": "Podemos hablar del futuro sin que se convierta en un debate."},
+        {"id": "future_q2", "dimension": "communication", "text": "Compartimos nuestras ilusiones, no solo nuestros planes."},
+        {"id": "future_q3", "dimension": "intimacy", "text": "Siento que estamos construyendo algo juntos."},
+        {"id": "future_q4", "dimension": "intimacy", "text": "Podemos hablar de dinero, familia o trabajo sin cerrarnos."},
+        {"id": "future_q5", "dimension": "trust", "text": "Confío en que mi pareja me incluye en las decisiones importantes."},
+        {"id": "future_q6", "dimension": "trust", "text": "Podemos no estar de acuerdo sobre el futuro y aun así sentirnos seguros."}
+      ],
+      "courses": [
+        {
+          "id": "course_future",
+          "title": "Planear sin presión",
+          "subtitle": "Dos futuros, hablados con honestidad.",
+          "minutes": 5,
+          "lessons": [
+            {
+              "id": "future_l1",
+              "title": "Habla con imágenes, no con hojas de cálculo",
+              "body": "Las conversaciones grandes pueden sentirse como negociaciones. Prueba empezar con imágenes: ¿dónde te encantaría despertar dentro de cinco años? ¿cómo es un buen domingo normal? ¿qué clase de pareja mayor quieren ser? Las imágenes revelan valores, y los valores son más fáciles de compartir que los planes. No están firmando un contrato; están aprendiendo qué le importa a cada uno. Cuando lo saben, las decisiones prácticas se vuelven más fáciles.",
+              "action": "Haz una pregunta con imágenes sobre el futuro y solo escucha."
+            },
+            {
+              "id": "future_l2",
+              "title": "Haz sitio para dos futuros",
+              "body": "Un futuro compartido no es el plan de una persona con la otra siguiéndola. Son dos visiones de las que se ha hablado con honestidad. Si algo le importa mucho a uno de los dos, dilo. Si algo te preocupa, dilo también. El objetivo no es estar de acuerdo en todo, sino entender en qué está dispuesto a ceder cada uno y en qué no. Esa honestidad ahora evita resentimientos silenciosos después.",
+              "action": "Nombren una ilusión y una preocupación sobre el futuro, e intercámbienlas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "appreciation",
+      "title": "Sentirse valorado",
+      "subtitle": "Notar lo bueno en voz alta.",
+      "intro": "¿Con qué frecuencia notan lo bueno en voz alta?",
+      "questions": [
+        {"id": "appreciation_q1", "dimension": "communication", "text": "Damos las gracias por las cosas normales."},
+        {"id": "appreciation_q2", "dimension": "communication", "text": "Nos decimos lo que valoramos, no solo lo que está mal."},
+        {"id": "appreciation_q3", "dimension": "intimacy", "text": "Me siento valorado por mi pareja."},
+        {"id": "appreciation_q4", "dimension": "intimacy", "text": "Recordamos las cosas pequeñas que le gustan al otro."},
+        {"id": "appreciation_q5", "dimension": "trust", "text": "Sé que mi pareja ve mi esfuerzo."},
+        {"id": "appreciation_q6", "dimension": "trust", "text": "No tengo que ganarme mi lugar en esta relación."}
+      ],
+      "courses": [
+        {
+          "id": "course_appreciation",
+          "title": "Nota en voz alta",
+          "subtitle": "El agradecimiento es una práctica diaria.",
+          "minutes": 5,
+          "lessons": [
+            {
+              "id": "appreciation_l1",
+              "title": "Sorpréndelo haciendo algo bien",
+              "body": "Es fácil notar lo que falta y pasar por alto lo que sí está. Intenta sorprender a tu pareja haciendo algo bien: el café preparado antes de que te despertaras, el recado que recordó, la paciencia que mostró. Dilo en voz alta y con concreción: «vi que hiciste esto, gracias». El agradecimiento concreto llega mejor que un «eres genial» general. Le dice a tu pareja exactamente qué seguir haciendo y hace más visible lo bueno para los dos.",
+              "action": "Nombra una cosa concreta que valoraste hoy."
+            },
+            {
+              "id": "appreciation_l2",
+              "title": "Valora quién es",
+              "body": "Agradecer las tareas está bien. Notar quién es la persona es más profundo. Cuéntale a tu pareja una cualidad que admiras: su amabilidad con un desconocido, su optimismo terco, su forma de escuchar. Estos cumplidos son más difíciles de descartar porque hablan del carácter, no del rendimiento. Dilas cuando no haya ninguna ocasión especial. Que te vean por quién eres, y no solo por lo que haces, es una de las formas más profundas de amor.",
+              "action": "Esta noche, antes de dormir, elogia una cualidad, no una tarea."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

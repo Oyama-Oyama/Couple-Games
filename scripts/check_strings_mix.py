@@ -7,7 +7,8 @@ Rules:
   * Date / time format patterns (yyyy-MM-dd, HH:mm) are stripped before the
     scan so they never trip the rule.
   * Non-CJK strings must not contain Han, Kana, Hangul or Cyrillic characters.
-  * Every language must define the same keys as the base set.
+  * Every language must define the same string/array keys, array lengths, and
+    Android formatting tokens as the base set; translated values cannot be blank.
 
 Usage: python scripts/check_strings_mix.py
 """
@@ -15,6 +16,7 @@ import os
 import re
 import sys
 import xml.etree.ElementTree as ET
+from collections import Counter
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RES = os.path.join(ROOT, "app", "src", "main", "res")
@@ -28,6 +30,7 @@ HAN = re.compile(r"[一-鿿]")
 KANA = re.compile(r"[぀-ヿ]")
 HANGUL = re.compile(r"[가-힯]")
 CYRILLIC = re.compile(r"[Ѐ-ӿ]")
+FORMAT_TOKEN = re.compile(r"%(?:[1-9]\d*\$)?[sdif]")
 
 # Format patterns that legitimately appear inside localised copy.
 FORMAT_PATTERNS = [
@@ -38,11 +41,13 @@ FORMAT_PATTERNS = [
 
 # Established loanwords and product names used across every language.
 ALLOWED = {
-    "vip", "google", "play", "store", "ok", "en", "cafe", "velvet", "ai",
+    "vip", "google", "play", "store", "ok", "en", "cafe", "velvet", "lovvault", "ai",
     "he", "him", "she", "her", "they", "them", "ta", "app", "android",
     "wifi", "link", "chat", "video", "call", "date", "night",
     # Established UI terms used as-is across languages.
     "ng", "yes", "no", "pass", "bgm", "off", "bf", "lv", "km", "cm",
+    # Units and archive formats that are used as-is in every language.
+    "mb", "zip",
 }
 
 # Simplified-Chinese-only characters that never appear in modern Japanese
@@ -76,31 +81,60 @@ def strip_formats(text):
 
 def load(path):
     strings = {}
+    arrays = {}
     root = ET.parse(path).getroot()
     for node in root.findall("string"):
         name = node.get("name")
         if name:
-            strings[name] = node.text or ""
-    return strings
+            strings[name] = "".join(node.itertext())
+    for node in root.findall("string-array"):
+        name = node.get("name")
+        if name:
+            arrays[name] = ["".join(item.itertext()) for item in node.findall("item")]
+    return strings, arrays
 
 
 def main():
     problems = []
-    base = None
+    base_strings = None
+    base_arrays = None
     for lang in LANGS:
         path = os.path.join(RES, lang, "strings.xml")
         if not os.path.exists(path):
             problems.append((lang, "MISSING_FILE", path, ""))
             continue
-        strings = load(path)
-        if base is None:
-            base = strings
+        strings, arrays = load(path)
+        if base_strings is None:
+            base_strings = strings
+            base_arrays = arrays
         else:
-            missing = set(base) - set(strings)
+            missing = set(base_strings) - set(strings)
             if missing:
                 problems.append((lang, "MISSING_KEYS", ",".join(sorted(missing)[:8]), ""))
+            extra = set(strings) - set(base_strings)
+            if extra:
+                problems.append((lang, "EXTRA_KEYS", ",".join(sorted(extra)[:8]), ""))
+            missing_arrays = set(base_arrays) - set(arrays)
+            if missing_arrays:
+                problems.append((lang, "MISSING_ARRAYS",
+                                 ",".join(sorted(missing_arrays)[:8]), ""))
+            extra_arrays = set(arrays) - set(base_arrays)
+            if extra_arrays:
+                problems.append((lang, "EXTRA_ARRAYS",
+                                 ",".join(sorted(extra_arrays)[:8]), ""))
+            for name in set(base_arrays) & set(arrays):
+                if len(base_arrays[name]) != len(arrays[name]):
+                    problems.append((lang, "ARRAY_LENGTH",
+                                     f"{name}: {len(base_arrays[name])} != {len(arrays[name])}", ""))
 
         for name, text in strings.items():
+            if not text.strip():
+                problems.append((lang, name, "EMPTY_STRING", text))
+            if base_strings is not None and name in base_strings:
+                expected = Counter(FORMAT_TOKEN.findall(base_strings[name]))
+                actual = Counter(FORMAT_TOKEN.findall(text))
+                if expected != actual:
+                    problems.append((lang, name, "FORMAT_TOKENS", text))
             if lang in CJK_LANGS:
                 cleaned = strip_formats(text)
                 for token in LATIN.findall(cleaned):
@@ -134,9 +168,13 @@ def main():
                                        ("HANGUL", HANGUL), ("CYRILLIC", CYRILLIC)):
                     if pattern.search(text):
                         problems.append((lang, name, label, text))
+        for name, items in arrays.items():
+            for index, item in enumerate(items):
+                if not item.strip():
+                    problems.append((lang, name, f"EMPTY_ARRAY_ITEM:{index}", item))
 
     if not problems:
-        print("OK: no script contamination in string resources")
+        print("OK: localized string resources have matching keys, formats, and scripts")
         return 0
 
     print(f"FOUND {len(problems)} problems:")

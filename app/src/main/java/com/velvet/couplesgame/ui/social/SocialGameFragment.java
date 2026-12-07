@@ -27,6 +27,7 @@ import com.velvet.couplesgame.ui.common.HapticHelper;
 import com.velvet.couplesgame.ui.common.PassPhoneDialog;
 import com.velvet.couplesgame.ui.common.SoftLimitPromptHelper;
 import java.util.List;
+import java.util.Locale;
 import java.util.ArrayList;
 import java.util.Collections;
 
@@ -565,7 +566,7 @@ public class SocialGameFragment extends Fragment {
         int roundSize = engine.getConfig().roundSize;
         // Both partners complete each prompt together, so each side gets the full count.
         container.contentRepository.recordSessionStat(
-                engine.getModeId().toUpperCase(),
+                engine.getModeId().toUpperCase(Locale.ROOT),
                 completedSinceLastWrite,
                 completedSinceLastWrite,
                 0

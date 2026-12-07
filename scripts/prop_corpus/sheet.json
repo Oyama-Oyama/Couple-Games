@@ -1,0 +1,342 @@
+[
+  {
+    "id": "pq_sheet_01",
+    "propKey": "sheet",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": ["indoor", "eye_contact"],
+    "texts": {
+      "zh": "各拉住丝质床单一角，隔着布认真对视，先用一个词告诉对方你此刻摸到的温度，再猜TA会怎么说。",
+      "en": "Each hold a corner of the silk sheet and meet each other's eyes across the fabric. Name in one word the temperature you feel, then guess what your partner will say.",
+      "es": "Cada uno sostiene una esquina de la sábana de seda y se mira a los ojos por encima. Digan en una palabra la temperatura que sienten y adivinen qué dirá el otro.",
+      "fr": "Tenez chacun un coin du drap de soie et regardez-vous par-dessus. Nommez en un mot la température que vous sentez, puis devinez ce que dira votre partenaire.",
+      "ja": "シーツの端をそれぞれ持ち、布越しに目を合わせる。今感じる温度を一言で言ってから、相手が何と言うか当ててみよう。",
+      "ko": "실크 시트 끝을 각자 잡고 천 너머로 눈을 맞춰요. 지금 느껴지는 온도를 한 단어로 말한 뒤, 상대가 뭐라고 할지 맞혀 보세요.",
+      "pt": "Segurem cada um uma ponta do lençol de seda e olhem um para o outro por cima. Dizem em uma palavra a temperatura que sentem e adivinhem o que o parceiro vai dizer.",
+      "zh_tw": "各拉住絲質床單一角，隔著布認真對視，先用一個詞告訴對方你此刻摸到的溫度，再猜對方會怎麼說。"
+    }
+  },
+  {
+    "id": "pq_sheet_02",
+    "propKey": "sheet",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": ["indoor", "blindfold"],
+    "texts": {
+      "zh": "闭眼，让TA牵你的手指在丝面上滑动，只凭触感猜是顺着纹路还是横着划，猜完换你带路。",
+      "en": "Close your eyes and let your partner glide your fingertips across the silk. Guess by touch alone whether you're moving with the weave or across it, then take the lead.",
+      "es": "Cierra los ojos y deja que tu pareja deslice tus dedos por la seda. Adivina solo al tacto si vas a favor del tejido o en contra, luego cambien de rol.",
+      "fr": "Ferme les yeux et laisse ton partenaire glisser tes doigts sur la soie. Devine au toucher si tu suis le sens du tissage ou si tu le traverses, puis prends la main.",
+      "ja": "目を閉じて、相手に指先をシーツの上で滑らせてもらう。触感だけで織り目に沿っているか横切っているか当て、次はあなたが案内役。",
+      "ko": "눈을 감고 파트너가 손끝을 실크 위로 미끄러지게 하세요. 만지는 느낌만으로 결을 따라가는지 가로지르는지 맞힌 뒤, 이번에는 당신이 이끌어요.",
+      "pt": "Feche os olhos e deixe seu parceiro deslizar seus dedos pela seda. Adivinhe só pelo toque se você está seguindo a trama ou atravessando-a, depois assuma a vez.",
+      "zh_tw": "閉眼，讓對方牽你的手指在絲面上滑動，只憑觸感猜是順著紋路還是橫著劃，猜完換你帶路。"
+    }
+  },
+  {
+    "id": "pq_sheet_03",
+    "propKey": "sheet",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": ["indoor", "eye_contact"],
+    "texts": {
+      "zh": "抚着丝质床单一角，对视着轮流讲个与光滑有关的记忆：第一次摸到丝绸的年纪，或差点滑倒的那个午后。",
+      "en": "Stroke a corner of the silk sheet and, meeting each other's eyes, take turns telling a memory about smoothness — the first time you touched silk, or an afternoon you nearly slipped.",
+      "es": "Acaricia una esquina de la sábana de seda y, mirándose, cuenten por turnos un recuerdo ligado a lo suave: la primera vez que tocaron seda o una tarde en que casi se resbalan.",
+      "fr": "Caresse un coin du drap de soie et, en vous regardant, racontez un souvenir de douceur : la première fois que vous avez touché de la soie, ou un après-midi où vous avez glissé.",
+      "ja": "シーツの角をなぞりながら目を見合わせ、つるつるに関する思い出を順に話そう。初めて絹に触れた頃、滑りそうになった午後。",
+      "ko": "시트 끝을 쓰다듬으며 눈을 맞추고 매끄러움에 얽힌 추억을 번갈아 말해요. 처음 비단을 만졌을 때, 미끄러질 뻔했던 오후.",
+      "pt": "Acaricie uma ponta do lençol de seda e, olhando um para o outro, contem por turnos uma lembrança ligada à suavidade: a primeira vez que tocaram seda ou uma tarde em que quase escorregaram.",
+      "zh_tw": "撫著絲質床單一角，對視著輪流講個與光滑有關的記憶：第一次摸到絲綢的年紀，或差點滑倒的那個午後。"
+    }
+  },
+  {
+    "id": "pq_sheet_04",
+    "propKey": "sheet",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "两人把手掌平放在丝面上，同时从中间向两侧抹平皱褶，努力跟上对方的手速，像合奏一首无声的曲子。",
+      "en": "Lay your palms flat on the silk and smooth the wrinkles outward from the center at the same time. Match your partner's pace as if playing a silent duet together.",
+      "es": "Apoya las palmas en la seda y alisa las arrugas desde el centro hacia afuera a la vez. Sigan el ritmo del otro como si tocaran un dúo silencioso.",
+      "fr": "Posez vos paumes à plat sur la soie et lissez les plis du centre vers l'extérieur en même temps. Suivez le rythme de l'autre comme pour jouer un duo silencieux.",
+      "ja": "手のひらをシーツに置き、同時に中央から外へシワを伸ばす。相手の速さに合わせて、無声の二重奏を奏でるように。",
+      "ko": "손바닥을 시트에 펼쳐 놓고 동시에 가운데서 바깥으로 주름을 펴요. 상대의 속도에 맞춰 소리 없는 이중주를 연주하듯 해 보세요.",
+      "pt": "Apoiem as palmas na seda e alisem as rugas do centro para fora ao mesmo tempo. Acompanhem o ritmo um do outro como se tocassem um dueto silencioso.",
+      "zh_tw": "兩人把手掌平放在絲面上，同時從中間向兩側抹平皺褶，努力跟上對方的手速，像合奏一首無聲的曲子。"
+    }
+  },
+  {
+    "id": "pq_sheet_05",
+    "propKey": "sheet",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": ["indoor", "playful", "physical_light"],
+    "texts": {
+      "zh": "两人各捏住丝面一角轻轻搓动，听那细碎的沙沙声，轮流用嘴巴模仿这声音的节奏，让对方猜你搓得多快。",
+      "en": "Each pinch a corner of the silk and rub it gently, listening to the faint rustle. Take turns mimicking its rhythm with your mouth and let your partner guess how fast you're rubbing.",
+      "es": "Pinchen cada uno una esquina de la seda y frótenla suavemente escuchando el leve susurro. Por turnos, imiten el ritmo con la boca y adivinen qué tan rápido frota el otro.",
+      "fr": "Pincez chacun un coin de la soie et frottez doucement en écoutant le léger froissement. À tour de rôle, imitez le rythme avec la bouche et devinez à quelle vitesse l'autre frotte.",
+      "ja": "シーツの端を摘んでこすり、さらさらという細かな音を聞く。順に口でそのリズムを真似して、相手がどの速さでこすっているか当てる。",
+      "ko": "시트 끝을 집어 살살 비비며 사각사거리는 소리를 들어요. 번갈아 입으로 그 리듬을 흉내 내고, 상대가 얼마나 빨리 비비는지 맞혀 보세요.",
+      "pt": "Pince cada um uma ponta da seda e esfregue de leve, ouvindo o leve ruído. Alternem imitando o ritmo com a boca e adivinhem quão rápido o outro está esfregando.",
+      "zh_tw": "兩人各捏住絲面一角輕輕搓動，聽那細碎的沙沙聲，輪流用嘴巴模仿這聲音的節奏，讓對方猜你搓得多快。"
+    }
+  },
+  {
+    "id": "pq_sheet_06",
+    "propKey": "sheet",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": ["indoor", "playful"],
+    "texts": {
+      "zh": "两人各抓住床单一边，一起抖出一个波浪，从这头传到那头，数着它走完一趟用了几秒，再试着让它更快。",
+      "en": "Each grab an edge of the sheet and shake out a wave together. Watch it travel from one end to the other, count how many seconds the trip takes, then try to make it faster.",
+      "es": "Cada uno toma un borde de la sábana y sacude para formar una ola juntos. Miren cómo viaja de un extremo al otro, cuenten los segundos que tarda y luego intenten acelerarla.",
+      "fr": "Saisissez chacun un bord du drap et secouez pour créer une vague. Regardez-la aller d'un bout à l'autre, comptez ses secondes de trajet, puis essayez de l'accélérer.",
+      "ja": "シーツの端をそれぞれ持ち、一緒に波を作る。端から端まで伝わる秒数を数え、もっと速くできないか試す。",
+      "ko": "시트 끝을 각자 잡고 함께 물결을 만들어요. 한쪽 끝에서 다른 쪽까지 전달되는 시간을 세고, 더 빠르게 해 보세요.",
+      "pt": "Cada um segura uma borda do lençol e sacode para formar uma onda juntos. Vejam-na viajar de uma ponta à outra, contem os segundos e tentem deixá-la mais rápida.",
+      "zh_tw": "兩人各抓住床單一邊，一起抖出一個波浪，從這頭傳到那頭，數著它走完一趟用了幾秒，再試著讓它更快。"
+    }
+  },
+  {
+    "id": "pq_sheet_07",
+    "propKey": "sheet",
+    "tier": 2,
+    "durationSec": 30,
+    "tags": ["indoor", "blindfold"],
+    "texts": {
+      "zh": "蒙上眼，让TA把床单折出一个小角放进你手心，你只靠摸找出折痕在哪儿，说出它是左边还是右边。",
+      "en": "Blindfolded, let your partner fold a small corner of the sheet into your palm. Find the crease by touch alone and say whether it lies to your left or right.",
+      "es": "Vendado, deja que tu pareja doble una pequeña esquina de la sábana en tu palma. Encuentra el pliegue solo al tacto y di si queda a tu izquierda o a tu derecha.",
+      "fr": "Yeux bandés, laisse ton partenaire plier un petit coin du drap dans ta paume. Trouve le pli au toucher et dis s'il est à gauche ou à droite.",
+      "ja": "目隠しをして、シーツの小さな角を手のひらに置いてもらう。触感だけで折り目の場所を見つけ、左右どちらか言い当てて。",
+      "ko": "눈을 가리고 파트너가 시트 작은 모서리를 손바닥에 접어 주게 하세요. 만지는 것만으로 주름 위치를 찾아 왼쪽인지 오른쪽인지 말해요.",
+      "pt": "Vendado, deixe seu parceiro dobrar uma pequena ponta do lençol na sua palma. Encontre a dobra só pelo toque e diga se fica à sua esquerda ou direita.",
+      "zh_tw": "矇上眼，讓對方把床單折出一個小角放進你手心，你只靠摸找出折痕在哪兒，說出它是左邊還是右邊。"
+    }
+  },
+  {
+    "id": "pq_sheet_08",
+    "propKey": "sheet",
+    "tier": 2,
+    "durationSec": 30,
+    "tags": ["indoor", "blindfold", "physical_light"],
+    "texts": {
+      "zh": "蒙眼，让TA轮流把丝面和一块棉布贴在你脸颊，你猜哪边更凉，再用手背确认，看看直觉准不准。",
+      "en": "Blindfolded, let your partner press the silk and a piece of cotton against your cheek in turn. Guess which feels cooler, then confirm with the back of your hand and check your instinct.",
+      "es": "Vendado, deja que tu pareja apoye la seda y un trozo de algodón en tu mejilla por turnos. Adivina cuál está más fresca y comprueba con el dorso de la mano.",
+      "fr": "Yeux bandés, laisse ton partenaire poser la soie et un morceau de coton sur ta joue à tour de rôle. Devine laquelle est la plus fraîche, puis vérifie avec le dos de ta main.",
+      "ja": "目隠しをして、シーツと綿布を頬に順に当ててもらう。どちらが冷たいか当て、手の甲で確かめて直感を検証する。",
+      "ko": "눈을 가리고 파트너가 실크와 면천을 번갈아 볼에 대게 하세요. 어느 쪽이 더 서늘한지 맞힌 뒤 손등으로 확인해 보세요.",
+      "pt": "Vendado, deixe seu parceiro encostar a seda e um pedaço de algodão na sua face, um de cada vez. Adivinhe qual está mais fria e confirme com o dorso da mão.",
+      "zh_tw": "矇眼，讓對方輪流把絲面和一塊棉布貼在你臉頰，你猜哪邊更涼，再用手背確認，看看直覺準不準。"
+    }
+  },
+  {
+    "id": "pq_sheet_09",
+    "propKey": "sheet",
+    "tier": 2,
+    "durationSec": 30,
+    "tags": ["indoor", "playful"],
+    "texts": {
+      "zh": "两人各拉床单一角把它高高举起，像撑起一个小帐篷，让TA猜松手后布会落在谁的肩上，再一起看结果。",
+      "en": "Each lift a corner of the sheet high to make a little tent. Have your partner guess whose shoulders the fabric will fall on when you let go, then watch together.",
+      "es": "Levanten cada uno una esquina de la sábana bien alto como una pequeña tienda. Tu pareja adivinará sobre quién caerá la tela al soltar; luego vean el resultado juntos.",
+      "fr": "Soulevez chacun un coin du drap bien haut comme une petite tente. Ton partenaire devine sur qui le tissu tombera quand vous lâchez, puis regardez le résultat ensemble.",
+      "ja": "シーツの角を高く持ち上げて小さなテントを作る。離したとき布が誰の肩に落ちるか相手に当てさせ、一緒に結果を見る。",
+      "ko": "시트 끝을 높이 들어 작은 천막을 만들어요. 놓았을 때 천이 누구 어깨에 떨어질지 파트너가 맞히게 하고, 함께 결과를 확인해요.",
+      "pt": "Levantem cada um uma ponta do lençol bem alto como uma pequena tenda. Seu parceiro adivinha sobre quem o tecido vai cair ao soltar, depois vejam juntos.",
+      "zh_tw": "兩人各拉床單一角把它高高舉起，像撐起一個小帳篷，讓對方猜鬆手後布會落在誰的肩上，再一起看結果。"
+    }
+  },
+  {
+    "id": "pq_sheet_10",
+    "propKey": "sheet",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": ["indoor", "playful", "physical_light"],
+    "texts": {
+      "zh": "用指尖在丝面上画个简单形状，让布料微微起伏，TA把手贴上来猜你画的是圆、是心还是波浪。",
+      "en": "Trace a simple shape on the silk with your fingertip, letting the fabric ripple. Have your partner lay a hand on it and guess if you drew a circle, a heart, or a wave.",
+      "es": "Traza una forma sencilla en la seda tensa con la yema del dedo, dejando que la tela ondule apenas. Tu pareja apoya la mano y adivina si es círculo, corazón u ola.",
+      "fr": "Trace une forme simple sur la soie tendue avec ton doigt, en laissant le tissu onduler légèrement. Ton partenaire pose la main et devine cercle, cœur ou vague.",
+      "ja": "張ったシーツの上を指先で簡単な形に沿ってなぞり、布をわずかに揺らす。相手が手を当てて、丸かハートか波か当てる。",
+      "ko": "팽팽한 시트 위에 손끝으로 간단한 모양을 그리며 천을 살짝 흔들어요. 파트너가 손을 대고 원인지 하트인지 물결인지 맞혀 보세요.",
+      "pt": "Trace um formato simples na seda esticada com a ponta do dedo, deixando o tecido ondular levemente. Seu parceiro apoia a mão e adivinha círculo, coração ou onda.",
+      "zh_tw": "用指尖在絲面上畫個簡單形狀，讓布料微微起伏，對方把手貼上來猜你畫的是圓、是心還是波浪。"
+    }
+  },
+  {
+    "id": "pq_sheet_11",
+    "propKey": "sheet",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "用丝质床单轻轻裹住对方的肩，在颈后拢好，隔着柔软的布亲吻对方的肩头，一点点把布往下挪。",
+      "en": "Wrap the silk sheet gently around your partner's shoulders and gather it at the nape. Kiss their shoulder through the soft fabric, easing it down a little more each time.",
+      "es": "Envuelve suavemente los hombros de tu pareja con la sábana de seda y junta la tela en la nuca. Besa su hombro a través de la suave tela, bajándola poco a poco.",
+      "fr": "Enveloppe doucement les épaules de ton partenaire dans le drap de soie et rassemble-le à la nuque. Embrasse son épaule à travers le tissu, en le faisant glisser un peu à chaque fois.",
+      "ja": "シーツで相手の肩をやさしく包み、首のうしろで留める。柔らかい布越しに肩へキスを重ね、少しずつ布を下げていく。",
+      "ko": "시트로 파트너의 어깨를 부드럽게 감싸고 목 뒤에서 모아요. 말랑한 천 너머로 어깨에 입맞추고, 조금씩 아래로 내려가요.",
+      "pt": "Envolva suavemente os ombros do seu parceiro com o lençol de seda e ajunte o tecido na nuca. Beije o ombro através do tecido macio, abaixando-o pouco a pouco.",
+      "zh_tw": "用絲質床單輕輕裹住對方的肩，在頸後攏好，隔著柔軟的布親吻對方的肩頭，一點點把布往下挪。"
+    }
+  },
+  {
+    "id": "pq_sheet_12",
+    "propKey": "sheet",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "blindfold", "physical_light"],
+    "texts": {
+      "zh": "蒙住眼，两人把手伸到同一张床单下，你顺着布的起伏找到对方的手指，猜你握住的是食指还是小指。",
+      "en": "Blindfolded, slip your hands under the same sheet. Follow the ripples of the fabric to find your partner's fingers and guess whether you're holding their index or little finger.",
+      "es": "Vendado, metan las manos bajo la misma sábana. Sigue las ondulaciones de la tela para encontrar los dedos de tu pareja y adivina si sostienes el índice o el meñique.",
+      "fr": "Yeux bandés, glissez vos mains sous le même drap. Suivez les ondulations du tissu pour trouver les doigts de ton partenaire et devinez si tu tiens l'index ou l'auriculaire.",
+      "ja": "目隠しをして、二人の手を同じシーツの下へ入れる。布の揺れをたどって相手の指を見つけ、人差し指か小指か当ててみよう。",
+      "ko": "눈을 가린 채 두 사람의 손을 같은 시트 아래에 넣어요. 천의 물결을 따라가며 파트너의 손가락을 찾고, 검지인지 새끼인지 맞혀 보세요.",
+      "pt": "Vendado, coloque as mãos sob o mesmo lençol. Siga as ondulações do tecido para encontrar os dedos do seu parceiro e adivinhe se está segurando o indicador ou o mindinho.",
+      "zh_tw": "矇住眼，兩人把手伸到同一張床單下，你順著布的起伏找到對方的手指，猜你握住的是食指還是小指。"
+    }
+  },
+  {
+    "id": "pq_sheet_13",
+    "propKey": "sheet",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "blindfold", "physical_light"],
+    "texts": {
+      "zh": "闭眼，让TA用丝面从手腕滑到肩头，你猜它经过的是肘内侧还是外侧，到终点就轻握一下手。",
+      "en": "Close your eyes and let your partner glide the silk from your wrist to your shoulder. Guess whether it passed the inside or outside of your elbow, then squeeze their hand at the end.",
+      "es": "Cierra los ojos y deja que tu pareja deslice la seda desde tu muñeca hasta tu hombro. Adivina si pasó por dentro o por fuera del codo y aprieta su mano al llegar.",
+      "fr": "Ferme les yeux et laisse ton partenaire glisser la soie de ton poignet à ton épaule. Devine si elle a effleuré l'intérieur ou l'extérieur du coude, puis serre sa main au bout.",
+      "ja": "目を閉じて、相手にシーツを手首から肩へ滑らせてもらう。肘の内側を通ったか外側か当て、終点で手を軽く握る。",
+      "ko": "눈을 감고 파트너가 시트를 손목에서 어깨까지 미끄러지게 하세요. 팔꿈치 안쪽인지 바깥쪽인지 맞히고, 끝에서 손을 살짝 잡아요.",
+      "pt": "Feche os olhos e deixe seu parceiro deslizar a seda do pulso ao ombro. Adivinhe se passou por dentro ou por fora do cotovelo e aperte a mão dele no fim.",
+      "zh_tw": "閉眼，讓對方用絲面從手腕滑到肩頭，你猜它經過的是肘內側還是外側，到終點就輕握一下手。"
+    }
+  },
+  {
+    "id": "pq_sheet_14",
+    "propKey": "sheet",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "blindfold", "physical_light"],
+    "texts": {
+      "zh": "蒙住眼，让TA用指尖在你手背的丝布上写个小字，你只凭那一划的走向猜是什么，猜中就念出来。",
+      "en": "Blindfolded, let your partner trace a tiny word on the silk over your hand with a fingertip. Guess from the direction of each stroke what they wrote, then say it aloud.",
+      "es": "Vendado, deja que tu pareja trace una palabra diminuta en la seda sobre tu mano con la yema. Adivina por la dirección de cada trazo qué escribió y luego dila en voz alta.",
+      "fr": "Yeux bandés, laisse ton partenaire tracer un petit mot sur la soie posée sur ta main. Devine d'après la direction des traits ce qu'il a écrit, puis dis-le à voix haute.",
+      "ja": "目隠しをして、相手に手の上のシーツへ指先で小さな文字を書いてもらう。一画の向きだけで何を書いたか当て、声に出して読む。",
+      "ko": "눈을 가리고 파트너가 손 위 시트에 손끝으로 작은 글자를 쓰게 하세요. 획의 방향만으로 무엇을 썼는지 맞히고 소리 내어 읽어요.",
+      "pt": "Vendado, deixe seu parceiro traçar uma palavrinha na seda sobre a sua mão com a ponta do dedo. Adivinhe pela direção dos traços o que ele escreveu e diga em voz alta.",
+      "zh_tw": "矇住眼，讓對方用指尖在你手背的絲布上寫個小字，你只憑那一劃的走向猜是什麼，猜中就念出來。"
+    }
+  },
+  {
+    "id": "pq_sheet_15",
+    "propKey": "sheet",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "用床单把两人一起裹进去，只留一道缝让呼吸相通，额头抵着额头，隔着薄薄的丝绸说一句心里话。",
+      "en": "Wrap the sheet around both of you, leaving just a gap for your breathing. Press foreheads together and, through the thin silk, tell each other one thing from the heart.",
+      "es": "Envuelvan la sábana alrededor de los dos, dejando solo una rendija para respirar. Junten las frentes y, a través de la fina seda, díganse algo del corazón.",
+      "fr": "Enveloppez le drap autour de vous deux, en laissant juste une fente pour respirer. Posez vos fronts l'un contre l'autre et, à travers la soie fine, dites-vous une chose du cœur.",
+      "ja": "シーツで二人を一緒に包み、息が通う細い隙間だけ残す。額を合わせ、薄い絹越しに心の内を一言伝える。",
+      "ko": "시트로 두 사람을 함께 감싸고 숨이 통할 틈만 남겨요. 이마를 맞대고 얇은 비단 너머로 마음속 이야기를 한마디 건네요.",
+      "pt": "Enrole o lençol ao redor dos dois, deixando só uma fresta para respirar. Encostem as testas e, através da seda fina, digam algo do coração.",
+      "zh_tw": "用床單把兩人一起裹進去，只留一道縫讓呼吸相通，額頭抵著額頭，隔著薄薄的絲綢說一句心裡話。"
+    }
+  },
+  {
+    "id": "pq_sheet_16",
+    "propKey": "sheet",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "把丝单裹在两人肩上，从背后贴着你拥住对方，隔着丝绸轻吻TA的肩与后颈，每一下都停一会儿。",
+      "en": "Wrap the silk sheet over both your shoulders and embrace your partner from behind. Kiss their shoulder and nape through the fabric, lingering a moment after each one.",
+      "es": "Envuelvan la sábana de seda sobre los hombros de ambos y abraza a tu pareja por detrás. Besa su hombro y su nuca a través de la tela, quedándote un instante en cada beso.",
+      "fr": "Enveloppez le drap de soie sur vos deux épaules et enlace ton partenaire par derrière. Embrasse son épaule et sa nuque à travers le tissu, en t'attardant après chaque baiser.",
+      "ja": "シーツを二人の肩に掛け、背後から相手を抱きしめる。布越しに肩と首すじへキスを重ね、ひとつずつ少し留まる。",
+      "ko": "시트를 두 사람 어깨에 덮고 뒤에서 파트너를 안아요. 천 너머로 어깨와 목덜미에 입맞추고, 한 번씩 잠시 머물러요.",
+      "pt": "Enrole o lençol de seda sobre os ombros dos dois e abrace seu parceiro por trás. Beije o ombro e a nuca através do tecido, demorando-se um instante em cada beijo.",
+      "zh_tw": "把絲單裹在兩人肩上，從背後貼著你擁住對方，隔著絲綢輕吻對方的肩與後頸，每一下都停一會兒。"
+    }
+  },
+  {
+    "id": "pq_sheet_17",
+    "propKey": "sheet",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "捏起床单的一角，从对方手腕内侧沿着手臂一路滑到颈边，你的唇跟着丝绸的轨迹一路吻上去。",
+      "en": "Take a corner of the sheet and glide it from your partner's inner wrist up the arm to the neck, following its path with your lips and kissing as you go.",
+      "es": "Toma una esquina de la sábana y deslízala desde el interior de la muñeca de tu pareja por todo el brazo hasta el cuello, siguiendo su rastro con los labios y besando.",
+      "fr": "Saisis un coin du drap et fais-le glisser de l'intérieur du poignet de ton partenaire le long du bras jusqu'au cou, en suivant sa trace avec tes lèvres.",
+      "ja": "シーツの角をつまみ、相手の手首の内側から腕を伝って首元まで滑らせる。その軌跡を唇でたどりながらキスを重ねる。",
+      "ko": "시트 끝을 집어 파트너 손목 안쪽에서 팔을 따라 목까지 미끄러지게 해요. 그 자취를 입술로 따라가며 키스를 이어가요.",
+      "pt": "Pegue uma ponta do lençol e deslize do interior do pulso do seu parceiro ao longo do braço até o pescoço, seguindo o rastro com os lábios e beijando.",
+      "zh_tw": "捏起床單的一角，從對方手腕內側沿著手臂一路滑到頸邊，你的唇跟著絲綢的軌跡一路吻上去。"
+    }
+  },
+  {
+    "id": "pq_sheet_18",
+    "propKey": "sheet",
+    "tier": 4,
+    "durationSec": 60,
+    "tags": ["indoor", "blindfold", "physical_light"],
+    "texts": {
+      "zh": "蒙住眼，让TA用丝布包住你的手，时而掖边时而绕圈，你猜TA是在裹、在系还是在抚平。",
+      "en": "Blindfolded, let your partner wrap the silk around your hand — tucking an edge here, circling it there. Guess whether they're wrapping, tying, or smoothing at each moment.",
+      "es": "Vendado, deja que tu pareja envuelva tu mano con la seda, acomodando un borde aquí y dando una vuelta allá. Adivina si está envolviendo, anudando o alisando.",
+      "fr": "Yeux bandés, laisse ton partenaire envelopper ta main dans la soie, rentrant un bord ici, faisant un tour là. Devine s'il enveloppe, noue ou lisse à chaque instant.",
+      "ja": "目隠しをして、相手にシーツで手を包ませる。端を折り込んだり一周させたりするたび、包んでいるのか結んでいるのか整えているのか当てる。",
+      "ko": "눈을 가리고 파트너가 시트로 손을 감싸게 하세요. 끝을 집어 넣거나 한 바퀴 돌릴 때마다 감는지 묶는지 펴는지 맞혀 보세요.",
+      "pt": "Vendado, deixe seu parceiro envolver sua mão na seda, dobrando uma borda aqui e dando uma volta ali. Adivinhe se ele está enrolando, amarrando ou alisando.",
+      "zh_tw": "矇住眼，讓對方用絲布包住你的手，時而掖邊時而繞圈，你猜對方是在裹、在係還是在撫平。"
+    }
+  },
+  {
+    "id": "pq_sheet_19",
+    "propKey": "sheet",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "把丝面拉到两人嘴唇之间，隔着薄绸深深相吻，再慢慢把布抽走，让唇在空出来的那一瞬继续贴着。",
+      "en": "Draw the silk between your lips and kiss deeply through the sheer fabric, then slowly pull it away, letting your mouths stay joined the moment it's gone.",
+      "es": "Coloca la seda entre sus labios y bésense profundamente a través de la tela fina; luego retírala despacio y dejen que las bocas sigan unidas al instante.",
+      "fr": "Glisse la soie entre vos lèvres et embrassez profondément à travers l'étoffe fine, puis retire-la doucement en laissant vos bouches se rejoindre aussitôt.",
+      "ja": "シーツを唇の間に挟み、薄い布越しに深くキスする。それからゆっくり布を引き抜き、消えた瞬間も唇を離さずに。",
+      "ko": "시트를 입술 사이에 끼우고 얇은 천 너머로 깊게 입맞춰요. 그리고 천을 천천히 빼내며, 사라진 순간에도 입술을 떼지 않아요.",
+      "pt": "Coloque a seda entre os lábios e beije profundamente através do tecido fino, depois retire-o devagar, deixando as bocas se unirem no instante em que ele some.",
+      "zh_tw": "把絲面拉到兩人嘴唇之間，隔著薄綢深深相吻，再慢慢把布抽走，讓唇在空出來的那一瞬繼續貼著。"
+    }
+  },
+  {
+    "id": "pq_sheet_20",
+    "propKey": "sheet",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "最后两人裹着丝单躺好，手指在布下交缠，给彼此长长的吻，再说丝是从何时变得和体温一样暖。",
+      "en": "For the finale, lie together wrapped in the silk with your fingers intertwined beneath it. Share a long kiss, then say when the fabric began to feel as warm as your skin.",
+      "es": "Para el final, acuéstense envueltos en la seda con los dedos entrelazados debajo. Den un beso largo y digan cuándo empezó a sentirse tan cálida como su piel.",
+      "fr": "Pour finir, allongez-vous enveloppés dans la soie, les doigts entrelacés dessous. Partagez un long baiser, puis dites quand le tissu a commencé à être aussi chaud que votre peau.",
+      "ja": "最後にシーツに包まれて並び、布の下で指を絡める。長いキスを交わしたあと、布が肌と同じ温もりになったのはいつかを話す。",
+      "ko": "마지막으로 시트에 싸인 채 누워 천 아래서 손가락을 깍지 끼워요. 긴 입맞춤을 나눈 뒤, 천이 피부만큼 따뜻해진 때를 말해요.",
+      "pt": "Para o final, deitem-se enrolados na seda com os dedos entrelaçados por baixo. Dividam um beijo longo e digam quando o tecido começou a parecer tão quente quanto a pele.",
+      "zh_tw": "最後兩人裹著絲單躺好，手指在布下交纏，給彼此長長的吻，再說絲是從何時變得和體溫一樣暖。"
+    }
+  }
+]

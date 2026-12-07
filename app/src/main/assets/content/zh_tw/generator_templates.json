@@ -98,7 +98,7 @@
         "indoor"
       ],
       "durationSec": 30,
-      "pattern": "在彼此都自在的範圍內，{action_bold}伴侶的{intimate_zone}，持續{duration}秒。只剩我們，你說停就停。"
+      "pattern": "在彼此都自在的範圍內，{action_bold}伴侶的{intimate_zone}，持續{duration}秒，全程{constraint}。只剩我們，你說停就停。"
     },
     {
       "id": "gen_hot_02",
@@ -198,7 +198,7 @@
         "indoor"
       ],
       "durationSec": 60,
-      "pattern": "僅在雙方事先同意後，蒙眼身體盲探：用{sensory_item}劃過伴侶的{explore_start}與{explore_end}，立刻用滾燙的吻追著每寸痕跡融化，持續 {duration} 秒。  只剩我們，你說停就停。"
+      "pattern": "僅在雙方事先同意後，矇眼身體盲探：用{sensory_item}劃過伴侶的{explore_start}與{explore_end}，立刻用滾燙的吻追著每寸痕跡融化，持續 {duration} 秒。  只剩我們，你說停就停。"
     },
     {
       "id": "gen_explore_06",
@@ -258,7 +258,7 @@
         "timed"
       ],
       "durationSec": 40,
-      "pattern": "一起走到{room_spot}，花 {duration} 秒在{constraint}的情况下，溫柔地{action_gentle}伴侶的{safe_zone}。"
+      "pattern": "一起走到{room_spot}，花 {duration} 秒在{constraint}的情況下，溫柔地{action_gentle}伴侶的{safe_zone}。"
     },
     {
       "id": "gen_spark_05",
@@ -292,7 +292,7 @@
         "physical_light"
       ],
       "durationSec": 0,
-      "pattern": "告诉伴侶在{timeframe}裡哪一個畫面最讓你心動，然後在對方的{safe_zone}印下兩個慢動作輕吻。"
+      "pattern": "告訴伴侶在{timeframe}裡哪一個畫面最讓你心動，然後在對方的{safe_zone}印下兩個慢動作輕吻。"
     },
     {
       "id": "gen_playful_03",
@@ -315,7 +315,7 @@
         "playful"
       ],
       "durationSec": 0,
-      "pattern": "不許敷衍：{secret_question} —— 如果伴侶臉紅或猶豫，立刻讨一個落在{intimate_zone}的慢吻。"
+      "pattern": "不許敷衍：{secret_question} —— 如果伴侶臉紅或猶豫，立刻討一個落在{intimate_zone}的慢吻。"
     },
     {
       "id": "gen_playful_05",
@@ -487,7 +487,7 @@
         "indoor"
       ],
       "durationSec": 50,
-      "pattern": "雙方事先同意後，請伴侶擺出「{intimate_pose}」，隔著衣物在{explore_end}周圍輕輕描摹{duration}秒。任何一方都可以隨時喊停。"
+      "pattern": "雙方事先同意後，用{tease_tool}輕輕移開{garment_piece}，請伴侶擺出「{intimate_pose}」，再{action_bold}{explore_end}周圍，持續{duration}秒。任何一方都可以隨時喊停。"
     },
     {
       "id": "gen_explore_11",
@@ -500,7 +500,7 @@
         "indoor"
       ],
       "durationSec": 60,
-      "pattern": "雙方事先同意後，來一輪{duration}秒的感官遊戲：蒙上眼，用{sensory_item}從{explore_start}慢慢移向{explore_end}，再用指尖輕輕撫過{explore_end}。按照{tempo_rule}進行，任何時候都能停下。"
+      "pattern": "雙方事先同意後，來一輪{duration}秒的感官遊戲：蒙上眼，用{sensory_item}從{explore_start}慢慢移向{explore_end}，再輕輕{action_bold}{explore_end}。按照{tempo_rule}進行，任何時候都能停下。"
     },
     {
       "id": "gen_explore_12",
@@ -511,7 +511,7 @@
         "restraint_light"
       ],
       "durationSec": 0,
-      "pattern": "僅在雙方都願意時，分享一個深夜真心話：{secret_question}。接著由伴侶選擇一個輕鬆的小挑戰：{playful_dare_twist}。任何一方都可以隨時暫停或跳過。"
+      "pattern": "僅在雙方都願意時，分享一個深夜真心話：{secret_question}。接著交出主動權 {duration} 秒，由伴侶選擇一個輕鬆的小挑戰：{playful_dare_twist}。任何一方都可以隨時暫停或跳過。"
     },
     {
       "id": "gen_explore_13",
@@ -534,7 +534,7 @@
         "deep_talk"
       ],
       "durationSec": 0,
-      "pattern": "「別害羞，告诉我…」在{timeframe}裡，為什麼你看到我靠近{room_spot}時會突然覺得{feeling}？"
+      "pattern": "「別害羞，告訴我…」在{timeframe}裡，為什麼你看到我靠近{room_spot}時會突然覺得{feeling}？"
     },
     {
       "id": "gen_v2_t1_tr2",
@@ -544,7 +544,7 @@
         "deep_talk"
       ],
       "durationSec": 0,
-      "pattern": "「偷偷說願意的話就聽…」如果今晚我們在{date_setting}待到深夜，你最想在耳邊告诉我哪句「{whisper_topic}」？"
+      "pattern": "「偷偷說願意的話就聽…」如果今晚我們在{date_setting}待到深夜，你最想在耳邊告訴我哪句「{whisper_topic}」？"
     },
     {
       "id": "gen_v2_t1_tr3",
@@ -629,11 +629,11 @@
       "上個週末的深夜",
       "剛在一起的第一個冬天",
       "某次喝完微醺小酒的晚上",
-      "一場突如其來的阵雨午後",
-      "某個舍不得挂斷電話的凌晨",
+      "一場突如其來的陣雨午後",
+      "某個捨不得結束通話電話的凌晨",
       "上次窩在沙發看電影時",
       "某次出差剛回家的那一晚",
-      "某個燈光昏黄的纪念日"
+      "某個燈光昏黃的紀念日"
     ],
     "feeling": [
       "像電流一樣酥麻",
@@ -642,45 +642,45 @@
       "危險又迷人",
       "屏息又悸動",
       "讓人上癮",
-      "暧昧得快要失控",
+      "曖昧得快要失控",
       "如絲絨般滾燙",
       "心頭一顫",
       "耳朵發燙",
       "像融化了一樣",
       "甜到發軟",
-      "克制不住地心動",
+      "剋制不住地心動",
       "酥到指尖發麻",
       "只想立刻撲進懷裡",
       "心跳快到藏不住"
     ],
     "date_setting": [
-      "燭光搖曳的露台",
-      "午夜聽海的陽台",
+      "燭光搖曳的露臺",
+      "午夜聽海的陽臺",
       "燃著壁爐的山間木屋",
       "燈光昏暗的精品飯店酒吧",
       "隱秘的深夜爵士吧",
       "雨夜高空景觀套房",
-      "私密溫泉露台",
-      "挂滿星星的私密小院",
+      "私密溫泉露臺",
+      "掛滿星星的私密小院",
       "拉上紗簾的午後落地窗",
       "飄著香薰的溫水浴缸旁",
-      "暖黄燈光的獨立影音房",
-      "微風吹過的海邊露营车",
-      "只有雨聲的阁楼小床",
-      "洒滿月光的窗台飄窗"
+      "暖黃燈光的獨立影音房",
+      "微風吹過的海邊露營車",
+      "只有雨聲的閣樓小床",
+      "灑滿月光的窗臺飄窗"
     ],
     "action_gentle": [
       "指尖輕柔撫過",
       "落下綿長濕潤的慢吻於",
       "用溫熱掌心慢慢揉捏",
       "像羽毛一樣輕劃過",
-      "凑近吹拂灼熱氣音於",
+      "湊近吹拂灼熱氣音於",
       "用唇瓣反複摩挲",
       "用鼻尖輕輕蹭過",
       "用溫熱嘴唇細碎點吻",
       "用指腹打著圈輕撫",
       "貼近皮膚緩緩吹拂暖氣於",
-      "用唇瓣極輕地厮磨",
+      "用唇瓣極輕地廝磨",
       "十指輕柔梳過並貼近吻"
     ],
     "safe_zone": [
@@ -688,10 +688,10 @@
       "頸側線條",
       "肩頭",
       "鎖骨窩",
-      "臉頰与下頜線",
+      "臉頰與下頜線",
       "耳後敏感處",
       "上背肩胛",
-      "掌心与指尖",
+      "掌心與指尖",
       "眉心與眼角",
       "耳廓邊緣",
       "指節與虎口",
@@ -727,7 +727,7 @@
       "小腹線條",
       "胯骨邊緣",
       "後頸髮際線",
-      "胸口与側肋"
+      "胸口與側肋"
     ],
     "explore_start": [
       "後頸髮際線",
@@ -741,10 +741,10 @@
     ],
     "explore_end": [
       "小腹敏感線",
-      "臀線与胯骨",
+      "臀線與胯骨",
       "大腿內側",
       "腰側凹陷處",
-      "胸口与肋骨線條",
+      "胸口與肋骨線條",
       "胯部弧線",
       "脊柱最深處",
       "鎖骨下方"
@@ -754,7 +754,7 @@
     ],
     "garment_piece": [
       "一側肩帶或外衣",
-      "襯衫的兩顆扣子",
+      "襯衫的兩顆釦子",
       "你親自挑選的一件衣物",
       "上衣的衣擺",
       "拉鏈或腰線邊緣",
@@ -762,11 +762,11 @@
     ],
     "tease_tool": [
       "單手且保持眼神對視",
-      "不許用手只靠嘴唇与牙齒",
+      "不許用手只靠嘴唇與牙齒",
       "極慢的指尖",
       "先用手背輕擦再換滾燙嘴唇",
       "握著伴侶自己的手去引導",
-      "只靠灼熱吐息与唇瓣"
+      "只靠灼熱吐息與唇瓣"
     ],
     "sensory_item": [
       "一枚正在融化的冰塊",
@@ -794,7 +794,7 @@
       "床沿邊上",
       "全身鏡前",
       "沙發角落",
-      "廚房吧台邊",
+      "廚房吧檯邊",
       "昏暗的門框旁",
       "點著夜燈的地毯上",
       "只留一盞暖燈的床頭",
@@ -803,9 +803,9 @@
       "軟軟的床尾",
       "柔和燈光下的玄關",
       "微暗的衣帽間門旁",
-      "铺滿抱枕的榻榻米",
+      "鋪滿抱枕的榻榻米",
       "落地窗簾後",
-      "暖光梳妝台前"
+      "暖光梳妝臺前"
     ],
     "tempo_rule": [
       "每次呼吸撞在一起就停半拍，再一起決定要不要繼續"
@@ -817,7 +817,7 @@
       "微涼的空氣慢慢被兩個人共有的溫度蓋過"
     ],
     "secret_question": [
-      "你身上哪個平時很少被碰的角落，其實一碰就最容易讓你彻底淪陷？",
+      "你身上哪個平時很少被碰的角落，其實一碰就最容易讓你徹底淪陷？",
       "最近有沒有一個反複冒出來的床笫幻想，因為有點害羞還沒敢說出口？",
       "今晚在床上你更渴望被溫柔輕輕握住掌控，還是由你主導一切？具體怎麼玩？",
       "你腦海裡幻想過最刺激、最怕被人發現的親密地點是哪裡？",
@@ -944,7 +944,7 @@
           "indoor"
         ],
         "category": "FANTASY",
-        "title": "蒙眼感官盲探",
+        "title": "矇眼感官盲探",
         "pattern": "僅在雙方事先同意後，在{room_spot}蒙上伴侶雙眼：交替用{sensory_item}與滾燙濕吻遊走於{explore_start}和{explore_end}（{duration} 秒）。  別的事放一邊，隨時可以停。"
       },
       {
@@ -969,7 +969,7 @@
         "tags": [
           "physical_light"
         ],
-        "pattern": "飛快在伴侶的{safe_zone}落下 2 個熱吻，立刻點擊传递！"
+        "pattern": "飛快在伴侶的{safe_zone}落下 2 個熱吻，立刻點選傳遞！"
       },
       {
         "id": "mb_2",
@@ -978,7 +978,7 @@
         "tags": [
           "physical_light"
         ],
-        "pattern": "用「{touch_contrast}」撩伴侶的{safe_zone} 2 秒鐘，火速传炸弹！"
+        "pattern": "用「{touch_contrast}」撩伴侶的{safe_zone} 2 秒鐘，火速傳炸彈！"
       },
       {
         "id": "mb_3",
@@ -987,7 +987,7 @@
         "tags": [
           "deep_talk"
         ],
-        "pattern": "飛快貼耳說出「{whisper_topic}」，趁爆炸前趕緊传递！"
+        "pattern": "飛快貼耳說出「{whisper_topic}」，趁爆炸前趕緊傳遞！"
       },
       {
         "id": "mb_4",
@@ -996,7 +996,7 @@
         "tags": [
           "bite_lick"
         ],
-        "pattern": "立刻{action_bold}伴侶的{intimate_zone} 2 秒鐘，別猶豫马上传递！  別的事放一邊，隨時可以停。"
+        "pattern": "立刻{action_bold}伴侶的{intimate_zone} 2 秒鐘，別猶豫馬上傳遞！  別的事放一邊，隨時可以停。"
       },
       {
         "id": "mb_5",
@@ -1005,7 +1005,7 @@
         "tags": [
           "clothing_dare"
         ],
-        "pattern": "用{tease_tool}迅速撥開或鬆開{garment_piece}，光速點擊传递！  只剩我們，你說停就停。"
+        "pattern": "用{tease_tool}迅速撥開或鬆開{garment_piece}，光速點選傳遞！  只剩我們，你說停就停。"
       },
       {
         "id": "mb_6",
@@ -1024,7 +1024,7 @@
         "tags": [
           "physical_light"
         ],
-        "pattern": "「快快快！」{action_gentle}我的{safe_zone} 2 秒，马上點传递！"
+        "pattern": "「快快快！」{action_gentle}我的{safe_zone} 2 秒，馬上點傳遞！"
       },
       {
         "id": "mb_v2_2",
@@ -1033,7 +1033,7 @@
         "tags": [
           "deep_talk"
         ],
-        "pattern": "「別害羞！」飛快說出「{whisper_topic}」並在{safe_zone}親一口，速传！"
+        "pattern": "「別害羞！」飛快說出「{whisper_topic}」並在{safe_zone}親一口，速傳！"
       },
       {
         "id": "mb_v2_3",
@@ -1042,7 +1042,7 @@
         "tags": [
           "eye_contact"
         ],
-        "pattern": "「盯住我！」一邊{constraint}，一邊輕吻我的{safe_zone}，立刻传炸弹！"
+        "pattern": "「盯住我！」一邊{constraint}，一邊輕吻我的{safe_zone}，立刻傳炸彈！"
       },
       {
         "id": "mb_v2_4",
@@ -1051,7 +1051,7 @@
         "tags": [
           "physical_light"
         ],
-        "pattern": "「趁爆炸前！」在{safe_zone}來一下「{touch_contrast}」，火速點传递！"
+        "pattern": "「趁爆炸前！」在{safe_zone}來一下「{touch_contrast}」，火速點傳遞！"
       }
     ],
     "heartbeat": [
@@ -1063,7 +1063,7 @@
           "eye_contact",
           "physical_light"
         ],
-        "pattern": "手指按緊別鬆！懸在伴侶{safe_zone} 1 厘米外，低聲說出「{whisper_topic}」直到讀條滿。"
+        "pattern": "手指按緊別鬆！懸在伴侶{safe_zone} 1 釐米外，低聲說出「{whisper_topic}」直到讀條滿。"
       },
       {
         "id": "mh_2",
@@ -1072,7 +1072,7 @@
         "tags": [
           "physical_light"
         ],
-        "pattern": "千万別鬆手！用空闲的手慢慢{action_gentle}伴侶的{safe_zone}直到心跳同頻完成。"
+        "pattern": "千萬別鬆手！用空閒的手慢慢{action_gentle}伴侶的{safe_zone}直到心跳同頻完成。"
       },
       {
         "id": "mh_3",
@@ -1090,7 +1090,7 @@
         "tags": [
           "clothing_dare"
         ],
-        "pattern": "單手高能挑戰：輕輕握住屏幕不鬆，用另一只手撥開{garment_piece}並輕撫{explore_end}！  別的事放一邊，隨時可以停。"
+        "pattern": "單手高能挑戰：輕輕握住螢幕不鬆，用另一隻手撥開{garment_piece}並輕撫{explore_end}！  別的事放一邊，隨時可以停。"
       },
       {
         "id": "mh_5",
@@ -1099,7 +1099,7 @@
         "tags": [
           "restraint_light"
         ],
-        "pattern": "僅在雙方事先同意後，極限忍耐！用「{touch_contrast}」持續挑逗伴侶的{intimate_zone}直到倒计時完成！  只剩我們，你說停就停。"
+        "pattern": "僅在雙方事先同意後，極限忍耐！用「{touch_contrast}」持續挑逗伴侶的{intimate_zone}直到倒計時完成！  只剩我們，你說停就停。"
       },
       {
         "id": "mh_v2_1",
@@ -1108,7 +1108,7 @@
         "tags": [
           "physical_light"
         ],
-        "pattern": "「手別鬆開哦…」一邊{constraint}，一邊用空闲手{action_gentle}我的{safe_zone}！"
+        "pattern": "「手別鬆開哦…」一邊{constraint}，一邊用空閒手{action_gentle}我的{safe_zone}！"
       },
       {
         "id": "mh_v2_2",
@@ -1117,7 +1117,7 @@
         "tags": [
           "eye_contact"
         ],
-        "pattern": "「看著我別眨眼…」貼近{safe_zone} 1 厘米，用氣音悄悄說出「{whisper_topic}」直到心跳滿格！"
+        "pattern": "「看著我別眨眼…」貼近{safe_zone} 1 釐米，用氣音悄悄說出「{whisper_topic}」直到心跳滿格！"
       },
       {
         "id": "mh_v2_3",
@@ -1126,7 +1126,7 @@
         "tags": [
           "physical_light"
         ],
-        "pattern": "「忍住別笑場～」指尖按穩屏幕，在{safe_zone}感受「{touch_contrast}」坚持 15 秒！"
+        "pattern": "「忍住別笑場～」指尖按穩螢幕，在{safe_zone}感受「{touch_contrast}」堅持 15 秒！"
       }
     ],
     "blackjack": [
@@ -1185,7 +1185,7 @@
           "physical_light"
         ],
         "title": "絲絨{safe_zone}獨享券",
-        "pattern": "贏家獨享 {duration} 秒：在{constraint}的情况下，盡情{action_gentle}輸家的{safe_zone}。"
+        "pattern": "贏家獨享 {duration} 秒：在{constraint}的情況下，盡情{action_gentle}輸家的{safe_zone}。"
       },
       {
         "id": "ma_2",
@@ -1238,7 +1238,7 @@
           "deep_talk",
           "indoor"
         ],
-        "pattern": "在{date_setting}（或在家複刻同款氛围），貼耳低語「{whisper_topic}」並慢吻{safe_zone}。"
+        "pattern": "在{date_setting}（或在家複刻同款氛圍），貼耳低語「{whisper_topic}」並慢吻{safe_zone}。"
       },
       {
         "id": "md_2",
@@ -1268,7 +1268,7 @@
           "roleplay",
           "indoor"
         ],
-        "pattern": "一起認真演完一場深夜劇本：{fantasy_hook} —— 最後在{room_spot}彻底失控。  只剩我們，你說停就停。"
+        "pattern": "一起認真演完一場深夜劇本：{fantasy_hook} —— 最後在{room_spot}徹底失控。  只剩我們，你說停就停。"
       },
       {
         "id": "md_5",
@@ -1279,7 +1279,7 @@
           "physical_light",
           "indoor"
         ],
-        "pattern": "僅在雙方事先同意後，蒙眼感官夜（{duration} 秒）：用{sensory_item}與滾燙濕吻從{explore_start}一路滑向{explore_end}。  別的事放一邊，隨時可以停。"
+        "pattern": "僅在雙方事先同意後，矇眼感官夜（{duration} 秒）：用{sensory_item}與滾燙濕吻從{explore_start}一路滑向{explore_end}。  別的事放一邊，隨時可以停。"
       },
       {
         "id": "md_6",
@@ -1326,7 +1326,7 @@
           "indoor"
         ],
         "category": "oil",
-        "pattern": "将溫熱精油在掌心搓熱，在{constraint}的同時從{explore_start}經{intimate_zone}滑向{explore_end}（{duration} 秒）。"
+        "pattern": "將溫熱精油在掌心搓熱，在{constraint}的同時從{explore_start}經{intimate_zone}滑向{explore_end}（{duration} 秒）。"
       },
       {
         "id": "mp_tie",
@@ -1348,7 +1348,7 @@
           "indoor"
         ],
         "category": "honey",
-        "pattern": "在伴侶的{intimate_zone}和{explore_end}點上一小滴蜂蜜或甜酒，用唇舌彻底氣息輕輕拂過幹淨（{duration} 秒）。  只剩我們，你說停就停。"
+        "pattern": "在伴侶的{intimate_zone}和{explore_end}點上一小滴蜂蜜或甜酒，用唇舌徹底氣息輕輕拂過幹淨（{duration} 秒）。  只剩我們，你說停就停。"
       },
       {
         "id": "mp_mirror",
@@ -1382,7 +1382,7 @@
           "indoor"
         ],
         "category": "ice",
-        "pattern": "「冰冰的別缩哦～」用冰涼杯壁或冰塊輕點{safe_zone}，立刻用「{touch_contrast}」暖回來（{duration} 秒）。"
+        "pattern": "「冰冰的別縮哦～」用冰涼杯壁或冰塊輕點{safe_zone}，立刻用「{touch_contrast}」暖回來（{duration} 秒）。"
       },
       {
         "id": "mp_v2_bf_t1",
@@ -1393,7 +1393,7 @@
           "indoor"
         ],
         "category": "blindfold",
-        "pattern": "僅在雙方事先同意後，「閉上眼別偷看～」蒙眼在{room_spot}感受{action_gentle}{safe_zone}，順耳聽一句「{whisper_topic}」（{duration} 秒）。"
+        "pattern": "僅在雙方事先同意後，「閉上眼別偷看～」矇眼在{room_spot}感受{action_gentle}{safe_zone}，順耳聽一句「{whisper_topic}」（{duration} 秒）。"
       },
       {
         "id": "mp_v2_oil_t1",
@@ -1448,7 +1448,7 @@
           "indoor"
         ],
         "category": "feather",
-        "pattern": "「癢也要忍住笑哦～」用羽毛或絲巾角輕扫{safe_zone}，緊接著送上「{touch_contrast}」（{duration} 秒）。"
+        "pattern": "「癢也要忍住笑哦～」用羽毛或絲巾角輕掃{safe_zone}，緊接著送上「{touch_contrast}」（{duration} 秒）。"
       }
     ],
     "connect4": [
@@ -1534,7 +1534,7 @@
           "physical_light",
           "deep_talk"
         ],
-        "pattern": "连續 {duration} 秒用「{touch_contrast}」從{explore_start}挑逗至{safe_zone}，做到：{tempo_rule}。",
+        "pattern": "連續 {duration} 秒用「{touch_contrast}」從{explore_start}挑逗至{safe_zone}，做到：{tempo_rule}。",
         "secondaryPattern": "{secret_question}"
       },
       {
@@ -1654,7 +1654,7 @@
         "tags": [
           "eye_contact"
         ],
-        "pattern": "🔥 秘密宝藏區！把人拉近懷裡，對準「{zone}」{action_gentle} {duration} 秒，順便悄悄說出「{whisper_topic}」！"
+        "pattern": "🔥 秘密寶藏區！把人拉近懷裡，對準「{zone}」{action_gentle} {duration} 秒，順便悄悄說出「{whisper_topic}」！"
       }
     ],
     "nhie": [
@@ -1665,7 +1665,7 @@
           "deep_talk"
         ],
         "durationSec": 0,
-        "pattern": "我從來沒有在{timeframe}想起你時，悄悄覺得心裡一阵{feeling}，却害羞沒發消息告诉你。"
+        "pattern": "我從來沒有在{timeframe}想起你時，悄悄覺得心裡一陣{feeling}，卻害羞沒發訊息告訴你。"
       },
       {
         "id": "nh_t1_2",
@@ -1683,7 +1683,7 @@
           "physical_light"
         ],
         "durationSec": 0,
-        "pattern": "我從來沒有在你靠近我的{safe_zone}時，心跳一下子亂了節拍還強装鎮定。"
+        "pattern": "我從來沒有在你靠近我的{safe_zone}時，心跳一下子亂了節拍還強裝鎮定。"
       },
       {
         "id": "nh_t2_2",
@@ -1692,7 +1692,7 @@
           "deep_talk"
         ],
         "durationSec": 0,
-        "pattern": "我從來沒有在{room_spot}看著你的背影，突然很想冲上去把你抱進懷裡。"
+        "pattern": "我從來沒有在{room_spot}看著你的背影，突然很想衝上去把你抱進懷裡。"
       },
       {
         "id": "nh_t3_1",
@@ -1719,7 +1719,7 @@
           "clothing_dare"
         ],
         "durationSec": 0,
-        "pattern": "我從來沒有因為你穿著{garment_piece}的樣子太迷人，而彻底走神忘了自己在幹嘛。  只剩我們，你說停就停。"
+        "pattern": "我從來沒有因為你穿著{garment_piece}的樣子太迷人，而徹底走神忘了自己在幹嘛。  只剩我們，你說停就停。"
       },
       {
         "id": "nh_t4_2",
@@ -1737,7 +1737,7 @@
         "tags": [
           "deep_talk"
         ],
-        "pattern": "我從來沒有在{room_spot}偷偷盯著你的{safe_zone}，心裡覺得一阵{feeling}。"
+        "pattern": "我從來沒有在{room_spot}偷偷盯著你的{safe_zone}，心裡覺得一陣{feeling}。"
       },
       {
         "id": "nh_v2_2",
@@ -1779,7 +1779,7 @@
           "indoor"
         ],
         "title": "呼吸升溫 · {safe_zone}",
-        "pattern": "「聽见心跳了嗎？」在{room_spot}用「{touch_contrast}」從{explore_start}緩緩滑向{safe_zone}，同時輕聲說「{whisper_topic}」（{duration} 秒）。"
+        "pattern": "「聽見心跳了嗎？」在{room_spot}用「{touch_contrast}」從{explore_start}緩緩滑向{safe_zone}，同時輕聲說「{whisper_topic}」（{duration} 秒）。"
       },
       {
         "id": "mfp_3",
@@ -1802,7 +1802,7 @@
           "indoor"
         ],
         "title": "午夜失控 · {explore_end}",
-        "pattern": "僅在雙方事先同意後，「現在彻底交願意的話就吧…」{restraint_pose}，用{tease_tool}移開{garment_piece}，集中{action_bold}{explore_end}（{duration} 秒）。"
+        "pattern": "僅在雙方事先同意後，「現在徹底交願意的話就吧…」{restraint_pose}，用{tease_tool}移開{garment_piece}，集中{action_bold}{explore_end}（{duration} 秒）。"
       }
     ],
     "roleplay": [
@@ -1815,7 +1815,7 @@
           "deep_talk"
         ],
         "title": "{date_setting}的心動偶遇",
-        "pattern": "場景设在{date_setting}：假装剛心動不久的戀人，在{room_spot}一邊{constraint}一邊聊「{whisper_topic}」，再溫柔{action_gentle}對方的{safe_zone}。"
+        "pattern": "場景設在{date_setting}：假裝剛心動不久的戀人，在{room_spot}一邊{constraint}一邊聊「{whisper_topic}」，再溫柔{action_gentle}對方的{safe_zone}。"
       },
       {
         "id": "mrp_2",
@@ -1837,7 +1837,7 @@
           "bite_lick"
         ],
         "title": "越界之夜 · {date_setting}",
-        "pattern": "午夜戲碼：{fantasy_hook}。把對方拉向{room_spot}，耳語「{whisper_topic}」並{action_bold}{intimate_zone}直到對方臉紅求饶。  別的事放一邊，隨時可以停。"
+        "pattern": "午夜戲碼：{fantasy_hook}。把對方拉向{room_spot}，耳語「{whisper_topic}」並{action_bold}{intimate_zone}直到對方臉紅求饒。  別的事放一邊，隨時可以停。"
       },
       {
         "id": "mrp_4",
@@ -1849,7 +1849,7 @@
           "clothing_dare"
         ],
         "title": "午夜主宰 · {room_spot}",
-        "pattern": "僅在雙方事先同意後，高阶劇本：{fantasy_hook}。在{room_spot}{restraint_pose}，用{tease_tool}撥開{garment_piece}並{action_bold}{explore_end}。  只剩我們，你說停就停。"
+        "pattern": "僅在雙方事先同意後，高階劇本：{fantasy_hook}。在{room_spot}{restraint_pose}，用{tease_tool}撥開{garment_piece}並{action_bold}{explore_end}。  只剩我們，你說停就停。"
       }
     ],
     "positions": [
@@ -1890,7 +1890,7 @@
         "category": "3",
         "title": "午夜深擁 · {room_spot}",
         "pattern": "移步{room_spot}進入「{intimate_pose}」，一手穩穩護住腰胯，另一側集中{action_bold}{intimate_zone}與{explore_end}。  別的事放一邊，隨時可以停。",
-        "secondaryPattern": "「今晚聽我的節奏…」結合「{touch_contrast}」，在對方屏息時停顿 3 秒拉滿張力。"
+        "secondaryPattern": "「今晚聽我的節奏…」結合「{touch_contrast}」，在對方屏息時停頓 3 秒拉滿張力。"
       }
     ]
   }

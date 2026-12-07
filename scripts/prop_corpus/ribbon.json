@@ -1,0 +1,411 @@
+[
+  {
+    "id": "pq_ribbon_01",
+    "propKey": "ribbon",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": [
+      "indoor",
+      "eye_contact"
+    ],
+    "texts": {
+      "zh": "我从盒子里抽出一条丝带，松松系在你手腕上——只是柔软的记号，随时可取。看着我，告诉我它让你想起什么心情。",
+      "en": "I'll draw a ribbon from the box and tie it loosely around your wrist — just a soft token, removable anytime. Look at me and tell me what color of mood it reminds you of.",
+      "es": "Sacaré una cinta de la caja y te la ataré suavemente en la muñeca: solo un detalle tierno, que puedes quitar cuando quieras. Mírame y dime qué ánimo te recuerda.",
+      "fr": "Je tirerai un ruban de la boîte et le nouerai lâchement à ton poignet — un simple geste doux, que tu peux enlever quand tu veux. Regarde-moi et dis-moi quelle humeur il t'évoque.",
+      "ja": "箱からリボンを取り出して、手首にゆるく結ぶね——ただのやわらかい印だから、いつでも外していいよ。私を見て、どんな気分の色だと思う？",
+      "ko": "상자에서 리본을 꺼내 손목에 살짝 매줄게 — 그냥 부드러운 표시일 뿐, 언제든 뺄 수 있어. 나를 보면서 어떤 기분의 색이 떠오르는지 말해줘.",
+      "pt": "Vou tirar uma fita da caixa e amarrá-la frouxamente no seu pulso — só um gesto carinhoso, que você pode tirar quando quiser. Olhe para mim e diga qual humor ela lembra.",
+      "zh_tw": "我從盒子裡抽出一條絲帶，鬆鬆系在你手腕上——只是柔軟的記號，隨時可取。看著我，告訴我它讓你想起什麼心情。"
+    }
+  },
+  {
+    "id": "pq_ribbon_02",
+    "propKey": "ribbon",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": [
+      "indoor",
+      "blindfold"
+    ],
+    "texts": {
+      "zh": "我用丝带轻轻盖住你的眼睛，只盖一下，不喜欢就拉开。安静听我说三样东西的名字，猜猜哪一样此刻离你最近。",
+      "en": "I'll lay the ribbon softly over your eyes — just a light veil, pull it away if you dislike it. Listen as I name three things, and guess which is nearest to you right now.",
+      "es": "Te cubriré los ojos con la cinta suavemente, solo un velo ligero: quítalo si no te gusta. Escucha mientras digo tres cosas y adivina cuál está más cerca ahora mismo.",
+      "fr": "Je poserai le ruban doucement sur tes yeux — un simple voile léger, enlève-le si ça ne te plaît pas. Écoute-moi nommer trois choses et devine laquelle est la plus proche de toi.",
+      "ja": "リボンで目をそっと覆うね——ただの薄い布だから、嫌なら外して。三つのものを名前で言うから、今いちばん近いのはどれか当てて。",
+      "ko": "리본으로 눈을 살짝 가려줄게 — 얇은 천일 뿐이니 싫으면 빼. 세 가지 이름을 말할게, 지금 네게 가장 가까운 게 뭔지 맞혀봐.",
+      "pt": "Vou cobrir seus olhos com a fita suavemente — só um véu leve, tire se não gostar. Escute enquanto digo três coisas e adivinhe qual está mais perto de você agora.",
+      "zh_tw": "我用絲帶輕輕蓋住你的眼睛，只蓋一下，不喜歡就拉開。安靜聽我說三樣東西的名字，猜猜哪一樣此刻離你最近。"
+    }
+  },
+  {
+    "id": "pq_ribbon_03",
+    "propKey": "ribbon",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": [
+      "indoor",
+      "playful"
+    ],
+    "texts": {
+      "zh": "我把丝带的末端放在你掌心，慢慢划过。别看——只用皮肤猜，我画的是直线、波浪，还是一个小圈？",
+      "en": "I'll place the ribbon's end in your palm and draw it slowly across. Don't look — guess with your skin: a straight line, a wave, or a little circle?",
+      "es": "Pondré el extremo de la cinta en tu palma y lo deslizaré despacio. No mires: adivina con la piel si es una línea recta, una ola o un círculo pequeño.",
+      "fr": "Je poserai le bout du ruban dans ta paume et le ferai glisser doucement. Ne regarde pas — devine avec ta peau : une ligne droite, une vague ou un petit cercle ?",
+      "ja": "リボンの端を手のひらに置いて、ゆっくり滑らせるね。見ないで——肌で当てて。まっすぐ？波？それとも小さな丸？",
+      "ko": "리본 끝을 손바닥에 놓고 천천히 그을게. 보지 말고 피부로 맞혀봐 — 일직선, 물결, 아니면 작은 원?",
+      "pt": "Vou colocar a ponta da fita na sua palma e deslizá-la devagar. Não olhe — adivinhe com a pele: uma linha reta, uma onda ou um círculo pequeno?",
+      "zh_tw": "我把絲帶的末端放在你掌心，慢慢劃過。別看——只用皮膚猜，我畫的是直線、波浪，還是一個小圈？"
+    }
+  },
+  {
+    "id": "pq_ribbon_04",
+    "propKey": "ribbon",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": [
+      "indoor",
+      "playful"
+    ],
+    "texts": {
+      "zh": "我用丝带在你的手指上一圈一圈绕，你数着我绕了几圈。数到最后，把丝带轻轻抽走，看你的手指会不会跟着动。",
+      "en": "I'll wind the ribbon around your finger, loop by loop, and you count them. At the last loop, I'll slip it away — see if your finger follows the motion.",
+      "es": "Enrollaré la cinta en tu dedo, vuelta por vuelta, y tú las cuentas. Al final, la retiraré con cuidado: a ver si tu dedo sigue el movimiento.",
+      "fr": "J'enroulerai le ruban autour de ton doigt, tour après tour, et tu compteras. Au dernier tour, je le retirerai doucement — ton doigt suivra-t-il le geste ?",
+      "ja": "リボンを指にくるくる巻くから、何巻きか数えてね。最後にそっと抜くよ——指がその動きを追うか見ものね。",
+      "ko": "리본을 손가락에 한 바퀴씩 감아줄게, 몇 바퀴인지 세어봐. 마지막에 살짝 빼면 — 네 손가락이 따라 움직일지 보자.",
+      "pt": "Vou enrolar a fita no seu dedo, volta por volta, e você conta. Na última, vou retirá-la devagar — veja se seu dedo acompanha o movimento.",
+      "zh_tw": "我用絲帶在你的手指上一圈一圈繞，你數著我繞了幾圈。數到最後，把絲帶輕輕抽走，看你的手指會不會跟著動。"
+    }
+  },
+  {
+    "id": "pq_ribbon_05",
+    "propKey": "ribbon",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "eye_contact"
+    ],
+    "texts": {
+      "zh": "我们各挑一条丝带系在手腕上，说说记得最清楚的一份礼物。说完交换丝带，让那段记忆换个人保管。",
+      "en": "We each tie a ribbon on our wrist and tell the gift we remember most clearly. Then we swap ribbons, letting that memory be kept by someone else for a while.",
+      "es": "Cada uno se ata una cinta en la muñeca y cuenta el regalo que mejor recuerda. Luego las cambiamos: ese recuerdo pasa a otro cuidado.",
+      "fr": "On attache chacun un ruban au poignet et on raconte le cadeau dont on se souvient le mieux. Puis on les échange — ce souvenir change de gardien.",
+      "ja": "それぞれリボンを手首に結んで、一番はっきり覚えてるプレゼントの話をして。終わったらリボンを交換して、その記憶も預け合おう。",
+      "ko": "각자 리본을 손목에 매고 가장 선명히 기억되는 선물 이야기를 해줘. 끝나면 리본을 바꿔 — 그 기억도 서로 맡아주자.",
+      "pt": "Cada um amarra uma fita no pulso e conta o presente que lembra com mais clareza. Depois trocamos as fitas — essa memória passa para outro cuidado.",
+      "zh_tw": "我們各挑一條絲帶繫在手腕上，說說記得最清楚的一份禮物。說完交換絲帶，讓那段記憶換個人保管。"
+    }
+  },
+  {
+    "id": "pq_ribbon_06",
+    "propKey": "ribbon",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "我用丝带的一端，从你的手背慢慢拖到手腕。告诉我，这份触碰像什么——像风、像羽毛，还是像一句话？",
+      "en": "I'll trail one end of the ribbon slowly from the back of your hand to your wrist. Tell me what this touch feels like — wind, a feather, or a sentence?",
+      "es": "Arrastraré un extremo de la cinta despacio desde el dorso de tu mano hasta tu muñeca. Dime qué se siente: ¿viento, una pluma o una frase?",
+      "fr": "Je ferai glisser le bout du ruban du dos de ta main jusqu'à ton poignet. Dis-moi ce que ça ressemble : du vent, une plume, ou une phrase ?",
+      "ja": "リボンの端を手の甲から手首へゆっくり引きずるよ。この感触、何みたい？風？羽？それともひとことの言葉？",
+      "ko": "리본 끝을 손등에서 손목까지 천천히 끌어줄게. 이 느낌이 뭐 같아? 바람, 깃털, 아니면 한마디?",
+      "pt": "Vou arrastar a ponta da fita do dorso da sua mão até o pulso. Diga o que essa sensação parece — vento, uma pena ou uma frase?",
+      "zh_tw": "我用絲帶的一端，從你的手背慢慢拖到手腕。告訴我，這份觸碰像什麼——像風、像羽毛，還是像一句話？"
+    }
+  },
+  {
+    "id": "pq_ribbon_07",
+    "propKey": "ribbon",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "eye_contact",
+      "playful"
+    ],
+    "texts": {
+      "zh": "我们各握住同一条丝带的一端，慢慢往自己这边拉。谁先笑，谁就看着对方的眼睛，说一句真心话。",
+      "en": "We each hold an end of the same ribbon and pull gently toward ourselves. Whoever laughs first must look into the other's eyes and say one honest thing.",
+      "es": "Cada uno toma un extremo de la misma cinta y tira suavemente hacia sí. Quien se ría primero mirará a los ojos al otro y dirá algo sincero.",
+      "fr": "On tient chacun un bout du même ruban et on tire doucement vers soi. Le premier qui rit regarde l'autre dans les yeux et dit une chose sincère.",
+      "ja": "同じリボンの端をひとつずつ持って、ゆっくり自分の方へ引っぱろう。先に笑った人は、目を見て本音をひとつ言うね。",
+      "ko": "같은 리본 끝을 하나씩 잡고 천천히 자기 쪽으로 당겨봐. 먼저 웃은 사람은 눈을 보고 솔직한 말 한마디 해야 해.",
+      "pt": "Cada um segura uma ponta da mesma fita e puxa devagar para si. Quem rir primeiro olha nos olhos do outro e diz uma coisa sincera.",
+      "zh_tw": "我們各握住同一條絲帶的一端，慢慢往自己這邊拉。誰先笑，誰就看著對方的眼睛，說一句真心話。"
+    }
+  },
+  {
+    "id": "pq_ribbon_08",
+    "propKey": "ribbon",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "blindfold",
+      "playful"
+    ],
+    "texts": {
+      "zh": "我再用丝带蒙住你的眼睛（随时可以取下）。这次我用丝带尾端碰你一下——是耳朵、手背还是脸颊？只许猜一次。",
+      "en": "I'll cover your eyes with the ribbon again — remove it anytime. This time its tip will touch you once: your ear, your hand, or your cheek? One guess only.",
+      "es": "Volveré a cubrirte los ojos con la cinta (quítala cuando quieras). Esta vez su punta te tocará una vez: ¿oreja, mano o mejilla? Solo una oportunidad.",
+      "fr": "Je te banderai encore les yeux avec le ruban — enlève-le quand tu veux. Cette fois, son bout te touchera une fois : oreille, main ou joue ? Un seul essai.",
+      "ja": "またリボンで目を隠すね（いつでも外していいよ）。今度は端が一度だけ触れる——耳？手？それとも頬？一発勝負だよ。",
+      "ko": "다시 리본으로 눈을 가려줄게 (언제든 빼도 돼). 이번엔 끝이 한 번만 닿을 거야 — 귀, 손, 볼 중 어디? 한 번만 맞혀봐.",
+      "pt": "Vou cobrir seus olhos com a fita de novo (tire quando quiser). Desta vez a ponta tocará você uma vez: orelha, mão ou bochecha? Só uma tentativa.",
+      "zh_tw": "我再用絲帶矇住你的眼睛（隨時可以取下）。這次我用絲帶尾端碰你一下——是耳朵、手背還是臉頰？只許猜一次。"
+    }
+  },
+  {
+    "id": "pq_ribbon_09",
+    "propKey": "ribbon",
+    "tier": 2,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "restraint_light",
+      "playful"
+    ],
+    "texts": {
+      "zh": "我用丝带在你的两只手腕上松松绕一圈——只绕一圈，随时能抽开。我们一起数十秒，然后轻轻一拉，看它自己滑落。",
+      "en": "I'll loop the ribbon loosely once around both your wrists — just one turn, easy to slip out anytime. We'll count ten seconds together, then tug gently and watch it slide away.",
+      "es": "Enrollaré la cinta una sola vuelta suelta alrededor de tus dos muñecas: puede soltarse cuando quieras. Contamos hasta diez y tiramos suavemente para que se deslice.",
+      "fr": "J'enroulerai une seule fois le ruban lâchement autour de tes deux poignets — tu peux le retirer quand tu veux. On compte jusqu'à dix, puis on tire doucement pour le voir glisser.",
+      "ja": "リボンを両手首にゆるく一圈だけ巻くね——いつでも抜けるよ。一緒に十まで数えて、そっと引っぱるとするりと落ちるよ。",
+      "ko": "리본을 두 손목에 헐렁하게 한 바퀴만 감아줄게 — 언제든 빠질 수 있어. 같이 열까지 센 다음 살짝 당기면 미끄러져 떨어질 거야.",
+      "pt": "Vou dar uma volta frouxa da fita em volta dos seus dois pulsos — só uma volta, fácil de soltar. Vamos contar até dez e puxar de leve para vê-la escorregar.",
+      "zh_tw": "我用絲帶在你的兩隻手腕上鬆鬆繞一圈——只繞一圈，隨時能抽開。我們一起數十秒，然後輕輕一拉，看它自己滑落。"
+    }
+  },
+  {
+    "id": "pq_ribbon_10",
+    "propKey": "ribbon",
+    "tier": 2,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "我用丝带尾端在你背上写一个字，你猜是什么。写完我会轻轻吹一下——就当是把这个字送给你。",
+      "en": "I'll write one character on your back with the ribbon's tip, and you guess it. When I'm done, I'll blow on it softly — as if handing the word to you.",
+      "es": "Escribiré una letra en tu espalda con la punta de la cinta y tú adivinarás cuál es. Al terminar, soplaré suavemente, como si te la regalara.",
+      "fr": "J'écrirai une lettre dans ton dos avec le bout du ruban et tu devineras. Quand j'aurai fini, je soufflerai doucement dessus, comme pour te la donner.",
+      "ja": "リボンの端で背中に一文字書くから、何か当ててね。書き終わったらそっと息を吹きかけるよ——その言葉をあげるみたいに。",
+      "ko": "리본 끝으로 등에 한 글자를 써줄게, 뭔지 맞혀봐. 다 쓰면 살짝 숨을 불어줄게 — 그 글자를 네게 선물하는 것처럼.",
+      "pt": "Vou escrever uma letra nas suas costas com a ponta da fita, e você adivinha. Quando terminar, vou soprar de leve — como se entregasse a palavra a você.",
+      "zh_tw": "我用絲帶尾端在你背上寫一個字，你猜是什麼。寫完我會輕輕吹一下——就當是把這個字送給你。"
+    }
+  },
+  {
+    "id": "pq_ribbon_11",
+    "propKey": "ribbon",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "我把丝带轻轻铺在你的手背上，然后沿着它的走向，一个吻接一个吻地落下去。丝带到哪里，吻就到哪里。",
+      "en": "I'll lay the ribbon gently across the back of your hand, then follow its path with kiss after kiss. Wherever the ribbon goes, my lips follow.",
+      "es": "Extenderé la cinta con cuidado sobre el dorso de tu mano y seguiré su rastro con besos, uno tras otro. Donde va la cinta, van mis labios.",
+      "fr": "Je poserai doucement le ruban sur le dos de ta main, puis je suivrai son chemin baiser après baiser. Là où va le ruban, mes lèvres suivent.",
+      "ja": "リボンを手の甲にそっと広げて、その道をたどってキスを重ねていくよ。リボンが行くところまで、唇も追いかける。",
+      "ko": "리본을 손등에 살짝 펼쳐놓고 그 길을 따라 키스를 하나씩 쌓아줄게. 리본이 가는 곳마다 내 입술도 따라가.",
+      "pt": "Vou estender a fita com cuidado no dorso da sua mão e seguir seu caminho com beijo após beijo. Onde a fita vai, meus lábios seguem.",
+      "zh_tw": "我把絲帶輕輕鋪在你的手背上，然後沿著它的走向，一個吻接一個吻地落下去。絲帶到哪裡，吻就到哪裡。"
+    }
+  },
+  {
+    "id": "pq_ribbon_12",
+    "propKey": "ribbon",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "blindfold",
+      "playful"
+    ],
+    "texts": {
+      "zh": "我用丝带松松蒙住你的眼（随时可摘）。抓住另一端，我轻轻带着你的手往前——尽头是一个吻。你随时可以停下。",
+      "en": "I'll cover your eyes loosely with the ribbon — take it off anytime. Hold the other end; I'll gently lead your hand — at the end waits a kiss. Stop whenever you like.",
+      "es": "Te cubriré los ojos con la cinta sin apretar (quítala cuando quieras). Toma el otro extremo: guiaré tu mano con suavidad hasta un beso al final. Puedes parar cuando quieras.",
+      "fr": "Je te banderai les yeux avec le ruban sans serrer — enlève-le quand tu veux. Tiens l'autre bout : je guiderai doucement ta main jusqu'à un baiser au bout. Arrête-toi quand tu veux.",
+      "ja": "リボンで目をゆるく覆うね（いつでも外していいよ）。反対の端を持って——そっと手を導くから、最後にはキスが待ってる。いつでもやめてね。",
+      "ko": "리본으로 눈을 헐렁하게 가려줄게 (언제든 빼도 돼). 반대쪽 끝을 잡아 — 네 손을 살짝 이끌면 끝에서 키스가 기다려. 언제든 멈춰도 돼.",
+      "pt": "Vou cobrir seus olhos com a fita frouxamente (tire quando quiser). Segure a outra ponta — vou guiar sua mão suavemente até um beijo no fim. Você pode parar quando quiser.",
+      "zh_tw": "我用絲帶鬆鬆矇住你的眼（隨時可摘）。抓住另一端，我輕輕帶著你的手往前——盡頭是一個吻。你隨時可以停下。"
+    }
+  },
+  {
+    "id": "pq_ribbon_13",
+    "propKey": "ribbon",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "我用丝带从手腕一路拖到你肩头，在你耳边说一句温柔的话。丝带停在哪儿，声音就停在哪儿——你更喜欢哪段？",
+      "en": "I'll trail the ribbon from your wrist up to your shoulder, whispering something tender as I go. Where the ribbon stops, the words stop too — which part did you like best?",
+      "es": "Arrastraré la cinta desde tu muñeca hasta el hombro, susurrándote algo tierno por el camino. Donde para la cinta, paran las palabras: ¿qué parte te gustó más?",
+      "fr": "Je ferai glisser le ruban du poignet jusqu'à ton épaule en te chuchotant quelque chose de tendre. Là où le ruban s'arrête, les mots s'arrêtent — quelle partie préfères-tu ?",
+      "ja": "リボンを手首から肩まで引きずりながら、やさしい言葉を耳元で囁くよ。リボンが止まると言葉も止まる——どの辺が一番好きだった？",
+      "ko": "리본을 손목에서 어깨까지 끌어올리며 다정한 말을 귓가에 속삭일게. 리본이 멈추면 말도 멈춰 — 어디가 제일 좋았어?",
+      "pt": "Vou arrastar a fita do pulso até o ombro, sussurrando algo carinhoso pelo caminho. Onde a fita para, as palavras param — qual parte você gostou mais?",
+      "zh_tw": "我用絲帶從手腕一路拖到你肩頭，在你耳邊說一句溫柔的話。絲帶停在哪兒，聲音就停在哪兒——你更喜歡哪段？"
+    }
+  },
+  {
+    "id": "pq_ribbon_14",
+    "propKey": "ribbon",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "restraint_light",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "我把丝带在你手腕上松松系一个结——只一个活结，一拉就开。然后我一个一个吻那个结，看它会不会自己松开。",
+      "en": "I'll tie one loose knot on your wrist — a single slipknot that opens with a tug. Then I'll kiss the knot again and again, watching to see if it comes undone on its own.",
+      "es": "Te haré un nudo flojo en la muñeca: un solo nudo corredizo que se abre con un tirón. Luego besaré el nudo una y otra vez, a ver si se suelta solo.",
+      "fr": "Je ferai un nœud lâche à ton poignet — un simple nœud coulant qui s'ouvre d'un geste. Puis j'embrasserai le nœud encore et encore, pour voir s'il se défait tout seul.",
+      "ja": "手首にゆるい結び目をひとつだけ作るね——引っぱればすぐ開く。その結び目に何度もキスして、自然にほどけるか見てみよう。",
+      "ko": "손목에 헐렁한 매듭 하나만 지어줄게 — 당기면 바로 풀려. 그 매듭에 계속 키스하면서 저절로 풀리는지 보자.",
+      "pt": "Vou dar um nó frouxo no seu pulso — um único nó corrediço que abre com um puxão. Depois beijarei o nó várias vezes, para ver se ele se desfaz sozinho.",
+      "zh_tw": "我把絲帶在你手腕上鬆鬆繫一個結——只一個活結，一拉就開。然後我一個一個吻那個結，看它會不會自己鬆開。"
+    }
+  },
+  {
+    "id": "pq_ribbon_15",
+    "propKey": "ribbon",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "eye_contact",
+      "playful"
+    ],
+    "texts": {
+      "zh": "我们各拿丝带的一端，隔着一段距离，慢慢做一样的动作。向左、向右、画个圈——看我们能不能像同一个人在跳舞。",
+      "en": "We each hold an end of the ribbon, stand a little apart, and move as one. Left, right, a small circle — see if we can dance like a single person.",
+      "es": "Cada uno sostiene un extremo de la cinta, nos separamos un poco y hacemos los mismos movimientos. Izquierda, derecha, un círculo: veamos si bailamos como una sola persona.",
+      "fr": "On tient chacun un bout du ruban, on s'éloigne un peu et on fait les mêmes gestes. Gauche, droite, un petit cercle — voyons si on danse comme une seule personne.",
+      "ja": "リボンの端をひとつずつ持って、少し離れて同じ動きをしよう。左、右、小さな円——一人みたいに踊れるか試してみて。",
+      "ko": "리본 끝을 하나씩 잡고 조금 떨어서 같은 동작을 해봐. 왼쪽, 오른쪽, 작은 원 — 한 사람처럼 춤출 수 있는지 보자.",
+      "pt": "Cada um segura uma ponta da fita, ficamos um pouco apartados e fazemos os mesmos movimentos. Esquerda, direita, um círculo — veja se dançamos como uma só pessoa.",
+      "zh_tw": "我們各拿絲帶的一端，隔著一段距離，慢慢做一樣的動作。向左、向右、畫個圈——看我們能不能像同一個人在跳舞。"
+    }
+  },
+  {
+    "id": "pq_ribbon_16",
+    "propKey": "ribbon",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "blindfold",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "我用丝带松松蒙住你的眼，沿下颌拖一道，再用吻补上。丝带是凉的，吻是暖的——你分得清吗？",
+      "en": "I'll cover your eyes loosely with the ribbon, then trace along your jaw with it and follow with a kiss. The ribbon is cool, the kiss is warm — can you tell them apart?",
+      "es": "Te cubriré los ojos sin apretar, recorreré tu mandíbula con la cinta y luego la seguiré con un beso. La cinta es fría, el beso cálido: ¿los distingues?",
+      "fr": "Je te banderai les yeux sans serrer, je longerai ta mâchoire avec le ruban, puis je suivrai avec un baiser. Le ruban est frais, le baiser chaud — les distingues-tu ?",
+      "ja": "リボンで目をゆるく覆って、あごに沿ってなぞってから、キスでその跡をなぞるよ。リボンは冷たくて、キスは温かい——見分けられる？",
+      "ko": "리본으로 눈을 헐렁하게 가리고, 턱선을 따라 그은 다음 키스로 그 자국을 덮어줄게. 리본은 서늘하고 키스는 따뜻해 — 구분할 수 있어?",
+      "pt": "Vou cobrir seus olhos frouxamente, traçar seu maxilar com a fita e seguir com um beijo. A fita é fria, o beijo quente — você consegue distinguir?",
+      "zh_tw": "我用絲帶鬆鬆矇住你的眼，沿下頜拖一道，再用吻補上。絲帶是涼的，吻是暖的——你分得清嗎？"
+    }
+  },
+  {
+    "id": "pq_ribbon_17",
+    "propKey": "ribbon",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "restraint_light",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "我把丝带在两腕松松绕个活结——只是象征，随时能抽开。落几个吻，然后一起解开，看它滑落的样子。",
+      "en": "I'll wrap the ribbon loosely into a slipknot around both wrists — only a symbol, easy to slip free anytime. I'll leave a few kisses there, then we'll untie it together and watch it fall.",
+      "es": "Enrollaré la cinta en una vuelta floja alrededor de las dos muñecas: solo un símbolo, fácil de soltar. Dejaré algunos besos y luego la desataremos juntos para verla caer.",
+      "fr": "J'enroulerai le ruban en un nœud lâche autour des deux poignets — rien qu'un symbole, facile à retirer. Je laisserai quelques baisers, puis on le dénouera ensemble pour le voir tomber.",
+      "ja": "リボンを両手首にゆるい活結で巻くね——ただの象徴だから、いつでも抜けるよ。そこにキスをいくつか落として、一緒にほどいて落ちるのを見よう。",
+      "ko": "리본을 두 손목에 헐렁한 활매듭으로 감아줄게 — 상징일 뿐, 언제든 빠져나올 수 있어. 거기에 키스를 몇 번 남기고, 함께 풀어서 떨어지는 걸 보자.",
+      "pt": "Vou enrolar a fita frouxamente nos dois pulsos — só um símbolo, fácil de soltar a qualquer momento. Deixarei alguns beijos e depois desataremos juntos para vê-la cair.",
+      "zh_tw": "我把絲帶在兩腕鬆鬆繞個活結——只是象徵，隨時能抽開。落幾個吻，然後一起解開，看它滑落的樣子。"
+    }
+  },
+  {
+    "id": "pq_ribbon_18",
+    "propKey": "ribbon",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "我用丝带在你背上写一句承诺，每写一个字就落一个吻。写完不必猜，我贴着你耳朵亲口告诉你。",
+      "en": "I'll write a promise on your back with the ribbon, slowly, and with each character I'll leave a kiss. When I'm done, you needn't guess — I'll tell you, by your ear.",
+      "es": "Escribiré una promesa en tu espalda con la cinta, despacio, y con cada letra dejaré un beso en su lugar. Al terminar, no tendrás que adivinar: te lo diré al oído.",
+      "fr": "J'écrirai une promesse dans ton dos avec le ruban, lentement, et à chaque lettre je poserai un baiser. À la fin, tu n'auras pas à deviner — je te le dirai à l'oreille.",
+      "ja": "リボンで背中にゆっくり約束を書いて、一文字ごとにその場所にキスを落とすよ。書き終わったら当てなくていい——耳元で直接教えるから。",
+      "ko": "리본으로 등에 천천히 약속을 쓰고, 한 글자마다 그 자리에 키스를 남길게. 다 쓰면 맞히지 않아도 돼 — 귓가에서 직접 말해줄게.",
+      "pt": "Vou escrever uma promessa nas suas costas com a fita, devagar, e a cada letra deixar um beijo no lugar. Quando terminar, não precisará adivinhar — direi no seu ouvido.",
+      "zh_tw": "我用絲帶在你背上寫一句承諾，每寫一個字就落一個吻。寫完不必猜，我貼著你耳朵親口告訴你。"
+    }
+  },
+  {
+    "id": "pq_ribbon_19",
+    "propKey": "ribbon",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "eye_contact"
+    ],
+    "texts": {
+      "zh": "我们拉着同一条丝带的两端，一点点收短，让你慢慢靠近。距离只剩一点时，我就停下，说一句只今晚的话。",
+      "en": "We hold the two ends of one ribbon, and I slowly draw it in, letting you come closer. When almost no distance is left, I'll stop and whisper one line for tonight only.",
+      "es": "Tenemos los dos extremos de la misma cinta y la acorto poco a poco para que te acerques. Cuando casi no quede distancia, me detendré y te diré una frase solo para esta noche.",
+      "fr": "On tient les deux bouts du même ruban et je le raccourcis pour que tu te rapproches. Quand il ne restera presque plus de distance, je m'arrête et te chuchote une phrase pour ce soir.",
+      "ja": "同じリボンの両端を持って、少しずつ縮めて、あなたをゆっくり近づけるよ。距離がほとんどなくなったら止めて、今夜だけの一言を囁く。",
+      "ko": "같은 리본의 양 끝을 잡고 조금씩 줄여 네가 천천히 가까워지게 할게. 거의 붙을 만큼 가까워지면 멈추고, 오늘 밤만의 한마디를 속삭일게.",
+      "pt": "Seguramos as duas pontas da mesma fita e vou encurtando devagar, deixando você se aproximar aos poucos. Quando quase não houver distância, pararei e sussurrarei uma frase só para hoje.",
+      "zh_tw": "我們拉著同一條絲帶的兩端，一點點收短，讓你慢慢靠近。距離只剩一點時，我就停下，說一句只今晚的話。"
+    }
+  },
+  {
+    "id": "pq_ribbon_20",
+    "propKey": "ribbon",
+    "tier": 4,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "restraint_light",
+      "eye_contact"
+    ],
+    "texts": {
+      "zh": "最后，我用丝带把我们的手松松系住——一个活结，随时能拉开。数到三，我吻你；然后一起解开，让丝带落在手心里。",
+      "en": "Finally, I'll tie our hands loosely with the ribbon — a slipknot, easy to pull apart. I'll count to three and kiss you; then we'll untie it and let it fall into our palms.",
+      "es": "Al final, ataré nuestras manos con la cinta sin apretar: un nudo corredizo, fácil de abrir. Contaré hasta tres y te besaré; luego lo desataremos juntos y caerá en nuestras palmas.",
+      "fr": "Enfin, je nouerai nos mains avec le ruban sans serrer — un nœud coulant, facile à défaire. Je compterai jusqu'à trois et t'embrasserai ; puis on le dénouera ensemble et il tombera dans nos paumes.",
+      "ja": "最後に、リボンで二人の手をゆるく結ぶね——活結だから、いつでも開けるよ。三まで数えてキスして、それから一緒にほどいて、手のひらに落とそう。",
+      "ko": "마지막으로 리본으로 우리 손을 헐렁하게 묶을게 — 활매듭이라 언제든 풀 수 있어. 셋까지 세고 키스한 다음, 함께 풀어서 손바닥에 떨어뜨리자.",
+      "pt": "Por fim, vou amarrar nossas mãos frouxamente com a fita — um nó corrediço, fácil de desfazer. Vou contar até três e beijar você; depois desataremos juntos e ela cairá em nossas palmas.",
+      "zh_tw": "最後，我用絲帶把我們的手鬆鬆繫住——一個活結，隨時能拉開。數到三，我吻你；然後一起解開，讓絲帶落在手心裡。"
+    }
+  }
+]

@@ -1,0 +1,409 @@
+[
+  {
+    "id": "pq_satin_glove_01",
+    "propKey": "satin_glove",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "闭上眼睛，让对方把缎面手套轻轻贴上你的手背，只用触感形容它：是凉、是滑，还是像月光淌过皮肤？",
+      "en": "Close your eyes as your partner lays the satin glove gently against the back of your hand. Describe it by touch alone: cool, silky, or like moonlight sliding over skin?",
+      "es": "Cierra los ojos mientras tu pareja apoya el guante de satén sobre el dorso de tu mano. Descríbelo solo con el tacto: ¿frío, sedoso, o como luz de luna resbalando por la piel?",
+      "fr": "Fermez les yeux pendant que votre partenaire pose le gant sur le dos de votre main. Décrivez-le au toucher : frais, soyeux, ou comme un rayon de lune sur la peau ?",
+      "ja": "目を閉じて、相手がサテンの手袋を手の甲にそっと当ててくれる。触った感じだけで表現して。ひんやり、つるつる、それとも月明かりが肌を流れるみたい？",
+      "ko": "눈을 감고 상대가 새틴 장갑을 손등에 살짝 대 줘. 촉감만으로 표현해 봐. 서늘함, 매끄러움, 아니면 달빛이 피부 위를 흐르는 느낌?",
+      "pt": "Feche os olhos enquanto seu parceiro encosta a luva de cetim no dorso da sua mão. Descreva só pelo tato: fria, sedosa, ou como luar escorrendo pela pele?",
+      "zh_tw": "閉上眼睛，讓對方把緞面手套輕輕貼上你的手背，只用觸感形容它：是涼、是滑，還是像月光淌過皮膚？"
+    }
+  },
+  {
+    "id": "pq_satin_glove_02",
+    "propKey": "satin_glove",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": [
+      "indoor",
+      "eye_contact"
+    ],
+    "texts": {
+      "zh": "面对面坐着，当你慢动作把缎面手套一只只戴上，请对方盯着你的手指，说说哪一只让你看起来更神秘。",
+      "en": "Sit face to face and, in slow motion, slide the satin gloves onto your hands one finger at a time. Have your partner watch your fingers closely and tell you which hand looks more mysterious.",
+      "es": "Siéntense frente a frente y, a cámara lenta, ponte los guantes de satén dedo por dedo. Pide a tu pareja que mire tus manos y te diga cuál se ve más misteriosa.",
+      "fr": "Asseyez-vous face à face et, au ralenti, enfilez les gants de satin doigt par doigt. Demandez à votre partenaire de regarder vos mains et de vous dire laquelle paraît plus mystérieuse.",
+      "ja": "向き合って座り、スローモーションでサテンの手袋を指一本ずつはめて。相手に指をじっと見てもらって、どちらの手がより神秘的かに見えるか言ってもらって。",
+      "ko": "마주 앉아 슬로우 모션으로 새틴 장갑을 손가락 하나씩 끼워 줘. 상대가 네 손가락을 똑바로 보고, 어느 쪽 손이 더 신비로워 보이는지 말해 주게 해.",
+      "pt": "Sentem-se frente a frente e, em câmera lenta, coloque a luva de cetim dedo por dedo. Peça ao seu parceiro que olhe seus dedos e diga qual mão parece mais misteriosa.",
+      "zh_tw": "面對面坐著，當你慢動作把緞面手套一隻隻戴上，請對方盯著你的手指，說說哪一隻讓你看起來更神秘。"
+    }
+  },
+  {
+    "id": "pq_satin_glove_03",
+    "propKey": "satin_glove",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": [
+      "indoor",
+      "playful"
+    ],
+    "texts": {
+      "zh": "你戴上缎面手套，两手握拳放在膝上，让对方猜哪只手握着小东西；猜中后，用戴手套的手指轻点一下他的鼻尖。",
+      "en": "Put on the satin gloves and hold both hands closed on your lap, letting your partner guess which one hides a small object. When they're right, tap their nose lightly with a gloved finger.",
+      "es": "Ponte los guantes de satén y cierra ambos puños sobre tus rodillas; tu pareja adivina qué mano esconde un objeto pequeño. Si acierta, toca su nariz suavemente con un dedo enguantado.",
+      "fr": "Enfilez les gants de satin et fermez les deux poings sur vos genoux : votre partenaire devine quelle main cache un petit objet. S'il a raison, touchez-lui le nez d'un doigt ganté.",
+      "ja": "サテンの手袋をはめて、両手を握って膝に置き、どちらの手に小さなものが入っているか当ててもらって。当たったら、手袋の指で鼻先をそっと突いて。",
+      "ko": "새틴 장갑을 끼고 두 주먹을 무릎에 올려놓고, 어느 손에 작은 물건이 있는지 맞혀 보게 해. 맞추면 장갑 낀 손가락으로 코끝을 살짝 톡.",
+      "pt": "Coloque as luvas de cetim e feche os punhos no colo, deixe seu parceiro adivinhar qual mão esconde um objeto pequeno. Se acertar, toque o nariz dele levemente com um dedo da luva.",
+      "zh_tw": "你戴上緞面手套，兩手握拳放在膝上，讓對方猜哪隻手握著小東西；猜中後，用戴手套的手指輕點一下他的鼻尖。"
+    }
+  },
+  {
+    "id": "pq_satin_glove_04",
+    "propKey": "satin_glove",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "把缎面手套摊在掌心，编一个它的来历：它去过哪场舞会、见过谁？请对方接着讲，让这只手套有了两人的故事。",
+      "en": "Lay the satin glove flat in your palm and invent its history: which ballroom did it visit, whose hand did it hold? Let your partner continue until the glove belongs to both of you.",
+      "es": "Extiende el guante de satén en tu palma e inventa su historia: ¿a qué baile fue, a quién tomó de la mano? Deja que tu pareja continúe hasta que el guante sea de los dos.",
+      "fr": "Posez le gant de satin à plat dans votre paume et inventez son histoire : quel bal a-t-il fréquenté, quelle main a-t-il tenue ? Laissez votre partenaire poursuivre jusqu'à ce qu'il appartienne à vous deux.",
+      "ja": "サテンの手袋を手のひらに広げて、昔の話を作って。どんな舞踏会に行って、誰の手を握ってきた？相手に続きを話してもらって、二人の手袋にして。",
+      "ko": "새틴 장갑을 손바닥에 펼쳐 놓고 그 유래를 지어 봐. 어떤 무도회에 갔고, 누구의 손을 잡았을까? 상대가 이어서 말하게 해서, 둘의 장갑으로 만들어 줘.",
+      "pt": "Abra a luva de cetim na palma e invente sua história: qual baile ela frequentou, quem ela segurou? Deixe seu parceiro continuar até a luva pertencer aos dois.",
+      "zh_tw": "把緞面手套攤在掌心，編一個它的來歷：它去過哪場舞會、見過誰？請對方接著講，讓這隻手套有了兩人的故事。"
+    }
+  },
+  {
+    "id": "pq_satin_glove_05",
+    "propKey": "satin_glove",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "摸着手套的缎面，说出它让你想起的画面；再听对方的联想，看同一种柔滑在你们记忆里留下怎样不同的温度。",
+      "en": "Feel the satin and name a picture it brings to mind. Then hear your partner's association and see how the same smoothness leaves a different kind of warmth in each of your memories.",
+      "es": "Palpa el satén y nombra una imagen que te traiga a la mente. Luego escucha la asociación de tu pareja y mira cómo la misma suavidad deja distinto calor en cada memoria.",
+      "fr": "Palpez le satin et nommez une image qu'il évoque pour vous. Écoutez ensuite l'association de votre partenaire : la même douceur laisse-t-elle une chaleur différente dans chaque souvenir ?",
+      "ja": "サテンに触れて、思い浮かぶ絵を一つ挙げて。それから相手の連想を聞いて、同じ滑らかさが二人の記憶にどんな違う温もりを残すか見て。",
+      "ko": "새틴을 만지며 떠오르는 장면 하나를 말해 줘. 그다음 상대의 연상을 들어 보고, 같은 매끄러움이 두 사람 기억에 어떤 다른 온기를 남기는지 봐 줘.",
+      "pt": "Apalpe o cetim e cite uma imagem que ele traz à mente. Depois ouça a associação do seu parceiro e veja como a mesma suavidade deixa um calor diferente em cada memória.",
+      "zh_tw": "摸著手套的緞面，說出它讓你想起的畫面；再聽對方的聯想，看同一種柔滑在你們記憶裡留下怎樣不同的溫度。"
+    }
+  },
+  {
+    "id": "pq_satin_glove_06",
+    "propKey": "satin_glove",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "戴上缎面手套，用指尖在对方摊开的掌心慢慢写你的名字；让他闭着眼猜笔画，看看能不能凭触感认出你的字。",
+      "en": "With the satin glove on, slowly write your name on your partner's open palm with your fingertip. Eyes closed, they trace the strokes and guess — see if touch alone can recognize your handwriting.",
+      "es": "Con el guante puesto, escribe despacio tu nombre en la palma abierta de tu pareja con la yema. Con los ojos cerrados, adivina los trazos: ¿reconocerá tu letra solo con el tacto?",
+      "fr": "Avec le gant enfilé, écrivez lentement votre prénom dans la paume ouverte de votre partenaire. Yeux fermés, il devine les traits — le toucher suffit-il à reconnaître votre écriture ?",
+      "ja": "サテンの手袋をはめて、相手の開いた手のひらに指先でゆっくり名前を書いて。目を閉じて線を当ててもらい、触っただけで字がわかるか試して。",
+      "ko": "새틴 장갑을 끼고 상대가 펼친 손바닥에 손끝으로 천천히 네 이름을 써 줘. 눈 감고 획을 맞혀 보게 해서, 촉감만으로 네 글씨를 알아보는지 봐 줘.",
+      "pt": "Com a luva, escreva devagar seu nome na palma aberta do seu parceiro com a ponta do dedo. De olhos fechados, ele adivinha os traços — será que o tato reconhece sua letra?",
+      "zh_tw": "戴上緞面手套，用指尖在對方攤開的掌心慢慢寫你的名字；讓他閉著眼猜筆畫，看看能不能憑觸感認出你的字。"
+    }
+  },
+  {
+    "id": "pq_satin_glove_07",
+    "propKey": "satin_glove",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "blindfold",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "蒙上眼睛，让对方用戴手套的手指依次碰你的手背、手心、手腕，每碰一处说一个形容词，再猜那是缎面还是皮肤。",
+      "en": "Blindfolded, your partner touches the back, palm, and wrist of your hand in turn with a gloved fingertip. Name each sensation, then guess whether what you felt was satin or skin.",
+      "es": "Con los ojos vendados, tu pareja toca el dorso, la palma y la muñeca de tu mano con un dedo enguantado. Nombra cada sensación y adivina si sentiste satén o piel.",
+      "fr": "Les yeux bandés, votre partenaire touche successivement le dos, la paume et le poignet de votre main d'un doigt ganté. Nommez chaque sensation, puis devinez si c'était du satin ou de la peau.",
+      "ja": "目隠しをして、相手が手袋の指で手の甲、手のひら、手首を順に触ってくる。感じたことをひとつずつ言って、それがサテンか肌か当てて。",
+      "ko": "안대를 하고 상대가 장갑 낀 손가락으로 손등, 손바닥, 손목을 차례로 만져 줘. 느낌마다 형용사를 하나 말하고, 그게 새틴인지 피부인지 맞혀 봐.",
+      "pt": "De olhos vendados, seu parceiro toca o dorso, a palma e o pulso da sua mão com um dedo luva. Nomeie cada sensação e adivinhe se era cetim ou pele.",
+      "zh_tw": "蒙上眼睛，讓對方用戴手套的手指依次碰你的手背、手心、手腕，每碰一處說一個形容詞，再猜那是緞面還是皮膚。"
+    }
+  },
+  {
+    "id": "pq_satin_glove_08",
+    "propKey": "satin_glove",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "physical_light",
+      "playful"
+    ],
+    "texts": {
+      "zh": "戴着缎面手套，捏一块水果送到对方唇边，请他用嘴唇接住；如果他笑着偏开，你就用指尖点在锁骨上逗他。",
+      "en": "Wearing the satin glove, hold fruit to your partner's lips and ask them to take it with their mouth. If they turn away laughing, tease them with a cool fingertip on the collarbone.",
+      "es": "Con el guante de satén, acerca fruta a los labios de tu pareja para que la tome con la boca. Si se aparta riendo, burla su clavícula con la yema fría.",
+      "fr": "Avec le gant de satin, approchez un fruit des lèvres de votre partenaire pour qu'il le prenne avec la bouche. S'il se détourne en riant, effleurez sa clavicule d'un doigt frais pour le taquiner.",
+      "ja": "サテンの手袋をはめて、果物を相手の唇に差し出して、口で受け取ってもらって。笑ってそっぽを向いたら、冷たい指先で鎖骨をちょんと突いてからかって。",
+      "ko": "새틴 장갑을 끼고 과일을 상대 입술에 내밀어 입으로 받아 먹게 해 줘. 웃으며 고개를 돌리면, 서늘한 손끝으로 쇄골을 톡 건드려 놀려 줘.",
+      "pt": "Com a luva de cetim, leve fruta até os lábios do seu parceiro para ele pegar com a boca. Se ele virar o rosto rindo, brinque tocando a clavícula com o dedo frio.",
+      "zh_tw": "戴著緞面手套，捏一塊水果送到對方唇邊，請他用嘴唇接住；如果他笑著偏開，你就用指尖點在鎖骨上逗他。"
+    }
+  },
+  {
+    "id": "pq_satin_glove_09",
+    "propKey": "satin_glove",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "用戴手套的手，从对方手腕一路轻刷到手肘，再换成没戴手套的手重复一次；让他闭眼说哪一遍更让他心动。",
+      "en": "With the gloved hand, stroke lightly from your partner's wrist to their elbow, then repeat with the bare hand. Eyes closed, ask which of the two touches stirred them more.",
+      "es": "Con la mano enguantada, recorre suavemente desde la muñeca hasta el codo de tu pareja y repite con la mano desnuda. Con los ojos cerrados, pregúntale cuál de las dos caricias lo conmovió más.",
+      "fr": "De la main gantée, effleurez le poignet de votre partenaire jusqu'au coude, puis recommencez avec la main nue. Yeux fermés, demandez-lui laquelle des deux caresses l'a le plus ému.",
+      "ja": "手袋の手で相手の手首からひじへ軽くなぞって、素手でもう一度繰り返して。目を閉じて、どちらがより胸に響いたか聞いて。",
+      "ko": "장갑 낀 손으로 상대 손목에서 팔꿈치까지 가볍게 쓸고, 맨손으로 한 번 더 해 줘. 눈 감고 어느 쪽이 더 마음에 닿았는지 물어 봐.",
+      "pt": "Com a mão luva, passe leve do pulso ao cotovelo do seu parceiro e repita com a mão descoberta. De olhos fechados, pergunte qual dos dois toques mais comoveu.",
+      "zh_tw": "用戴手套的手，從對方手腕一路輕刷到手肘，再換成沒戴手套的手重複一次；讓他閉眼說哪一遍更讓他心動。"
+    }
+  },
+  {
+    "id": "pq_satin_glove_10",
+    "propKey": "satin_glove",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": [
+      "indoor",
+      "eye_contact",
+      "playful"
+    ],
+    "texts": {
+      "zh": "戴好缎面手套，面对面模仿对方手势：他抬手你也抬手，他转圈你也转圈；谁先笑，下一只手套戴哪只手由对方定。",
+      "en": "Satin gloves on, face each other and mirror every gesture: they raise a hand, you raise yours; they turn, you turn. Whoever laughs first lets the other choose which hand gets the next glove.",
+      "es": "Con los guantes de satén, mírense y copien cada gesto: si levanta la mano, levanta la tuya; si gira, giras. Quien se ría primero deja que el otro elija la siguiente mano.",
+      "fr": "Gants de satin, regardez-vous et imitez chaque geste : il lève la main, vous levez la vôtre ; il tourne, vous tournez. Celui qui rit en premier laisse l'autre choisir la main suivante.",
+      "ja": "サテンの手袋をはめて、向かい合って相手の仕草をまねして。手を上げたら上げ、回したら回す。先に笑った人は、次の手袋をどちらの手にはめるか相手に決めてもらって。",
+      "ko": "새틴 장갑을 끼고 마주 앉아 상대의 동작을 따라 해. 손을 들면 너도 들고, 돌리면 너도 돌아. 먼저 웃는 사람은 다음 장갑을 어느 손에 끼울지 상대가 정하게 해 줘.",
+      "pt": "Com as luvas de cetim, olhem-se e espelhem cada gesto: ele levanta a mão, você levanta a sua; ele gira, você gira. Quem rir primeiro deixa o outro escolher qual mão veste a próxima luva.",
+      "zh_tw": "戴好緞面手套，面對面模仿對方手勢：他抬手你也抬手，他轉圈你也轉圈；誰先笑，下一隻手套戴哪隻手由對方定。"
+    }
+  },
+  {
+    "id": "pq_satin_glove_11",
+    "propKey": "satin_glove",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "戴上缎面手套，从对方下巴沿着颈侧向上轻抚，指尖每停一下就贴近耳边呼吸，看哪一下最让他屏住呼吸。",
+      "en": "With the satin glove on, stroke slowly up your partner's neck from the chin, pausing at each spot to breathe near their ear — watch for the pause that makes them hold their breath.",
+      "es": "Con el guante puesto, acaricia despacio el cuello de tu pareja desde la barbilla, deteniéndote en cada punto para respirar junto a su oído; mira qué pausa le quita el aliento.",
+      "fr": "Avec le gant de satin, remontez lentement le cou de votre partenaire depuis le menton, marquant une pause pour respirer près de son oreille — voyez quel arrêt lui coupe le souffle.",
+      "ja": "サテンの手袋をはめて、相手の顎から首筋へゆっくりなで上げて、指を止めるたびに耳元で息をかけて。どこで息をのむか見ていて。",
+      "ko": "새틴 장갑을 끼고 상대의 턱에서 목선을 따라 천천히 쓸어 올리며, 멈출 때마다 귓가에 숨을 불어 줘. 어디서 숨을 멈추는지 지켜봐.",
+      "pt": "Com a luva de cetim, acaricie devagar o pescoço do seu parceiro do queixo para cima, parando em cada ponto para respirar perto do ouvido — veja qual pausa prende a respiração dele.",
+      "zh_tw": "戴上緞面手套，從對方下巴沿著頸側向上輕撫，指尖每停一下就貼近耳邊呼吸，看哪一下最讓他屏住呼吸。"
+    }
+  },
+  {
+    "id": "pq_satin_glove_12",
+    "propKey": "satin_glove",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "把缎面手套的指尖贴在唇上，请对方吻一下手套，再翻过手吻他的掌心；隔着一层缎面，让两个吻叠在一起。",
+      "en": "Press the satin glove's fingertip to your lips and have your partner kiss the glove, then turn your hand to kiss their palm — two kisses layered through one thin layer of satin.",
+      "es": "Apoya la yema del guante en tus labios y deja que tu pareja lo bese; luego voltea la mano y besa su palma: dos besos superpuestos a través de una capa de satén.",
+      "fr": "Posez le bout du gant de satin sur vos lèvres et faites-lui embrasser le gant, puis retournez la main pour embrasser sa paume — deux baisers superposés à travers une fine couche de satin.",
+      "ja": "サテンの手袋の指先を唇に当てて、相手に手袋にキスをしてもらって、それから手を返して相手の手のひらにキスをして。一枚のサテン越しに、二つのキスを重ねて。",
+      "ko": "새틴 장갑 끝을 입술에 대고 상대가 장갑에 입맞추게 해 줘. 그리고 손을 뒤집어 상대 손바닥에 키스를 해 줘. 한 겹의 새틴 너머로 두 키스를 포개 줘.",
+      "pt": "Encoste a ponta da luva de cetim nos lábios e deixe seu parceiro beijar a luva; depois vire a mão e beije a palma dele — dois beijos sobrepostos através de uma camada de cetim.",
+      "zh_tw": "把緞面手套的指尖貼在唇上，請對方吻一下手套，再翻過手吻他的掌心；隔著一層緞面，讓兩個吻疊在一起。"
+    }
+  },
+  {
+    "id": "pq_satin_glove_13",
+    "propKey": "satin_glove",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "eye_contact",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "用戴着手套的双手轻轻捧住对方的脸，让缎面贴着他的颊；看着他的眼睛数五秒，再把手慢慢滑到耳后。",
+      "en": "Cup your partner's face gently in both gloved hands, letting the satin rest against their cheeks. Hold their gaze for five slow seconds, then slide your hands back behind their ears.",
+      "es": "Toma el rostro de tu pareja con ambas manos enguantadas y deja que el satén descanse en sus mejillas. Míralo a los ojos cinco segundos y luego desliza las manos tras sus orejas.",
+      "fr": "Prenez le visage de votre partenaire dans vos deux mains gantées, le satin contre ses joues. Regardez-le dans les yeux pendant cinq secondes, puis glissez vos mains derrière ses oreilles.",
+      "ja": "手袋をはめた両手で相手の顔をそっと包み、サテンを頬に寄せて。目を見て五秒数えて、それから手をゆっくり耳の後ろへ滑らせて。",
+      "ko": "장갑 낀 두 손으로 상대 얼굴을 살짝 감싸 새틴을 볼에 대 줘. 눈을 맞추고 다섯 초를 세어 준 다음, 손을 천천히 귀 뒤로 미끄러뜨려 줘.",
+      "pt": "Segure o rosto do seu parceiro com as duas mãos luva, o cetim encostado nas bochechas. Olhe nos olhos dele por cinco segundos e depois deslize as mãos para trás das orelhas.",
+      "zh_tw": "用戴著手套的雙手輕輕捧住對方的臉，讓緞面貼著他的頰；看著他的眼睛數五秒，再把手慢慢滑到耳後。"
+    }
+  },
+  {
+    "id": "pq_satin_glove_14",
+    "propKey": "satin_glove",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "戴手套的手指插进对方发间，慢慢按摩头皮，另一只手贴着他的后颈；贴在他耳边讲一件今天最温柔的小事。",
+      "en": "Slide a gloved hand into your partner's hair and slowly massage their scalp while your other hand rests on the nape of their neck. Whisper the gentlest thing that happened today into their ear.",
+      "es": "Introduce una mano enguantada en el cabello de tu pareja y masajea despacio el cuero cabelludo mientras la otra descansa en su nuca. Susurra al oído lo más tierno que pasó hoy.",
+      "fr": "Glissez une main gantée dans les cheveux de votre partenaire et massez doucement le cuir chevelu, l'autre main posée sur sa nuque. Chuchotez à son oreille la chose la plus douce de la journée.",
+      "ja": "手袋の指を相手の髪の間に滑らせて、頭皮をゆっくりマッサージして。もう片方の手は首の後ろに。今日いちばん優しかった出来事を耳元でささやいて。",
+      "ko": "장갑 낀 손가락을 상대 머리카락 사이에 넣어 두피를 천천히 마사지하고, 다른 손은 목 뒤에 대 줘. 오늘 가장 다정했던 일을 귓가에 속삭여 줘.",
+      "pt": "Deslize um dedo luva entre os cabelos do seu parceiro e massageie o couro cabeludo devagar, com a outra mão na nuca. Sussurre no ouvido a coisa mais carinhosa que aconteceu hoje.",
+      "zh_tw": "戴手套的手指插進對方髮間，慢慢按摩頭皮，另一隻手貼著他的後頸；貼在他耳邊講一件今天最溫柔的小事。"
+    }
+  },
+  {
+    "id": "pq_satin_glove_15",
+    "propKey": "satin_glove",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": [
+      "indoor",
+      "eye_contact",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "让对方闭眼，你当着他的面把缎面手套一只只慢慢褪下，每褪一指就停一下；褪完后把光裸的手覆在他手背上。",
+      "en": "Have your partner close their eyes as you slowly peel the satin gloves off, one finger at a time, pausing at each. When both are off, lay your bare hand over the back of theirs.",
+      "es": "Pide a tu pareja que cierre los ojos mientras te quitas despacio los guantes de satén, dedo por dedo, haciendo una pausa en cada uno. Al terminar, pon tu mano desnuda sobre la suya.",
+      "fr": "Demandez à votre partenaire de fermer les yeux pendant que vous retirez lentement les gants de satin, doigt par doigt, en marquant une pause à chaque fois. Puis posez votre main nue sur la sienne.",
+      "ja": "相手に目を閉じてもらって、サテンの手袋を指一本ずつゆっくり脱いでいく。一本ごとにちょっと止まって。脱ぎ終えたら、素手を相手の手の甲に重ねて。",
+      "ko": "상대가 눈 감은 사이 새틴 장갑을 손가락 하나씩 천천히 벗기며 멈춤을 줘. 다 벗으면 맨손을 상대 손등에 포개어 줘.",
+      "pt": "Peça ao seu parceiro para fechar os olhos enquanto você tira devagar as luvas de cetim, dedo por dedo, pausando em cada um. Depois, coloque sua mão descoberta sobre a dele.",
+      "zh_tw": "讓對方閉眼，你當著他的面把緞面手套一隻隻慢慢褪下，每褪一指就停一下；褪完後把光裸的手覆在他手背上。"
+    }
+  },
+  {
+    "id": "pq_satin_glove_16",
+    "propKey": "satin_glove",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "两人都戴好缎面手套，十指交扣着慢慢跳一支舞；手掌隔着缎面相贴，让每一次收紧都像在确认对方还在身边。",
+      "en": "Both of you put on the satin gloves and dance slowly with fingers intertwined. Palms meet through the satin, and every gentle squeeze says you're still here beside me.",
+      "es": "Pónganse ambos los guantes de satén y bailen despacio con los dedos entrelazados. Las palmas se tocan a través del satén y cada leve apretón dice: sigues aquí, a mi lado.",
+      "fr": "Enfilez tous deux les gants de satin et dansez lentement, les doigts enlacés. Les paumes se rejoignent à travers le satin, et chaque léger serrement dit : tu es toujours là, près de moi.",
+      "ja": "二人ともサテンの手袋をはめて、指を絡み合わせてゆっくり踊って。サテン越しに手のひらが寄り合い、握るたびに「まだそばにいる」と伝わるよ。",
+      "ko": "둘 다 새틴 장갑을 끼고 손가락을 깍지 끼고 천천히 춤을 춰. 새틴 너머로 손바닥이 맞닿고, 쥘 때마다 '아직 곁에 있어'라고 전해져.",
+      "pt": "Os dois coloquem as luvas de cetim e dancem devagar com os dedos entrelaçados. As palmas se encontram através do cetim, e cada aperto leve diz: você ainda está aqui, ao meu lado.",
+      "zh_tw": "兩人都戴好緞面手套，十指交扣著慢慢跳一支舞；手掌隔著緞面相貼，讓每一次收緊都像在確認對方還在身邊。"
+    }
+  },
+  {
+    "id": "pq_satin_glove_17",
+    "propKey": "satin_glove",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "用戴手套的指尖，从对方下唇慢慢描到唇角，再轻轻按住；俯身隔着缎面落下一个吻，问他还想不想要第二次。",
+      "en": "With a satin-gloved fingertip, trace from your partner's lower lip to the corner of their mouth and hold it there. Lean in for a kiss through the satin, then ask if they want a second.",
+      "es": "Con la yema enguantada, recorre despacio del labio inferior de tu pareja a la comisura y quédala ahí. Inclínate a besar a través del satén y pregúntale si quiere otro.",
+      "fr": "D'un doigt ganté, suivez lentement la lèvre inférieure de votre partenaire jusqu'au coin de sa bouche et maintenez-le là. Penchez-vous pour un baiser à travers le satin, puis demandez s'il en veut un autre.",
+      "ja": "手袋の指先で、相手の下唇から口元へゆっくりなぞって、そっと押さえて。サテン越しに身を寄せてキスをして、もう一度欲しいか聞いて。",
+      "ko": "장갑 낀 손끝으로 상대 아래입술에서 입가까지 천천히 그려 손을 멈춰 줘. 새틴 너머로 몸을 숙여 입맞추고, 한 번 더 원하는지 물어 봐.",
+      "pt": "Com a ponta luva, trace devagar do lábio inferior do seu parceiro até o canto da boca e segure ali. Incline-se para um beijo através do cetim e pergunte se ele quer outro.",
+      "zh_tw": "用戴手套的指尖，從對方下唇慢慢描到唇角，再輕輕按住；俯身隔著緞面落下一吻，問他還想不想要第二次。"
+    }
+  },
+  {
+    "id": "pq_satin_glove_18",
+    "propKey": "satin_glove",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "blindfold",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "蒙上眼睛，让对方用戴手套的指尖在手心、唇边、颈侧各画一道；猜哪道是“再来一次”，猜中就把手套拉到他手上。",
+      "en": "Blindfolded, your partner trails a gloved fingertip across your palm, lips, and the side of your neck — one mark each. Guess which mark means 'again'; if you're right, pull the glove onto their hand.",
+      "es": "Con los ojos vendados, tu pareja traza con un dedo enguantado tu palma, tus labios y el costado del cuello: una marca en cada sitio. Adivina cuál significa «otra vez»; si aciertas, ponle el guante.",
+      "fr": "Yeux bandés, votre partenaire trace d'un doigt ganté votre paume, vos lèvres et votre cou — une marque à chaque endroit. Devinez laquelle veut dire « encore » ; enfilez-lui le gant.",
+      "ja": "目隠しをして、相手が手袋の指先で手のひら、唇、首筋に一本ずつ線を描いてくる。どれが「もう一度」の合図か当てて。当たったら手袋を相手の手にすっぽりはめて。",
+      "ko": "안대를 하고 상대가 장갑 낀 손끝으로 손바닥, 입술, 목 옆에 각각 선을 하나씩 그어 줘. 어느 게 '한 번 더'라는 뜻인지 맞혀. 맞추면 장갑을 상대 손에 씌워 줘.",
+      "pt": "De olhos vendados, seu parceiro traça com um dedo luva sua palma, lábios e pescoço — uma marca em cada lugar. Adivinhe qual significa 'de novo'; coloque a luva na mão dele.",
+      "zh_tw": "蒙上眼睛，讓對方用戴手套的指尖在手心、唇邊、頸側各畫一道；猜哪道是「再來一次」，猜中就把手套拉到他手上。"
+    }
+  },
+  {
+    "id": "pq_satin_glove_19",
+    "propKey": "satin_glove",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "戴着手套的手沿着对方的手臂缓缓向上，到肩膀时停下，换成嘴唇接续这段路；缎面和吻在同一条线上相遇。",
+      "en": "Let the gloved hand travel slowly up your partner's arm, stopping at the shoulder, where your lips take over the same path — satin and kiss meeting along one line.",
+      "es": "Deja que la mano enguantada suba despacio por el brazo de tu pareja y se detenga en el hombro; allí tus labios continúan el mismo camino: satén y beso se encuentran en una línea.",
+      "fr": "Laissez la main gantée remonter lentement le long du bras de votre partenaire et s'arrêter à l'épaule : vos lèvres poursuivent le même chemin — satin et baiser se rencontrent sur une ligne.",
+      "ja": "手袋の手を相手の腕から肩へゆっくり登らせて、肩で止めたら今度は唇が同じ道をたどって。サテンとキスが一本の線で出会うよ。",
+      "ko": "장갑 낀 손을 상대 팔을 따라 어깨까지 천천히 올려 멈추고, 그다음 입술이 같은 길을 이어가게 해 줘. 새틴과 키스가 하나의 선 위에서 만나.",
+      "pt": "Deixe a mão luva subir devagar pelo braço do seu parceiro e parar no ombro; ali seus lábios continuam o mesmo caminho — cetim e beijo se encontram numa linha.",
+      "zh_tw": "戴著手套的手沿著對方的手臂緩緩向上，到肩膀時停下，換成嘴唇接續這段路；緞面和吻在同一條線上相遇。"
+    }
+  },
+  {
+    "id": "pq_satin_glove_20",
+    "propKey": "satin_glove",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": [
+      "indoor",
+      "eye_contact",
+      "physical_light"
+    ],
+    "texts": {
+      "zh": "把缎面手套放在两人交握的手上，约定每次争执后都用它先碰一碰对方；看着他的眼睛，把手套留在他掌心。",
+      "en": "Lay the satin glove over your joined hands and promise that after every disagreement, it will be the first thing to reach for the other. Look into their eyes and leave it in their palm.",
+      "es": "Pon el guante de satén sobre sus manos entrelazadas y promete que, tras cada desacuerdo, será lo primero que busque al otro. Míralo a los ojos y deja el guante en su palma.",
+      "fr": "Posez le gant de satin sur vos mains jointes et promettez qu'après chaque désaccord, ce sera la première chose à tendre vers l'autre. Regardez-le dans les yeux et laissez le gant dans sa paume.",
+      "ja": "重ねた二人の手の上にサテンの手袋を置いて、言い争いのあとはいつもこれで先に相手に触れると約束して。目を見て、手袋を相手の手のひらに残して。",
+      "ko": "겹친 두 손 위에 새틴 장갑을 놓고, 다툰 뒤엔 늘 이것으로 먼저 상대를 건드리겠다고 약속해. 눈을 보며 장갑을 상대 손바닥에 남겨 줘.",
+      "pt": "Coloque a luva de cetim sobre as mãos de vocês e prometa que, após cada desacordo, ela será a primeira a alcançar o outro. Olhe nos olhos dele e deixe a luva na palma dele.",
+      "zh_tw": "把緞面手套放在兩人交握的手上，約定每次爭執後都用它先碰一碰對方；看著他的眼睛，把手套留在他掌心。"
+    }
+  }
+]

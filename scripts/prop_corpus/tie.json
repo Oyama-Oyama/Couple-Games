@@ -1,0 +1,342 @@
+[
+  {
+    "id": "pq_tie_01",
+    "propKey": "tie",
+    "tier": 1,
+    "durationSec": 30,
+    "tags": ["indoor", "eye_contact"],
+    "texts": {
+      "zh": "把领带松松绕在我手腕上，抬头看进我眼里，说说你此刻是紧张还是期待。",
+      "en": "Loop the tie loosely around my wrist and look up into my eyes. Tell me—are you nervous or excited right now?",
+      "es": "Enrolla la corbata sin apretar en mi muñeca y mírame a los ojos. Dime: ¿estás nervioso o emocionado ahora mismo?",
+      "fr": "Enroule la cravate sans serrer autour de mon poignet et regarde-moi dans les yeux. Dis-moi : es-tu nerveux ou impatient en ce moment ?",
+      "ja": "ネクタイをゆるく手首に巻いて、目を見上げて。今、緊張してる？それとも楽しみ？",
+      "ko": "넥타이를 헐렁하게 손목에 감고 내 눈을 올려다봐. 지금 긴장됐어? 아니면 기대돼?",
+      "pt": "Enrole a gravata frouxa no meu pulso e olhe nos meus olhos. Me diga: você está nervoso ou ansioso agora?",
+      "zh_tw": "把領帶鬆鬆繞在我手腕上，抬頭看進我眼裡，說說你此刻是緊張還是期待。"
+    }
+  },
+  {
+    "id": "pq_tie_02",
+    "propKey": "tie",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "捏着领带的一端轻轻扫过我手背，一边描述它的触感，一边讲你第一次注意领带是谁戴的。",
+      "en": "Brush the end of the tie lightly across my hand and describe how it feels, then tell me whose tie you first noticed.",
+      "es": "Pasa la punta de la corbata suavemente por mi mano y describe cómo se siente, luego dime de quién viste una corbata por primera vez.",
+      "fr": "Fais glisser le bout de la cravate sur ma main et décris sa sensation, puis dis-moi de qui tu as remarqué une cravate pour la première fois.",
+      "ja": "ネクタイの端を手の甲にそっと滑らせて触り心地を説明して。それから、初めて誰のネクタイに気づいたか話して。",
+      "ko": "넥타이 끝을 손등에 살짝 스치게 하고 느낌을 설명해줘. 그리고 처음 누구의 넥타이를 봤는지 말해줘.",
+      "pt": "Passe a ponta da gravata levemente pela minha mão e descreva como parece, depois me conte de quem você notou uma gravata pela primeira vez.",
+      "zh_tw": "捏著領帶的一端輕輕掃過我手背，一邊描述它的觸感，一邊講你第一次注意領帶是誰戴的。"
+    }
+  },
+  {
+    "id": "pq_tie_03",
+    "propKey": "tie",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": ["indoor", "playful"],
+    "texts": {
+      "zh": "把领带搭在我肩上，后退半步端详我，猜我现在的心情，猜错了要帮我把领带重新系好。",
+      "en": "Drape the tie over my shoulder, step back half a step, and guess my mood. If you're wrong, tie it neatly for me again.",
+      "es": "Pon la corbata sobre mi hombro, da medio paso atrás y adivina mi ánimo. Si fallas, átala de nuevo con cuidado.",
+      "fr": "Pose la cravate sur mon épaule, recule d'un demi-pas et devine mon humeur. Si tu te trompes, refais le nœud pour moi.",
+      "ja": "ネクタイを肩に掛けて、半歩下がって見つめて、今の気分を当てて。外したら結び直して。",
+      "ko": "넥타이를 어깨에 걸고 반 걸음 뒤로 물러나 봐. 내 기분을 맞혀봐. 틀리면 다시 매줘.",
+      "pt": "Coloque a gravata sobre meu ombro, dê meio passo atrás e adivinhe meu humor. Se errar, amarre de novo com cuidado.",
+      "zh_tw": "把領帶搭在我肩上，後退半步端詳我，猜我現在的心情，猜錯了要幫我把領帶重新繫好。"
+    }
+  },
+  {
+    "id": "pq_tie_04",
+    "propKey": "tie",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": ["indoor", "playful"],
+    "texts": {
+      "zh": "把领带绕在自己颈间，让我替你轻轻拉平，我们像照镜子一样对着笑，看谁先出声。",
+      "en": "Loop the tie around your own neck and let me smooth it flat for you. We'll smile at each other like a mirror—first to speak loses.",
+      "es": "Enrolla la corbata en tu cuello y déjame alisarla por ti. Sonreiremos como un espejo: quien habla primero pierde.",
+      "fr": "Enroule la cravate autour de ton cou et laisse-moi l'aplatir pour toi. Nous sourirons comme un miroir—premier qui parle perd.",
+      "ja": "ネクタイを自分の首に巻いて、私に整えてもらって。鏡みたいに笑い合って、先に声を出した方が負け。",
+      "ko": "넥타이를 목에 감고 내가 정리해줄게. 거울처럼 마주 웃어봐. 먼저 소리 내는 사람이 지는 거야.",
+      "pt": "Enrole a gravata no seu pescoço e deixe que eu a alise para você. Vamos sorrir como um espelho—quem falar primeiro perde.",
+      "zh_tw": "把領帶繞在自己頸間，讓我替你輕輕拉平，我們像照鏡子一樣對著笑，看誰先出聲。"
+    }
+  },
+  {
+    "id": "pq_tie_05",
+    "propKey": "tie",
+    "tier": 1,
+    "durationSec": 45,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "让领带尾端从指间滑过，讲讲你记得的第一条领带，是谁、什么场合，慢慢说。",
+      "en": "Let the tail of the tie slip through your fingers and tell me about the first tie you remember—who wore it and where.",
+      "es": "Deja que la punta de la corbata resbale entre tus dedos y cuéntame la primera corbata que recuerdas: quién la llevaba y dónde.",
+      "fr": "Laisse le bout de la cravate glisser entre tes doigts et raconte-moi la première cravate dont tu te souviens—qui la portait et où.",
+      "ja": "ネクタイの端を指の間から滑らせて、覚えている最初のネクタイの話をして。誰がどこで付けてた？",
+      "ko": "넥타이 끝을 손가락 사이로 미끄러뜨리며, 기억나는 첫 넥타이 이야기를 해줘. 누가 어디서 매고 있었어?",
+      "pt": "Deixe a ponta da gravata escorregar entre os dedos e me conte a primeira gravata que você lembra—quem usava e onde.",
+      "zh_tw": "讓領帶尾端從指間滑過，講講你記得的第一條領帶，是誰、什麼場合，慢慢說。"
+    }
+  },
+  {
+    "id": "pq_tie_06",
+    "propKey": "tie",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "用领带尖在你掌心轻轻点三下，你猜第三下落在哪个指根，猜中换你来点我。",
+      "en": "Tap your palm three times with the tip of the tie and guess which finger's base the third lands on. If right, you tap me.",
+      "es": "Toca tu palma tres veces con la punta de la corbata y adivina en qué base de dedo cae la tercera. Si aciertas, tú me tocas.",
+      "fr": "Tapote ta paume trois fois avec la pointe de la cravate et devine sur quelle base de doigt tombe la troisième. Si tu as raison, fais-le-moi.",
+      "ja": "ネクタイの先で手のひらを三回つまんで、三回目がどの指の付け根に当たったか当てて。当たったら今度は私に。",
+      "ko": "넥타이 끝으로 손바닥을 세 번 톡톡 두드려. 세 번째가 어느 손가락 뿌리에 닿았는지 맞혀봐. 맞으면 네가 해줘.",
+      "pt": "Toque sua palma três vezes com a ponta da gravata e adivinhe na base de qual dedo cai a terceira. Se acertar, faça em mim.",
+      "zh_tw": "用領帶尖在你掌心輕輕點三下，你猜第三下落在哪個指根，猜中換你來點我。"
+    }
+  },
+  {
+    "id": "pq_tie_07",
+    "propKey": "tie",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": ["indoor", "playful"],
+    "texts": {
+      "zh": "把领带轻轻圈在你手腕上，我牵着它慢慢带你靠近两步，你猜我什么时候停；喊停最接近者赢。",
+      "en": "I'll loop the tie gently around your wrist and lead you two slow steps closer. Guess when I'll stop—closest call wins.",
+      "es": "Enrollaré la corbata sin apretar en tu muñeca y te guiaré dos pasos lentos. Adivina cuándo paro; quien se acerque más gana.",
+      "fr": "J'enroulerai la cravate doucement autour de ton poignet et te guiderai deux pas lents. Devine quand je m'arrête—le plus proche gagne.",
+      "ja": "ネクタイをゆるく手首に巻いて、二歩ゆっくり近づくよ。止まる瞬間を当てて。一番近い人が勝ち。",
+      "ko": "넥타이를 헐렁하게 손목에 감고 두 걸음 천천히 이끌어줄게. 언제 멈추는지 맞혀봐. 제일 가까운 사람이 이겨.",
+      "pt": "Vou enrolar a gravata de leve no seu pulso e guiá-la dois passos lentos. Adivinhe quando paro—quem chegar mais perto ganha.",
+      "zh_tw": "把領帶輕輕圈在你手腕上，我牽著它慢慢帶你靠近兩步，你猜我什麼時候停；喊停最接近者贏。"
+    }
+  },
+  {
+    "id": "pq_tie_08",
+    "propKey": "tie",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "领带绕过你的手掌，我轻轻一收把你拉近一点，你猜我用了几成力，猜中换你来拉我。",
+      "en": "With the tie around your hand, I'll tug gently to draw you a little closer. Guess how hard I pulled—if right, you pull me.",
+      "es": "Con la corbata alrededor de tu mano, tiraré suavemente para acercarte un poco. Adivina con cuánta fuerza; si aciertas, tú me tiras.",
+      "fr": "Avec la cravate autour de ta main, je tirerai doucement pour te rapprocher. Devine ma force—si tu as raison, c'est toi qui tires.",
+      "ja": "ネクタイを手に巻いて、そっと引いて少し近づけるね。どれくらいの力か当てて。当たったら今度は私を引いて。",
+      "ko": "넥타이를 손에 감고 살짝 당겨 조금 가까이 할게. 얼마나 세게 당겼는지 맞혀봐. 맞으면 네가 나를 당겨줘.",
+      "pt": "Com a gravata em volta da sua mão, vou puxar de leve para aproximá-la. Adivinhe a força—se acertar, você me puxa.",
+      "zh_tw": "領帶繞過你的手掌，我輕輕一收把你拉近一點，你猜我用了幾成力，猜中換你來拉我。"
+    }
+  },
+  {
+    "id": "pq_tie_09",
+    "propKey": "tie",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "用领带末端从你额头扫到下巴，告诉我它像微风还是像发丝，形容得越具体越好。",
+      "en": "Sweep the tie's end from your forehead to your chin. Tell me whether it's like a breeze or a strand of hair—be as specific as you can.",
+      "es": "Pasa el extremo de la corbata de tu frente a tu barbilla. Dime si es como brisa o como un mechón de pelo; sé lo más específico posible.",
+      "fr": "Fais glisser le bout de la cravate de ton front à ton menton. Dis-moi si c'est comme une brise ou un cheveu—sois aussi précis que possible.",
+      "ja": "ネクタイの端を額から顎へなぞって。そよ風みたい？髪の毛みたい？できるだけ具体的に言って。",
+      "ko": "넥타이 끝을 이마에서 턱까지 스쳐줘. 산들바람 같은지 머리카락 같은지 말해줘. 최대한 구체적으로.",
+      "pt": "Passe a ponta da gravata da testa ao queixo. Me diga se parece com uma brisa ou com um fio de cabelo—seja o mais específico possível.",
+      "zh_tw": "用領帶末端從你額頭掃到下巴，告訴我它像微風還是像髮絲，形容得越具體越好。"
+    }
+  },
+  {
+    "id": "pq_tie_10",
+    "propKey": "tie",
+    "tier": 2,
+    "durationSec": 45,
+    "tags": ["indoor", "playful"],
+    "texts": {
+      "zh": "两人各抓领带一端轻轻拉扯，像拔河一样，谁先笑出声谁就输了，输的人要夸对方一句。",
+      "en": "Each grab an end of the tie and pull gently like a tug-of-war. First to laugh loses—and must compliment the other.",
+      "es": "Cada uno toma un extremo de la corbata y tira suavemente como en un juego de cuerda. Quien se ría primero pierde y debe elogiar al otro.",
+      "fr": "Saisissez chacun un bout de la cravate et tirez doucement comme à la corde. Premier qui rit perd et doit complimenter l'autre.",
+      "ja": "それぞれネクタイの端を持って、綱引きみたいにそっと引っ張るね。先に笑ったら負けで、褒め言葉を一言。",
+      "ko": "각자 넥타이 끝을 잡고 줄다리기처럼 살짝 당겨봐. 먼저 웃으면 지고, 상대를 칭찬해야 해.",
+      "pt": "Cada um pega uma ponta da gravata e puxa de leve como num cabo de guerra. Quem rir primeiro perde e deve elogiar o outro.",
+      "zh_tw": "兩人各抓領帶一端輕輕拉扯，像拔河一樣，誰先笑出聲誰就輸了，輸的人要誇對方一句。"
+    }
+  },
+  {
+    "id": "pq_tie_11",
+    "propKey": "tie",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "restraint_light", "bite_lick"],
+    "texts": {
+      "zh": "把领带松松圈在你手腕上，你随时可以抽开；我低头吻你的指尖，一下一下，慢慢来。",
+      "en": "I'll loop the tie loosely around your wrist—you can slip free anytime. Then I'll kiss your fingertips one by one, slowly.",
+      "es": "Enrollaré la corbata sin apretar en tu muñeca; puedes soltarte cuando quieras. Luego besaré tus dedos uno por uno, despacio.",
+      "fr": "J'enroulerai la cravate sans serrer autour de ton poignet—tu peux te libérer quand tu veux. Puis j'embrasserai tes doigts un à un, doucement.",
+      "ja": "ネクタイをゆるく手首に巻くけど、いつでも外せるよ。それから指先に一人ずつ、ゆっくりキスして。",
+      "ko": "넥타이를 헐렁하게 손목에 감지만 언제든 풀 수 있어. 그리고 손가락 끝에 하나씩 천천히 키스할게.",
+      "pt": "Vou enrolar a gravata frouxa no seu pulso—você pode se soltar quando quiser. Depois beijarei seus dedos um por um, devagar.",
+      "zh_tw": "把領帶鬆鬆圈在你手腕上，你隨時可以抽開；我低頭吻你的指尖，一下一下，慢慢來。"
+    }
+  },
+  {
+    "id": "pq_tie_12",
+    "propKey": "tie",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "restraint_light", "bite_lick"],
+    "texts": {
+      "zh": "用领带松松托住你的下巴，轻轻引你抬头，若你不喜欢随时点头示意我就放开，然后吻下来。",
+      "en": "I'll cradle your chin loosely with the tie and gently lift it—just nod if you'd rather I stop, and I'll let go before kissing you.",
+      "es": "Sostendré tu barbilla sin apretar con la corbata y la elevaré suavemente; si quieres que pare, asiente y suelto antes de besarte.",
+      "fr": "Je soutiendrai ton menton sans serrer avec la cravate et le soulèverai doucement—si tu préfères arrêter, hoche la tête et je lâche avant de t'embrasser.",
+      "ja": "ネクタイで顎をゆるく支えて、そっと上げるね。嫌だったらうなずいて、離してからキスするよ。",
+      "ko": "넥타이로 턱을 헐렁하게 받쳐 살짝 들어줄게. 그만하고 싶으면 고개를 끄덕이면 놓아줄게. 그다음 키스할게.",
+      "pt": "Vou segurar seu queixo frouxamente com a gravata e levantá-lo com cuidado—se quiser parar, acene e eu solto antes de beijar.",
+      "zh_tw": "用領帶鬆鬆托住你的下巴，輕輕引你抬頭，若不喜歡隨時點頭示意我就放開，然後吻下來。"
+    }
+  },
+  {
+    "id": "pq_tie_13",
+    "propKey": "tie",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "把领带绕过你颈间但不收紧，轻轻拉近让你靠进我怀里，你若想退开，轻轻一扯就好。",
+      "en": "I'll drape the tie around your neck without tightening it and draw you gently into my arms. If you want space, a small tug is enough.",
+      "es": "Pondré la corbata en tu cuello sin apretar y te atraeré suavemente a mis brazos. Si quieres espacio, un pequeño tirón basta.",
+      "fr": "Je poserai la cravate autour de ton cou sans la serrer et t'attirerai doucement dans mes bras. Si tu veux reculer, un petit geste suffit.",
+      "ja": "ネクタイを首に巻くけどきつくしないで、そっと抱き寄せるね。離れたかったら軽く引いて。",
+      "ko": "넥타이를 목에 감되 조이지 않고 살짝 안아줄게. 물러나고 싶으면 살짝 당기면 돼.",
+      "pt": "Vou passar a gravata no seu pescoço sem apertar e puxá-la de leve para meus braços. Se quiser recuar, um leve puxão basta.",
+      "zh_tw": "把領帶繞過你頸間但不收緊，輕輕拉近讓你靠進我懷裡，你若想退開，輕輕一扯就好。"
+    }
+  },
+  {
+    "id": "pq_tie_14",
+    "propKey": "tie",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "physical_light", "bite_lick"],
+    "texts": {
+      "zh": "让领带尾端沿着你小臂内侧滑下去，我跟着用唇追那道痕迹，猜我会在哪里停下。",
+      "en": "Let the tie's tail slide down the inside of your forearm, and I'll follow with my lips. Guess where I'll stop.",
+      "es": "Deja que la punta de la corbata baje por el interior de tu antebrazo y yo seguiré con mis labios. Adivina dónde me detengo.",
+      "fr": "Laisse le bout de la cravate glisser sur l'intérieur de ton avant-bras, et je suivrai avec mes lèvres. Devine où je m'arrêterai.",
+      "ja": "ネクタイの端を前腕の内側に滑らせて、唇で追いかけるね。どこで止まるか当てて。",
+      "ko": "넥타이 끝을 팔 안쪽으로 미끄러뜨리고 입술로 따라갈게. 어디서 멈출지 맞혀봐.",
+      "pt": "Deixe a ponta da gravata deslizar pelo interior do antebraço e eu sigo com os lábios. Adivinhe onde paro.",
+      "zh_tw": "讓領帶尾端沿著你小臂內側滑下去，我跟著用唇追那道痕跡，猜我會在哪裡停下。"
+    }
+  },
+  {
+    "id": "pq_tie_15",
+    "propKey": "tie",
+    "tier": 3,
+    "durationSec": 60,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "先用手掌牵引你靠近，再用领带牵引一次，告诉我哪种方式更让你安心，理由要具体。",
+      "en": "First guide you closer with my palm, then with the tie. Tell me which way feels safer to you, and why—be specific.",
+      "es": "Primero guíate con la palma y luego con la corbata. Dime cuál te da más confianza y por qué, con un detalle.",
+      "fr": "Guide d'abord ta main vers moi, puis avec la cravate. Dis-moi lequel te rassure le plus, et pourquoi—avec un détail précis.",
+      "ja": "まず手のひらで、次にネクタイで近づけてみるね。どっちが安心できる？理由を具体的に。",
+      "ko": "먼저 손바닥으로, 그다음 넥타이로 가까이 이끌어볼게. 어느 쪽이 더 편안한지 구체적으로 말해줘.",
+      "pt": "Primeiro guio você com a palma, depois com a gravata. Me diga qual parece mais seguro, e por quê—com um detalhe.",
+      "zh_tw": "先用手掌牽引你靠近，再用領帶牽引一次，告訴我哪種方式更讓你安心，理由要具體。"
+    }
+  },
+  {
+    "id": "pq_tie_16",
+    "propKey": "tie",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "restraint_light", "bite_lick"],
+    "texts": {
+      "zh": "用领带把你的两只手轻轻并在一起，松得随时能抽开，然后低头给你一个温柔的吻。",
+      "en": "I'll use the tie to bring your hands gently together—loose enough to slip free anytime—then lean down for a tender kiss.",
+      "es": "Usaré la corbata para juntar tus manos sin apretar, lo bastante suelta para soltarte cuando quieras, y luego te daré un beso tierno.",
+      "fr": "Je réunirai tes mains doucement avec la cravate—assez lâche pour te libérer à tout moment—puis je me pencherai pour un baiser tendre.",
+      "ja": "ネクタイで手をそっと合わせるけど、いつでも外せる緩さ。それから優しいキスをひとつ。",
+      "ko": "넥타이로 손을 살짝 모아줄게. 언제든 풀 수 있을 만큼 헐렁하게. 그리고 다정한 키스를 해줄게.",
+      "pt": "Vou juntar suas mãos de leve com a gravata—frouxa o bastante para você se soltar quando quiser—e depois dar um beijo terno.",
+      "zh_tw": "用領帶把你的兩隻手輕輕並在一起，鬆得隨時能抽開，然後低頭給你一個溫柔的吻。"
+    }
+  },
+  {
+    "id": "pq_tie_17",
+    "propKey": "tie",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "restraint_light", "bite_lick"],
+    "texts": {
+      "zh": "领带在你腰间松松绕一圈，我轻轻一收带你贴过来，你点头我就停，然后在你唇上停住。",
+      "en": "I'll loop the tie loosely at your waist and tug gently to bring you close—stop at your nod—then linger on your lips.",
+      "es": "Enrollaré la corbata sin apretar en tu cintura y tiraré suavemente para acercarte; si asientes, paro, y luego me quedo en tus labios.",
+      "fr": "J'enroulerai la cravate sans serrer à ta taille et tirerai doucement pour t'attirer—je m'arrête à ton signe—puis je m'attarde sur tes lèvres.",
+      "ja": "ネクタイを腰にゆるく巻いて、そっと引いて近づけるね。うなずいたら止めて、唇に留まるよ。",
+      "ko": "넥타이를 허리에 헐렁하게 감고 살짝 당겨 가까이 할게. 고개 끄덕이면 멈추고, 입술에 머물게.",
+      "pt": "Vou enrolar a gravata frouxa na sua cintura e puxar de leve para aproximar—paro se você acenar—e depois fico nos seus lábios.",
+      "zh_tw": "領帶在你腰間鬆鬆繞一圈，我輕輕一收帶你貼過來，你點頭我就停，然後在你唇上停住。"
+    }
+  },
+  {
+    "id": "pq_tie_18",
+    "propKey": "tie",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "physical_light"],
+    "texts": {
+      "zh": "把领带搭在你肩上，从背后轻轻环住你，下巴抵着你的发顶，在你耳边说一句只有我们懂的话。",
+      "en": "I'll lay the tie over your shoulders and wrap my arms around you from behind, chin resting on your hair, whispering something only we understand.",
+      "es": "Pondré la corbata sobre tus hombros y te abrazaré por detrás, la barbilla en tu pelo, susurrando algo que solo nosotros entendemos.",
+      "fr": "Je poserai la cravate sur tes épaules et t'enlacerai par derrière, le menton dans tes cheveux, en murmurant quelque chose que nous seuls comprenons.",
+      "ja": "ネクタイを肩に掛けて、後ろから抱きしめ、あごを髪にのせて、二人だけわかる言葉をささやく。",
+      "ko": "넥타이를 어깨에 걸고 뒤에서 안아줄게. 턱을 머리에 대고 우리만 아는 말을 속삭일게.",
+      "pt": "Vou colocar a gravata sobre seus ombros e abraçá-la por trás, o queixo no seu cabelo, sussurrando algo que só nós entendemos.",
+      "zh_tw": "把領帶搭在你肩上，從背後輕輕環住你，下巴抵著你的髮頂，在你耳邊說一句只有我們懂的話。"
+    }
+  },
+  {
+    "id": "pq_tie_19",
+    "propKey": "tie",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "physical_light", "bite_lick"],
+    "texts": {
+      "zh": "用领带从你手腕一路描到肩头，我沿路落下吻，最后在你肩窝停住，看你是否想我继续。",
+      "en": "Trace the tie from your wrist up to your shoulder, dropping kisses along the way, then pause at the hollow of your shoulder to see if you want more.",
+      "es": "Recorre con la corbata desde tu muñeca hasta el hombro, dejando besos en el camino, y detente en la curva del hombro para ver si quieres más.",
+      "fr": "Fais glisser la cravate de ton poignet à ton épaule en semant des baisers, puis arrête-toi au creux de l'épaule pour voir si tu en veux plus.",
+      "ja": "ネクタイを手首から肩へと滑らせながらキスを落として、肩のくぼみで止まって、続けてほしいか見て。",
+      "ko": "넥타이를 손목에서 어깨까지 쓸어올리며 키스를 해줘. 어깨 움푹한 곳에서 멈추고 계속 원하는지 봐줘.",
+      "pt": "Passe a gravata do pulso ao ombro deixando beijos pelo caminho, depois pare no vale do ombro para ver se você quer mais.",
+      "zh_tw": "用領帶從你手腕一路描到肩頭，我沿路落下吻，最後在你肩窩停住，看你是否想我繼續。"
+    }
+  },
+  {
+    "id": "pq_tie_20",
+    "propKey": "tie",
+    "tier": 4,
+    "durationSec": 90,
+    "tags": ["indoor", "restraint_light", "bite_lick"],
+    "texts": {
+      "zh": "最后把领带从我手上一根根抽开，你的手重新自由了；我用双手捧住你的脸，给你一个长长的吻。",
+      "en": "Finally, slip the tie free from my hands so yours are loose again. I'll cup your face in both hands and give you a long kiss.",
+      "es": "Al final, retira la corbata de mis manos para que las tuyas queden libres. Tomaré tu rostro con ambas manos y te daré un beso largo.",
+      "fr": "Enfin, retire la cravate de mes mains pour que les tiennes soient libres. Je prendrai ton visage entre mes mains et te donnerai un long baiser.",
+      "ja": "最後にネクタイを手からすっぽり抜いて、自由になった手で両手であなたの顔を包み、長いキスをする。",
+      "ko": "마지막으로 넥타이를 손에서 빼서 자유롭게 해줘. 두 손으로 네 얼굴을 감싸고 긴 키스를 해줄게.",
+      "pt": "Por fim, tire a gravata das minhas mãos para que as suas fiquem livres. Vou segurar seu rosto com as duas mãos e dar um beijo longo.",
+      "zh_tw": "最後把領帶從我手上一根根抽開，你的手重新自由了；我用雙手捧住你的臉，給你一個長長的吻。"
+    }
+  }
+]

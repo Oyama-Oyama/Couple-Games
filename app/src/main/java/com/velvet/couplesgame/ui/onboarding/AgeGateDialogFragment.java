@@ -21,7 +21,7 @@ import com.velvet.couplesgame.databinding.DialogAgeGateBinding;
 /**
  * B 项 · 首启 18+ 年龄确认弹窗（架架规格 §2.1~§2.4 / [API-009]）。
  *
- * <p><b>必须早于任何成人向内容呈现</b>：MainActivity 在导航宿主可见之前弹出本弹窗，
+ * <p><b>必须早于任何成人向内容呈现</b>：GameActivity 在导航宿主可见之前弹出本弹窗，
  * 确认或拒绝之后才恢复主页渲染。
  *
  * <p><b>软门禁</b>（主理人裁决）：点「我未满 18 岁」→ 就地切换为

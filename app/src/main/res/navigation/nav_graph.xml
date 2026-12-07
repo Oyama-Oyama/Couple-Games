@@ -126,6 +126,19 @@
         <action
             android:id="@+id/action_home_to_tonight_note_history"
             app:destination="@id/nav_tonight_note_history" />
+        <action
+            android:id="@+id/action_home_to_growth_hub"
+            app:destination="@id/nav_growth_hub" />
+        <!-- Private tools live directly on the Lounge now (the old private-calendar hub is gone). -->
+        <action
+            android:id="@+id/action_home_to_cycle_calendar"
+            app:destination="@id/nav_cycle_calendar" />
+        <action
+            android:id="@+id/action_home_to_affinity_log"
+            app:destination="@id/nav_affinity_log" />
+        <action
+            android:id="@+id/action_home_to_vault"
+            app:destination="@id/nav_vault" />
     </fragment>
 
     <fragment
@@ -288,4 +301,72 @@
         android:id="@+id/nav_tonight_note_history"
         android:name="com.velvet.couplesgame.ui.journal.TonightNoteHistoryFragment"
         android:label="@string/tonight_note_history_title" />
+
+    <fragment
+        android:id="@+id/nav_growth_hub"
+        android:name="com.velvet.couplesgame.ui.growth.GrowthHubFragment"
+        android:label="@string/growth_hub_title" />
+
+    <fragment
+        android:id="@+id/nav_cycle_calendar"
+        android:name="com.velvet.couplesgame.ui.intimacy.CycleCalendarFragment"
+        android:label="@string/cycle_title" />
+
+    <fragment
+        android:id="@+id/nav_affinity_log"
+        android:name="com.velvet.couplesgame.ui.intimacy.AffinityLogFragment"
+        android:label="@string/affinity_title" />
+
+    <fragment
+        android:id="@+id/nav_growth_assessment"
+        android:name="com.velvet.couplesgame.ui.growth.GrowthAssessmentFragment"
+        android:label="@string/growth_assessment_title">
+        <argument
+            android:name="set_id"
+            app:argType="string"
+            android:defaultValue="" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_growth_course"
+        android:name="com.velvet.couplesgame.ui.growth.GrowthCourseFragment"
+        android:label="@string/growth_courses_title">
+        <argument
+            android:name="course_id"
+            app:argType="string"
+            android:defaultValue="" />
+    </fragment>
+
+    <!-- Private vault -->
+    <fragment
+        android:id="@+id/nav_vault"
+        android:name="com.velvet.couplesgame.ui.vault.VaultHubFragment"
+        android:label="@string/vault_title">
+        <action
+            android:id="@+id/action_vault_to_album"
+            app:destination="@id/nav_vault_album" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_vault_album"
+        android:name="com.velvet.couplesgame.ui.vault.VaultAlbumFragment"
+        android:label="@string/vault_title">
+        <argument
+            android:name="albumId"
+            app:argType="long"
+            android:defaultValue="-1L" />
+        <action
+            android:id="@+id/action_vault_album_to_camera"
+            app:destination="@id/nav_vault_camera" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_vault_camera"
+        android:name="com.velvet.couplesgame.ui.vault.VaultCameraFragment"
+        android:label="@string/vault_camera">
+        <argument
+            android:name="albumId"
+            app:argType="long"
+            android:defaultValue="-1L" />
+    </fragment>
 </navigation>
