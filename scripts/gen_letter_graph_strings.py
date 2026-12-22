@@ -596,7 +596,12 @@ def main():
             print(f"MISMATCH in {lang}: {len(values)} vs {len(KEYS)}")
             return 1
 
-    for lang, values in DATA.items():
+    supported_resource_dirs = (
+        "values", "values-zh-rCN", "values-zh-rTW", "values-ja",
+        "values-ko", "values-es", "values-pt-rBR",
+    )
+    for lang in supported_resource_dirs:
+        values = DATA[lang]
         path = os.path.join(RES, lang, "strings.xml")
         text = io.open(path, encoding="utf-8").read()
         added = 0

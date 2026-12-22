@@ -2,8 +2,6 @@ package com.velvet.couplesgame.core.i18n;
 
 import android.content.Context;
 import com.google.gson.Gson;
-import com.velvet.couplesgame.core.ai.AiMixPolicy;
-import com.velvet.couplesgame.core.ai.LocalAiQuestionEngine;
 import com.velvet.couplesgame.core.model.BoardTheme;
 import com.velvet.couplesgame.core.model.DeckMeta;
 import com.velvet.couplesgame.core.model.DrawWord;
@@ -27,7 +25,6 @@ public class AssetContentLoader {
 
     private final Context appContext;
     private final Gson gson = new Gson();
-    private final LocalAiQuestionEngine aiEngine;
 
     private final Map<String, List<DeckMeta>> decksCache = new ConcurrentHashMap<>();
     private final Map<String, List<BoardTheme>> themesCache = new ConcurrentHashMap<>();
@@ -47,7 +44,6 @@ public class AssetContentLoader {
 
     public AssetContentLoader(Context context) {
         this.appContext = context.getApplicationContext();
-        this.aiEngine = new LocalAiQuestionEngine(this::readAssetText);
     }
 
     public List<DeckMeta> loadDecks() {
@@ -180,37 +176,15 @@ public class AssetContentLoader {
         return loadGeneratorBundle(LocaleManager.resolveAssetLangDir());
     }
 
+    /** Loads the locale-authored full-sentence templates and their typed replacement slots. */
     public GeneratorBundleDto loadGeneratorBundle(String langDir) {
         GeneratorBundleDto cached = generatorCache.get(langDir);
         if (cached != null) return cached;
-        // Build outside the map's computeIfAbsent: on-device enrichment can take a moment and
-        // holding a ConcurrentHashMap bin lock would stall every other content load sharing
-        // the IO executor.
         GeneratorBundleDto dto = readJsonWithFallback(
                 langDir, "generator_templates.json", GeneratorBundleDto.class);
         if (dto == null) dto = new GeneratorBundleDto();
-        // Offline on-device generation: extend the curated bundle with AI-born templates.
-        aiEngine.enrich(dto, langDir);
         GeneratorBundleDto existing = generatorCache.putIfAbsent(langDir, dto);
         return existing != null ? existing : dto;
-    }
-
-    /** Fresh AI-generated quiz questions for the active locale (empty on any failure). */
-    public java.util.List<QuizQuestionDto> generateAiQuizQuestions(int max) {
-        return aiEngine.generateQuizQuestions(LocaleManager.resolveAssetLangDir(), max);
-    }
-
-    /**
-     * Sets how much of the mixed pool may come from offline generation (0 = curated only,
-     * 0.5 = half). Clears the cached generator bundle so the next load re-mixes.
-     */
-    public void setAiMixShare(float share) {
-        AiMixPolicy.setAiShare(share);
-        generatorCache.clear();
-    }
-
-    public float getAiMixShare() {
-        return AiMixPolicy.getAiShare();
     }
 
     public FateCubesBundleDto loadFateCubesBundle() {
@@ -328,8 +302,6 @@ public class AssetContentLoader {
         sealedLetterCache.clear();
         depthPackCache.clear();
         growthHubCache.clear();
-        // Language switch must rebuild the offline AI templates from the new locale's corpus.
-        aiEngine.clearCache();
     }
 
     private <T> T readJsonWithFallback(String langDir, String fileName, Class<T> clazz) {
@@ -339,22 +311,6 @@ public class AssetContentLoader {
             return readJsonOrNull("content/" + DEFAULT_LANG + "/" + fileName, clazz);
         }
         return null;
-    }
-
-    /** Raw UTF-8 asset reader used by the offline generation engine. */
-    private String readAssetText(String assetPath) {
-        try (InputStream is = appContext.getAssets().open(assetPath);
-             InputStreamReader reader = new InputStreamReader(is, StandardCharsets.UTF_8)) {
-            StringBuilder sb = new StringBuilder();
-            char[] buffer = new char[8192];
-            int read;
-            while ((read = reader.read(buffer)) > 0) {
-                sb.append(buffer, 0, read);
-            }
-            return sb.toString();
-        } catch (IOException ex) {
-            return null;
-        }
     }
 
     private <T> T readJsonOrNull(String assetPath, Class<T> clazz) {
@@ -416,10 +372,9 @@ public class AssetContentLoader {
 
     public static class GeneratorBundleDto {
         public List<TemplateDto> templates = Collections.emptyList();
+        /** Slot values are substituted only where a template declares the matching key. */
         public Map<String, List<String>> slots = Collections.emptyMap();
         public Map<String, List<ModeTemplateDto>> modeTemplates = Collections.emptyMap();
-        /** Runtime-only guard so offline generation enriches each bundle exactly once. */
-        public transient boolean aiEnriched;
     }
 
     public static class ModeTemplateDto {

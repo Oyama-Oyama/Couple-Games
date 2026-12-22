@@ -34,7 +34,7 @@ import static org.junit.Assert.*;
  */
 public class FullCorpusValidationTest {
 
-    private static final String[] LANGS = {"en","zh","zh_tw","ja","ko","es","fr","pt"};
+    private static final String[] LANGS = {"en","zh","zh_tw","ja","ko","es","pt"};
     private static final String[] CONTENT_FILES = {
             "board_themes.json", "couple_quiz.json", "date_planner.json", "decks.json",
             "draw_words.json", "extreme_modes.json", "fate_cubes.json", "generator_templates.json",
@@ -388,7 +388,7 @@ public class FullCorpusValidationTest {
     @Test
     public void validateSocialPromptAndAnswerArraysAlignAcrossLocales() throws IOException {
         String[] resourceDirs = {
-                "values", "values-es", "values-fr", "values-ja",
+                "values", "values-es", "values-ja",
                 "values-ko", "values-pt-rBR", "values-zh-rCN", "values-zh-rTW"
         };
         Pattern arrayPattern = Pattern.compile(
@@ -417,7 +417,7 @@ public class FullCorpusValidationTest {
     @Test
     public void validateCustomPropPromptTemplatesExistInEveryLocale() throws IOException {
         String[] resourceDirs = {
-                "values", "values-es", "values-fr", "values-ja",
+                "values", "values-es", "values-ja",
                 "values-ko", "values-pt-rBR", "values-zh-rCN", "values-zh-rTW"
         };
         Pattern arrayPattern = Pattern.compile(

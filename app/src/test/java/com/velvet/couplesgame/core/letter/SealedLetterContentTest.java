@@ -21,12 +21,12 @@ import com.google.gson.JsonObject;
 import com.google.gson.JsonParser;
 
 /**
- * Validates the sealed_letter.json asset across all 8 languages: identical id
+ * Validates the sealed_letter.json asset across all 7 supported languages: identical id
  * sets, non-empty copy, and a sane delay ladder.
  */
 public class SealedLetterContentTest {
 
-    private static final String[] LANGS = {"en", "zh", "zh_tw", "ja", "ko", "es", "fr", "pt"};
+    private static final String[] LANGS = {"en", "zh", "zh_tw", "ja", "ko", "es", "pt"};
     private static final File ASSET_ROOT = new File("src/main/assets/content");
 
     private JsonObject load(String lang) throws Exception {

@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Generate assets/content/{lang}/date_planner.json for all 8 languages.
+"""Generate assets/content/{lang}/date_planner.json for all 7 supported languages.
 
 Source of truth: dp_activities_part1.py + dp_activities_part2.py.
 Every language file carries the identical id set so verify_content.py can
@@ -17,10 +17,10 @@ sys.path.insert(0, HERE)
 from dp_activities_part1 import PART1  # noqa: E402
 from dp_activities_part2 import PART2  # noqa: E402
 
-LANGS = ["en", "zh", "zh_tw", "ja", "ko", "es", "fr", "pt"]
+LANGS = ["en", "zh", "zh_tw", "ja", "ko", "es", "pt"]
 ASSET_DIRS = {
     "en": "en", "zh": "zh", "zh_tw": "zh_tw", "ja": "ja",
-    "ko": "ko", "es": "es", "fr": "fr", "pt": "pt",
+    "ko": "ko", "es": "es", "pt": "pt",
 }
 
 CATEGORY_ORDER = ["dining", "outdoor", "indoor", "culture", "getaway", "ritual"]
@@ -69,7 +69,7 @@ def main():
             extra = idsets[i] - idsets[0]
             print(f"MISMATCH vs en at index {i}: missing={missing} extra={extra}")
             return 1
-    print("ID alignment across all 8 languages: OK")
+    print("ID alignment across all 7 supported languages: OK")
     return 0
 
 

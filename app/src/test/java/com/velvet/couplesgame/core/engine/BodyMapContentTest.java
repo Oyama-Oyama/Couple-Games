@@ -17,7 +17,7 @@ import java.util.Set;
 import org.junit.Test;
 
 public class BodyMapContentTest {
-    private static final String[] LANGS = {"en", "es", "fr", "pt", "ja", "ko", "zh", "zh_tw"};
+    private static final String[] LANGS = {"en", "es", "pt", "ja", "ko", "zh", "zh_tw"};
     private static final Set<String> ADDED_ZONE_IDS = new LinkedHashSet<>(Arrays.asList(
             "z_side_waist", "z_navel", "z_inner_arm", "z_inner_thigh", "z_ankle", "z_toes"
     ));

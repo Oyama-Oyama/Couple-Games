@@ -22,7 +22,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RES = os.path.join(ROOT, "app", "src", "main", "res")
 
 LANGS = ["values", "values-zh-rCN", "values-zh-rTW", "values-ja",
-         "values-ko", "values-es", "values-fr", "values-pt-rBR"]
+         "values-ko", "values-es", "values-pt-rBR"]
 
 CJK_LANGS = {"values-zh-rCN", "values-zh-rTW", "values-ja", "values-ko"}
 LATIN = re.compile(r"[A-Za-z]{2,}")

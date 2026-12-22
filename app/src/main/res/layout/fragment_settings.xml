@@ -169,7 +169,7 @@
                 android:textSize="11sp" />
         </LinearLayout>
 
-        <!-- Row 2: 한국어, Español, Français, Português -->
+        <!-- Row 2: 한국어, Español, Português -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -198,19 +198,6 @@
                 android:paddingStart="2dp"
                 android:paddingEnd="2dp"
                 android:text="Español"
-                android:textColor="?attr/velvetTextPrimary"
-                android:textSize="11sp" />
-
-            <com.google.android.material.button.MaterialButton
-                android:id="@+id/btn_lang_fr"
-                style="@style/Widget.Material3.Button.OutlinedButton"
-                android:layout_width="0dp"
-                android:layout_height="48dp"
-                android:layout_marginStart="6dp"
-                android:layout_weight="1"
-                android:paddingStart="2dp"
-                android:paddingEnd="2dp"
-                android:text="Français"
                 android:textColor="?attr/velvetTextPrimary"
                 android:textSize="11sp" />
 

@@ -15,8 +15,8 @@ android {
 
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
 
-        // Bundle all 8 supported global languages
-        resourceConfigurations += ["en", "zh-rCN", "zh-rTW", "ja", "ko", "es", "fr", "pt-rBR"]
+        // Bundle the seven supported languages
+        resourceConfigurations += ["en", "zh-rCN", "zh-rTW", "ja", "ko", "es", "pt-rBR"]
 
         javaCompileOptions {
             annotationProcessorOptions {
@@ -24,6 +24,14 @@ android {
                     "room.schemaLocation": "$projectDir/schemas".toString(),
                     "room.incremental": "true"
                 ]
+            }
+        }
+    }
+
+    sourceSets {
+        main {
+            assets {
+                exclude "content/fr/**"
             }
         }
     }

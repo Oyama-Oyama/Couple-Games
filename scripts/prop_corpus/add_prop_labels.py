@@ -30,17 +30,6 @@ LABELS = {
         "paper_note": "📝 Nota manuscrita", "fan": "🪭 Abanico", "bell": "🔔 Campanita",
         "bracelet": "📿 Pulsera",
     },
-    "values-fr": {
-        "candle": "🕯️ Bougie", "silk_scarf": "🧣 Foulard en soie", "rose_petals": "🌹 Pétales de rose",
-        "warm_blanket": "🛏️ Couverture douce", "soft_brush": "🖌️ Brosse douce", "chocolate": "🍫 Chocolat",
-        "wine": "🍷 Verre de vin", "phone_timer": "⏱️ Minuteur", "hairbrush": "💇 Brosse à cheveux",
-        "lip_balm": "💄 Baume à lèvres", "perfume": "🌸 Parfum", "pillow": "🛌 Oreiller",
-        "sheet": "🛏️ Drap de soie", "handcream": "🧴 Crème pour les mains", "ice_cube_tray": "🧊 Bac à glaçons",
-        "ribbon": "🎀 Ruban", "flower": "💐 Fleurs fraîches", "music": "🎵 Chanson préférée",
-        "cushion": "🪑 Coussin", "satin_glove": "🧤 Gant en satin", "warm_stone": "🪨 Pierre chaude",
-        "paper_note": "📝 Note manuscrite", "fan": "🪭 Éventail", "bell": "🔔 Petite cloche",
-        "bracelet": "📿 Bracelet",
-    },
     "values-ja": {
         "candle": "🕯️ キャンドル", "silk_scarf": "🧣 シルクのスカーフ", "rose_petals": "🌹 バラの花びら",
         "warm_blanket": "🛏️ 暖かい毛布", "soft_brush": "🖌️ 柔らかいブラシ", "chocolate": "🍫 チョコレート",

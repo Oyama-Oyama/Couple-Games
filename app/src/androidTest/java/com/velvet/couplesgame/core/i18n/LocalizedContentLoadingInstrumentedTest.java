@@ -25,10 +25,10 @@ import org.junit.runner.RunWith;
 public class LocalizedContentLoadingInstrumentedTest {
 
     private static final String[] LANGUAGE_TAGS = {
-            "en", "zh-CN", "zh-TW", "ja", "ko", "es", "fr", "pt-BR"
+            "en", "zh-CN", "zh-TW", "ja", "ko", "es", "pt-BR"
     };
     private static final String[] ASSET_DIRS = {
-            "en", "zh", "zh_tw", "ja", "ko", "es", "fr", "pt"
+            "en", "zh", "zh_tw", "ja", "ko", "es", "pt"
     };
 
     @Test
@@ -118,8 +118,31 @@ public class LocalizedContentLoadingInstrumentedTest {
                 LocaleManager.resolveAssetLangDirForLocale(Locale.forLanguageTag("zh-Hant")));
         assertEquals("zh",
                 LocaleManager.resolveAssetLangDirForLocale(Locale.forLanguageTag("zh-Hans")));
-        assertEquals("pt",
+        assertEquals("en",
                 LocaleManager.resolveAssetLangDirForLocale(Locale.forLanguageTag("pt-PT")));
+    }
+
+    @Test
+    public void unsupportedAppLanguageSwitchFallsBackToEnglish() {
+        LocaleListCompat originalLocales = AppCompatDelegate.getApplicationLocales();
+        try {
+            LocaleManager.switchLanguage("fr");
+            assertEquals("en", LocaleManager.resolveAssetLangDir());
+        } finally {
+            AppCompatDelegate.setApplicationLocales(originalLocales);
+        }
+    }
+
+    @Test
+    public void unsupportedPersistedAppLanguageIsNormalizedToEnglish() {
+        LocaleListCompat originalLocales = AppCompatDelegate.getApplicationLocales();
+        try {
+            AppCompatDelegate.setApplicationLocales(LocaleListCompat.forLanguageTags("fr"));
+            LocaleManager.normalizeApplicationLocale();
+            assertEquals("en", AppCompatDelegate.getApplicationLocales().toLanguageTags());
+        } finally {
+            AppCompatDelegate.setApplicationLocales(originalLocales);
+        }
     }
 
     private static boolean isBlank(String value) {

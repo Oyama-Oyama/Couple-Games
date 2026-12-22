@@ -153,7 +153,7 @@ def esc(v):
 
 DIRS = {
 'en':'values','zh':'values-zh-rCN','zh_tw':'values-zh-rTW','ja':'values-ja','ko':'values-ko',
-'es':'values-es','fr':'values-fr','pt':'values-pt-rBR',
+'es':'values-es','pt':'values-pt-rBR',
 }
 
 def build_entries(lang):

@@ -1058,7 +1058,7 @@
         {
           "actTitle": "Ato II · Clima Quente",
           "durationSec": 55,
-          "direction": "{lead} alterna sopro quente e faça trilhas úmidas o calor do hálito no pescoço, obedecendo 'sussurre o nome dele antes de cada nova zona'.",
+          "direction": "{lead} alterna sopro quente e faça trilhas úmidas com o calor do hálito no pescoço, obedecendo 'sussurre o nome dele antes de cada nova zona'.",
           "whisperLine": "«Confessa: este ponto aqui tira todo o seu controle.»"
         },
         {
@@ -1454,7 +1454,7 @@
         {
           "actTitle": "Ato III · Final da Madrugada",
           "durationSec": 65,
-          "direction": "Entrando em 'deitado(a) na beira da cama', {lead} foca faça trilhas úmidas o calor do hálito no logo abaixo da clavícula de {partner}.",
+          "direction": "Entrando em 'deitado(a) na beira da cama', {lead} foca faça trilhas úmidas com o calor do hálito no logo abaixo da clavícula de {partner}.",
           "whisperLine": "«Era exatamente isso que você queria a noite toda, né?»"
         }
       ]

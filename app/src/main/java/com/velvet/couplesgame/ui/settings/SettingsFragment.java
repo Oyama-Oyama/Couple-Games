@@ -146,7 +146,6 @@ public class SettingsFragment extends Fragment {
         binding.btnLangJa.setOnClickListener(v -> switchLanguage(LocaleManager.LANG_JA));
         binding.btnLangKo.setOnClickListener(v -> switchLanguage(LocaleManager.LANG_KO));
         binding.btnLangEs.setOnClickListener(v -> switchLanguage(LocaleManager.LANG_ES));
-        binding.btnLangFr.setOnClickListener(v -> switchLanguage(LocaleManager.LANG_FR));
         binding.btnLangPt.setOnClickListener(v -> switchLanguage(LocaleManager.LANG_PT_BR));
 
         container.entitlementManager.observePremiumStatus().observe(getViewLifecycleOwner(), isVip -> {
@@ -640,7 +639,6 @@ public class SettingsFragment extends Fragment {
         binding.btnLangJa.setAlpha("ja".equals(current) ? 1.0f : 0.50f);
         binding.btnLangKo.setAlpha("ko".equals(current) ? 1.0f : 0.50f);
         binding.btnLangEs.setAlpha("es".equals(current) ? 1.0f : 0.50f);
-        binding.btnLangFr.setAlpha("fr".equals(current) ? 1.0f : 0.50f);
         binding.btnLangPt.setAlpha("pt".equals(current) ? 1.0f : 0.50f);
     }
 

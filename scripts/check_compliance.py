@@ -70,14 +70,13 @@ RES_LANGS = {
     "values-ja": "ja",
     "values-ko": "ko",
     "values-es": "es",
-    "values-fr": "fr",
     "values-pt-rBR": "pt-BR",
 }
 CONTENT_LANGS = {
     "en": "en", "zh": "zh-CN", "zh_tw": "zh-TW", "ja": "ja",
-    "ko": "ko", "es": "es", "fr": "fr", "pt": "pt-BR",
+    "ko": "ko", "es": "es", "pt": "pt-BR",
 }
-ALL_LANGS = ["en", "zh-CN", "zh-TW", "ja", "ko", "es", "fr", "pt-BR"]
+ALL_LANGS = ["en", "zh-CN", "zh-TW", "ja", "ko", "es", "pt-BR"]
 
 # §2.5「以最严地区为基准做全局收敛」：这些地区的 RED-C 命中一律升级为阻断级
 STRICT_REGIONS = {"zh-CN", "pt-BR", "ko"}

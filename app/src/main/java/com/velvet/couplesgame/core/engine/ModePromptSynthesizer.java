@@ -40,7 +40,7 @@ import java.util.regex.Pattern;
 
 /**
  * Pure-Java localized combinatorial prompt synthesizer that scales mode-specific decks
- * into hundreds-to-thousands of unique, non-repeating prompts across all 8 languages,
+ * into hundreds-to-thousands of unique, non-repeating prompts across all 7 languages,
  * while strictly honoring ConsentFilter boundaries and Tonight's Heat maxTier.
  */
 public class ModePromptSynthesizer {

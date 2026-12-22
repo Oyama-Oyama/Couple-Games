@@ -16,7 +16,7 @@ import java.util.Set;
 import org.junit.Test;
 
 public class RoleplayContentTest {
-    private static final String[] LANGS = {"en", "es", "fr", "pt", "ja", "ko", "zh", "zh_tw"};
+    private static final String[] LANGS = {"en", "es", "pt", "ja", "ko", "zh", "zh_tw"};
     private static final String ASSET_ROOT = "src/main/assets/content/";
 
     private static class Root {

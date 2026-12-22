@@ -1,0 +1,63 @@
+# Semantic tags for every v4 slot. Slots are index-aligned across all eight
+# languages (12 slots per bank, same order), so one tag table governs every
+# language and keeps their card sets identical.
+#
+#   BODY_YOU  the partner's body      BODY_ME   the speaker's own body
+#   ACT       a touch action          FEEL     an internal sensation
+#   WORD      something sayable       GARMENT  clothing / accessory
+#   CRAVE     something wanted
+#
+# Each template declares which tags it accepts; a slot whose tag is not
+# accepted is never crossed with that template. This is what keeps every
+# generated question answerable instead of semantically empty.
+SLOT_TAGS = {
+    "body_you": ["BODY_YOU"] * 12,
+    "body_me":  ["BODY_ME"] * 12,
+    "touch":    ["ACT"] * 12,
+    "feeling":  ["FEEL"] * 12,
+    "word":     ["WORD"] * 12,
+    "clothing": ["GARMENT"] * 12,
+    "crave":    ["CRAVE"] * 12,
+}
+
+# Per-family, per-template tag requirements (one list per template).
+TEMPLATE_TAGS = {
+    0:  (["BODY_YOU", "GARMENT"], ["BODY_YOU", "ACT", "FEEL", "WORD", "GARMENT", "CRAVE"],
+         ["BODY_YOU", "ACT", "FEEL", "WORD", "GARMENT", "CRAVE"]),
+    1:  (["BODY_ME"], ["ACT", "FEEL", "WORD", "CRAVE", "BODY_ME"], ["BODY_YOU", "ACT", "FEEL", "GARMENT"]),
+    2:  (["BODY_YOU", "GARMENT", "ACT"], ["BODY_YOU", "ACT", "FEEL", "WORD", "GARMENT", "CRAVE"],
+         ["BODY_YOU", "ACT", "FEEL", "WORD", "GARMENT", "CRAVE"]),
+    3:  (["ACT", "FEEL", "WORD", "CRAVE"], ["BODY_YOU", "ACT", "FEEL", "WORD", "GARMENT", "CRAVE"],
+         ["WORD", "FEEL", "CRAVE"]),
+    4:  (["BODY_YOU", "GARMENT"], ["BODY_YOU", "GARMENT", "ACT"], ["BODY_YOU", "GARMENT", "ACT", "CRAVE"]),
+    5:  (["BODY_YOU", "ACT", "FEEL", "GARMENT", "CRAVE"], ["WORD", "FEEL", "CRAVE"],
+         ["WORD", "FEEL", "CRAVE", "BODY_YOU"]),
+    6:  (["BODY_YOU", "ACT", "FEEL", "GARMENT", "CRAVE"], ["ACT", "FEEL", "WORD", "CRAVE", "BODY_YOU"],
+         ["ACT", "FEEL", "WORD", "CRAVE", "BODY_YOU"]),
+    7:  (["WORD", "FEEL", "CRAVE", "ACT"], ["WORD", "FEEL", "CRAVE", "ACT", "BODY_YOU"],
+         ["WORD", "FEEL", "CRAVE", "ACT"]),
+    8:  (["WORD", "FEEL", "CRAVE", "ACT"], ["WORD", "FEEL", "CRAVE", "ACT"],
+         ["WORD", "FEEL", "CRAVE", "ACT", "BODY_YOU"]),
+    9:  (["WORD", "FEEL", "CRAVE"], ["WORD", "FEEL", "CRAVE", "ACT", "BODY_YOU"],
+         ["WORD", "FEEL", "CRAVE", "ACT"]),
+    10: (["BODY_YOU", "GARMENT", "ACT", "CRAVE"], ["BODY_YOU", "GARMENT", "ACT"],
+         ["BODY_YOU", "ACT", "FEEL", "WORD", "GARMENT", "CRAVE"]),
+    11: (["ACT", "FEEL", "CRAVE"], ["BODY_YOU", "ACT", "GARMENT", "CRAVE"],
+         ["WORD", "FEEL", "CRAVE", "ACT"]),
+    12: (["WORD", "FEEL", "CRAVE", "ACT"], ["WORD", "FEEL", "CRAVE", "ACT", "BODY_YOU"],
+         ["WORD", "FEEL", "CRAVE", "ACT", "BODY_YOU"]),
+    13: (["BODY_YOU", "GARMENT", "ACT"], ["BODY_YOU", "ACT", "FEEL", "GARMENT"],
+         ["BODY_YOU", "ACT", "FEEL", "WORD", "GARMENT", "CRAVE"]),
+    14: (["WORD", "FEEL", "CRAVE"], ["CRAVE", "FEEL", "ACT"], ["FEEL", "ACT", "CRAVE"]),
+    15: (["BODY_YOU", "ACT", "FEEL", "GARMENT", "CRAVE"], ["WORD", "FEEL", "ACT", "CRAVE"],
+         ["WORD", "FEEL", "ACT", "CRAVE", "BODY_YOU"]),
+    16: (["BODY_YOU", "ACT", "FEEL", "GARMENT", "CRAVE"], ["BODY_YOU", "ACT", "GARMENT", "CRAVE"],
+         ["BODY_YOU", "ACT", "FEEL", "GARMENT", "CRAVE"]),
+    17: (["BODY_YOU", "ACT", "GARMENT", "CRAVE"], ["WORD", "FEEL", "CRAVE", "ACT"],
+         ["WORD", "FEEL", "CRAVE", "ACT"]),
+    18: (["WORD", "FEEL", "CRAVE", "ACT"], ["WORD", "FEEL", "CRAVE", "ACT", "BODY_YOU"],
+         ["WORD", "FEEL", "CRAVE", "ACT"]),
+    19: (["BODY_YOU", "ACT", "FEEL", "WORD", "GARMENT", "CRAVE"],
+         ["BODY_YOU", "ACT", "FEEL", "GARMENT", "CRAVE"],
+         ["WORD", "FEEL", "CRAVE", "ACT"]),
+}

@@ -28,7 +28,7 @@ import org.junit.Test;
  */
 public class DatePlannerContentTest {
 
-    private static final String[] LANGS = {"en", "zh", "zh_tw", "ja", "ko", "es", "fr", "pt"};
+    private static final String[] LANGS = {"en", "zh", "zh_tw", "ja", "ko", "es", "pt"};
     private static final int MIN_ACTIVITIES = 42;
     private static final String ASSET_ROOT = "src/main/assets/content/";
 

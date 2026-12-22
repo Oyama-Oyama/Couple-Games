@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Generate / refresh the strings for the settings date picker, the mood card
-and the sealed-letter author options across all eight languages.
+and the sealed-letter author options across the seven supported languages.
 
 Idempotent: existing keys are replaced in place, missing keys are appended.
 Usage: python scripts/gen_settings_mood_strings.py
@@ -20,7 +20,6 @@ LANGS = {
     "values-ja": "ja",
     "values-ko": "ko",
     "values-es": "es",
-    "values-fr": "fr",
     "values-pt-rBR": "pt-BR",
 }
 

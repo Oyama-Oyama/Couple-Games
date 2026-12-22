@@ -1,0 +1,27 @@
+{
+  "built_at": "20261221_154950",
+  "quiz_target": 2050,
+  "quiz_min": 2000,
+  "quiz_ok": true,
+  "decks_ok": true,
+  "v21_ok": true,
+  "quiz_counts": {
+    "en": 2050,
+    "es": 2050,
+    "ja": 2050,
+    "ko": 2050,
+    "pt": 2050,
+    "zh": 2050,
+    "zh_tw": 2050
+  },
+  "deck_counts": {
+    "en": 3923,
+    "es": 3923,
+    "ja": 3923,
+    "ko": 3923,
+    "pt": 3923,
+    "zh": 3923,
+    "zh_tw": 3923
+  },
+  "errors": []
+}

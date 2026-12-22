@@ -1,7 +1,6 @@
 package com.velvet.couplesgame.data.repository;
 
 import androidx.lifecycle.LiveData;
-import com.velvet.couplesgame.core.ai.AiMixPolicy;
 import com.velvet.couplesgame.core.i18n.AssetContentLoader;
 import com.velvet.couplesgame.core.model.DeckMeta;
 import com.velvet.couplesgame.core.model.DrawWord;
@@ -162,21 +161,6 @@ public class ContentRepository {
     public void loadCoupleQuizAsync(CoupleQuizCallback callback) {
         ioExecutor.execute(() -> {
             AssetContentLoader.QuizRootDto bundle = assetLoader.loadCoupleQuiz();
-            // Offline AI quiz generation: blend into the curated bank instead of appending.
-            java.util.List<AssetContentLoader.QuizQuestionDto> aiQuestions =
-                    assetLoader.generateAiQuizQuestions(40);
-            java.util.List<AssetContentLoader.QuizQuestionDto> curated = bundle != null
-                    ? bundle.questions : null;
-            java.util.List<AssetContentLoader.QuizQuestionDto> mixed = AiMixPolicy.mix(
-                    curated, aiQuestions,
-                    q -> q != null ? q.id : null,
-                    q -> q != null ? q.prompt : null,
-                    new java.util.Random());
-            if (!mixed.isEmpty()) {
-                AssetContentLoader.QuizRootDto merged = new AssetContentLoader.QuizRootDto();
-                merged.questions = new ArrayList<>(mixed);
-                bundle = merged;
-            }
             if (callback != null) callback.onReady(bundle);
         });
     }

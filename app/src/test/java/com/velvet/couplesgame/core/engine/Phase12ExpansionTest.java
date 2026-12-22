@@ -22,7 +22,7 @@ import org.junit.Test;
 public class Phase12ExpansionTest {
 
     @Test
-    public void localeManagerResolvesAllEightSupportedGlobalRegions() {
+    public void localeManagerResolvesSupportedLanguagesAndFallsBackForUnsupportedRegions() {
         assertEquals("en", LocaleManager.resolveAssetLangDirForLocale(Locale.US));
         assertEquals("zh", LocaleManager.resolveAssetLangDirForLocale(Locale.SIMPLIFIED_CHINESE));
         assertEquals("zh_tw", LocaleManager.resolveAssetLangDirForLocale(Locale.TRADITIONAL_CHINESE));
@@ -30,8 +30,9 @@ public class Phase12ExpansionTest {
         assertEquals("ja", LocaleManager.resolveAssetLangDirForLocale(Locale.JAPAN));
         assertEquals("ko", LocaleManager.resolveAssetLangDirForLocale(Locale.KOREA));
         assertEquals("es", LocaleManager.resolveAssetLangDirForLocale(new Locale("es", "MX")));
-        assertEquals("fr", LocaleManager.resolveAssetLangDirForLocale(Locale.FRANCE));
         assertEquals("pt", LocaleManager.resolveAssetLangDirForLocale(new Locale("pt", "BR")));
+        assertEquals("en", LocaleManager.resolveAssetLangDirForLocale(Locale.FRANCE));
+        assertEquals("en", LocaleManager.resolveAssetLangDirForLocale(new Locale("pt", "PT")));
         // Unsupported region gracefully falls back to English
         assertEquals("en", LocaleManager.resolveAssetLangDirForLocale(new Locale("sv", "SE")));
     }

@@ -22,10 +22,10 @@ import java.util.LinkedHashSet;
 import java.util.Set;
 import org.junit.Test;
 
-/** Guarantees the 10+ growth sets stay structurally identical across all 8 languages. */
+/** Guarantees the 10+ growth sets stay structurally identical across all 7 supported languages. */
 public class GrowthContentTest {
 
-    private static final String[] LANGS = {"en", "zh", "zh_tw", "ja", "ko", "es", "fr", "pt"};
+    private static final String[] LANGS = {"en", "zh", "zh_tw", "ja", "ko", "es", "pt"};
     private static final String ASSET_ROOT = "src/main/assets/content/";
     private static final int MIN_SETS = 10;
 
