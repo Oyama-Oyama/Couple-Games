@@ -96,6 +96,33 @@ DET_GENDER: Dict[str, str] = {
     "pt": r"\bseu (clavícula|orelha|mão|têmpora|bochecha)\b",
     "es": r"\bun (clavícula|oreja|mão|têmpora|bochecha)\b",
 }
+# 表述质量门：编码丢失、双空格、日文误用简体汉字
+LANG_QUALITY_PATTERNS: Dict[str, List[str]] = {
+    "mojibake": [r"[A-Za-zÀ-ÿ]\?[A-Za-zÀ-ÿ]", r"\s\?(?=\s|$)"],
+    "double_space": [r" {2,}"],
+    "ja_simplified": [r"课后"],
+}
+# closer 槽位直译/语义撞车防回归：各语言独立措辞后的旧病句特征
+CLOSER_DEFECTS: Dict[str, List[str]] = {
+    "zh": [r"我有多想要你的", r"你希望我更想要你的", r"我该怎么照顾你的",
+           r"当你的.{1,8}让你想要更多时", r"偷偷喜欢的我的"],
+    "zh_tw": [r"我有多想要你的", r"你希望我更想要你的", r"我該怎麼照顧你的",
+              r"當你的.{1,8}讓你想要更多時", r"偷偷喜歡的我的"],
+    "en": [r"how much I want your", r"want me to want your",
+           r"When your .{1,20} makes you want more",
+           r"How can I take care of your", r"What is the (?:my|the) "],
+    "ja": [r"あなたの.{1,12}が欲しいって言ったら", r"をもっと欲しがってほしい",
+           r"がもっと欲しくなったとき", r"を、どう大事にすればいい",
+           r"は僕に何を求めてる"],
+    "ko": [r"을 정말 좋아한다고 말하면", r"을 더 원했으면 해",
+           r"이 더 보고 싶어질 때", r"을 어떻게 돌봐줄까",
+           r"이 내게 무엇을 원해"],
+    "es": [r"cuánto deseo tu", r"que desee más tu", r"Cuando tu .{1,20} te pide más",
+           r"cuidar tu", r"cuándo tu .{1,20} se siente seguro conmigo"],
+    "pt": [r"o quanto desejo o seu", r"queira mais seu",
+           r"Quando seu .{1,20} pede mais", r"cuidar do seu",
+           r"quando seu .{1,20} se sente seguro comigo"],
+}
 APP_TAGS: Set[str] = {
     "deep_talk", "playful", "physical_light", "bite_lick",
     "clothing_dare", "restraint_light", "blindfold", "roleplay",
@@ -195,6 +222,32 @@ def check_v21_defects() -> Tuple[bool, List[str]]:
     return (not errs), errs
 
 
+def check_language_quality() -> Tuple[bool, List[str]]:
+    """校验编码丢失、双空格、日文误用简体汉字是否清零。"""
+    errs: List[str] = []
+    for lang in LANGS:
+        for name in sorted(p.name for p in (CONTENT / lang).glob("*.json")):
+            fpath = CONTENT / lang / name
+            try:
+                data = json.loads(fpath.read_text(encoding="utf-8"))
+            except Exception as exc:
+                errs.append(f"{lang}/{name}: JSON 解析失败 {exc}")
+                continue
+            texts = list(iter_texts(data))
+            for kind, pats in LANG_QUALITY_PATTERNS.items():
+                if kind == "ja_simplified" and lang != "ja":
+                    continue
+                hits = [t for t in texts if any(re.search(p, t) for p in pats)]
+                if hits:
+                    errs.append(f"{lang}/{name}: {kind} {len(hits)} 条，例：{hits[0][:60]}")
+            if name == "decks.json":
+                c_hits = [t for t in texts
+                          if any(re.search(p, t) for p in CLOSER_DEFECTS.get(lang, []))]
+                if c_hits:
+                    errs.append(f"{lang}/{name}: closer 语义撞车 {len(c_hits)} 条，例：{c_hits[0][:60]}")
+    return (not errs), errs
+
+
 def check_decks() -> Tuple[bool, List[str]]:
     """校验 decks.json：A 类病句、B 类空间矛盾、结构、跨语言 ID 对齐。"""
     errs: List[str] = []
@@ -231,6 +284,33 @@ def check_decks() -> Tuple[bool, List[str]]:
             base_ids = ids
         elif ids != base_ids:
             errs.append(f"{lang}: 跨语言 ID 不对齐，差异 {len(ids ^ base_ids)} 个")
+    return (not errs), errs
+
+
+def check_language_scanners() -> Tuple[bool, List[str]]:
+    """Run the read-only language scanners and turn their hits into errors.
+
+    detect_lang_defects.py  — decks.json (slot/particle grammar)
+    scan_quiz_language.py   — couple_quiz.json (prompt/option grammar)
+    scan_tone_corruption.py — 七语言全部内容文件（全局替换残句）
+    scan_closer_defects.py  — deck_closer（抽象槽位与残句）
+    audit_full_corpus.py    — 七语言 × 15 文件广谱体检（重复词/残句/注入/视角）
+    """
+    errs: List[str] = []
+    for script in ("detect_lang_defects.py", "scan_quiz_language.py",
+                   "scan_tone_corruption.py", "scan_closer_defects.py",
+                   "audit_full_corpus.py"):
+        proc = subprocess.run([sys.executable, script], cwd=str(SCRIPTS),
+                              capture_output=True, text=True)
+        if proc.returncode != 0:
+            errs.append(f"{script} 执行失败：{proc.stderr.strip()[:120]}")
+            continue
+        tail = proc.stdout.strip().splitlines()[-1:] or [""]
+        if tail[0] and not (tail[0].endswith("TOTAL HITS: 0")
+                            or tail[0].endswith("GRAND TOTAL: 0")):
+            errs.append(f"{script} 检出问题：{tail[0]}")
+            for line in proc.stdout.strip().splitlines()[:-1][-8:]:
+                errs.append(f"    {line}")
     return (not errs), errs
 
 
@@ -300,6 +380,27 @@ def main() -> int:
             if rc != 0:
                 log("fail", "fix_fr_pt_lace.py 失败，中止")
                 return rc
+            # 4e) 跨语言表述质量：编码丢失、双空格、日文误用简体汉字
+            rc = run([sys.executable, "fix_language_quality.py"], SCRIPTS, args.dry_run)
+            if rc != 0:
+                log("fail", "fix_language_quality.py 失败，中止")
+                return rc
+
+            # 4f) party_duel v21：西葡两条语言的机翻残留整段重写
+            rc = run([sys.executable, "fix_party_duel_v21.py"], SCRIPTS, args.dry_run)
+            if rc != 0:
+                log("fail", "fix_party_duel_v21.py 失败，中止")
+                return rc
+            # 4g) 全局降调替换遗留的语法损坏：按各语言独立修复（幂等）
+            rc = run([sys.executable, "repair_tone_corruption.py"], SCRIPTS, args.dry_run)
+            if rc != 0:
+                log("fail", "repair_tone_corruption.py 失败，中止")
+                return rc
+            # 4h) 广谱体检检出的第二轮残句与重复词：按各语言独立修复（幂等）
+            rc = run([sys.executable, "repair_corpus_round2.py"], SCRIPTS, args.dry_run)
+            if rc != 0:
+                log("fail", "repair_corpus_round2.py 失败，中止")
+                return rc
 
     if args.dry_run:
         log("info", "dry-run 结束，未写盘")
@@ -309,9 +410,17 @@ def main() -> int:
     quiz_ok, quiz_errs = check_quiz()
     decks_ok, decks_errs = (True, []) if args.skip_decks else check_decks()
     v21_ok, v21_errs = (True, []) if args.skip_decks else check_v21_defects()
+    lang_ok, lang_errs = check_language_quality()
+    scan_ok, scan_errs = check_language_scanners()
 
     log("check", f"couple_quiz 校验：{'PASS' if quiz_ok else 'FAIL'}")
     for e in quiz_errs[:15]:
+        log("  !", e)
+    log("check", f"表述质量校验：{'PASS' if lang_ok else 'FAIL'}")
+    for e in lang_errs[:15]:
+        log("  !", e)
+    log("check", f"逐语言语法扫描：{'PASS' if scan_ok else 'FAIL'}")
+    for e in scan_errs[:15]:
         log("  !", e)
     if not args.skip_decks:
         log("check", f"decks 校验：{'PASS' if decks_ok else 'FAIL'}")
@@ -329,9 +438,11 @@ def main() -> int:
         "quiz_ok": quiz_ok,
         "decks_ok": decks_ok,
         "v21_ok": v21_ok,
+        "lang_ok": lang_ok,
+        "scan_ok": scan_ok,
         "quiz_counts": {},
         "deck_counts": {},
-        "errors": quiz_errs + decks_errs + v21_errs,
+        "errors": quiz_errs + decks_errs + v21_errs + lang_errs,
     }
     for lang in QUIZ_LANGS:
         p = CONTENT / lang / "couple_quiz.json"
@@ -352,7 +463,7 @@ def main() -> int:
     if not args.skip_decks:
         log("done", f"牌组 {report['deck_counts']}")
 
-    return 0 if (quiz_ok and decks_ok) else 1
+    return 0 if (quiz_ok and decks_ok and lang_ok) else 1
 
 
 if __name__ == "__main__":

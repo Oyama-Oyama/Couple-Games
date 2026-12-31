@@ -271,7 +271,7 @@
         "indoor"
       ],
       "title": "肩を並べて料理教室、一人一つ買い物籠",
-      "detail": "二人とも作れない料理を学ぶ。课后はワインで。"
+      "detail": "二人とも作れない料理を学ぶ。授業後はワインで。"
     },
     {
       "id": "dp_culture_05",
@@ -446,7 +446,11 @@
       "category": "dining",
       "tier": 2,
       "durationMin": 55,
-      "tags": ["indoor", "playful", "deep_talk"],
+      "tags": [
+        "indoor",
+        "playful",
+        "deep_talk"
+      ],
       "title": "二口の味見",
       "detail": "二人とも好きな小さなおやつを二つ選びます。相手が望むときだけ一口すすめ、味から思い出すことを当ててみましょう。"
     },
@@ -455,7 +459,10 @@
       "category": "outdoor",
       "tier": 1,
       "durationMin": 45,
-      "tags": ["public_space", "deep_talk"],
+      "tags": [
+        "public_space",
+        "deep_talk"
+      ],
       "title": "夕暮れどきの散歩",
       "detail": "気楽な散歩に出かけましょう。曲がり角ごとに交代で進む方向を決め、落ち着ける場所で楽しみにしていることを一つ話します。"
     },
@@ -464,7 +471,11 @@
       "category": "indoor",
       "tier": 2,
       "durationMin": 30,
-      "tags": ["indoor", "physical_light", "playful"],
+      "tags": [
+        "indoor",
+        "physical_light",
+        "playful"
+      ],
       "title": "二曲だけのスローダンス",
       "detail": "それぞれ一曲選びます。二人とも望むなら一曲目にゆっくり踊り、もう一曲で今夜の続きを楽しむ雰囲気をつくりましょう。"
     },
@@ -473,7 +484,11 @@
       "category": "culture",
       "tier": 1,
       "durationMin": 40,
-      "tags": ["indoor", "deep_talk", "eye_contact"],
+      "tags": [
+        "indoor",
+        "deep_talk",
+        "eye_contact"
+      ],
       "title": "交代でキュレーター",
       "detail": "自分らしさが伝わる曲、写真、物語を一つずつ選びます。大切な理由を話し、相手に優しい質問を一つしてみましょう。"
     },
@@ -482,7 +497,10 @@
       "category": "getaway",
       "tier": 1,
       "durationMin": 35,
-      "tags": ["deep_talk", "playful"],
+      "tags": [
+        "deep_talk",
+        "playful"
+      ],
       "title": "近場の小旅行を一緒に計画",
       "detail": "二人で決めた予算内で、近場の半日旅行を想像します。訪れたい場所と小さな楽しみを一つずつ選び、無理のない予定にしましょう。"
     },
@@ -491,7 +509,11 @@
       "category": "ritual",
       "tier": 1,
       "durationMin": 20,
-      "tags": ["indoor", "deep_talk", "eye_contact"],
+      "tags": [
+        "indoor",
+        "deep_talk",
+        "eye_contact"
+      ],
       "title": "今日の小さな感謝を三つ",
       "detail": "今日、相手にしてもらってうれしかった具体的なことを三つずつ伝えます。最後に、今どんなことがあると安心できるか尋ねましょう。"
     }

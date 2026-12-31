@@ -51,7 +51,7 @@
         "indoor"
       ],
       "durationSec": 45,
-      "pattern": "{action_gentle} {safe_zone} de tu pareja durante {duration} segundos mientras {constraint}.  Solo nosotros aquí — dices para y paramos."
+      "pattern": "{action_gentle} {safe_zone} de tu pareja durante {duration} segundos mientras {constraint}. Solo nosotros aquí — dices para y paramos."
     },
     {
       "id": "gen_flirty_02",
@@ -62,7 +62,7 @@
         "physical_light"
       ],
       "durationSec": 0,
-      "pattern": "Susurra cómo marcarías el ritmo en {date_setting} para que el aire se vuelva {feeling} desde el primer cruce de miradas.  El mundo puede esperar: para cuando quieras."
+      "pattern": "Susurra cómo marcarías el ritmo en {date_setting} para que el aire se vuelva {feeling} desde el primer cruce de miradas. El mundo puede esperar: para cuando quieras."
     },
     {
       "id": "gen_bold_01",
@@ -74,7 +74,7 @@
         "timed"
       ],
       "durationSec": 60,
-      "pattern": "Si ambos están de acuerdo de antemano, Pide a tu pareja que cierre los ojos sin moverse mientras {action_gentle} su {safe_zone} durante {duration} segundos sin prisa.  Solo nosotros aquí — dices para y paramos."
+      "pattern": "Si ambos están de acuerdo de antemano, Pide a tu pareja que cierre los ojos sin moverse mientras {action_gentle} su {safe_zone} durante {duration} segundos sin prisa. Solo nosotros aquí — dices para y paramos."
     },
     {
       "id": "gen_bold_02",
@@ -86,7 +86,7 @@
         "indoor"
       ],
       "durationSec": 45,
-      "pattern": "Fingid ser desconocidos en {date_setting}: sedúcela durante {duration} segundos mientras {constraint}.  El mundo puede esperar: para cuando quieras."
+      "pattern": "Fingid ser desconocidos en {date_setting}: sedúcela durante {duration} segundos mientras {constraint}. El mundo puede esperar: para cuando quieras."
     },
     {
       "id": "gen_hot_01",
@@ -98,7 +98,7 @@
         "indoor"
       ],
       "durationSec": 30,
-      "pattern": "{action_bold} {intimate_zone} de tu pareja durante {duration} segundos mientras {constraint}.  Solo nosotros aquí — dices para y paramos."
+      "pattern": "{action_bold} {intimate_zone} de tu pareja durante {duration} segundos mientras {constraint}. Solo nosotros aquí — dices para y paramos."
     },
     {
       "id": "gen_hot_02",
@@ -147,7 +147,7 @@
         "indoor"
       ],
       "durationSec": 45,
-      "pattern": "Desliza tus palmas tibias bajo la camisa de tu pareja y recorre despacio desde {explore_start} hasta {explore_end} durante {duration}s mientras {constraint}.  Solo nosotros aquí — dices para y paramos."
+      "pattern": "Desliza tus palmas tibias bajo la camisa de tu pareja y recorre despacio desde {explore_start} hasta {explore_end} durante {duration}s mientras {constraint}. Solo nosotros aquí — dices para y paramos."
     },
     {
       "id": "gen_explore_02",
@@ -185,7 +185,7 @@
         "indoor"
       ],
       "durationSec": 45,
-      "pattern": "Aparta o retira lentamente {garment_piece} usando solo {tease_tool}, y luego cubre su {explore_end} de besos intensos durante {duration}s.  El mundo puede esperar: para cuando quieras."
+      "pattern": "Aparta o retira lentamente {garment_piece} usando solo {tease_tool}, y luego cubre su {explore_end} de besos intensos durante {duration}s. El mundo puede esperar: para cuando quieras."
     },
     {
       "id": "gen_explore_05",
@@ -198,7 +198,7 @@
         "indoor"
       ],
       "durationSec": 60,
-      "pattern": "Si ambos están de acuerdo de antemano, Exploración a ciegas: desliza {sensory_item} desde {explore_start} hasta {explore_end} y persigue el frío de inmediato con besos ardientes ({duration}s).  Solo nosotros aquí — dices para y paramos."
+      "pattern": "Si ambos están de acuerdo de antemano, Exploración a ciegas: desliza {sensory_item} desde {explore_start} hasta {explore_end} y persigue el frío de inmediato con besos ardientes ({duration}s). Solo nosotros aquí — dices para y paramos."
     },
     {
       "id": "gen_explore_06",
@@ -223,7 +223,7 @@
         "indoor"
       ],
       "durationSec": 45,
-      "pattern": "Poneos frente a un espejo o luz tenue: abrázala por detrás y explora despacio desde {explore_start} hasta {explore_end} durante {duration}s sin romper contacto visual.  Solo nosotros aquí — dices para y paramos."
+      "pattern": "Poneos frente a un espejo o luz tenue: abrázala por detrás y explora despacio desde {explore_start} hasta {explore_end} durante {duration}s sin romper contacto visual. Solo nosotros aquí — dices para y paramos."
     },
     {
       "id": "gen_explore_08",
@@ -387,7 +387,7 @@
         "physical_light"
       ],
       "durationSec": 0,
-      "pattern": "Sin escapar: {secret_question} — y enseguida dale un adelanto de {duration}s en su {intimate_zone}.  Solo nosotros aquí — dices para y paramos."
+      "pattern": "Sin escapar: {secret_question} — y enseguida dale un adelanto de {duration}s en su {intimate_zone}. Solo nosotros aquí — dices para y paramos."
     },
     {
       "id": "gen_flirty_04",
@@ -399,7 +399,7 @@
         "indoor"
       ],
       "durationSec": 40,
-      "pattern": "En {room_spot}, aplica {touch_contrast} desde {explore_start} hasta {explore_end} ({duration}s) siguiendo: {tempo_rule}.  El mundo puede esperar: para cuando quieras."
+      "pattern": "En {room_spot}, aplica {touch_contrast} desde {explore_start} hasta {explore_end} ({duration}s) siguiendo: {tempo_rule}. El mundo puede esperar: para cuando quieras."
     },
     {
       "id": "gen_flirty_05",
@@ -424,7 +424,7 @@
         "indoor"
       ],
       "durationSec": 45,
-      "pattern": "Aparta despacio {garment_piece} con {tease_tool} y explora su {explore_end} durante {duration}s ({tempo_rule}).  El mundo puede esperar: para cuando quieras."
+      "pattern": "Aparta despacio {garment_piece} con {tease_tool} y explora su {explore_end} durante {duration}s ({tempo_rule}). El mundo puede esperar: para cuando quieras."
     },
     {
       "id": "gen_flirty_07",
@@ -437,7 +437,7 @@
         "indoor"
       ],
       "durationSec": 50,
-      "pattern": "Si ambos están de acuerdo de antemano, Venda sus ojos en {room_spot}: desliza {sensory_item} por su {intimate_zone} y {explore_end} durante {duration}s.  Solo nosotros aquí — dices para y paramos."
+      "pattern": "Si ambos están de acuerdo de antemano, Venda sus ojos en {room_spot}: desliza {sensory_item} por su {intimate_zone} y {explore_end} durante {duration}s. Solo nosotros aquí — dices para y paramos."
     },
     {
       "id": "gen_flirty_08",
@@ -448,7 +448,7 @@
         "roleplay"
       ],
       "durationSec": 0,
-      "pattern": "Propuesta secreta: {fantasy_hook} — describe al oído qué harías en su {explore_end} en los primeros 60s.  El mundo puede esperar: para cuando quieras."
+      "pattern": "Propuesta secreta: {fantasy_hook} — describe al oído qué harías en su {explore_end} en los primeros 60s. El mundo puede esperar: para cuando quieras."
     },
     {
       "id": "gen_flirty_09",
@@ -474,7 +474,7 @@
         "indoor"
       ],
       "durationSec": 50,
-      "pattern": "Si ambos están de acuerdo de antemano, En {room_spot}, {restraint_pose} y alterna {touch_contrast} entre {explore_start} y {explore_end} durante {duration}s.  El mundo puede esperar: para cuando quieras."
+      "pattern": "Si ambos están de acuerdo de antemano, En {room_spot}, {restraint_pose} y alterna {touch_contrast} entre {explore_start} y {explore_end} durante {duration}s. El mundo puede esperar: para cuando quieras."
     },
     {
       "id": "gen_explore_10",
@@ -511,7 +511,7 @@
         "restraint_light"
       ],
       "durationSec": 0,
-      "pattern": "Si ambos están de acuerdo de antemano, Confesión extrema: {secret_question} — luego entrégate {duration}s mientras tu pareja aplica: {playful_dare_twist}.  Solo nosotros aquí — dices para y paramos."
+      "pattern": "Si ambos están de acuerdo de antemano, Confesión extrema: {secret_question} — luego entrégate {duration}s mientras tu pareja aplica: {playful_dare_twist}. Solo nosotros aquí — dices para y paramos."
     },
     {
       "id": "gen_explore_13",
@@ -871,7 +871,7 @@
         ],
         "category": "DARE",
         "title": "Ruta {intimate_zone}",
-        "pattern": "{action_bold} {intimate_zone} bajando hasta {explore_end} ({duration}s) cumpliendo: {tempo_rule}.  Solo nosotros aquí — dices para y paramos."
+        "pattern": "{action_bold} {intimate_zone} bajando hasta {explore_end} ({duration}s) cumpliendo: {tempo_rule}. Solo nosotros aquí — dices para y paramos."
       },
       {
         "id": "ms_d4",
@@ -884,7 +884,7 @@
         ],
         "category": "DARE",
         "title": "Control de Medianoche",
-        "pattern": "Si ambos están de acuerdo de antemano, {restraint_pose}, luego {action_bold} su {intimate_zone} y {explore_end} durante {duration}s.  El mundo puede esperar: para cuando quieras."
+        "pattern": "Si ambos están de acuerdo de antemano, {restraint_pose}, luego {action_bold} su {intimate_zone} y {explore_end} durante {duration}s. El mundo puede esperar: para cuando quieras."
       },
       {
         "id": "ms_l1",
@@ -908,7 +908,7 @@
         ],
         "category": "LOCATION",
         "title": "Emboscada en {room_spot}",
-        "pattern": "Llévala a {room_spot} y {action_bold} su {intimate_zone} ({duration}s) siguiendo: {tempo_rule}.  Solo nosotros aquí — dices para y paramos."
+        "pattern": "Llévala a {room_spot} y {action_bold} su {intimate_zone} ({duration}s) siguiendo: {tempo_rule}. Solo nosotros aquí — dices para y paramos."
       },
       {
         "id": "ms_l3",
@@ -920,7 +920,7 @@
         ],
         "category": "LOCATION",
         "title": "Desvestir en {room_spot}",
-        "pattern": "En {room_spot}, aparta {garment_piece} con {tease_tool} y besa {explore_end} ({duration}s).  El mundo puede esperar: para cuando quieras."
+        "pattern": "En {room_spot}, aparta {garment_piece} con {tease_tool} y besa {explore_end} ({duration}s). El mundo puede esperar: para cuando quieras."
       },
       {
         "id": "ms_f1",
@@ -945,7 +945,7 @@
         ],
         "category": "FANTASY",
         "title": "Caza a Ciegas",
-        "pattern": "Si ambos están de acuerdo de antemano, Venda sus ojos en {room_spot}: alterna {sensory_item} y besos ardientes en {explore_start} y {explore_end} ({duration}s).  Solo nosotros aquí — dices para y paramos."
+        "pattern": "Si ambos están de acuerdo de antemano, Venda sus ojos en {room_spot}: alterna {sensory_item} y besos ardientes en {explore_start} y {explore_end} ({duration}s). Solo nosotros aquí — dices para y paramos."
       },
       {
         "id": "ms_f3",
@@ -958,7 +958,7 @@
         ],
         "category": "FANTASY",
         "title": "Fantasía Soberana",
-        "pattern": "Si ambos están de acuerdo de antemano, Guíala a «{intimate_pose}», aparta {garment_piece} con {tease_tool} y {action_bold} {explore_end} ({duration}s).  El mundo puede esperar: para cuando quieras."
+        "pattern": "Si ambos están de acuerdo de antemano, Guíala a «{intimate_pose}», aparta {garment_piece} con {tease_tool} y {action_bold} {explore_end} ({duration}s). El mundo puede esperar: para cuando quieras."
       }
     ],
     "bomb": [
@@ -969,7 +969,7 @@
         "tags": [
           "physical_light"
         ],
-        "pattern": "¡Deja dos besos rápidos en su {safe_zone} y si quieres Pasar!"
+        "pattern": "¡Deja dos besos rápidos en su {safe_zone} y pasa enseguida!"
       },
       {
         "id": "mb_2",
@@ -996,7 +996,7 @@
         "tags": [
           "bite_lick"
         ],
-        "pattern": "¡Rápido: {action_bold} su {intimate_zone} 2s y si quieres Pasar!  Solo nosotros aquí — dices para y paramos."
+        "pattern": "¡Rápido: {action_bold} su {intimate_zone} 2s y pasa enseguida! Solo nosotros aquí — dices para y paramos."
       },
       {
         "id": "mb_5",
@@ -1005,7 +1005,7 @@
         "tags": [
           "clothing_dare"
         ],
-        "pattern": "¡Afloja o aparta {garment_piece} con {tease_tool} y pasa volando!  El mundo puede esperar: para cuando quieras."
+        "pattern": "¡Afloja o aparta {garment_piece} con {tease_tool} y pasa volando! El mundo puede esperar: para cuando quieras."
       },
       {
         "id": "mb_6",
@@ -1015,7 +1015,7 @@
           "restraint_light",
           "bite_lick"
         ],
-        "pattern": "Si ambos están de acuerdo de antemano, ¡{action_bold} su {explore_end} 3s y pasa antes del BOOM!  Solo nosotros aquí — dices para y paramos."
+        "pattern": "Si ambos están de acuerdo de antemano, ¡{action_bold} su {explore_end} 3s y pasa antes del BOOM! Solo nosotros aquí — dices para y paramos."
       },
       {
         "id": "mb_v2_1",
@@ -1081,7 +1081,7 @@
         "tags": [
           "bite_lick"
         ],
-        "pattern": "¡Aguanta firme! Inclínate y {action_bold} su {intimate_zone} — ¡quien suelte pierde!  El mundo puede esperar: para cuando quieras."
+        "pattern": "¡Aguanta firme! Inclínate y {action_bold} su {intimate_zone} — ¡quien suelte pierde! El mundo puede esperar: para cuando quieras."
       },
       {
         "id": "mh_4",
@@ -1090,7 +1090,7 @@
         "tags": [
           "clothing_dare"
         ],
-        "pattern": "Reto a una mano: aparta {garment_piece} y toca su {explore_end} sin levantar el dedo.  Solo nosotros aquí — dices para y paramos."
+        "pattern": "Reto a una mano: aparta {garment_piece} y toca su {explore_end} sin levantar el dedo. Solo nosotros aquí — dices para y paramos."
       },
       {
         "id": "mh_5",
@@ -1099,7 +1099,7 @@
         "tags": [
           "restraint_light"
         ],
-        "pattern": "Si ambos están de acuerdo de antemano, ¡Sin temblar! Provoca su {intimate_zone} con {touch_contrast} hasta llegar al 100%.  El mundo puede esperar: para cuando quieras."
+        "pattern": "Si ambos están de acuerdo de antemano, ¡Sin temblar! Provoca su {intimate_zone} con {touch_contrast} hasta llegar al 100%. El mundo puede esperar: para cuando quieras."
       },
       {
         "id": "mh_v2_1",
@@ -1155,7 +1155,7 @@
         "tags": [
           "bite_lick"
         ],
-        "pattern": "{duration}s: {action_bold} por {intimate_zone} y {explore_end}  Solo nosotros aquí — dices para y paramos."
+        "pattern": "{duration}s: {action_bold} por {intimate_zone} y {explore_end} Solo nosotros aquí — dices para y paramos."
       },
       {
         "id": "mj_4",
@@ -1164,7 +1164,7 @@
         "tags": [
           "clothing_dare"
         ],
-        "pattern": "Apartar {garment_piece} con {tease_tool} + {duration}s en {explore_end}  El mundo puede esperar: para cuando quieras."
+        "pattern": "Apartar {garment_piece} con {tease_tool} + {duration}s en {explore_end} El mundo puede esperar: para cuando quieras."
       },
       {
         "id": "mj_5",
@@ -1173,7 +1173,7 @@
         "tags": [
           "restraint_light"
         ],
-        "pattern": "Si ambos están de acuerdo de antemano, {restraint_pose} + {duration}s {action_bold} en {intimate_zone}  Solo nosotros aquí — dices para y paramos."
+        "pattern": "Si ambos están de acuerdo de antemano, {restraint_pose} + {duration}s {action_bold} en {intimate_zone} Solo nosotros aquí — dices para y paramos."
       }
     ],
     "auction": [
@@ -1205,7 +1205,7 @@
           "bite_lick"
         ],
         "title": "Banquete {intimate_zone}",
-        "pattern": "El ganador reclama {duration}s para {action_bold} {intimate_zone} y {explore_end} ({tempo_rule}).  El mundo puede esperar: para cuando quieras."
+        "pattern": "El ganador reclama {duration}s para {action_bold} {intimate_zone} y {explore_end} ({tempo_rule}). El mundo puede esperar: para cuando quieras."
       },
       {
         "id": "ma_4",
@@ -1215,7 +1215,7 @@
           "clothing_dare"
         ],
         "title": "Contrato de Desvestir",
-        "pattern": "El ganador aparta {garment_piece} con {tease_tool} y explora {explore_end} durante {duration}s.  Solo nosotros aquí — dices para y paramos."
+        "pattern": "El ganador aparta {garment_piece} con {tease_tool} y explora {explore_end} durante {duration}s. Solo nosotros aquí — dices para y paramos."
       },
       {
         "id": "ma_5",
@@ -1258,7 +1258,7 @@
           "bite_lick",
           "indoor"
         ],
-        "pattern": "Sesión lenta de {duration}s: {action_bold} por {intimate_zone} y {explore_end} siguiendo: {tempo_rule}.  Solo nosotros aquí — dices para y paramos."
+        "pattern": "Sesión lenta de {duration}s: {action_bold} por {intimate_zone} y {explore_end} siguiendo: {tempo_rule}. Solo nosotros aquí — dices para y paramos."
       },
       {
         "id": "md_4",
@@ -1268,7 +1268,7 @@
           "roleplay",
           "indoor"
         ],
-        "pattern": "Interpretar una escena completa: {fantasy_hook} — terminando sin frenos en {room_spot}.  El mundo puede esperar: para cuando quieras."
+        "pattern": "Interpretar una escena completa: {fantasy_hook} — terminando sin frenos en {room_spot}. El mundo puede esperar: para cuando quieras."
       },
       {
         "id": "md_5",
@@ -1279,7 +1279,7 @@
           "physical_light",
           "indoor"
         ],
-        "pattern": "Si ambos están de acuerdo de antemano, Sesión vendada ({duration}s): recorrer de {explore_start} a {explore_end} con {sensory_item} y besos calientes.  Solo nosotros aquí — dices para y paramos."
+        "pattern": "Si ambos están de acuerdo de antemano, Sesión vendada ({duration}s): recorrer de {explore_start} a {explore_end} con {sensory_item} y besos calientes. Solo nosotros aquí — dices para y paramos."
       },
       {
         "id": "md_6",
@@ -1290,7 +1290,7 @@
           "clothing_dare",
           "indoor"
         ],
-        "pattern": "Si ambos están de acuerdo de antemano, Probar «{intimate_pose}»: apartar {garment_piece} con {tease_tool} y explorar {explore_end} ({duration}s).  El mundo puede esperar: para cuando quieras."
+        "pattern": "Si ambos están de acuerdo de antemano, Probar «{intimate_pose}»: apartar {garment_piece} con {tease_tool} y explorar {explore_end} ({duration}s). El mundo puede esperar: para cuando quieras."
       }
     ],
     "props": [
@@ -1303,7 +1303,7 @@
           "indoor"
         ],
         "category": "ice",
-        "pattern": "Desliza un cubito de hielo de {explore_start} a {explore_end} y persigue el frío enseguida con {action_bold} ({duration}s).  Solo nosotros aquí — dices para y paramos."
+        "pattern": "Desliza un cubito de hielo de {explore_start} a {explore_end} y persigue el frío enseguida con {action_bold} ({duration}s). Solo nosotros aquí — dices para y paramos."
       },
       {
         "id": "mp_blind",
@@ -1315,7 +1315,7 @@
           "indoor"
         ],
         "category": "blindfold",
-        "pattern": "Si ambos están de acuerdo de antemano, Venda sus ojos en {room_spot}: sorprende {intimate_zone} y {explore_end} con {touch_contrast} ({duration}s · {tempo_rule}).  El mundo puede esperar: para cuando quieras."
+        "pattern": "Si ambos están de acuerdo de antemano, Venda sus ojos en {room_spot}: sorprende {intimate_zone} y {explore_end} con {touch_contrast} ({duration}s · {tempo_rule}). El mundo puede esperar: para cuando quieras."
       },
       {
         "id": "mp_oil",
@@ -1337,7 +1337,7 @@
           "indoor"
         ],
         "category": "tie",
-        "pattern": "Si ambos están de acuerdo de antemano, Usa una corbata o pañuelo de seda: {restraint_pose} y {action_bold} {intimate_zone} y {explore_end} ({duration}s).  Solo nosotros aquí — dices para y paramos."
+        "pattern": "Si ambos están de acuerdo de antemano, Usa una corbata o pañuelo de seda: {restraint_pose} y {action_bold} {intimate_zone} y {explore_end} ({duration}s). Solo nosotros aquí — dices para y paramos."
       },
       {
         "id": "mp_honey",
@@ -1348,7 +1348,7 @@
           "indoor"
         ],
         "category": "honey",
-        "pattern": "Pon una gota de miel o bebida dulce en {intimate_zone} y {explore_end}, y lámela por completo ({duration}s).  El mundo puede esperar: para cuando quieras."
+        "pattern": "Pon una gota de miel o bebida dulce en {intimate_zone} y {explore_end}, y lámela por completo ({duration}s). El mundo puede esperar: para cuando quieras."
       },
       {
         "id": "mp_mirror",
@@ -1480,7 +1480,7 @@
           "bite_lick"
         ],
         "title": "{intimate_zone}",
-        "pattern": "{action_bold} su {intimate_zone} ({duration}s · {tempo_rule}).  Solo nosotros aquí — dices para y paramos."
+        "pattern": "{action_bold} su {intimate_zone} ({duration}s · {tempo_rule}). Solo nosotros aquí — dices para y paramos."
       },
       {
         "id": "mc_4",
@@ -1490,7 +1490,7 @@
           "clothing_dare"
         ],
         "title": "{explore_end}",
-        "pattern": "Aparta {garment_piece} con {tease_tool} y besa {explore_end} ({duration}s).  El mundo puede esperar: para cuando quieras."
+        "pattern": "Aparta {garment_piece} con {tease_tool} y besa {explore_end} ({duration}s). El mundo puede esperar: para cuando quieras."
       },
       {
         "id": "mc_5",
@@ -1500,7 +1500,7 @@
           "restraint_light"
         ],
         "title": "{room_spot}",
-        "pattern": "Si ambos están de acuerdo de antemano, En {room_spot}, {restraint_pose} y provoca {intimate_zone} ({duration}s).  Solo nosotros aquí — dices para y paramos."
+        "pattern": "Si ambos están de acuerdo de antemano, En {room_spot}, {restraint_pose} y provoca {intimate_zone} ({duration}s). Solo nosotros aquí — dices para y paramos."
       },
       {
         "id": "mc_6",
@@ -1511,7 +1511,7 @@
           "restraint_light"
         ],
         "title": "⚡ {explore_end}",
-        "pattern": "Si ambos están de acuerdo de antemano, Guíala a «{intimate_pose}» y {action_bold} {explore_end} ({duration}s).  El mundo puede esperar: para cuando quieras."
+        "pattern": "Si ambos están de acuerdo de antemano, Guíala a «{intimate_pose}» y {action_bold} {explore_end} ({duration}s). El mundo puede esperar: para cuando quieras."
       }
     ],
     "ladder": [
@@ -1545,7 +1545,7 @@
           "bite_lick",
           "deep_talk"
         ],
-        "pattern": "Durante {duration}s, {action_bold} su {intimate_zone} y {explore_end} sin detenerte ni un segundo.  Solo nosotros aquí — dices para y paramos.",
+        "pattern": "Durante {duration}s, {action_bold} su {intimate_zone} y {explore_end} sin detenerte ni un segundo. Solo nosotros aquí — dices para y paramos.",
         "secondaryPattern": "{secret_question}"
       },
       {
@@ -1557,7 +1557,7 @@
           "bite_lick",
           "deep_talk"
         ],
-        "pattern": "Si ambos están de acuerdo de antemano, {restraint_pose} y {action_bold} su {intimate_zone} y {explore_end} a un ritmo cómodo para ambos ({duration}s).  El mundo puede esperar: para cuando quieras.",
+        "pattern": "Si ambos están de acuerdo de antemano, {restraint_pose} y {action_bold} su {intimate_zone} y {explore_end} a un ritmo cómodo para ambos ({duration}s). El mundo puede esperar: para cuando quieras.",
         "secondaryPattern": "{secret_question}"
       }
     ],
@@ -1587,7 +1587,7 @@
         "tags": [
           "bite_lick"
         ],
-        "pattern": "Susurra «{whisper_topic}» mientras {action_bold} su {zone} durante {duration}s.  Solo nosotros aquí — dices para y paramos."
+        "pattern": "Susurra «{whisper_topic}» mientras {action_bold} su {zone} durante {duration}s. Solo nosotros aquí — dices para y paramos."
       },
       {
         "id": "mbn_v2_1",
@@ -1626,7 +1626,7 @@
           "bite_lick",
           "physical_light"
         ],
-        "pattern": "🔥 ¡PREMIO DOBLE! Alterna {touch_contrast} y aliento caliente en su {zone} ({duration}s).  El mundo puede esperar: para cuando quieras."
+        "pattern": "🔥 ¡PREMIO DOBLE! Alterna {touch_contrast} y aliento caliente en su {zone} ({duration}s). El mundo puede esperar: para cuando quieras."
       },
       {
         "id": "mbh_3",
@@ -1636,7 +1636,7 @@
           "restraint_light",
           "bite_lick"
         ],
-        "pattern": "Si ambos están de acuerdo de antemano, 🔥 ¡IMPACTO DE MEDIANOCHE! {restraint_pose} y {action_bold} su {zone} a un ritmo cómodo para ambos ({duration}s).  Solo nosotros aquí — dices para y paramos."
+        "pattern": "Si ambos están de acuerdo de antemano, 🔥 ¡IMPACTO DE MEDIANOCHE! {restraint_pose} y {action_bold} su {zone} a un ritmo cómodo para ambos ({duration}s). Solo nosotros aquí — dices para y paramos."
       },
       {
         "id": "mbh_v2_1",
@@ -1701,7 +1701,7 @@
           "bite_lick"
         ],
         "durationSec": 0,
-        "pattern": "Yo nunca deseé en secreto que volvieras a {action_gentle} mi {safe_zone} sin prisa.  El mundo puede esperar: para cuando quieras."
+        "pattern": "Yo nunca deseé en secreto que volvieras a {action_gentle} mi {safe_zone} sin prisa. El mundo puede esperar: para cuando quieras."
       },
       {
         "id": "nh_t3_2",
@@ -1710,7 +1710,7 @@
           "roleplay"
         ],
         "durationSec": 0,
-        "pattern": "Yo nunca imaginé vivir {fantasy_hook} contigo en {date_setting}.  Solo nosotros aquí — dices para y paramos."
+        "pattern": "Yo nunca imaginé vivir {fantasy_hook} contigo en {date_setting}. Solo nosotros aquí — dices para y paramos."
       },
       {
         "id": "nh_t4_1",
@@ -1719,7 +1719,7 @@
           "clothing_dare"
         ],
         "durationSec": 0,
-        "pattern": "Yo nunca me distraje por completo solo por verte llevar {garment_piece}.  El mundo puede esperar: para cuando quieras."
+        "pattern": "Yo nunca me distraje por completo solo por verte llevar {garment_piece}. El mundo puede esperar: para cuando quieras."
       },
       {
         "id": "nh_t4_2",
@@ -1728,7 +1728,7 @@
           "restraint_light"
         ],
         "durationSec": 0,
-        "pattern": "Si ambos están de acuerdo de antemano, Yo nunca tuve curiosidad por probar {touch_contrast} contigo junto a {room_spot}.  Solo nosotros aquí — dices para y paramos."
+        "pattern": "Si ambos están de acuerdo de antemano, Yo nunca tuve curiosidad por probar {touch_contrast} contigo junto a {room_spot}. Solo nosotros aquí — dices para y paramos."
       },
       {
         "id": "nh_v2_1",
@@ -1790,7 +1790,7 @@
           "indoor"
         ],
         "title": "Ruta Ardiente · {intimate_zone}",
-        "pattern": "Alterna aliento y {action_bold} de {intimate_zone} a {explore_end} ({tempo_rule} · {duration}s).  El mundo puede esperar: para cuando quieras."
+        "pattern": "Alterna aliento y {action_bold} de {intimate_zone} a {explore_end} ({tempo_rule} · {duration}s). El mundo puede esperar: para cuando quieras."
       },
       {
         "id": "mfp_4",
@@ -1802,7 +1802,7 @@
           "indoor"
         ],
         "title": "Entrega Total · {explore_end}",
-        "pattern": "Si ambos están de acuerdo de antemano, {restraint_pose}, aparta {garment_piece} con {tease_tool} y {action_bold} {explore_end} ({duration}s).  Solo nosotros aquí — dices para y paramos."
+        "pattern": "Si ambos están de acuerdo de antemano, {restraint_pose}, aparta {garment_piece} con {tease_tool} y {action_bold} {explore_end} ({duration}s). Solo nosotros aquí — dices para y paramos."
       }
     ],
     "roleplay": [
@@ -1837,7 +1837,7 @@
           "bite_lick"
         ],
         "title": "Cruce de Límites · {date_setting}",
-        "pattern": "Drama nocturno: {fantasy_hook}. En {room_spot}, susurra {whisper_topic} y {action_bold} su {intimate_zone}.  El mundo puede esperar: para cuando quieras."
+        "pattern": "Drama nocturno: {fantasy_hook}. En {room_spot}, susurra {whisper_topic} y {action_bold} su {intimate_zone}. El mundo puede esperar: para cuando quieras."
       },
       {
         "id": "mrp_4",
@@ -1849,7 +1849,7 @@
           "clothing_dare"
         ],
         "title": "Dominio · {room_spot}",
-        "pattern": "Si ambos están de acuerdo de antemano, Escena audaz: {fantasy_hook}. En {room_spot}, {restraint_pose}, aparta {garment_piece} con {tease_tool} y {action_bold} {explore_end}.  Solo nosotros aquí — dices para y paramos."
+        "pattern": "Si ambos están de acuerdo de antemano, Escena audaz: {fantasy_hook}. En {room_spot}, {restraint_pose}, aparta {garment_piece} con {tease_tool} y {action_bold} {explore_end}. Solo nosotros aquí — dices para y paramos."
       }
     ],
     "positions": [
@@ -1889,7 +1889,7 @@
         ],
         "category": "3",
         "title": "Tensión Profunda · {room_spot}",
-        "pattern": "En {room_spot}, guíala a «{intimate_pose}» mientras {action_bold} {intimate_zone} y {explore_end}.  El mundo puede esperar: para cuando quieras.",
+        "pattern": "En {room_spot}, guíala a «{intimate_pose}» mientras {action_bold} {intimate_zone} y {explore_end}. El mundo puede esperar: para cuando quieras.",
         "secondaryPattern": "Mezcla {touch_contrast} y congela 3s cada vez que suspire."
       }
     ]

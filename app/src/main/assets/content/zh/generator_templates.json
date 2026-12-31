@@ -18,7 +18,7 @@
         "deep_talk"
       ],
       "durationSec": 0,
-      "pattern": "「把手愿意的话就…」十指紧扣，贴耳小声说出在{timeframe}里让你更深陷的两个瞬间。"
+      "pattern": "「把手给我…」十指紧扣，贴耳小声说出在{timeframe}里让你更深陷的两个瞬间。"
     },
     {
       "id": "gen_playful_01",
@@ -51,7 +51,7 @@
         "indoor"
       ],
       "durationSec": 45,
-      "pattern": "「乖，{constraint}哦…」放慢呼吸，极温柔地{action_gentle}对方{safe_zone}，持续 {duration} 秒。  只剩我们，你说停就停。"
+      "pattern": "「乖，{constraint}哦…」放慢呼吸，极温柔地{action_gentle}对方{safe_zone}，持续 {duration} 秒。 只剩我们，你说停就停。"
     },
     {
       "id": "gen_flirty_02",
@@ -62,7 +62,7 @@
         "physical_light"
       ],
       "durationSec": 0,
-      "pattern": "轻声描述你会如何在{date_setting}掌控节奏，让空气从第一眼就变得{feeling}。  别的事放一边，随时可以停。"
+      "pattern": "轻声描述你会如何在{date_setting}掌控节奏，让空气从第一眼就变得{feeling}。 别的事放一边，随时可以停。"
     },
     {
       "id": "gen_bold_01",
@@ -74,7 +74,7 @@
         "timed"
       ],
       "durationSec": 60,
-      "pattern": "仅在双方事先同意后，「闭上眼睛别偷看哦…」你放慢呼吸{action_gentle}对方的{safe_zone}，持续 {duration} 秒。  只剩我们，你说停就停。"
+      "pattern": "仅在双方事先同意后，「闭上眼睛别偷看哦…」你放慢呼吸{action_gentle}对方的{safe_zone}，持续 {duration} 秒。 只剩我们，你说停就停。"
     },
     {
       "id": "gen_bold_02",
@@ -86,7 +86,7 @@
         "indoor"
       ],
       "durationSec": 45,
-      "pattern": "假装我们在{date_setting}初次四目相对，在{constraint}的同时用 {duration} 秒把对方彻底撩动。  别的事放一边，随时可以停。"
+      "pattern": "假装我们在{date_setting}初次四目相对，在{constraint}的同时用 {duration} 秒把对方彻底撩动。 别的事放一边，随时可以停。"
     },
     {
       "id": "gen_hot_01",
@@ -147,7 +147,7 @@
         "indoor"
       ],
       "durationSec": 45,
-      "pattern": "把温热的掌心探进对方衣摆内侧，「别躲呀，{constraint}…」轻轻从对方{explore_start}缓慢探索游走至{explore_end}，持续 {duration} 秒。  只剩我们，你说停就停。"
+      "pattern": "把温热的掌心探进对方衣摆内侧，「别躲呀，{constraint}…」轻轻从对方{explore_start}缓慢探索游走至{explore_end}，持续 {duration} 秒。 只剩我们，你说停就停。"
     },
     {
       "id": "gen_explore_02",
@@ -185,7 +185,7 @@
         "indoor"
       ],
       "durationSec": 45,
-      "pattern": "只准用{tease_tool}缓慢拨开或褪去对方{garment_piece}，紧接着在露出的{explore_end}流连绵长的吻 {duration} 秒。  别的事放一边，随时可以停。"
+      "pattern": "只准用{tease_tool}缓慢拨开或褪去对方{garment_piece}，紧接着在露出的{explore_end}流连绵长的吻 {duration} 秒。 别的事放一边，随时可以停。"
     },
     {
       "id": "gen_explore_05",
@@ -198,7 +198,7 @@
         "indoor"
       ],
       "durationSec": 60,
-      "pattern": "仅在双方事先同意后，蒙眼身体盲探：用{sensory_item}划过对方{explore_start}与{explore_end}，立刻用滚烫的吻追着每寸痕迹融化，持续 {duration} 秒。  只剩我们，你说停就停。"
+      "pattern": "仅在双方事先同意后，蒙眼身体盲探：用{sensory_item}划过对方{explore_start}与{explore_end}，立刻用滚烫的吻追着每寸痕迹融化，持续 {duration} 秒。 只剩我们，你说停就停。"
     },
     {
       "id": "gen_explore_06",
@@ -210,7 +210,7 @@
         "indoor"
       ],
       "durationSec": 45,
-      "pattern": "仅在双方事先同意后，引导对方进入「{intimate_pose}」，扣紧腰胯贴合，{action_bold}对方的{intimate_zone} {duration} 秒并贴耳低语接下来想做的事。  别的事放一边，随时可以停。"
+      "pattern": "仅在双方事先同意后，引导对方进入「{intimate_pose}」，扣紧腰胯贴合，{action_bold}对方的{intimate_zone} {duration} 秒并贴耳低语接下来想做的事。 别的事放一边，随时可以停。"
     },
     {
       "id": "gen_explore_07",
@@ -223,7 +223,7 @@
         "indoor"
       ],
       "durationSec": 45,
-      "pattern": "一起站到镜子或氛围夜灯前：从背后紧紧环住对方，眼神愿意的话就多对视一会儿，双手从{explore_start}一路挑逗探索至{explore_end}，持续 {duration} 秒。"
+      "pattern": "一起站到镜子或氛围夜灯前：从背后紧紧环住对方，眼神多停留一会儿，双手从{explore_start}一路挑逗探索至{explore_end}，持续 {duration} 秒。"
     },
     {
       "id": "gen_explore_08",
@@ -387,7 +387,7 @@
         "physical_light"
       ],
       "durationSec": 0,
-      "pattern": "不准逃避：{secret_question} —— 说完立刻在对方{intimate_zone}上提前预演 {duration} 秒。  只剩我们，你说停就停。"
+      "pattern": "不准逃避：{secret_question} —— 说完立刻在对方{intimate_zone}上提前预演 {duration} 秒。 只剩我们，你说停就停。"
     },
     {
       "id": "gen_flirty_04",
@@ -399,7 +399,7 @@
         "indoor"
       ],
       "durationSec": 40,
-      "pattern": "在{room_spot}，用「{touch_contrast}」从{explore_start}一路探索到{explore_end}（{duration} 秒），同时做到：{tempo_rule}。  别的事放一边，随时可以停。"
+      "pattern": "在{room_spot}，用「{touch_contrast}」从{explore_start}一路探索到{explore_end}（{duration} 秒），同时做到：{tempo_rule}。 别的事放一边，随时可以停。"
     },
     {
       "id": "gen_flirty_05",
@@ -411,7 +411,7 @@
         "indoor"
       ],
       "durationSec": 45,
-      "pattern": "引导对方摆出「{intimate_pose}」，一边在耳边说出「{whisper_topic}」，一边{action_bold}对方的{intimate_zone}（{duration} 秒）。  只剩我们，你说停就停。"
+      "pattern": "引导对方摆出「{intimate_pose}」，一边在耳边说出「{whisper_topic}」，一边{action_bold}对方的{intimate_zone}（{duration} 秒）。 只剩我们，你说停就停。"
     },
     {
       "id": "gen_flirty_06",
@@ -424,7 +424,7 @@
         "indoor"
       ],
       "durationSec": 45,
-      "pattern": "只用{tease_tool}缓慢褪开或移开{garment_piece}，再花 {duration} 秒探索对方的{explore_end}，规则：{tempo_rule}。  别的事放一边，随时可以停。"
+      "pattern": "只用{tease_tool}缓慢褪开或移开{garment_piece}，再花 {duration} 秒探索对方的{explore_end}，规则：{tempo_rule}。 别的事放一边，随时可以停。"
     },
     {
       "id": "gen_flirty_07",
@@ -437,7 +437,7 @@
         "indoor"
       ],
       "durationSec": 50,
-      "pattern": "仅在双方事先同意后，在{room_spot}蒙上对方双眼：用{sensory_item}沿着{intimate_zone}与{explore_end}游走挑逗 {duration} 秒。  只剩我们，你说停就停。"
+      "pattern": "仅在双方事先同意后，在{room_spot}蒙上对方双眼：用{sensory_item}沿着{intimate_zone}与{explore_end}游走挑逗 {duration} 秒。 只剩我们，你说停就停。"
     },
     {
       "id": "gen_flirty_08",
@@ -448,7 +448,7 @@
         "roleplay"
       ],
       "durationSec": 0,
-      "pattern": "私密剧情提案：{fantasy_hook} —— 凑在耳边具体描述前 60 秒你会怎么挑逗对方的{explore_end}。  别的事放一边，随时可以停。"
+      "pattern": "私密剧情提案：{fantasy_hook} —— 凑在耳边具体描述前 60 秒你会怎么挑逗对方的{explore_end}。 别的事放一边，随时可以停。"
     },
     {
       "id": "gen_flirty_09",
@@ -461,7 +461,7 @@
         "indoor"
       ],
       "durationSec": 40,
-      "pattern": "死死对视不许眨眼：花 {duration} 秒{action_bold}对方{intimate_zone}——谁先移开目光就接受罚则：{playful_dare_twist}。  只剩我们，你说停就停。"
+      "pattern": "死死对视不许眨眼：花 {duration} 秒{action_bold}对方{intimate_zone}——谁先移开目光就接受罚则：{playful_dare_twist}。 只剩我们，你说停就停。"
     },
     {
       "id": "gen_explore_09",
@@ -474,7 +474,7 @@
         "indoor"
       ],
       "durationSec": 50,
-      "pattern": "仅在双方事先同意后，在{room_spot}，{restraint_pose}，用「{touch_contrast}」反复游走于{explore_start}与{explore_end}之间（{duration} 秒）。  别的事放一边，随时可以停。"
+      "pattern": "仅在双方事先同意后，在{room_spot}，{restraint_pose}，用「{touch_contrast}」反复游走于{explore_start}与{explore_end}之间（{duration} 秒）。 别的事放一边，随时可以停。"
     },
     {
       "id": "gen_explore_10",
@@ -511,7 +511,7 @@
         "restraint_light"
       ],
       "durationSec": 0,
-      "pattern": "仅在双方事先同意后，深夜终极坦白：{secret_question} —— 说完交出主动权 {duration} 秒，乖乖配合对方执行：{playful_dare_twist}。  只剩我们，你说停就停。"
+      "pattern": "仅在双方事先同意后，深夜终极坦白：{secret_question} —— 说完交出主动权 {duration} 秒，乖乖配合对方执行：{playful_dare_twist}。 只剩我们，你说停就停。"
     },
     {
       "id": "gen_explore_13",
@@ -544,7 +544,7 @@
         "deep_talk"
       ],
       "durationSec": 0,
-      "pattern": "「偷偷说愿意的话就听…」如果今晚我们在{date_setting}待到深夜，你最想在耳边告诉我哪句「{whisper_topic}」？"
+      "pattern": "「偷偷说给我听…」如果今晚我们在{date_setting}待到深夜，你最想在耳边告诉我哪句「{whisper_topic}」？"
     },
     {
       "id": "gen_v2_t1_tr3",
@@ -819,7 +819,7 @@
     "secret_question": [
       "你身上哪个平时很少被碰的角落，其实一碰就最容易让你彻底沦陷？",
       "最近有没有一个反复冒出来的床笫幻想，因为有点害羞还没敢说出口？",
-      "今晚在床上你更渴望被温柔轻轻握住掌控，还是由你主导一切？具体怎么玩？",
+      "今晚在床上你更渴望被温柔地握住，还是由你主导一切？具体怎么玩？",
       "你脑海里幻想过最刺激、最怕被人发现的亲密地点是哪里？",
       "我的哪一个具体动作或吻法，最能让你一秒大脑空白？",
       "如果接下来 15 分钟完全按你的剧本走、没有任何顾忌，第一步你想做什么？",
@@ -871,7 +871,7 @@
         ],
         "category": "DARE",
         "title": "攻陷{intimate_zone}",
-        "pattern": "花 {duration} 秒沿着对方{intimate_zone}一路向下{action_bold}至{explore_end}，规则：{tempo_rule}。  只剩我们，你说停就停。"
+        "pattern": "花 {duration} 秒沿着对方{intimate_zone}一路向下{action_bold}至{explore_end}，规则：{tempo_rule}。 只剩我们，你说停就停。"
       },
       {
         "id": "ms_d4",
@@ -884,7 +884,7 @@
         ],
         "category": "DARE",
         "title": "午夜掌控局",
-        "pattern": "仅在双方事先同意后，{restraint_pose}，随后尽情{action_bold}对方{intimate_zone}与{explore_end}，持续 {duration} 秒。  别的事放一边，随时可以停。"
+        "pattern": "仅在双方事先同意后，{restraint_pose}，随后尽情{action_bold}对方{intimate_zone}与{explore_end}，持续 {duration} 秒。 别的事放一边，随时可以停。"
       },
       {
         "id": "ms_l1",
@@ -908,7 +908,7 @@
         ],
         "category": "LOCATION",
         "title": "{room_spot}突袭",
-        "pattern": "把对方拉到{room_spot}，花 {duration} 秒集中{action_bold}对方的{intimate_zone}，同时做到：{tempo_rule}。  只剩我们，你说停就停。"
+        "pattern": "把对方拉到{room_spot}，花 {duration} 秒集中{action_bold}对方的{intimate_zone}，同时做到：{tempo_rule}。 只剩我们，你说停就停。"
       },
       {
         "id": "ms_l3",
@@ -920,7 +920,7 @@
         ],
         "category": "LOCATION",
         "title": "{room_spot}慢松开",
-        "pattern": "在{room_spot}只用{tease_tool}缓慢褪开{garment_piece}，再吻遍露出的{explore_end}（{duration} 秒）。  别的事放一边，随时可以停。"
+        "pattern": "在{room_spot}只用{tease_tool}缓慢褪开{garment_piece}，再吻遍露出的{explore_end}（{duration} 秒）。 别的事放一边，随时可以停。"
       },
       {
         "id": "ms_f1",
@@ -945,7 +945,7 @@
         ],
         "category": "FANTASY",
         "title": "蒙眼感官盲探",
-        "pattern": "仅在双方事先同意后，在{room_spot}蒙上对方双眼：交替用{sensory_item}与滚烫湿吻游走于{explore_start}和{explore_end}（{duration} 秒）。  只剩我们，你说停就停。"
+        "pattern": "仅在双方事先同意后，在{room_spot}蒙上对方双眼：交替用{sensory_item}与滚烫湿吻游走于{explore_start}和{explore_end}（{duration} 秒）。 只剩我们，你说停就停。"
       },
       {
         "id": "ms_f3",
@@ -958,7 +958,7 @@
         ],
         "category": "FANTASY",
         "title": "终极臣服幻想",
-        "pattern": "仅在双方事先同意后，引导对方进入「{intimate_pose}」，用{tease_tool}移开{garment_piece}，集中{action_bold}对方的{explore_end}（{duration} 秒）。  别的事放一边，随时可以停。"
+        "pattern": "仅在双方事先同意后，引导对方进入「{intimate_pose}」，用{tease_tool}移开{garment_piece}，集中{action_bold}对方的{explore_end}（{duration} 秒）。 别的事放一边，随时可以停。"
       }
     ],
     "bomb": [
@@ -996,7 +996,7 @@
         "tags": [
           "bite_lick"
         ],
-        "pattern": "立刻{action_bold}对方{intimate_zone} 2 秒钟，别犹豫马上传递！  只剩我们，你说停就停。"
+        "pattern": "立刻{action_bold}对方{intimate_zone} 2 秒钟，别犹豫马上传递！ 只剩我们，你说停就停。"
       },
       {
         "id": "mb_5",
@@ -1005,7 +1005,7 @@
         "tags": [
           "clothing_dare"
         ],
-        "pattern": "用{tease_tool}迅速拨开或松开{garment_piece}，光速点击传递！  别的事放一边，随时可以停。"
+        "pattern": "用{tease_tool}迅速拨开或松开{garment_piece}，光速点击传递！ 别的事放一边，随时可以停。"
       },
       {
         "id": "mb_6",
@@ -1015,7 +1015,7 @@
           "restraint_light",
           "bite_lick"
         ],
-        "pattern": "仅在双方事先同意后，在对方{explore_end}飞快{action_bold} 3 秒——趁引爆前甩给对方！  只剩我们，你说停就停。"
+        "pattern": "仅在双方事先同意后，在对方{explore_end}飞快{action_bold} 3 秒——趁引爆前甩给对方！ 只剩我们，你说停就停。"
       },
       {
         "id": "mb_v2_1",
@@ -1081,7 +1081,7 @@
         "tags": [
           "bite_lick"
         ],
-        "pattern": "稳住别抖！俯身凑近{action_bold}对方{intimate_zone}——谁先受不了松手立刻受罚！  别的事放一边，随时可以停。"
+        "pattern": "稳住别抖！俯身凑近{action_bold}对方{intimate_zone}——谁先受不了松手立刻受罚！ 别的事放一边，随时可以停。"
       },
       {
         "id": "mh_4",
@@ -1090,7 +1090,7 @@
         "tags": [
           "clothing_dare"
         ],
-        "pattern": "单手高能挑战：轻轻握住屏幕不松，用另一只手拨开{garment_piece}并轻抚{explore_end}！  只剩我们，你说停就停。"
+        "pattern": "单手高能挑战：轻轻握住屏幕不松，用另一只手拨开{garment_piece}并轻抚{explore_end}！ 只剩我们，你说停就停。"
       },
       {
         "id": "mh_5",
@@ -1099,7 +1099,7 @@
         "tags": [
           "restraint_light"
         ],
-        "pattern": "仅在双方事先同意后，极限忍耐！用「{touch_contrast}」持续挑逗对方{intimate_zone}直到倒计时完成！  别的事放一边，随时可以停。"
+        "pattern": "仅在双方事先同意后，极限忍耐！用「{touch_contrast}」持续挑逗对方{intimate_zone}直到倒计时完成！ 别的事放一边，随时可以停。"
       },
       {
         "id": "mh_v2_1",
@@ -1155,7 +1155,7 @@
         "tags": [
           "bite_lick"
         ],
-        "pattern": "{duration} 秒 · {action_bold}{intimate_zone}与{explore_end}  只剩我们，你说停就停。"
+        "pattern": "{duration} 秒 · {action_bold}{intimate_zone}与{explore_end} 只剩我们，你说停就停。"
       },
       {
         "id": "mj_4",
@@ -1164,7 +1164,7 @@
         "tags": [
           "clothing_dare"
         ],
-        "pattern": "用{tease_tool}褪开{garment_piece} + {duration} 秒吻{explore_end}  别的事放一边，随时可以停。"
+        "pattern": "用{tease_tool}褪开{garment_piece} + {duration} 秒吻{explore_end} 别的事放一边，随时可以停。"
       },
       {
         "id": "mj_5",
@@ -1173,7 +1173,7 @@
         "tags": [
           "restraint_light"
         ],
-        "pattern": "仅在双方事先同意后，{restraint_pose} + {duration} 秒{action_bold}{intimate_zone}  只剩我们，你说停就停。"
+        "pattern": "仅在双方事先同意后，{restraint_pose} + {duration} 秒{action_bold}{intimate_zone} 只剩我们，你说停就停。"
       }
     ],
     "auction": [
@@ -1205,7 +1205,7 @@
           "bite_lick"
         ],
         "title": "{intimate_zone}盛宴",
-        "pattern": "赢家拥有 {duration} 秒专属权：沿着{intimate_zone}与{explore_end}肆意{action_bold}，规则：{tempo_rule}。  别的事放一边，随时可以停。"
+        "pattern": "赢家拥有 {duration} 秒专属权：沿着{intimate_zone}与{explore_end}肆意{action_bold}，规则：{tempo_rule}。 别的事放一边，随时可以停。"
       },
       {
         "id": "ma_4",
@@ -1215,7 +1215,7 @@
           "clothing_dare"
         ],
         "title": "慢动作解衣契约",
-        "pattern": "赢家用{tease_tool}极慢地解开或移开{garment_piece}，随后尽情探索{explore_end} {duration} 秒。  只剩我们，你说停就停。"
+        "pattern": "赢家用{tease_tool}极慢地解开或移开{garment_piece}，随后尽情探索{explore_end} {duration} 秒。 只剩我们，你说停就停。"
       },
       {
         "id": "ma_5",
@@ -1258,7 +1258,7 @@
           "bite_lick",
           "indoor"
         ],
-        "pattern": "不赶时间的 {duration} 秒缠绵：沿着{intimate_zone}与{explore_end}缓慢{action_bold}，做到：{tempo_rule}。  只剩我们，你说停就停。"
+        "pattern": "不赶时间的 {duration} 秒缠绵：沿着{intimate_zone}与{explore_end}缓慢{action_bold}，做到：{tempo_rule}。 只剩我们，你说停就停。"
       },
       {
         "id": "md_4",
@@ -1268,7 +1268,7 @@
           "roleplay",
           "indoor"
         ],
-        "pattern": "一起认真演完一场深夜剧本：{fantasy_hook} —— 最后在{room_spot}彻底失控。  别的事放一边，随时可以停。"
+        "pattern": "一起认真演完一场深夜剧本：{fantasy_hook} —— 最后在{room_spot}彻底失控。 别的事放一边，随时可以停。"
       },
       {
         "id": "md_5",
@@ -1279,7 +1279,7 @@
           "physical_light",
           "indoor"
         ],
-        "pattern": "仅在双方事先同意后，蒙眼感官夜（{duration} 秒）：用{sensory_item}与滚烫湿吻从{explore_start}一路滑向{explore_end}。  只剩我们，你说停就停。"
+        "pattern": "仅在双方事先同意后，蒙眼感官夜（{duration} 秒）：用{sensory_item}与滚烫湿吻从{explore_start}一路滑向{explore_end}。 只剩我们，你说停就停。"
       },
       {
         "id": "md_6",
@@ -1290,7 +1290,7 @@
           "clothing_dare",
           "indoor"
         ],
-        "pattern": "仅在双方事先同意后，解锁「{intimate_pose}」：用{tease_tool}褪开{garment_piece}，贴肤探索{explore_end}整整 {duration} 秒。  别的事放一边，随时可以停。"
+        "pattern": "仅在双方事先同意后，解锁「{intimate_pose}」：用{tease_tool}褪开{garment_piece}，贴肤探索{explore_end}整整 {duration} 秒。 别的事放一边，随时可以停。"
       }
     ],
     "props": [
@@ -1303,7 +1303,7 @@
           "indoor"
         ],
         "category": "ice",
-        "pattern": "用正在融化的冰块从{explore_start}滑向{explore_end}，紧接着用{action_bold}追着每寸冰凉融化（{duration} 秒）。  只剩我们，你说停就停。"
+        "pattern": "用正在融化的冰块从{explore_start}滑向{explore_end}，紧接着用{action_bold}追着每寸冰凉融化（{duration} 秒）。 只剩我们，你说停就停。"
       },
       {
         "id": "mp_blind",
@@ -1315,7 +1315,7 @@
           "indoor"
         ],
         "category": "blindfold",
-        "pattern": "仅在双方事先同意后，在{room_spot}为对方戴上眼罩：用「{touch_contrast}」突袭{intimate_zone}与{explore_end}（{duration} 秒），规则：{tempo_rule}。  别的事放一边，随时可以停。"
+        "pattern": "仅在双方事先同意后，在{room_spot}为对方戴上眼罩：用「{touch_contrast}」突袭{intimate_zone}与{explore_end}（{duration} 秒），规则：{tempo_rule}。 别的事放一边，随时可以停。"
       },
       {
         "id": "mp_oil",
@@ -1337,7 +1337,7 @@
           "indoor"
         ],
         "category": "tie",
-        "pattern": "仅在双方事先同意后，用丝绸领带或丝巾轻缚：{restraint_pose}，随后肆意{action_bold}对方{intimate_zone}与{explore_end}（{duration} 秒）。  只剩我们，你说停就停。"
+        "pattern": "仅在双方事先同意后，用丝绸领带或丝巾轻缚：{restraint_pose}，随后肆意{action_bold}对方{intimate_zone}与{explore_end}（{duration} 秒）。 只剩我们，你说停就停。"
       },
       {
         "id": "mp_honey",
@@ -1348,7 +1348,7 @@
           "indoor"
         ],
         "category": "honey",
-        "pattern": "在对方{intimate_zone}和{explore_end}点上一小滴蜂蜜或甜酒，用唇舌彻底气息轻轻拂过干净（{duration} 秒）。  别的事放一边，随时可以停。"
+        "pattern": "在对方{intimate_zone}和{explore_end}点上一小滴蜂蜜或甜酒，用唇舌彻底拂净（{duration} 秒）。 别的事放一边，随时可以停。"
       },
       {
         "id": "mp_mirror",
@@ -1480,7 +1480,7 @@
           "bite_lick"
         ],
         "title": "{intimate_zone}",
-        "pattern": "{action_bold}对方{intimate_zone} {duration} 秒，规则：{tempo_rule}。  只剩我们，你说停就停。"
+        "pattern": "{action_bold}对方{intimate_zone} {duration} 秒，规则：{tempo_rule}。 只剩我们，你说停就停。"
       },
       {
         "id": "mc_4",
@@ -1490,7 +1490,7 @@
           "clothing_dare"
         ],
         "title": "{explore_end}",
-        "pattern": "用{tease_tool}拨开{garment_piece}并亲吻{explore_end}（{duration} 秒）。  别的事放一边，随时可以停。"
+        "pattern": "用{tease_tool}拨开{garment_piece}并亲吻{explore_end}（{duration} 秒）。 别的事放一边，随时可以停。"
       },
       {
         "id": "mc_5",
@@ -1500,7 +1500,7 @@
           "restraint_light"
         ],
         "title": "{room_spot}",
-        "pattern": "仅在双方事先同意后，在{room_spot}，{restraint_pose}并挑逗{intimate_zone}（{duration} 秒）。  只剩我们，你说停就停。"
+        "pattern": "仅在双方事先同意后，在{room_spot}，{restraint_pose}并挑逗{intimate_zone}（{duration} 秒）。 只剩我们，你说停就停。"
       },
       {
         "id": "mc_6",
@@ -1511,7 +1511,7 @@
           "restraint_light"
         ],
         "title": "⚡{explore_end}",
-        "pattern": "仅在双方事先同意后，进入「{intimate_pose}」，集中{action_bold}{explore_end}（{duration} 秒）。  别的事放一边，随时可以停。"
+        "pattern": "仅在双方事先同意后，进入「{intimate_pose}」，集中{action_bold}{explore_end}（{duration} 秒）。 别的事放一边，随时可以停。"
       }
     ],
     "ladder": [
@@ -1545,7 +1545,7 @@
           "bite_lick",
           "deep_talk"
         ],
-        "pattern": "双方都舒服时，最多持续 {duration} 秒；任何一方都可随时暂停，{action_bold}对方{intimate_zone}与{explore_end}。  只剩我们，你说停就停。",
+        "pattern": "双方都舒服时，最多持续 {duration} 秒；任何一方都可随时暂停，{action_bold}对方{intimate_zone}与{explore_end}。 只剩我们，你说停就停。",
         "secondaryPattern": "{secret_question}"
       },
       {
@@ -1557,7 +1557,7 @@
           "bite_lick",
           "deep_talk"
         ],
-        "pattern": "仅在双方事先同意后，{restraint_pose}，以双方都舒服的节奏{action_bold}对方{intimate_zone}与{explore_end}整整 {duration} 秒！  别的事放一边，随时可以停。",
+        "pattern": "仅在双方事先同意后，{restraint_pose}，以双方都舒服的节奏{action_bold}对方{intimate_zone}与{explore_end}整整 {duration} 秒！ 别的事放一边，随时可以停。",
         "secondaryPattern": "{secret_question}"
       }
     ],
@@ -1587,7 +1587,7 @@
         "tags": [
           "bite_lick"
         ],
-        "pattern": "贴近低语「{whisper_topic}」，同时花 {duration} 秒{action_bold}对方「{zone}」。  只剩我们，你说停就停。"
+        "pattern": "贴近低语「{whisper_topic}」，同时花 {duration} 秒{action_bold}对方「{zone}」。 只剩我们，你说停就停。"
       },
       {
         "id": "mbn_v2_1",
@@ -1626,7 +1626,7 @@
           "bite_lick",
           "physical_light"
         ],
-        "pattern": "🔥 渴望爆发！用「{touch_contrast}」与炙热吐息交替攻陷对方「{zone}」（{duration} 秒）！  别的事放一边，随时可以停。"
+        "pattern": "🔥 渴望爆发！用「{touch_contrast}」与炙热吐息交替攻陷对方「{zone}」（{duration} 秒）！ 别的事放一边，随时可以停。"
       },
       {
         "id": "mbh_3",
@@ -1636,7 +1636,7 @@
           "restraint_light",
           "bite_lick"
         ],
-        "pattern": "仅在双方事先同意后，🔥 午夜禁区命中！{restraint_pose}，随后以双方都舒服的节奏{action_bold}对方「{zone}」整整 {duration} 秒！  只剩我们，你说停就停。"
+        "pattern": "仅在双方事先同意后，🔥 午夜禁区命中！{restraint_pose}，随后以双方都舒服的节奏{action_bold}对方「{zone}」整整 {duration} 秒！ 只剩我们，你说停就停。"
       },
       {
         "id": "mbh_v2_1",
@@ -1701,7 +1701,7 @@
           "bite_lick"
         ],
         "durationSec": 0,
-        "pattern": "我从来没有偷偷期待过你{action_gentle}我的{safe_zone}，久到让我忍不住脸红。  别的事放一边，随时可以停。"
+        "pattern": "我从来没有偷偷期待过你{action_gentle}我的{safe_zone}，久到让我忍不住脸红。 别的事放一边，随时可以停。"
       },
       {
         "id": "nh_t3_2",
@@ -1710,7 +1710,7 @@
           "roleplay"
         ],
         "durationSec": 0,
-        "pattern": "我从来没有脑补过和你在{date_setting}上演一场让人耳根发烫的{fantasy_hook}。  只剩我们，你说停就停。"
+        "pattern": "我从来没有脑补过和你在{date_setting}上演一场让人耳根发烫的{fantasy_hook}。 只剩我们，你说停就停。"
       },
       {
         "id": "nh_t4_1",
@@ -1719,7 +1719,7 @@
           "clothing_dare"
         ],
         "durationSec": 0,
-        "pattern": "我从来没有因为你穿着{garment_piece}的样子太迷人，而彻底走神忘了自己在干嘛。  别的事放一边，随时可以停。"
+        "pattern": "我从来没有因为你穿着{garment_piece}的样子太迷人，而彻底走神忘了自己在干嘛。 别的事放一边，随时可以停。"
       },
       {
         "id": "nh_t4_2",
@@ -1728,7 +1728,7 @@
           "restraint_light"
         ],
         "durationSec": 0,
-        "pattern": "仅在双方事先同意后，我从来没有偷偷好奇过，如果在{room_spot}试一次{touch_contrast}，你会有多害羞。  只剩我们，你说停就停。"
+        "pattern": "仅在双方事先同意后，我从来没有偷偷好奇过，如果在{room_spot}试一次{touch_contrast}，你会有多害羞。 只剩我们，你说停就停。"
       },
       {
         "id": "nh_v2_1",
@@ -1790,7 +1790,7 @@
           "indoor"
         ],
         "title": "唇舌沦陷 · {intimate_zone}",
-        "pattern": "「这里最敏感对不对？」沿着{intimate_zone}与{explore_end}交替吹热气并{action_bold}，全程遵守：{tempo_rule}（{duration} 秒）。  别的事放一边，随时可以停。"
+        "pattern": "「这里最敏感对不对？」沿着{intimate_zone}与{explore_end}交替吹热气并{action_bold}，全程遵守：{tempo_rule}（{duration} 秒）。 别的事放一边，随时可以停。"
       },
       {
         "id": "mfp_4",
@@ -1802,7 +1802,7 @@
           "indoor"
         ],
         "title": "午夜失控 · {explore_end}",
-        "pattern": "仅在双方事先同意后，「现在彻底交愿意的话就吧…」{restraint_pose}，用{tease_tool}移开{garment_piece}，集中{action_bold}{explore_end}（{duration} 秒）。"
+        "pattern": "仅在双方事先同意后，「现在彻底交给我吧…」{restraint_pose}，用{tease_tool}移开{garment_piece}，集中{action_bold}{explore_end}（{duration} 秒）。"
       }
     ],
     "roleplay": [
@@ -1837,7 +1837,7 @@
           "bite_lick"
         ],
         "title": "越界之夜 · {date_setting}",
-        "pattern": "午夜戏码：{fantasy_hook}。把对方拉向{room_spot}，耳语「{whisper_topic}」并{action_bold}{intimate_zone}直到对方脸红求饶。  只剩我们，你说停就停。"
+        "pattern": "午夜戏码：{fantasy_hook}。把对方拉向{room_spot}，耳语「{whisper_topic}」并{action_bold}{intimate_zone}直到对方脸红求饶。 只剩我们，你说停就停。"
       },
       {
         "id": "mrp_4",
@@ -1849,7 +1849,7 @@
           "clothing_dare"
         ],
         "title": "午夜主宰 · {room_spot}",
-        "pattern": "仅在双方事先同意后，高阶剧本：{fantasy_hook}。在{room_spot}{restraint_pose}，用{tease_tool}拨开{garment_piece}并{action_bold}{explore_end}。  别的事放一边，随时可以停。"
+        "pattern": "仅在双方事先同意后，高阶剧本：{fantasy_hook}。在{room_spot}{restraint_pose}，用{tease_tool}拨开{garment_piece}并{action_bold}{explore_end}。 别的事放一边，随时可以停。"
       }
     ],
     "positions": [
@@ -1889,7 +1889,7 @@
         ],
         "category": "3",
         "title": "午夜深拥 · {room_spot}",
-        "pattern": "移步{room_spot}进入「{intimate_pose}」，一手稳稳护住腰胯，另一侧集中{action_bold}{intimate_zone}与{explore_end}。  只剩我们，你说停就停。",
+        "pattern": "移步{room_spot}进入「{intimate_pose}」，一手稳稳护住腰胯，另一侧集中{action_bold}{intimate_zone}与{explore_end}。 只剩我们，你说停就停。",
         "secondaryPattern": "「今晚听我的节奏…」结合「{touch_contrast}」，在对方屏息时停顿 3 秒拉满张力。"
       }
     ]

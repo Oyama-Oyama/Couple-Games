@@ -51,7 +51,7 @@
         "indoor"
       ],
       "durationSec": 45,
-      "pattern": "{constraint} 상태를 유지하며 파트너의 {safe_zone}를 {duration}초간 천천히 {action_gentle}.  여긴 우리뿐이야. 언제든 그만하면 멈출게."
+      "pattern": "{constraint} 상태를 유지하며 파트너의 {safe_zone}를 {duration}초간 천천히 {action_gentle}. 여긴 우리뿐이야. 언제든 그만하면 멈출게."
     },
     {
       "id": "gen_flirty_02",
@@ -62,7 +62,7 @@
         "physical_light"
       ],
       "durationSec": 0,
-      "pattern": "{date_setting}에서 첫 눈빛부터 공기가 {feeling}해지도록 어떻게 리드할지 귓가에 속삭여 주세요.  다른 건 나중에. 원한다면 언제든 멈출 수 있어."
+      "pattern": "{date_setting}에서 첫 눈빛부터 공기가 {feeling}해지도록 어떻게 리드할지 귓가에 속삭여 주세요. 다른 건 나중에. 원한다면 언제든 멈출 수 있어."
     },
     {
       "id": "gen_bold_01",
@@ -74,7 +74,7 @@
         "timed"
       ],
       "durationSec": 60,
-      "pattern": "두 사람 모두 미리 동의한 경우에만, 파트너가 눈을 감고 가만히 있는 동안 서두르지 말고 {safe_zone}를 {duration}초간 {action_gentle}.  여긴 우리뿐이야. 언제든 그만하면 멈출게."
+      "pattern": "두 사람 모두 미리 동의한 경우에만, 파트너가 눈을 감고 가만히 있는 동안 서두르지 말고 {safe_zone}를 {duration}초간 {action_gentle}. 여긴 우리뿐이야. 언제든 그만하면 멈출게."
     },
     {
       "id": "gen_bold_02",
@@ -86,7 +86,7 @@
         "indoor"
       ],
       "durationSec": 45,
-      "pattern": "{date_setting}에서 처음 눈이 마주친 낯선 사람처럼 {constraint}하며 {duration}초간 유혹하세요.  다른 건 나중에. 원한다면 언제든 멈출 수 있어."
+      "pattern": "{date_setting}에서 처음 눈이 마주친 낯선 사람처럼 {constraint}하며 {duration}초간 유혹하세요. 다른 건 나중에. 원한다면 언제든 멈출 수 있어."
     },
     {
       "id": "gen_hot_01",
@@ -147,7 +147,7 @@
         "indoor"
       ],
       "durationSec": 45,
-      "pattern": "따뜻한 손바닥을 파트너 옷 안으로 넣어 {constraint}하며 {explore_start}에서 {explore_end}까지 {duration}초간 천천히 탐색하세요.  여긴 우리뿐이야. 언제든 그만하면 멈출게."
+      "pattern": "따뜻한 손바닥을 파트너 옷 안으로 넣어 {constraint}하며 {explore_start}에서 {explore_end}까지 {duration}초간 천천히 탐색하세요. 여긴 우리뿐이야. 언제든 그만하면 멈출게."
     },
     {
       "id": "gen_explore_02",
@@ -185,7 +185,7 @@
         "indoor"
       ],
       "durationSec": 45,
-      "pattern": "오직 {tease_tool}만으로 파트너의 {garment_piece}를 천천히 젖히거나 벗긴 뒤 드러난 {explore_end}에 {duration}초간 뜨거운 키스.  다른 건 나중에. 원한다면 언제든 멈출 수 있어."
+      "pattern": "오직 {tease_tool}만으로 파트너의 {garment_piece}를 천천히 젖히거나 벗긴 뒤 드러난 {explore_end}에 {duration}초간 뜨거운 키스. 다른 건 나중에. 원한다면 언제든 멈출 수 있어."
     },
     {
       "id": "gen_explore_05",
@@ -198,7 +198,7 @@
         "indoor"
       ],
       "durationSec": 60,
-      "pattern": "두 사람 모두 미리 동의한 경우에만, 안대 바디 탐색: {sensory_item}로 {explore_start}과(와) {explore_end}를 스친 뒤 즉시 뜨거운 키스로 녹여주세요 ({duration}초).  여긴 우리뿐이야. 언제든 그만하면 멈출게."
+      "pattern": "두 사람 모두 미리 동의한 경우에만, 안대 바디 탐색: {sensory_item}로 {explore_start}과(와) {explore_end}를 스친 뒤 즉시 뜨거운 키스로 녹여주세요 ({duration}초). 여긴 우리뿐이야. 언제든 그만하면 멈출게."
     },
     {
       "id": "gen_explore_06",
@@ -223,7 +223,7 @@
         "indoor"
       ],
       "durationSec": 45,
-      "pattern": "거울이나 무드등 앞에서 뒤에서 바짝 안고 눈을 떼지 않은 채 {explore_start}에서 {explore_end}까지 {duration}초간 천천히 애무하세요.  여긴 우리뿐이야. 언제든 그만하면 멈출게."
+      "pattern": "거울이나 무드등 앞에서 뒤에서 바짝 안고 눈을 떼지 않은 채 {explore_start}에서 {explore_end}까지 {duration}초간 천천히 애무하세요. 여긴 우리뿐이야. 언제든 그만하면 멈출게."
     },
     {
       "id": "gen_explore_08",
@@ -387,7 +387,7 @@
         "physical_light"
       ],
       "durationSec": 0,
-      "pattern": "피하기 금지: {secret_question} — 대답 직후 파트너의 {intimate_zone}에 {duration}초간 바로 예고편 실행!  여긴 우리뿐이야. 언제든 그만하면 멈출게."
+      "pattern": "피하기 금지: {secret_question} — 대답 직후 파트너의 {intimate_zone}에 {duration}초간 바로 예고편 실행! 여긴 우리뿐이야. 언제든 그만하면 멈출게."
     },
     {
       "id": "gen_flirty_04",
@@ -399,7 +399,7 @@
         "indoor"
       ],
       "durationSec": 40,
-      "pattern": "{room_spot}에서 「{touch_contrast}」으로 {explore_start}부터 {explore_end}까지 {duration}초 탐색 — 조건: {tempo_rule}.  다른 건 나중에. 원한다면 언제든 멈출 수 있어."
+      "pattern": "{room_spot}에서 「{touch_contrast}」으로 {explore_start}부터 {explore_end}까지 {duration}초 탐색 — 조건: {tempo_rule}. 다른 건 나중에. 원한다면 언제든 멈출 수 있어."
     },
     {
       "id": "gen_flirty_05",
@@ -424,7 +424,7 @@
         "indoor"
       ],
       "durationSec": 45,
-      "pattern": "오직 {tease_tool}만으로 {garment_piece}를 천천히 젖히고 드러난 {explore_end}을 {duration}초간 탐색 ({tempo_rule}).  다른 건 나중에. 원한다면 언제든 멈출 수 있어."
+      "pattern": "오직 {tease_tool}만으로 {garment_piece}를 천천히 젖히고 드러난 {explore_end}을 {duration}초간 탐색 ({tempo_rule}). 다른 건 나중에. 원한다면 언제든 멈출 수 있어."
     },
     {
       "id": "gen_flirty_07",
@@ -437,7 +437,7 @@
         "indoor"
       ],
       "durationSec": 50,
-      "pattern": "두 사람 모두 미리 동의한 경우에만, {room_spot}에서 파트너의 눈을 가린 채 {sensory_item}로 {intimate_zone}과(와) {explore_end}를 {duration}초간 애태우세요.  여긴 우리뿐이야. 언제든 그만하면 멈출게."
+      "pattern": "두 사람 모두 미리 동의한 경우에만, {room_spot}에서 파트너의 눈을 가린 채 {sensory_item}로 {intimate_zone}과(와) {explore_end}를 {duration}초간 애태우세요. 여긴 우리뿐이야. 언제든 그만하면 멈출게."
     },
     {
       "id": "gen_flirty_08",
@@ -448,7 +448,7 @@
         "roleplay"
       ],
       "durationSec": 0,
-      "pattern": "비밀 시나리오 제안: {fantasy_hook} — 첫 60초 동안 상대의 {explore_end}를 어떻게 공략할지 귓가에 묘사하세요.  다른 건 나중에. 원한다면 언제든 멈출 수 있어."
+      "pattern": "비밀 시나리오 제안: {fantasy_hook} — 첫 60초 동안 상대의 {explore_end}를 어떻게 공략할지 귓가에 묘사하세요. 다른 건 나중에. 원한다면 언제든 멈출 수 있어."
     },
     {
       "id": "gen_flirty_09",
@@ -474,7 +474,7 @@
         "indoor"
       ],
       "durationSec": 50,
-      "pattern": "두 사람 모두 미리 동의한 경우에만, {room_spot}에서 {restraint_pose} 「{touch_contrast}」를 {explore_start}과(와) {explore_end}에 {duration}초간 번갈아 실행하세요.  다른 건 나중에. 원한다면 언제든 멈출 수 있어."
+      "pattern": "두 사람 모두 미리 동의한 경우에만, {room_spot}에서 {restraint_pose} 「{touch_contrast}」를 {explore_start}과(와) {explore_end}에 {duration}초간 번갈아 실행하세요. 다른 건 나중에. 원한다면 언제든 멈출 수 있어."
     },
     {
       "id": "gen_explore_10",
@@ -511,7 +511,7 @@
         "restraint_light"
       ],
       "durationSec": 0,
-      "pattern": "두 사람 모두 미리 동의한 경우에만, 자정의 최종 고백: {secret_question} — 고백 후 {duration}초간 완전히 맡기고 파트너의 작은 도전({playful_dare_twist})을 받으세요.  여긴 우리뿐이야. 언제든 그만하면 멈출게."
+      "pattern": "두 사람 모두 미리 동의한 경우에만, 자정의 최종 고백: {secret_question} — 고백 후 {duration}초간 완전히 맡기고 파트너의 작은 도전({playful_dare_twist})을 받으세요. 여긴 우리뿐이야. 언제든 그만하면 멈출게."
     },
     {
       "id": "gen_explore_13",
@@ -871,7 +871,7 @@
         ],
         "category": "DARE",
         "title": "{intimate_zone} 공략",
-        "pattern": "{duration}초간 파트너의 {intimate_zone}에서 {explore_end}까지 {action_bold} ({tempo_rule}).  여긴 우리뿐이야. 언제든 그만하면 멈출게."
+        "pattern": "{duration}초간 파트너의 {intimate_zone}에서 {explore_end}까지 {action_bold} ({tempo_rule}). 여긴 우리뿐이야. 언제든 그만하면 멈출게."
       },
       {
         "id": "ms_d4",
@@ -884,7 +884,7 @@
         ],
         "category": "DARE",
         "title": "자정의 지배",
-        "pattern": "두 사람 모두 미리 동의한 경우에만, {restraint_pose} 파트너의 {intimate_zone}과(와) {explore_end}를 {duration}초간 {action_bold}.  다른 건 나중에. 원한다면 언제든 멈출 수 있어."
+        "pattern": "두 사람 모두 미리 동의한 경우에만, {restraint_pose} 파트너의 {intimate_zone}과(와) {explore_end}를 {duration}초간 {action_bold}. 다른 건 나중에. 원한다면 언제든 멈출 수 있어."
       },
       {
         "id": "ms_l1",
@@ -908,7 +908,7 @@
         ],
         "category": "LOCATION",
         "title": "{room_spot} 기습",
-        "pattern": "{room_spot}에서 파트너를 당겨 {intimate_zone}를 {duration}초간 {action_bold} ({tempo_rule}).  여긴 우리뿐이야. 언제든 그만하면 멈출게."
+        "pattern": "{room_spot}에서 파트너를 당겨 {intimate_zone}를 {duration}초간 {action_bold} ({tempo_rule}). 여긴 우리뿐이야. 언제든 그만하면 멈출게."
       },
       {
         "id": "ms_l3",
@@ -920,7 +920,7 @@
         ],
         "category": "LOCATION",
         "title": "{room_spot} 슬로우 느슨하게",
-        "pattern": "{room_spot}에서 {tease_tool}만으로 {garment_piece}를 젖히고 {explore_end}에 {duration}초 키스.  다른 건 나중에. 원한다면 언제든 멈출 수 있어."
+        "pattern": "{room_spot}에서 {tease_tool}만으로 {garment_piece}를 젖히고 {explore_end}에 {duration}초 키스. 다른 건 나중에. 원한다면 언제든 멈출 수 있어."
       },
       {
         "id": "ms_f1",
@@ -945,7 +945,7 @@
         ],
         "category": "FANTASY",
         "title": "안대 감각 사냥",
-        "pattern": "두 사람 모두 미리 동의한 경우에만, {room_spot}에서 눈을 가리고 {sensory_item}와 뜨거운 키스를 {explore_start}·{explore_end}에 {duration}초 번갈아 실행.  여긴 우리뿐이야. 언제든 그만하면 멈출게."
+        "pattern": "두 사람 모두 미리 동의한 경우에만, {room_spot}에서 눈을 가리고 {sensory_item}와 뜨거운 키스를 {explore_start}·{explore_end}에 {duration}초 번갈아 실행. 여긴 우리뿐이야. 언제든 그만하면 멈출게."
       },
       {
         "id": "ms_f3",
@@ -958,7 +958,7 @@
         ],
         "category": "FANTASY",
         "title": "완전 복종 판타지",
-        "pattern": "두 사람 모두 미리 동의한 경우에만, 「{intimate_pose}」 자세에서 {tease_tool}로 {garment_piece}를 젖히고 {explore_end}를 {duration}초 {action_bold}.  다른 건 나중에. 원한다면 언제든 멈출 수 있어."
+        "pattern": "두 사람 모두 미리 동의한 경우에만, 「{intimate_pose}」 자세에서 {tease_tool}로 {garment_piece}를 젖히고 {explore_end}를 {duration}초 {action_bold}. 다른 건 나중에. 원한다면 언제든 멈출 수 있어."
       }
     ],
     "bomb": [
@@ -996,7 +996,7 @@
         "tags": [
           "bite_lick"
         ],
-        "pattern": "파트너의 {intimate_zone}를 2초간 재빠르게 {action_bold}하고 즉시 패스!  여긴 우리뿐이야. 언제든 그만하면 멈출게."
+        "pattern": "파트너의 {intimate_zone}를 2초간 재빠르게 {action_bold}하고 즉시 패스! 여긴 우리뿐이야. 언제든 그만하면 멈출게."
       },
       {
         "id": "mb_5",
@@ -1005,7 +1005,7 @@
         "tags": [
           "clothing_dare"
         ],
-        "pattern": "{tease_tool}로 {garment_piece}를 살짝 풀거나 젖히고 광속 패스!  다른 건 나중에. 원한다면 언제든 멈출 수 있어."
+        "pattern": "{tease_tool}로 {garment_piece}를 살짝 풀거나 젖히고 광속 패스! 다른 건 나중에. 원한다면 언제든 멈출 수 있어."
       },
       {
         "id": "mb_6",
@@ -1015,7 +1015,7 @@
           "restraint_light",
           "bite_lick"
         ],
-        "pattern": "두 사람 모두 미리 동의한 경우에만, 파트너의 {explore_end}를 3초간 {action_bold}하고 폭발 전에 패스!  여긴 우리뿐이야. 언제든 그만하면 멈출게."
+        "pattern": "두 사람 모두 미리 동의한 경우에만, 파트너의 {explore_end}를 3초간 {action_bold}하고 폭발 전에 패스! 여긴 우리뿐이야. 언제든 그만하면 멈출게."
       },
       {
         "id": "mb_v2_1",
@@ -1081,7 +1081,7 @@
         "tags": [
           "bite_lick"
         ],
-        "pattern": "떨려도 버티세요! {intimate_zone}를 {action_bold} — 먼저 손을 떼는 쪽이 작은 도전!  다른 건 나중에. 원한다면 언제든 멈출 수 있어."
+        "pattern": "떨려도 버티세요! {intimate_zone}를 {action_bold} — 먼저 손을 떼는 쪽이 작은 도전! 다른 건 나중에. 원한다면 언제든 멈출 수 있어."
       },
       {
         "id": "mh_4",
@@ -1090,7 +1090,7 @@
         "tags": [
           "clothing_dare"
         ],
-        "pattern": "한 손 챌린지: 패드를 누른 채 {garment_piece}를 젖히고 {explore_end}를 계속 애무하세요!  여긴 우리뿐이야. 언제든 그만하면 멈출게."
+        "pattern": "한 손 챌린지: 패드를 누른 채 {garment_piece}를 젖히고 {explore_end}를 계속 애무하세요! 여긴 우리뿐이야. 언제든 그만하면 멈출게."
       },
       {
         "id": "mh_5",
@@ -1099,7 +1099,7 @@
         "tags": [
           "restraint_light"
         ],
-        "pattern": "두 사람 모두 미리 동의한 경우에만, 한계 버티기: 카운트 끝까지 {intimate_zone}에 「{touch_contrast}」를 계속 선사하세요!  다른 건 나중에. 원한다면 언제든 멈출 수 있어."
+        "pattern": "두 사람 모두 미리 동의한 경우에만, 한계 버티기: 카운트 끝까지 {intimate_zone}에 「{touch_contrast}」를 계속 선사하세요! 다른 건 나중에. 원한다면 언제든 멈출 수 있어."
       },
       {
         "id": "mh_v2_1",
@@ -1155,7 +1155,7 @@
         "tags": [
           "bite_lick"
         ],
-        "pattern": "{duration}초: {intimate_zone} & {explore_end} {action_bold}  여긴 우리뿐이야. 언제든 그만하면 멈출게."
+        "pattern": "{duration}초: {intimate_zone} & {explore_end} {action_bold} 여긴 우리뿐이야. 언제든 그만하면 멈출게."
       },
       {
         "id": "mj_4",
@@ -1164,7 +1164,7 @@
         "tags": [
           "clothing_dare"
         ],
-        "pattern": "{tease_tool}로 {garment_piece} 벗기기 + {explore_end} {duration}초 키스  다른 건 나중에. 원한다면 언제든 멈출 수 있어."
+        "pattern": "{tease_tool}로 {garment_piece} 벗기기 + {explore_end} {duration}초 키스 다른 건 나중에. 원한다면 언제든 멈출 수 있어."
       },
       {
         "id": "mj_5",
@@ -1173,7 +1173,7 @@
         "tags": [
           "restraint_light"
         ],
-        "pattern": "두 사람 모두 미리 동의한 경우에만, {restraint_pose} + {intimate_zone} {duration}초 {action_bold}  여긴 우리뿐이야. 언제든 그만하면 멈출게."
+        "pattern": "두 사람 모두 미리 동의한 경우에만, {restraint_pose} + {intimate_zone} {duration}초 {action_bold} 여긴 우리뿐이야. 언제든 그만하면 멈출게."
       }
     ],
     "auction": [
@@ -1205,7 +1205,7 @@
           "bite_lick"
         ],
         "title": "{intimate_zone} 만찬",
-        "pattern": "승자는 {duration}초간 {intimate_zone}과(와) {explore_end}를 마음껏 {action_bold} ({tempo_rule}).  다른 건 나중에. 원한다면 언제든 멈출 수 있어."
+        "pattern": "승자는 {duration}초간 {intimate_zone}과(와) {explore_end}를 마음껏 {action_bold} ({tempo_rule}). 다른 건 나중에. 원한다면 언제든 멈출 수 있어."
       },
       {
         "id": "ma_4",
@@ -1215,7 +1215,7 @@
           "clothing_dare"
         ],
         "title": "슬로우 느슨하게 계약",
-        "pattern": "승자는 {tease_tool}로 {garment_piece}를 천천히 벗기고 {explore_end}를 {duration}초 탐색합니다.  여긴 우리뿐이야. 언제든 그만하면 멈출게."
+        "pattern": "승자는 {tease_tool}로 {garment_piece}를 천천히 벗기고 {explore_end}를 {duration}초 탐색합니다. 여긴 우리뿐이야. 언제든 그만하면 멈출게."
       },
       {
         "id": "ma_5",
@@ -1258,7 +1258,7 @@
           "bite_lick",
           "indoor"
         ],
-        "pattern": "서두르지 않는 {duration}초 밀착: {intimate_zone}과(와) {explore_end}를 {action_bold} ({tempo_rule}).  여긴 우리뿐이야. 언제든 그만하면 멈출게."
+        "pattern": "서두르지 않는 {duration}초 밀착: {intimate_zone}과(와) {explore_end}를 {action_bold} ({tempo_rule}). 여긴 우리뿐이야. 언제든 그만하면 멈출게."
       },
       {
         "id": "md_4",
@@ -1268,7 +1268,7 @@
           "roleplay",
           "indoor"
         ],
-        "pattern": "둘이 함께 심야 롤플레이: {fantasy_hook} — 마지막은 {room_spot}에서 완전히 녹아내리기.  다른 건 나중에. 원한다면 언제든 멈출 수 있어."
+        "pattern": "둘이 함께 심야 롤플레이: {fantasy_hook} — 마지막은 {room_spot}에서 완전히 녹아내리기. 다른 건 나중에. 원한다면 언제든 멈출 수 있어."
       },
       {
         "id": "md_5",
@@ -1279,7 +1279,7 @@
           "physical_light",
           "indoor"
         ],
-        "pattern": "두 사람 모두 미리 동의한 경우에만, 안대 감각 세션 ({duration}초): {sensory_item}와 뜨거운 키스로 {explore_start}에서 {explore_end}까지.  여긴 우리뿐이야. 언제든 그만하면 멈출게."
+        "pattern": "두 사람 모두 미리 동의한 경우에만, 안대 감각 세션 ({duration}초): {sensory_item}와 뜨거운 키스로 {explore_start}에서 {explore_end}까지. 여긴 우리뿐이야. 언제든 그만하면 멈출게."
       },
       {
         "id": "md_6",
@@ -1290,7 +1290,7 @@
           "clothing_dare",
           "indoor"
         ],
-        "pattern": "두 사람 모두 미리 동의한 경우에만, 「{intimate_pose}」 도전: {tease_tool}로 {garment_piece}를 젖히고 {explore_end}를 {duration}초 탐색.  다른 건 나중에. 원한다면 언제든 멈출 수 있어."
+        "pattern": "두 사람 모두 미리 동의한 경우에만, 「{intimate_pose}」 도전: {tease_tool}로 {garment_piece}를 젖히고 {explore_end}를 {duration}초 탐색. 다른 건 나중에. 원한다면 언제든 멈출 수 있어."
       }
     ],
     "props": [
@@ -1303,7 +1303,7 @@
           "indoor"
         ],
         "category": "ice",
-        "pattern": "녹는 얼음 조각을 {explore_start}에서 {explore_end}까지 미끄러뜨린 직후 {action_bold} ({duration}초).  여긴 우리뿐이야. 언제든 그만하면 멈출게."
+        "pattern": "녹는 얼음 조각을 {explore_start}에서 {explore_end}까지 미끄러뜨린 직후 {action_bold} ({duration}초). 여긴 우리뿐이야. 언제든 그만하면 멈출게."
       },
       {
         "id": "mp_blind",
@@ -1315,7 +1315,7 @@
           "indoor"
         ],
         "category": "blindfold",
-        "pattern": "두 사람 모두 미리 동의한 경우에만, {room_spot}에서 안대를 씌우고 {intimate_zone}과(와) {explore_end}에 「{touch_contrast}」 ({duration}초 · {tempo_rule}).  다른 건 나중에. 원한다면 언제든 멈출 수 있어."
+        "pattern": "두 사람 모두 미리 동의한 경우에만, {room_spot}에서 안대를 씌우고 {intimate_zone}과(와) {explore_end}에 「{touch_contrast}」 ({duration}초 · {tempo_rule}). 다른 건 나중에. 원한다면 언제든 멈출 수 있어."
       },
       {
         "id": "mp_oil",
@@ -1337,7 +1337,7 @@
           "indoor"
         ],
         "category": "tie",
-        "pattern": "두 사람 모두 미리 동의한 경우에만, 실크 넥타이나 스카프로 {restraint_pose} {intimate_zone}과(와) {explore_end}를 {duration}초 {action_bold}.  여긴 우리뿐이야. 언제든 그만하면 멈출게."
+        "pattern": "두 사람 모두 미리 동의한 경우에만, 실크 넥타이나 스카프로 {restraint_pose} {intimate_zone}과(와) {explore_end}를 {duration}초 {action_bold}. 여긴 우리뿐이야. 언제든 그만하면 멈출게."
       },
       {
         "id": "mp_honey",
@@ -1348,7 +1348,7 @@
           "indoor"
         ],
         "category": "honey",
-        "pattern": "{intimate_zone}과(와) {explore_end}에 꿀이나 달콤한 술을 한 방울 떨어뜨려 숨결을 따라 남김없이 숨을 살짝 스치게 해내기 ({duration}초).  다른 건 나중에. 원한다면 언제든 멈출 수 있어."
+        "pattern": "{intimate_zone}과(와) {explore_end}에 꿀이나 달콤한 술을 한 방울 떨어뜨려 숨결을 따라 남김없이 숨을 살짝 스치게내기 ({duration}초). 다른 건 나중에. 원한다면 언제든 멈출 수 있어."
       },
       {
         "id": "mp_mirror",
@@ -1480,7 +1480,7 @@
           "bite_lick"
         ],
         "title": "{intimate_zone}",
-        "pattern": "{intimate_zone}를 {duration}초 {action_bold} ({tempo_rule}).  여긴 우리뿐이야. 언제든 그만하면 멈출게."
+        "pattern": "{intimate_zone}를 {duration}초 {action_bold} ({tempo_rule}). 여긴 우리뿐이야. 언제든 그만하면 멈출게."
       },
       {
         "id": "mc_4",
@@ -1490,7 +1490,7 @@
           "clothing_dare"
         ],
         "title": "{explore_end}",
-        "pattern": "{tease_tool}로 {garment_piece}를 젖히고 {explore_end} 키스 ({duration}초).  다른 건 나중에. 원한다면 언제든 멈출 수 있어."
+        "pattern": "{tease_tool}로 {garment_piece}를 젖히고 {explore_end} 키스 ({duration}초). 다른 건 나중에. 원한다면 언제든 멈출 수 있어."
       },
       {
         "id": "mc_5",
@@ -1500,7 +1500,7 @@
           "restraint_light"
         ],
         "title": "{room_spot}",
-        "pattern": "두 사람 모두 미리 동의한 경우에만, {room_spot}에서 {restraint_pose} {intimate_zone} 애태우기 ({duration}초).  여긴 우리뿐이야. 언제든 그만하면 멈출게."
+        "pattern": "두 사람 모두 미리 동의한 경우에만, {room_spot}에서 {restraint_pose} {intimate_zone} 애태우기 ({duration}초). 여긴 우리뿐이야. 언제든 그만하면 멈출게."
       },
       {
         "id": "mc_6",
@@ -1511,7 +1511,7 @@
           "restraint_light"
         ],
         "title": "⚡{explore_end}",
-        "pattern": "두 사람 모두 미리 동의한 경우에만, 「{intimate_pose}」 자세에서 {explore_end}를 {duration}초 {action_bold}.  다른 건 나중에. 원한다면 언제든 멈출 수 있어."
+        "pattern": "두 사람 모두 미리 동의한 경우에만, 「{intimate_pose}」 자세에서 {explore_end}를 {duration}초 {action_bold}. 다른 건 나중에. 원한다면 언제든 멈출 수 있어."
       }
     ],
     "ladder": [
@@ -1545,7 +1545,7 @@
           "bite_lick",
           "deep_talk"
         ],
-        "pattern": "{duration}초 동안 쉬지 않고 {intimate_zone}과(와) {explore_end}를 {action_bold}!  여긴 우리뿐이야. 언제든 그만하면 멈출게.",
+        "pattern": "{duration}초 동안 쉬지 않고 {intimate_zone}과(와) {explore_end}를 {action_bold}! 여긴 우리뿐이야. 언제든 그만하면 멈출게.",
         "secondaryPattern": "{secret_question}"
       },
       {
@@ -1557,7 +1557,7 @@
           "bite_lick",
           "deep_talk"
         ],
-        "pattern": "두 사람 모두 미리 동의한 경우에만, {restraint_pose} {intimate_zone}과(와) {explore_end}를 {duration}초 내내 {action_bold}!  다른 건 나중에. 원한다면 언제든 멈출 수 있어.",
+        "pattern": "두 사람 모두 미리 동의한 경우에만, {restraint_pose} {intimate_zone}과(와) {explore_end}를 {duration}초 내내 {action_bold}! 다른 건 나중에. 원한다면 언제든 멈출 수 있어.",
         "secondaryPattern": "{secret_question}"
       }
     ],
@@ -1587,7 +1587,7 @@
         "tags": [
           "bite_lick"
         ],
-        "pattern": "「{whisper_topic}」을 속삭이며 파트너의 「{zone}」를 {duration}초 {action_bold}.  여긴 우리뿐이야. 언제든 그만하면 멈출게."
+        "pattern": "「{whisper_topic}」을 속삭이며 파트너의 「{zone}」를 {duration}초 {action_bold}. 여긴 우리뿐이야. 언제든 그만하면 멈출게."
       },
       {
         "id": "mbn_v2_1",
@@ -1626,7 +1626,7 @@
           "bite_lick",
           "physical_light"
         ],
-        "pattern": "🔥 잭팟 존! 「{touch_contrast}」과(와) 뜨거운 숨결로 「{zone}」를 {duration}초 공략!  다른 건 나중에. 원한다면 언제든 멈출 수 있어."
+        "pattern": "🔥 잭팟 존! 「{touch_contrast}」과(와) 뜨거운 숨결로 「{zone}」를 {duration}초 공략! 다른 건 나중에. 원한다면 언제든 멈출 수 있어."
       },
       {
         "id": "mbh_3",
@@ -1636,7 +1636,7 @@
           "restraint_light",
           "bite_lick"
         ],
-        "pattern": "두 사람 모두 미리 동의한 경우에만, 🔥 자정의 적중! {restraint_pose} 파트너의 「{zone}」를 {duration}초 편안한 속도로 {action_bold}!  여긴 우리뿐이야. 언제든 그만하면 멈출게."
+        "pattern": "두 사람 모두 미리 동의한 경우에만, 🔥 자정의 적중! {restraint_pose} 파트너의 「{zone}」를 {duration}초 편안한 속도로 {action_bold}! 여긴 우리뿐이야. 언제든 그만하면 멈출게."
       },
       {
         "id": "mbh_v2_1",
@@ -1701,7 +1701,7 @@
           "bite_lick"
         ],
         "durationSec": 0,
-        "pattern": "내 {safe_zone}에 천천히 {action_gentle}해 주길 은밀히 바란 적이 있다.  다른 건 나중에. 원한다면 언제든 멈출 수 있어."
+        "pattern": "내 {safe_zone}에 천천히 {action_gentle}해 주길 은밀히 바란 적이 있다. 다른 건 나중에. 원한다면 언제든 멈출 수 있어."
       },
       {
         "id": "nh_t3_2",
@@ -1710,7 +1710,7 @@
           "roleplay"
         ],
         "durationSec": 0,
-        "pattern": "{date_setting}에서 {fantasy_hook} 분위기를 꼭 한번 해보고 싶다고 상상한 적이 있다.  여긴 우리뿐이야. 언제든 그만하면 멈출게."
+        "pattern": "{date_setting}에서 {fantasy_hook} 분위기를 꼭 한번 해보고 싶다고 상상한 적이 있다. 여긴 우리뿐이야. 언제든 그만하면 멈출게."
       },
       {
         "id": "nh_t4_1",
@@ -1719,7 +1719,7 @@
           "clothing_dare"
         ],
         "durationSec": 0,
-        "pattern": "{garment_piece} 차림의 상대에게 시선을 빼앗겨 하던 말을 까먹은 적이 있다.  다른 건 나중에. 원한다면 언제든 멈출 수 있어."
+        "pattern": "{garment_piece} 차림의 상대에게 시선을 빼앗겨 하던 말을 까먹은 적이 있다. 다른 건 나중에. 원한다면 언제든 멈출 수 있어."
       },
       {
         "id": "nh_t4_2",
@@ -1728,7 +1728,7 @@
           "restraint_light"
         ],
         "durationSec": 0,
-        "pattern": "두 사람 모두 미리 동의한 경우에만, {room_spot}에서 {touch_contrast}를 시도하면 어떤 표정을 지을지 궁금했던 적이 있다.  여긴 우리뿐이야. 언제든 그만하면 멈출게."
+        "pattern": "두 사람 모두 미리 동의한 경우에만, {room_spot}에서 {touch_contrast}를 시도하면 어떤 표정을 지을지 궁금했던 적이 있다. 여긴 우리뿐이야. 언제든 그만하면 멈출게."
       },
       {
         "id": "nh_v2_1",
@@ -1790,7 +1790,7 @@
           "indoor"
         ],
         "title": "입술의 궤적 · {intimate_zone}",
-        "pattern": "{intimate_zone}에서 {explore_end}까지 {action_bold} ({tempo_rule} · {duration}초).  다른 건 나중에. 원한다면 언제든 멈출 수 있어."
+        "pattern": "{intimate_zone}에서 {explore_end}까지 {action_bold} ({tempo_rule} · {duration}초). 다른 건 나중에. 원한다면 언제든 멈출 수 있어."
       },
       {
         "id": "mfp_4",
@@ -1802,7 +1802,7 @@
           "indoor"
         ],
         "title": "자정의 몰입 · {explore_end}",
-        "pattern": "두 사람 모두 미리 동의한 경우에만, {restraint_pose} {tease_tool}로 {garment_piece}를 젖히고 {explore_end}를 {action_bold} ({duration}초).  여긴 우리뿐이야. 언제든 그만하면 멈출게."
+        "pattern": "두 사람 모두 미리 동의한 경우에만, {restraint_pose} {tease_tool}로 {garment_piece}를 젖히고 {explore_end}를 {action_bold} ({duration}초). 여긴 우리뿐이야. 언제든 그만하면 멈출게."
       }
     ],
     "roleplay": [
@@ -1837,7 +1837,7 @@
           "bite_lick"
         ],
         "title": "선을 넘는 밤 · {date_setting}",
-        "pattern": "심야 드라마: {fantasy_hook}. {room_spot}에서 「{whisper_topic}」 속삭이며 {intimate_zone}를 {action_bold}.  다른 건 나중에. 원한다면 언제든 멈출 수 있어."
+        "pattern": "심야 드라마: {fantasy_hook}. {room_spot}에서 「{whisper_topic}」 속삭이며 {intimate_zone}를 {action_bold}. 다른 건 나중에. 원한다면 언제든 멈출 수 있어."
       },
       {
         "id": "mrp_4",
@@ -1849,7 +1849,7 @@
           "clothing_dare"
         ],
         "title": "자정의 지배 · {room_spot}",
-        "pattern": "두 사람 모두 미리 동의한 경우에만, 고자극 씬: {fantasy_hook}. {room_spot}에서 {restraint_pose} {garment_piece}를 {tease_tool}(으)로 젖히고 {explore_end}를 {action_bold}.  여긴 우리뿐이야. 언제든 그만하면 멈출게."
+        "pattern": "두 사람 모두 미리 동의한 경우에만, 고자극 씬: {fantasy_hook}. {room_spot}에서 {restraint_pose} {garment_piece}를 {tease_tool}(으)로 젖히고 {explore_end}를 {action_bold}. 여긴 우리뿐이야. 언제든 그만하면 멈출게."
       }
     ],
     "positions": [
@@ -1889,7 +1889,7 @@
         ],
         "category": "3",
         "title": "자정의 깊은 포옹 · {room_spot}",
-        "pattern": "{room_spot}에서 「{intimate_pose}」로 이끌어 {intimate_zone}과(와) {explore_end}를 {action_bold}.  다른 건 나중에. 원한다면 언제든 멈출 수 있어.",
+        "pattern": "{room_spot}에서 「{intimate_pose}」로 이끌어 {intimate_zone}과(와) {explore_end}를 {action_bold}. 다른 건 나중에. 원한다면 언제든 멈출 수 있어.",
         "secondaryPattern": "「{touch_contrast}」를 더해 숨이 멎을 때마다 3초 멈춰 애태워줘."
       }
     ]

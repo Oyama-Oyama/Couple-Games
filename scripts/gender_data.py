@@ -65,7 +65,7 @@ MASCULINE = {
 
 FEMININE = {
     "es": (
-       "ansia ""añoranza ""calidez ""caricia ""cercanía ""cinta ""ilusión "
+       "ansia ""añoranza ""boca ""calidez ""caricia ""cercanía ""cinta ""ilusión "
        "cintura ""clavícula ""confesión ""corbata ""costura "
        "cremallera ""espalda ""fantasía ""garganta ""mandíbula ""mano "
        "manos ""mejilla ""mirada ""muñeca ""nuca ""oreja ""piel "
@@ -82,24 +82,24 @@ FEMININE = {
        "épaule ""épaules ""étreinte "
     ),
     "pt": (
-       "alça ""barra ""batida ""bochecha ""carícia ""cintura ""dor ""lingerie "
+       "alça ""barra ""batida ""boca ""bochecha ""carícia ""cintura ""dor ""lingerie "
        "clavícula ""confissão ""costas ""coxas ""dores ""fantasia "
        "fita ""garganta ""gola ""gravata ""intimidade ""memória "
-       "mordida ""mão ""mãos ""nuca ""orelha ""pele ""pergunta "
-       "presença ""promessa ""proximidade ""rendição ""resposta "
+       "mordida ""mão ""mãos ""nuca ""onda ""orelha ""pele ""pergunta "
+       "pressão ""ardência ""presença ""promessa ""proximidade ""rendição ""resposta "
        "saudade ""ternura ""têmpora ""verdade ""vontade ""voz ""ânsião "
     ),
 }
 
 PLURAL = {
     "es": (
-       "manos ""labios ""brazos ""hombros ""dedos ""muslos "
+       "manos ""labios ""ojos ""brazos ""hombros ""dedos ""muslos "
     ),
     "fr": (
        "mains ""lèvres ""épaules ""doigts ""cheveux ""genoux "
     ),
     "pt": (
-       "mãos ""lábios ""braços ""ombros ""dedos ""coxas "
+       "mãos ""lábios ""olhos ""braços ""ombros ""dedos ""coxas "
     ),
 }
 

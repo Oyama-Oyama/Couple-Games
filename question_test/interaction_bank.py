@@ -137,7 +137,7 @@ INTERACTIVE_OPTION_GROUPS: Dict[str, List[Tuple[str, str, str, str, str, str, st
         ("Their favorite color, worn on purpose", "特意穿上对方最喜欢的颜色", "特意穿上對方最喜歡的顏色", "相手の好きな色をわざと着る", "상대가 좋아하는 색을 일부러 입기", "Vestir de propósito a cor favorita do outro", "Vestir a propósito el color favorito del otro"),
         ("An outfit worth a slow second look", "值得被慢慢再看一眼的穿搭", "值得被慢慢再看一眼的穿搭", "もう一度ゆっくり見たくなる装い", "한 번 더 천천히 보고 싶은 차림", "Um look que merece um segundo olhar calmo", "Un atuendo que merece una segunda mirada tranquila"),
         ("A favorite sweater, borrowed and kept on", "借来披着不肯还的旧毛衣", "借來披著不肯還的舊毛衣", "借りたまま返さないお気に入りのセーター", "빌려 입고 돌려주지 않는 니트", "Um suéter emprestado que não volta", "Un suéter prestado que no se devuelve"),
-        ("A ribbon tied where only you two notice", "系在只有你们注意到的地方的丝带", "繫在只有你們注意到的地方的絲帶", "二人だけが気づく場所に結んだリボン", "둘만 아는 곳에 묶은 리본", "Uma fita amarrada onde só vocês notam", "Una cinta atada donde solo ustedes notan"),
+        ("A ribbon tied where only we notice", "系在只有我们注意到的地方的丝带", "繫在只有我們注意到的地方的絲帶", "二人だけが気づく場所に結んだリボン", "둘만 아는 곳에 묶은 리본", "Uma fita amarrada onde só a gente nota", "Una cinta atada donde solo notamos"),
         ("Their shirt, worn just for the evening", "只为此刻穿上的对方衬衫", "只為此刻穿上的對方襯衫", "今夜だけ着る相手のシャツ", "오늘만 입는 상대의 셔츠", "A camisa do outro, vestida só por esta noite", "La camiseta del otro, puesta solo esta noche"),
     ],
     "roleplay_line": [
@@ -148,7 +148,7 @@ INTERACTIVE_OPTION_GROUPS: Dict[str, List[Tuple[str, str, str, str, str, str, st
         ("The old flame who still remembers everything", "还记得所有细节的旧识", "還記得所有細節的舊識", "すべてを覚えている昔の恋人", "모든 걸 기억하는 옛 연인", "O antigo amor que ainda se lembra de tudo", "El viejo amor que aún recuerda todo"),
         ("A travel companion on a delayed train", "误点列车上的同行旅人", "誤點列車上的同行旅人", "遅延列車で隣になった旅人", "연착된 기차에서 만난 동행자", "Um companheiro de viagem num trem atrasado", "Un compañero de viaje en un tren retrasado"),
         ("The stranger who keeps meeting you in dreams", "总在梦里遇见的陌生人", "總在夢裡遇見的陌生人", "夢の中で何度も会う見知らぬ人", "꿈에서 자꾸 만나는 낯선 사람", "O estranho que aparece sempre nos sonhos", "El desconocido que aparece siempre en los sueños"),
-        ("A chef cooking only for the two of you", "只为你们两人下厨的厨师", "只為你們兩人下廚的廚師", "二人のためだけに料理するシェフ", "둘만을 위해 요리하는 셰프", "Um cozinheiro que cozinha só para vocês dois", "Un cocinero que cocina solo para ustedes dos"),
+        ("A chef cooking only for the two of us", "只为我们两人下厨的厨师", "只為我們兩人下廚的廚師", "二人のためだけに料理するシェフ", "둘만을 위해 요리하는 셰프", "Um cozinheiro que cozinha só para nós dois", "Un cocinero que cocina solo para nosotros dos"),
     ],
 }
 

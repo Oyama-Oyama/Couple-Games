@@ -23,6 +23,7 @@ from gen_v3_data import BANKS, ROTATION
 from gen_v4_data import (BANKS4, CYCLES4, SLOT_TAGS, TEMPLATE_TAGS, slot_role_tags,
                          correct_determiner, correct_text_determiners,
                          correct_korean_particles)
+from native_bank_templates import NATIVE_TEMPLATES
 from soften_copy import apply_to_text as soften_text
 from semantic_gate import check_semantics
 
@@ -122,8 +123,8 @@ DATA["en"] = {
          " Kiss my {X} once, softly, and then look up at me without a word.",
          ["hand", "cheek", "neck", "forehead", "wrist", "shoulder", "jaw", "knuckles", "temple"]],
         ["DARE", 3, ["clothing_dare", "physical_light", "playful"], 0,
-         "Slowly fix the {X} I'm wearing, taking your time, and tell me when you're done.",
-         ["collar", "cuff", "hair", "scarf", "sleeve", "necklace", "jacket", "ribbon", "button"]],
+         "Slowly adjust the {X} I'm wearing, taking your time, and tell me when you're done.",
+         ["collar", "cuff", "tie", "scarf", "sleeve", "necklace", "jacket", "ribbon", "button"]],
 
         ["CONNECTION", 2, ["deep_talk", "eye_contact"], 0,
          "Look at me and finish this sentence: 'The reason I keep coming back to you is {X}.'",
@@ -137,9 +138,9 @@ DATA["en"] = {
          "Together, name one {X} you both felt tonight — say it at the same time.",
          ["moment", "feeling", "sensation", "look", "touch", "word", "memory", "shiver", "smile"]],
         ["CONNECTION", 2, ["deep_talk"], 0,
-         "Tell me the {X} about us that you'd want to remember on our hardest day.",
-         ["way we laugh", "first kiss", "quiet mornings", "late talks", "way we touch",
-          "inside jokes", "long walks", "warm silences", "way we hold on"]],
+         "Tell me about our {X} — the thing you'd want to remember on our hardest day.",
+         ["way we laugh", "first kiss", "quiet mornings", "late-night talks", "way we touch",
+          "inside jokes", "long walks", "warm silences", "way we hold on to each other"]],
         ["CONNECTION", 3, ["deep_talk", "physical_light"], 0,
          "Hold my hand, match my breathing, and let the {X} between us say the rest.",
          ["silence", "warmth", "pause", "closeness", "stillness", "tension", "rhythm", "touch", "gaze"]],
@@ -237,10 +238,10 @@ DATA["zh"] = {
          "别想，说出我{X}时你第一时间的感觉。",
          ["握住你的手", "叫你的名字", "看着你", "碰你的脸", "靠近你", "低语", "对你笑", "吻你的手", "靠在你身上"]],
         ["CONNECTION", 2, ["deep_talk", "playful"], 0,
-         "一起说出今晚你们都感觉到的一个{X}——同时开口。",
+         "一起说出今晚我们都感觉到的一个{X}——同时开口。",
          ["瞬间", "感觉", "触感", "眼神", "触碰", "词", "回忆", "战栗", "微笑"]],
         ["CONNECTION", 2, ["deep_talk"], 0,
-         "告诉我一件关于我们的{X}，是你想在最难的那天也记得的。",
+         "告诉我我们的{X}，是你想在最难的那天也记得的。",
          ["我们的笑声", "初吻", "安静的早晨", "深夜的谈话", "我们触碰的方式",
           "只有我们懂的玩笑", "长长的散步", "温暖的沉默", "我们不肯松手的样子"]],
         ["CONNECTION", 3, ["deep_talk", "physical_light"], 0,
@@ -339,10 +340,10 @@ DATA["zh_tw"] = {
          "別想，說出我{X}時你第一時間的感覺。",
          ["握住你的手", "叫你的名字", "看著你", "碰你的臉", "靠近你", "低語", "對你笑", "吻你的手", "靠在你身上"]],
         ["CONNECTION", 2, ["deep_talk", "playful"], 0,
-         "一起說出今晚你們都感覺到的一個{X}——同時開口。",
+         "一起說出今晚我們都感覺到的一個{X}——同時開口。",
          ["瞬間", "感覺", "觸感", "眼神", "觸碰", "詞", "回憶", "戰慄", "微笑"]],
         ["CONNECTION", 2, ["deep_talk"], 0,
-         "告訴我一件關於我們的{X}，是你想在最難的那天也記得的。",
+         "告訴我我們的{X}，是你想在最難的那天也記得的。",
          ["我們的笑聲", "初吻", "安靜的早晨", "深夜的談話", "我們觸碰的方式",
           "只有我們懂的玩笑", "長長的散步", "溫暖的沉默", "我們不肯鬆手的樣子"]],
         ["CONNECTION", 3, ["deep_talk", "physical_light"], 0,
@@ -381,10 +382,10 @@ DATA["ja"] = {
          "私たちの{X}を、あのときの感触のままもう一度やり直せるとしたら、どれを選ぶ？",
          ["触れ合い", "キス", "抱擁", "視線", "囁き", "目が合った瞬間", "愛撫", "もう少しで起きたこと", "スローダンス"]],
         ["TRUTH", 3, ["deep_talk", "physical_light"], 0,
-         "私に{X}してほしいと、ずっと言えずにいることは何？",
+         "私に{X}ほしいと、ずっと言えずにいることは何？",
          ["もっと強く抱いて", "キスして", "触れて", "囁いて", "見つめて", "からかって", "名前を呼んで", "髪をなでて", "もっと近づいて"]],
         ["TRUTH", 2, ["deep_talk", "physical_light"], 0,
-         "正直に答えて。{X}すると、少しだけ降参したくならない？",
+         "正直に答えて。{X}だけで、少しだけ降参したくならない？",
          ["声が低くなる", "手があなたに触れる", "目を合わせ続ける", "ゆっくりキスする", "唇が耳元に近づく",
           "二人の間に張り詰めた空気が生まれる", "こんなに近くにいる", "軽く噛む", "「お願い」と囁く"]],
         ["TRUTH", 2, ["deep_talk", "playful"], 0,
@@ -443,7 +444,7 @@ DATA["ja"] = {
          "今夜二人が感じた{X}を、一つずつ同時に言って。",
          ["瞬間", "気持ち", "触感", "視線", "触れ合い", "言葉", "記憶", "鳥肌", "笑み"]],
         ["CONNECTION", 2, ["deep_talk"], 0,
-         "一番辛い日にも覚えていたい、私たちの{X}を教えて。",
+         "一番つらい日にも覚えていたい、{X}について教えて。",
          ["笑い方", "初キス", "静かな朝", "夜更かしの話", "触れ合う感じ", "二人だけの内輪話",
           "長い散歩", "温かい沈黙", "離さなかったこと"]],
         ["CONNECTION", 3, ["deep_talk", "physical_light"], 0,
@@ -541,7 +542,7 @@ DATA["ko"] = {
          "오늘 밤 둘 다 느낀 {X} 하나씩 동시에 말해줘.",
          ["순간을", "감정을", "감각을", "시선을", "접촉을", "말을", "기억을", "소름을", "미소를"]],
         ["CONNECTION", 2, ["deep_talk"], 0,
-         "가장 힘든 날에도 기억하고 싶은, 우리의 {X} 말해줘.",
+         "가장 힘든 날에도 기억하고 싶은, {X} 말해줘.",
          ["웃음을", "첫 키스를", "조용한 아침을", "밤늦은 이야기를", "손끝의 접촉을", "우리만 아는 농담을", "긴 산책을", "따뜻한 침묵을", "놓지 않았던 것을"]],
         ["CONNECTION", 3, ["deep_talk", "physical_light"], 0,
          "내 손을 잡고 호흡을 맞춰줘. 우리 사이의 {X}가 나머지를 말하게 두자.",
@@ -887,7 +888,7 @@ EXTRA_FAMILIES["en"] = [
      "Which {X} makes you think of me instantly?",
      ["scent", "song", "place", "word", "smile", "memory", "weather", "habit", "phrase"]],
     ["TRUTH", 2, ["deep_talk", "playful"], 0,
-     "What is the {X} you pretend not to care about, but secretly love?",
+     "Which of these do you pretend not to care about, but secretly love: {X}?",
      ["teasing", "my attention", "my touch", "closeness", "my compliments",
       "our inside jokes", "my saying your name", "a slow kiss", "a long hug"]],
     ["TRUTH", 3, ["deep_talk"], 0,
@@ -950,7 +951,7 @@ EXTRA_FAMILIES["zh"] = [
      "哪一种{X}会让你立刻想到我？",
      ["气味", "旋律", "地方", "字眼", "笑容", "回忆", "天气", "小习惯", "某句话"]],
     ["TRUTH", 2, ["deep_talk", "playful"], 0,
-     "你假装不在意、其实偷偷喜欢的{X}是什么？",
+     "这些里，你装作不在意、其实偷偷喜欢的是哪一个：{X}？",
      ["被我逗", "我的关注", "我碰你", "靠得近", "我的夸奖", "我们的暗号", "我叫你名字", "慢慢的一个吻", "很久的拥抱"]],
     ["TRUTH", 3, ["deep_talk"], 0,
      "哪一种{X}，是你只在我面前才露出来的？",
@@ -976,7 +977,7 @@ EXTRA_FAMILIES["zh"] = [
      ["想要我", "想我了", "信任我", "需要我", "喜欢这一刻", "想我靠近", "只属于我", "等不及了", "也感觉到了"]],
     ["DARE", 2, ["physical_light", "playful"], 0,
      "数到三，我们一起{X}。",
-     ["说出想要的", "看着彼此", "伸手够对方", "亲吻", "微笑", "说出最喜欢的词", "十指相扣", "凑近", "一起呼气"]],
+     ["说出想要的", "看着彼此", "伸手够对方", "亲吻", "微笑", "说出最喜欢的词", "十指相扣", "凑近", "呼气"]],
 
     ["CONNECTION", 2, ["deep_talk"], 0,
      "不用商量，说出关于我们，你第一个想到的{X}。",
@@ -1004,7 +1005,7 @@ EXTRA_FAMILIES["zh_tw"] = [
      "哪一種{X}會讓你立刻想到我？",
      ["氣味", "旋律", "地方", "字眼", "笑容", "回憶", "天氣", "小習慣", "某句話"]],
     ["TRUTH", 2, ["deep_talk", "playful"], 0,
-     "你假裝不在意、其實偷偷喜歡的{X}是什麼？",
+     "這些裡，你裝作不在意、其實偷偷喜歡的是哪一個：{X}？",
      ["被我逗", "我的關注", "我碰你", "靠得近", "我的誇獎", "我們的暗號", "我叫你名字", "慢慢的一個吻", "很久的擁抱"]],
     ["TRUTH", 3, ["deep_talk"], 0,
      "哪一種{X}，是你只在我面前才露出來的？",
@@ -1030,7 +1031,7 @@ EXTRA_FAMILIES["zh_tw"] = [
      ["想要我", "想我了", "信任我", "需要我", "喜歡這一刻", "想我靠近", "只屬於我", "等不及了", "也感覺到了"]],
     ["DARE", 2, ["physical_light", "playful"], 0,
      "數到三，我們一起{X}。",
-     ["說出想要的", "看著彼此", "伸手夠對方", "親吻", "微笑", "說出最喜歡的詞", "十指相扣", "湊近", "一起吐氣"]],
+     ["說出想要的", "看著彼此", "伸手夠對方", "親吻", "微笑", "說出最喜歡的詞", "十指相扣", "湊近", "吐氣"]],
 
     ["CONNECTION", 2, ["deep_talk"], 0,
      "不用商量，說出關於我們，你第一個想到的{X}。",
@@ -1058,7 +1059,7 @@ EXTRA_FAMILIES["ja"] = [
      "{X}だけで、あなたは私をすぐ思い浮かべる？",
      ["ある香り", "あのメロディー", "あの場所", "ある言葉", "その笑み", "ある思い出", "あの日の天気", "その癖", "あのフレーズ"]],
     ["TRUTH", 2, ["deep_talk", "playful"], 0,
-     "あなたが気にしないフリをして、実は好きな{X}は？",
+     "気にしないフリをして、実は好きなのはどれ：{X}？",
      ["からかい", "私の関心", "私に触れられること", "近くにいること", "私の褒め言葉", "二人だけの内輪話",
       "私が名前を呼ぶこと", "ゆっくりしたキス", "長い抱擁"]],
     ["TRUTH", 3, ["deep_talk"], 0,
@@ -1119,7 +1120,7 @@ EXTRA_FAMILIES["ko"] = [
      "{X} 하나만으로도 너는 나를 바로 떠올려?",
      ["어떤 향기", "그 멜로디", "그 장소", "어떤 말", "그 미소", "어떤 기억", "그날 날씨", "그 습관", "그 표현"]],
     ["TRUTH", 2, ["deep_talk", "playful"], 0,
-     "신경 쓰지 않는 척하면서 사실 좋아하는 {X} 뭐야?",
+     "신경 쓰지 않는 척하면서 사실 좋아하는 건 뭐야: {X}?",
      ["놀림", "내 관심", "내 손끝", "가까이 있는 것", "내 칭찬", "우리만 아는 농담", "내가 이름 부르는 것",
       "천천히 하는 키스", "오래 안아주는 것"]],
     ["TRUTH", 3, ["deep_talk"], 0,
@@ -1357,11 +1358,67 @@ EXTRA_FAMILIES["pt"] = [
      ["momento", "sorriso", "voz", "toque", "olhar", "riso", "calor", "silêncio", "sentimento"]],
 ]
 
+# ---------------------------------------------------------------------------
+# 按语言独立覆写槽位
+# ---------------------------------------------------------------------------
+# 有些家族在不同语言里需要不同的槽位形态：英语的名词短语不能直接塞进
+# 日语的「…的样子」或韩语的「…한 다음」，反之亦然。这里按
+# (语言, 模板) 指定替代表述，让每种语言用自己顺口的说法，
+# 而不是把英语原样机翻过去。
+SLOT_OVERRIDES = {}
+
+
+def _override(lang: str, template: str, slots: list) -> None:
+    SLOT_OVERRIDES[(lang, template)] = slots
+
+
+# 「Tell me the {X} about us…」：英语原文语序有毛病（the warm silences about
+# us），而且各家语言的槽位形态不同，逐语言重写槽位。
+_override("en",
+          "Tell me about our {X} — the thing you'd want to remember on our hardest day.",
+          ["way we laugh", "first kiss", "quiet mornings", "late-night talks", "way we touch",
+           "inside jokes", "long walks", "warm silences", "way we hold on to each other"])
+_override("zh",
+          "告诉我我们的{X}，是你想在最难的那天也记得的。",
+          ["一起笑的样子", "第一次接吻", "安静的清晨", "深夜的谈话", "相触的方式",
+           "只有两人懂的玩笑", "长长的散步", "温暖的沉默", "始终没松开的手"])
+_override("zh_tw",
+          "告訴我我們的{X}，是你想在最難的那天也記得的。",
+          ["一起笑的樣子", "第一次接吻", "安靜的清晨", "深夜的談話", "相觸的方式",
+           "只有兩人懂的玩笑", "長長的散步", "溫暖的沉默", "始終沒鬆開的手"])
+_override("ja",
+          "一番つらい日にも覚えていたい、{X}について教えて。",
+          ["一緒に笑う様子", "最初のキス", "静かな朝", "深夜の会話", "触れ合うときの感じ",
+           "二人のうちだけの冗談", "長い散歩", "温かい沈黙", "離さない手"])
+_override("ko",
+          "가장 힘든 날에도 기억하고 싶은, {X} 말해줘.",
+          ["함께 웃는 모습", "첫 키스", "조용한 아침", "밤늦은 대화", "서로 닿는 방식",
+           "우리만 아는 농담", "긴 산책", "따뜻한 침묵", "놓지 않는 손"])
+_override("es",
+          "Dime un recuerdo nuestro que quieras guardar incluso en el peor día: {X}.",
+          ["nuestra forma de reír", "nuestro primer beso", "las mañanas tranquilas",
+           "las charlas de madrugada", "nuestra forma de tocarnos", "las bromas privadas",
+           "los paseos largos", "los silencios cálidos", "nuestra forma de no soltarnos"])
+_override("pt",
+          "Diga-me uma lembrança nossa que você queira guardar mesmo nos piores dias: {X}.",
+          ["a nossa forma de rir", "o nosso primeiro beijo", "as manhãs tranquilas",
+           "as conversas de madrugada", "a nossa forma de nos tocar", "as piadas só nossas",
+           "os caminhamentos longos", "os silêncios mornos", "a nossa forma de não soltar"])
+
 
 def build_cards(lang):
     data = DATA[lang]
     cards = []
     seen = set()
+
+    def cap_start(text: str) -> str:
+        """Capitalise the first letter when a slot (a verb phrase) opens a card."""
+        for i, ch in enumerate(text):
+            if ch.isalpha():
+                if ch.islower():
+                    return text[:i] + ch.upper() + text[i + 1:]
+                return text
+        return text
 
     def emit(typ, tier, tags, dur, text):
         if lang in ("es", "fr", "pt"):
@@ -1369,6 +1426,10 @@ def build_cards(lang):
         # Soften any forceful/coercive modifier at the source so regenerating
         # the deck never reintroduces commanding tone.
         text = soften_text(lang, text)
+        # A card may open with a slot value that is a bare verb phrase
+        # ("digas mi nombre", "dizer meu nome"). Those must start with a
+        # capital letter to read as a sentence.
+        text = cap_start(text)
         if not text or text in seen:
             return
         assert typ in VALID_TYPES, (lang, typ)
@@ -1386,6 +1447,7 @@ def build_cards(lang):
     # Original single-template families.
     for typ, tier, tags, dur, tpl, slots in data["families"] + EXTRA_FAMILIES.get(lang, []):
         assert "{X}" in tpl, (lang, tpl)
+        slots = SLOT_OVERRIDES.get((lang, tpl), slots)
         for s in slots:
             text = tpl.replace("{X}", s).strip()
             if lang == "ko":
@@ -1407,35 +1469,31 @@ def build_cards(lang):
                     text = correct_korean_particles(lang, text, s)
                 emit(typ, tier, tags, dur, text)
 
-    # v4 cycle families: each of the three templates rotates across the slot
-    # banks of its class, with a (bankIndex + templateIndex) slot offset. The
-    # offset changes which slot lands under which template, multiplying the
-    # sentence shapes and breaking the fixed template-to-slot pairing.
-    #
-    # A slot is only used when its semantic tag is accepted by that template,
-    # so an abstract frame never lands on a body part and an "my body" frame
-    # never lands on the partner's body.
+    # Native bank-specific families: each template is written in the target
+    # language for one specific slot bank, so abstract nouns never land in
+    # possessive body frames and every sentence reads like native copy.
     banks4 = BANKS4.get(lang, {})
-    for ci, (typ, tier, tags, dur, bank_list, templates) in enumerate(CYCLES4.get(lang, [])):
-        tag_rules = TEMPLATE_TAGS.get(ci)
-        for ti, tpl in enumerate(templates):
+    native = NATIVE_TEMPLATES.get(lang, {})
+    bank_meta = {
+        "body_you": ("TRUTH", 2, ["deep_talk", "physical_light"], 0),
+        "body_me": ("TRUTH", 2, ["deep_talk", "physical_light"], 0),
+        "touch": ("CONNECTION", 2, ["deep_talk", "physical_light"], 0),
+        "feeling": ("TRUTH", 3, ["deep_talk", "physical_light"], 0),
+        "word": ("CONNECTION", 2, ["deep_talk"], 0),
+        "clothing": ("TRUTH", 2, ["deep_talk", "clothing_dare"], 0),
+        "crave": ("CONNECTION", 3, ["deep_talk", "physical_light"], 0),
+    }
+    for bank, templates in native.items():
+        typ, tier, tags, dur = bank_meta[bank]
+        for tpl in templates:
             assert "{X}" in tpl, (lang, tpl)
-            accepted = set(tag_rules[ti]) if tag_rules else None
-            for bi, bank in enumerate(bank_list):
-                slots = banks4[bank]
-                roles_for_bank = slot_role_tags(lang, bank)
-                offset = (bi + ti) % len(slots)
-                for k in range(len(slots)):
-                    idx = (offset + k) % len(slots)
-                    if accepted is not None and not roles_for_bank[idx].intersection(accepted):
-                        continue
-                    s = slots[idx]
-                    text = tpl.replace("{X}", s).strip()
-                    if lang in ("es", "fr", "pt"):
-                        text = correct_determiner(lang, text, s)
-                    if lang == "ko":
-                        text = correct_korean_particles(lang, text, s)
-                    emit(typ, tier, tags, dur, text)
+            for s in banks4[bank]:
+                text = tpl.replace("{X}", s).strip()
+                if lang in ("es", "fr", "pt"):
+                    text = correct_determiner(lang, text, s)
+                if lang == "ko":
+                    text = correct_korean_particles(lang, text, s)
+                emit(typ, tier, tags, dur, text)
 
     return cards
 

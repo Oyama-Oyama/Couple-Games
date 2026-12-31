@@ -51,7 +51,7 @@
         "indoor"
       ],
       "durationSec": 45,
-      "pattern": "{action_gentle} your partner's {safe_zone} for {duration} seconds while {constraint}.  Only us here — say the word and we stop."
+      "pattern": "{action_gentle} your partner's {safe_zone} for {duration} seconds while {constraint}. Only us here — say the word and we stop."
     },
     {
       "id": "gen_flirty_02",
@@ -62,7 +62,7 @@
         "physical_light"
       ],
       "durationSec": 0,
-      "pattern": "Whisper how you'd set the pace at {date_setting} so the air turns {feeling} from the very first glance.  The rest can wait; stop whenever you want."
+      "pattern": "Whisper how you'd set the pace at {date_setting} so the air turns {feeling} from the very first glance. The rest can wait; stop whenever you want."
     },
     {
       "id": "gen_bold_01",
@@ -74,7 +74,7 @@
         "timed"
       ],
       "durationSec": 60,
-      "pattern": "If you both agree beforehand, Have your partner close their eyes and stay completely still while you {action_gentle} their {safe_zone} for {duration} seconds—no rushing.  Only us here — say the word and we stop."
+      "pattern": "If you both agree beforehand, have your partner close their eyes and stay completely still while you {action_gentle} their {safe_zone} for {duration} seconds—no rushing. Only us here — say the word and we stop."
     },
     {
       "id": "gen_bold_02",
@@ -86,7 +86,7 @@
         "indoor"
       ],
       "durationSec": 45,
-      "pattern": "Pretend we're strangers locking eyes at {date_setting}—tease and win them over for {duration} seconds while {constraint}.  The rest can wait; stop whenever you want."
+      "pattern": "Pretend we're strangers locking eyes at {date_setting}—tease and win them over for {duration} seconds while {constraint}. The rest can wait; stop whenever you want."
     },
     {
       "id": "gen_hot_01",
@@ -98,7 +98,7 @@
         "indoor"
       ],
       "durationSec": 30,
-      "pattern": "{action_bold} your partner's {intimate_zone} for {duration} seconds while {constraint}.  Only us here — say the word and we stop."
+      "pattern": "{action_bold} your partner's {intimate_zone} for {duration} seconds while {constraint}. Only us here — say the word and we stop."
     },
     {
       "id": "gen_hot_02",
@@ -147,7 +147,7 @@
         "indoor"
       ],
       "durationSec": 45,
-      "pattern": "Slip your warm palms under your partner's shirt and trace slowly from their {explore_start} to their {explore_end} for {duration} seconds while {constraint}.  Only us here — say the word and we stop."
+      "pattern": "Slip your warm palms under your partner's shirt and trace slowly from their {explore_start} to their {explore_end} for {duration} seconds while {constraint}. Only us here — say the word and we stop."
     },
     {
       "id": "gen_explore_02",
@@ -185,7 +185,7 @@
         "indoor"
       ],
       "durationSec": 45,
-      "pattern": "Slowly slide aside or remove {garment_piece} using only {tease_tool}, then leave unhurried, lingering kisses across their {explore_end} for {duration} seconds.  The rest can wait; stop whenever you want."
+      "pattern": "Slowly slide aside or remove {garment_piece} using only {tease_tool}, then leave unhurried, lingering kisses across their {explore_end} for {duration} seconds. The rest can wait; stop whenever you want."
     },
     {
       "id": "gen_explore_05",
@@ -198,7 +198,7 @@
         "indoor"
       ],
       "durationSec": 60,
-      "pattern": "If you both agree beforehand, Blindfolded body hunt: surprise your partner with {sensory_item} along their {explore_start} and {explore_end}, immediately chasing every chill with hot kisses ({duration}s).  Only us here — say the word and we stop."
+      "pattern": "If you both agree beforehand, Blindfolded body hunt: surprise your partner with {sensory_item} along their {explore_start} and {explore_end}, immediately chasing every chill with hot kisses ({duration}s). Only us here — say the word and we stop."
     },
     {
       "id": "gen_explore_06",
@@ -223,7 +223,7 @@
         "indoor"
       ],
       "durationSec": 45,
-      "pattern": "Stand close behind your partner facing a mirror or dim lamp: wrap your arms around them and slowly explore from {explore_start} to {explore_end} for {duration} seconds without breaking eye contact.  Only us here — say the word and we stop."
+      "pattern": "Stand close behind your partner facing a mirror or dim lamp: wrap your arms around them and slowly explore from {explore_start} to {explore_end} for {duration} seconds without breaking eye contact. Only us here — say the word and we stop."
     },
     {
       "id": "gen_explore_08",
@@ -328,7 +328,7 @@
         "indoor"
       ],
       "durationSec": 40,
-      "pattern": "If you both agree beforehand, Have your partner close their eyes at {room_spot} for {duration} seconds while you surprise their {safe_zone} with {touch_contrast}."
+      "pattern": "If you both agree beforehand, have your partner close their eyes at {room_spot} for {duration} seconds while you surprise their {safe_zone} with {touch_contrast}."
     },
     {
       "id": "gen_playful_06",
@@ -387,7 +387,7 @@
         "physical_light"
       ],
       "durationSec": 0,
-      "pattern": "No dodging allowed: {secret_question} — then immediately show your partner a {duration}-second preview on their {intimate_zone}.  Only us here — say the word and we stop."
+      "pattern": "No dodging allowed: {secret_question} — then immediately show your partner a {duration}-second preview on their {intimate_zone}. Only us here — say the word and we stop."
     },
     {
       "id": "gen_flirty_04",
@@ -399,7 +399,7 @@
         "indoor"
       ],
       "durationSec": 40,
-      "pattern": "At {room_spot}, use {touch_contrast} from {explore_start} to {explore_end} for {duration} seconds while {tempo_rule}.  The rest can wait; stop whenever you want."
+      "pattern": "At {room_spot}, use {touch_contrast} from {explore_start} to {explore_end} for {duration} seconds while {tempo_rule}. The rest can wait; stop whenever you want."
     },
     {
       "id": "gen_flirty_05",
@@ -424,7 +424,7 @@
         "indoor"
       ],
       "durationSec": 45,
-      "pattern": "Slowly shift {garment_piece} using {tease_tool}, then explore their {explore_end} for {duration} seconds while {tempo_rule}.  The rest can wait; stop whenever you want."
+      "pattern": "Slowly shift {garment_piece} using {tease_tool}, then explore their {explore_end} for {duration} seconds while {tempo_rule}. The rest can wait; stop whenever you want."
     },
     {
       "id": "gen_flirty_07",
@@ -437,7 +437,7 @@
         "indoor"
       ],
       "durationSec": 50,
-      "pattern": "If you both agree beforehand, Blindfold your partner at {room_spot}: glide {sensory_item} along their {intimate_zone} and {explore_end} for {duration} seconds.  Only us here — say the word and we stop."
+      "pattern": "If you both agree beforehand, Blindfold your partner at {room_spot}: glide {sensory_item} along their {intimate_zone} and {explore_end} for {duration} seconds. Only us here — say the word and we stop."
     },
     {
       "id": "gen_flirty_08",
@@ -448,7 +448,7 @@
         "roleplay"
       ],
       "durationSec": 0,
-      "pattern": "Pitch a secret scene: {fantasy_hook} — describe in a whisper what you would do to their {explore_end} in the first 60 seconds.  The rest can wait; stop whenever you want."
+      "pattern": "Pitch a secret scene: {fantasy_hook} — describe in a whisper what you would do to their {explore_end} in the first 60 seconds. The rest can wait; stop whenever you want."
     },
     {
       "id": "gen_flirty_09",
@@ -474,7 +474,7 @@
         "indoor"
       ],
       "durationSec": 50,
-      "pattern": "If you both agree beforehand, At {room_spot}, {restraint_pose} and alternate {touch_contrast} across their {explore_start} and {explore_end} for {duration} seconds.  The rest can wait; stop whenever you want."
+      "pattern": "If you both agree beforehand, At {room_spot}, {restraint_pose} and alternate {touch_contrast} across their {explore_start} and {explore_end} for {duration} seconds. The rest can wait; stop whenever you want."
     },
     {
       "id": "gen_explore_10",
@@ -511,7 +511,7 @@
         "restraint_light"
       ],
       "durationSec": 0,
-      "pattern": "If you both agree beforehand, Deepest midnight confession: {secret_question} — then surrender for {duration} seconds while your partner executes {playful_dare_twist}.  Only us here — say the word and we stop."
+      "pattern": "If you both agree beforehand, Deepest midnight confession: {secret_question} — then surrender for {duration} seconds while your partner executes {playful_dare_twist}. Only us here — say the word and we stop."
     },
     {
       "id": "gen_explore_13",
@@ -871,7 +871,7 @@
         ],
         "category": "DARE",
         "title": "{intimate_zone} Trail",
-        "pattern": "{action_bold} along their {intimate_zone} down to {explore_end} for {duration}s while {tempo_rule}.  Only us here — say the word and we stop."
+        "pattern": "{action_bold} along their {intimate_zone} down to {explore_end} for {duration}s while {tempo_rule}. Only us here — say the word and we stop."
       },
       {
         "id": "ms_d4",
@@ -884,7 +884,7 @@
         ],
         "category": "DARE",
         "title": "Midnight Control",
-        "pattern": "If you both agree beforehand, {restraint_pose}, then {action_bold} their {intimate_zone} and {explore_end} for {duration}s.  The rest can wait; stop whenever you want."
+        "pattern": "If you both agree beforehand, {restraint_pose}, then {action_bold} their {intimate_zone} and {explore_end} for {duration}s. The rest can wait; stop whenever you want."
       },
       {
         "id": "ms_l1",
@@ -908,7 +908,7 @@
         ],
         "category": "LOCATION",
         "title": "{room_spot} Ambush",
-        "pattern": "Pull them to {room_spot} and {action_bold} their {intimate_zone} for {duration}s while {tempo_rule}.  Only us here — say the word and we stop."
+        "pattern": "Pull them to {room_spot} and {action_bold} their {intimate_zone} for {duration}s while {tempo_rule}. Only us here — say the word and we stop."
       },
       {
         "id": "ms_l3",
@@ -920,7 +920,7 @@
         ],
         "category": "LOCATION",
         "title": "Unwrap at {room_spot}",
-        "pattern": "At {room_spot}, slide aside {garment_piece} using {tease_tool}, then kiss their {explore_end} ({duration}s).  The rest can wait; stop whenever you want."
+        "pattern": "At {room_spot}, slide aside {garment_piece} using {tease_tool}, then kiss their {explore_end} ({duration}s). The rest can wait; stop whenever you want."
       },
       {
         "id": "ms_f1",
@@ -945,7 +945,7 @@
         ],
         "category": "FANTASY",
         "title": "Blindfold Hunt",
-        "pattern": "If you both agree beforehand, Blindfold your partner at {room_spot}: alternate {sensory_item} and warm kisses on {explore_start} & {explore_end} ({duration}s).  Only us here — say the word and we stop."
+        "pattern": "If you both agree beforehand, Blindfold your partner at {room_spot}: alternate {sensory_item} and warm kisses on {explore_start} & {explore_end} ({duration}s). Only us here — say the word and we stop."
       },
       {
         "id": "ms_f3",
@@ -958,7 +958,7 @@
         ],
         "category": "FANTASY",
         "title": "Sovereign Fantasy",
-        "pattern": "If you both agree beforehand, Guide them into \"{intimate_pose}\", shift {garment_piece} with {tease_tool}, and {action_bold} their {explore_end} ({duration}s).  The rest can wait; stop whenever you want."
+        "pattern": "If you both agree beforehand, Guide them into \"{intimate_pose}\", shift {garment_piece} with {tease_tool}, and {action_bold} their {explore_end} ({duration}s). The rest can wait; stop whenever you want."
       }
     ],
     "bomb": [
@@ -996,7 +996,7 @@
         "tags": [
           "bite_lick"
         ],
-        "pattern": "Quickly {action_bold} their {intimate_zone} for 2 seconds and hit Pass!  Only us here — say the word and we stop."
+        "pattern": "Quickly {action_bold} their {intimate_zone} for 2 seconds and hit Pass! Only us here — say the word and we stop."
       },
       {
         "id": "mb_5",
@@ -1005,7 +1005,7 @@
         "tags": [
           "clothing_dare"
         ],
-        "pattern": "Shift or loosen {garment_piece} using {tease_tool} and Pass fast!  The rest can wait; stop whenever you want."
+        "pattern": "Shift or loosen {garment_piece} using {tease_tool} and Pass fast! The rest can wait; stop whenever you want."
       },
       {
         "id": "mb_6",
@@ -1015,7 +1015,7 @@
           "restraint_light",
           "bite_lick"
         ],
-        "pattern": "If you both agree beforehand, {action_bold} their {explore_end} for 3 seconds — pass before BOOM!  Only us here — say the word and we stop."
+        "pattern": "If you both agree beforehand, {action_bold} their {explore_end} for 3 seconds — pass before BOOM! Only us here — say the word and we stop."
       },
       {
         "id": "mb_v2_1",
@@ -1081,7 +1081,7 @@
         "tags": [
           "bite_lick"
         ],
-        "pattern": "Hold steady! Lean in and {action_bold} their {intimate_zone} — first to shiver and lift loses!  The rest can wait; stop whenever you want."
+        "pattern": "Hold steady! Lean in and {action_bold} their {intimate_zone} — first to shiver and lift loses! The rest can wait; stop whenever you want."
       },
       {
         "id": "mh_4",
@@ -1090,7 +1090,7 @@
         "tags": [
           "clothing_dare"
         ],
-        "pattern": "Free-hand challenge: slowly shift {garment_piece} and touch their {explore_end} without lifting!  Only us here — say the word and we stop."
+        "pattern": "Free-hand challenge: slowly shift {garment_piece} and touch their {explore_end} without lifting! Only us here — say the word and we stop."
       },
       {
         "id": "mh_5",
@@ -1099,7 +1099,7 @@
         "tags": [
           "restraint_light"
         ],
-        "pattern": "If you both agree beforehand, Zero flinching! Tease their {intimate_zone} with {touch_contrast} until the pulse completes!  The rest can wait; stop whenever you want."
+        "pattern": "If you both agree beforehand, Zero flinching! Tease their {intimate_zone} with {touch_contrast} until the pulse completes! The rest can wait; stop whenever you want."
       },
       {
         "id": "mh_v2_1",
@@ -1155,7 +1155,7 @@
         "tags": [
           "bite_lick"
         ],
-        "pattern": "{duration}s: {action_bold} along {intimate_zone} & {explore_end}  Only us here — say the word and we stop."
+        "pattern": "{duration}s: {action_bold} along {intimate_zone} & {explore_end} Only us here — say the word and we stop."
       },
       {
         "id": "mj_4",
@@ -1164,7 +1164,7 @@
         "tags": [
           "clothing_dare"
         ],
-        "pattern": "Remove/shift {garment_piece} with {tease_tool} + {duration}s on {explore_end}  The rest can wait; stop whenever you want."
+        "pattern": "Remove/shift {garment_piece} with {tease_tool} + {duration}s on {explore_end} The rest can wait; stop whenever you want."
       },
       {
         "id": "mj_5",
@@ -1173,7 +1173,7 @@
         "tags": [
           "restraint_light"
         ],
-        "pattern": "If you both agree beforehand, {restraint_pose} + {duration}s {action_bold} on {intimate_zone}  Only us here — say the word and we stop."
+        "pattern": "If you both agree beforehand, {restraint_pose} + {duration}s {action_bold} on {intimate_zone} Only us here — say the word and we stop."
       }
     ],
     "auction": [
@@ -1205,7 +1205,7 @@
           "bite_lick"
         ],
         "title": "{intimate_zone} Feast",
-        "pattern": "Winner claims {duration}s to {action_bold} loser's {intimate_zone} and {explore_end} while {tempo_rule}.  The rest can wait; stop whenever you want."
+        "pattern": "Winner claims {duration}s to {action_bold} loser's {intimate_zone} and {explore_end} while {tempo_rule}. The rest can wait; stop whenever you want."
       },
       {
         "id": "ma_4",
@@ -1215,7 +1215,7 @@
           "clothing_dare"
         ],
         "title": "Slow Unwrap Contract",
-        "pattern": "Winner removes or shifts {garment_piece} using {tease_tool} and explores {explore_end} for {duration}s.  Only us here — say the word and we stop."
+        "pattern": "Winner removes or shifts {garment_piece} using {tease_tool} and explores {explore_end} for {duration}s. Only us here — say the word and we stop."
       },
       {
         "id": "ma_5",
@@ -1258,7 +1258,7 @@
           "bite_lick",
           "indoor"
         ],
-        "pattern": "Unrushed {duration}s session: {action_bold} along {intimate_zone} and {explore_end} while {tempo_rule}.  Only us here — say the word and we stop."
+        "pattern": "Unrushed {duration}s session: {action_bold} along {intimate_zone} and {explore_end} while {tempo_rule}. Only us here — say the word and we stop."
       },
       {
         "id": "md_4",
@@ -1268,7 +1268,7 @@
           "roleplay",
           "indoor"
         ],
-        "pattern": "Act out a full scene together: {fantasy_hook} — ending at {room_spot} with zero holding back.  The rest can wait; stop whenever you want."
+        "pattern": "Act out a full scene together: {fantasy_hook} — ending at {room_spot} with zero holding back. The rest can wait; stop whenever you want."
       },
       {
         "id": "md_5",
@@ -1279,7 +1279,7 @@
           "physical_light",
           "indoor"
         ],
-        "pattern": "If you both agree beforehand, Blindfolded sensory session ({duration}s): explore {explore_start} to {explore_end} with {sensory_item} and hot kisses.  Only us here — say the word and we stop."
+        "pattern": "If you both agree beforehand, Blindfolded sensory session ({duration}s): explore {explore_start} to {explore_end} with {sensory_item} and hot kisses. Only us here — say the word and we stop."
       },
       {
         "id": "md_6",
@@ -1290,7 +1290,7 @@
           "clothing_dare",
           "indoor"
         ],
-        "pattern": "If you both agree beforehand, Try \"{intimate_pose}\": slowly shift {garment_piece} with {tease_tool} and explore {explore_end} for {duration}s.  The rest can wait; stop whenever you want."
+        "pattern": "If you both agree beforehand, Try \"{intimate_pose}\": slowly shift {garment_piece} with {tease_tool} and explore {explore_end} for {duration}s. The rest can wait; stop whenever you want."
       }
     ],
     "props": [
@@ -1303,7 +1303,7 @@
           "indoor"
         ],
         "category": "ice",
-        "pattern": "Glide a melting ice cube from {explore_start} to {explore_end}, immediately chasing every chill with {action_bold} ({duration}s).  Only us here — say the word and we stop."
+        "pattern": "Glide a melting ice cube from {explore_start} to {explore_end}, immediately chasing every chill with {action_bold} ({duration}s). Only us here — say the word and we stop."
       },
       {
         "id": "mp_blind",
@@ -1315,7 +1315,7 @@
           "indoor"
         ],
         "category": "blindfold",
-        "pattern": "If you both agree beforehand, Blindfold your partner at {room_spot}: surprise their {intimate_zone} and {explore_end} with {touch_contrast} ({duration}s) while {tempo_rule}.  The rest can wait; stop whenever you want."
+        "pattern": "If you both agree beforehand, Blindfold your partner at {room_spot}: surprise their {intimate_zone} and {explore_end} with {touch_contrast} ({duration}s) while {tempo_rule}. The rest can wait; stop whenever you want."
       },
       {
         "id": "mp_oil",
@@ -1337,7 +1337,7 @@
           "indoor"
         ],
         "category": "tie",
-        "pattern": "If you both agree beforehand, Use a silk tie or scarf softly: {restraint_pose}, then {action_bold} their {intimate_zone} and {explore_end} ({duration}s).  Only us here — say the word and we stop."
+        "pattern": "If you both agree beforehand, Use a silk tie or scarf softly: {restraint_pose}, then {action_bold} their {intimate_zone} and {explore_end} ({duration}s). Only us here — say the word and we stop."
       },
       {
         "id": "mp_honey",
@@ -1348,7 +1348,7 @@
           "indoor"
         ],
         "category": "honey",
-        "pattern": "Place a tiny drop of honey or sweet drink on their {intimate_zone} and {explore_end}, then slowly warming every trace clean ({duration}s).  The rest can wait; stop whenever you want."
+        "pattern": "Place a tiny drop of honey or sweet drink on their {intimate_zone} and {explore_end}, then slowly warming every trace clean ({duration}s). The rest can wait; stop whenever you want."
       },
       {
         "id": "mp_mirror",
@@ -1480,7 +1480,7 @@
           "bite_lick"
         ],
         "title": "{intimate_zone}",
-        "pattern": "{action_bold} their {intimate_zone} for {duration}s while {tempo_rule}.  Only us here — say the word and we stop."
+        "pattern": "{action_bold} their {intimate_zone} for {duration}s while {tempo_rule}. Only us here — say the word and we stop."
       },
       {
         "id": "mc_4",
@@ -1490,7 +1490,7 @@
           "clothing_dare"
         ],
         "title": "{explore_end}",
-        "pattern": "Shift {garment_piece} with {tease_tool} and kiss {explore_end} ({duration}s).  The rest can wait; stop whenever you want."
+        "pattern": "Shift {garment_piece} with {tease_tool} and kiss {explore_end} ({duration}s). The rest can wait; stop whenever you want."
       },
       {
         "id": "mc_5",
@@ -1500,7 +1500,7 @@
           "restraint_light"
         ],
         "title": "{room_spot}",
-        "pattern": "If you both agree beforehand, At {room_spot}, {restraint_pose} and tease {intimate_zone} ({duration}s).  Only us here — say the word and we stop."
+        "pattern": "If you both agree beforehand, At {room_spot}, {restraint_pose} and tease {intimate_zone} ({duration}s). Only us here — say the word and we stop."
       },
       {
         "id": "mc_6",
@@ -1511,7 +1511,7 @@
           "restraint_light"
         ],
         "title": "⚡ {explore_end}",
-        "pattern": "If you both agree beforehand, Guide them into \"{intimate_pose}\" and {action_bold} {explore_end} ({duration}s).  The rest can wait; stop whenever you want."
+        "pattern": "If you both agree beforehand, Guide them into \"{intimate_pose}\" and {action_bold} {explore_end} ({duration}s). The rest can wait; stop whenever you want."
       }
     ],
     "ladder": [
@@ -1545,7 +1545,7 @@
           "bite_lick",
           "deep_talk"
         ],
-        "pattern": "For {duration}s, {action_bold} their {intimate_zone} down to {explore_end} — never pause!  Only us here — say the word and we stop.",
+        "pattern": "For {duration}s, {action_bold} their {intimate_zone} down to {explore_end} — never pause! Only us here — say the word and we stop.",
         "secondaryPattern": "{secret_question}"
       },
       {
@@ -1557,7 +1557,7 @@
           "bite_lick",
           "deep_talk"
         ],
-        "pattern": "If you both agree beforehand, {restraint_pose} and {action_bold} their {intimate_zone} & {explore_end} at a pace you both enjoy ({duration}s)!  The rest can wait; stop whenever you want.",
+        "pattern": "If you both agree beforehand, {restraint_pose} and {action_bold} their {intimate_zone} & {explore_end} at a pace you both enjoy ({duration}s)! The rest can wait; stop whenever you want.",
         "secondaryPattern": "{secret_question}"
       }
     ],
@@ -1587,7 +1587,7 @@
         "tags": [
           "bite_lick"
         ],
-        "pattern": "Lean in close and {action_bold} their {zone} for {duration}s while whispering {whisper_topic}.  Only us here — say the word and we stop."
+        "pattern": "Lean in close and {action_bold} their {zone} for {duration}s while whispering {whisper_topic}. Only us here — say the word and we stop."
       },
       {
         "id": "mbn_v2_1",
@@ -1626,7 +1626,7 @@
           "bite_lick",
           "physical_light"
         ],
-        "pattern": "JACKPOT ZONE! Alternate {touch_contrast} and hot breath across their {zone} for {duration}s!  The rest can wait; stop whenever you want."
+        "pattern": "JACKPOT ZONE! Alternate {touch_contrast} and hot breath across their {zone} for {duration}s! The rest can wait; stop whenever you want."
       },
       {
         "id": "mbh_3",
@@ -1636,7 +1636,7 @@
           "restraint_light",
           "bite_lick"
         ],
-        "pattern": "If you both agree beforehand, MIDNIGHT HIT! {restraint_pose}, then {action_bold} their {zone} at a pace you both enjoy for {duration}s!  Only us here — say the word and we stop."
+        "pattern": "If you both agree beforehand, MIDNIGHT HIT! {restraint_pose}, then {action_bold} their {zone} at a pace you both enjoy for {duration}s! Only us here — say the word and we stop."
       },
       {
         "id": "mbh_v2_1",
@@ -1701,7 +1701,7 @@
           "bite_lick"
         ],
         "durationSec": 0,
-        "pattern": "Never have I ever secretly hoped you would {action_gentle} my {safe_zone} until I blushed.  The rest can wait; stop whenever you want."
+        "pattern": "Never have I ever secretly hoped you would {action_gentle} my {safe_zone} until I blushed. The rest can wait; stop whenever you want."
       },
       {
         "id": "nh_t3_2",
@@ -1710,7 +1710,7 @@
           "roleplay"
         ],
         "durationSec": 0,
-        "pattern": "Never have I ever imagined trying {fantasy_hook} with you at {date_setting}.  Only us here — say the word and we stop."
+        "pattern": "Never have I ever imagined trying {fantasy_hook} with you at {date_setting}. Only us here — say the word and we stop."
       },
       {
         "id": "nh_t4_1",
@@ -1719,7 +1719,7 @@
           "clothing_dare"
         ],
         "durationSec": 0,
-        "pattern": "Never have I ever completely lost my train of thought just seeing you in {garment_piece}.  The rest can wait; stop whenever you want."
+        "pattern": "Never have I ever completely lost my train of thought just seeing you in {garment_piece}. The rest can wait; stop whenever you want."
       },
       {
         "id": "nh_t4_2",
@@ -1728,7 +1728,7 @@
           "restraint_light"
         ],
         "durationSec": 0,
-        "pattern": "If you both agree beforehand, Never have I ever secretly wondered how you'd react to {touch_contrast} right beside {room_spot}.  Only us here — say the word and we stop."
+        "pattern": "If you both agree beforehand, Never have I ever secretly wondered how you'd react to {touch_contrast} right beside {room_spot}. Only us here — say the word and we stop."
       },
       {
         "id": "nh_v2_1",
@@ -1790,7 +1790,7 @@
           "indoor"
         ],
         "title": "Melting Trail · {intimate_zone}",
-        "pattern": "\"Your favorite spot…\" Alternate warm breath and {action_bold} across {intimate_zone} to {explore_end} while {tempo_rule} ({duration}s).  The rest can wait; stop whenever you want."
+        "pattern": "\"Your favorite spot…\" Alternate warm breath and {action_bold} across {intimate_zone} to {explore_end} while {tempo_rule} ({duration}s). The rest can wait; stop whenever you want."
       },
       {
         "id": "mfp_4",
@@ -1802,7 +1802,7 @@
           "indoor"
         ],
         "title": "Midnight Surrender · {explore_end}",
-        "pattern": "If you both agree beforehand, \"All mine now…\" {restraint_pose}, shift {garment_piece} using {tease_tool}, and {action_bold} {explore_end} ({duration}s).  Only us here — say the word and we stop."
+        "pattern": "If you both agree beforehand, \"All mine now…\" {restraint_pose}, shift {garment_piece} using {tease_tool}, and {action_bold} {explore_end} ({duration}s). Only us here — say the word and we stop."
       }
     ],
     "roleplay": [
@@ -1837,7 +1837,7 @@
           "bite_lick"
         ],
         "title": "Crossing Lines · {date_setting}",
-        "pattern": "Late-night drama: {fantasy_hook}. Pull them to {room_spot}, whisper {whisper_topic}, and {action_bold} their {intimate_zone}.  The rest can wait; stop whenever you want."
+        "pattern": "Late-night drama: {fantasy_hook}. Pull them to {room_spot}, whisper {whisper_topic}, and {action_bold} their {intimate_zone}. The rest can wait; stop whenever you want."
       },
       {
         "id": "mrp_4",
@@ -1849,7 +1849,7 @@
           "clothing_dare"
         ],
         "title": "Midnight Sovereign · {room_spot}",
-        "pattern": "If you both agree beforehand, Bold scene: {fantasy_hook}. At {room_spot}, {restraint_pose}, shift {garment_piece} with {tease_tool}, and {action_bold} {explore_end}.  Only us here — say the word and we stop."
+        "pattern": "If you both agree beforehand, Bold scene: {fantasy_hook}. At {room_spot}, {restraint_pose}, shift {garment_piece} with {tease_tool}, and {action_bold} {explore_end}. Only us here — say the word and we stop."
       }
     ],
     "positions": [
@@ -1889,7 +1889,7 @@
         ],
         "category": "3",
         "title": "Midnight Embrace · {room_spot}",
-        "pattern": "At {room_spot}, guide them into \"{intimate_pose}\", supporting their waist steadily while you {action_bold} {intimate_zone} and {explore_end}.  The rest can wait; stop whenever you want.",
+        "pattern": "At {room_spot}, guide them into \"{intimate_pose}\", supporting their waist steadily while you {action_bold} {intimate_zone} and {explore_end}. The rest can wait; stop whenever you want.",
         "secondaryPattern": "Blend in {touch_contrast}—pause 3 seconds whenever their breath catches."
       }
     ]

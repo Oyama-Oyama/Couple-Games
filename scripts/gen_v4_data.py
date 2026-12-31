@@ -30,7 +30,7 @@ CYCLES4 = {}
 #   FEEL      an internal sensation   -> "a shiver", "一阵战栗"
 #   WORD      something sayable       -> "a secret", "一个秘密"
 #   GARMENT   clothing / accessory    -> "a collar", "衣领"
-#   CRAVE     something wanted        -> "closeness", "亲近"
+#   CRAVE     something wanted        -> "warmth", "体温"
 #
 # Templates declare which tags they accept; a slot whose tag is not accepted
 # is never crossed with that template. This is what keeps every generated
@@ -42,7 +42,7 @@ SLOT_TAGS = {
     "feeling":  ["FEEL"] * 12,     # shiver, blush, sigh, heat, pulse...
     "word":     ["WORD"] * 12,     # secret, wish, confession, promise...
     "clothing": ["GARMENT"] * 12,  # button, collar, zipper, belt...
-    "crave":    ["CRAVE"] * 12,    # contact, voice, skin, closeness...
+    "crave":    ["CRAVE"] * 12,    # contact, voice, skin, gaze...
 }
 
 
@@ -78,7 +78,7 @@ MANIP_INDEX = {
     # word: a secret, a wish, a confession, a fantasy, a promise are things
     # you can hold and point at; a fear, a longing, a memory are not.
     "word": (0, 1, 2, 3, 4),
-    # crave: a voice, eyes, skin, closeness, tenderness can be pointed at;
+    # crave: a voice, eyes, skin, eye contact, tenderness can be pointed at;
     # a weight and a nearness are quantities.
     "crave": (0, 2, 3, 4, 7, 8),
     # feeling: a shiver, a sigh, a gasp are events you can have "one of";
@@ -118,7 +118,7 @@ def slot_tags(lang, bank):
             tags.append("FEEL_THING")
         elif bank == "crave" and i in set(MANIP_INDEX.get("crave", ())):
             # A craving you can point at: a contact, a voice, eyes, skin, a
-            # closeness, a tenderness.
+            # an eye contact, a tenderness.
             tags.append("CRAVE_THING")
         elif bank == "word":
             if i in set(MANIP_INDEX.get("word", ())):
@@ -333,10 +333,17 @@ def correct_determiner(lang, text, slot):
         return text
     gender, number = info
     if lang == "es":
+        fem = gender == "f"
         pairs = [("tu ", "tus " if number == "p" else "tu "),
                  ("mi ", "mis " if number == "p" else "mi "),
-                 ("un ", ("una " if gender == "f" else "un ") if number == "s"
-                  else ("unas " if gender == "f" else "unos "))]
+                 ("un ", ("una " if fem else "un ") if number == "s"
+                  else ("unas " if fem else "unos ")),
+                 ("el ", ("la " if fem else "el ") if number == "s"
+                  else ("las " if fem else "los ")),
+                 ("ese ", ("esa " if fem else "ese ") if number == "s"
+                  else ("esas " if fem else "esos ")),
+                 ("este ", ("esta " if fem else "este ") if number == "s"
+                  else ("estas " if fem else "estos "))]
     elif lang == "fr":
         pairs = [("ton ", ("ta " if gender == "f" else "ton ") if number == "s"
                   else "tes "),
@@ -344,16 +351,44 @@ def correct_determiner(lang, text, slot):
                   else "mes "),
                  ("un ", ("une " if gender == "f" else "un ") if number == "s"
                   else "des ")]
-    else:  # pt
-        pairs = [("seu ", ("seu " if gender == "m" else "sua ")
-                  if number == "s" else ("seus " if gender == "m" else "suas ")),
-                 ("meu ", ("meu " if gender == "m" else "minha ")
-                  if number == "s" else ("meus " if gender == "m" else "minhas ")),
-                 ("um ", ("um " if gender == "m" else "uma ")
-                  if number == "s" else ("uns " if gender == "m" else "umas "))]
+    else:  # pt — possessives and preposition contractions before the slot
+        m_s, f_s = ("seu ", "sua ") if number == "s" else ("seus ", "suas ")
+        m_m, f_m = ("meu ", "minha ") if number == "s" else ("meus ", "minhas ")
+        gm = gender == "m"
+        pairs = [
+            ("do seu ", ("do seu " if gm else "da sua ") if number == "s"
+             else ("dos seus " if gm else "das suas ")),
+            ("ao seu ", ("ao seu " if gm else "à sua ") if number == "s"
+             else ("aos seus " if gm else "às suas ")),
+            ("no seu ", ("no seu " if gm else "na sua ") if number == "s"
+             else ("nos seus " if gm else "nas suas ")),
+            ("do meu ", ("do meu " if gm else "da minha ") if number == "s"
+             else ("dos meus " if gm else "das minhas ")),
+            ("ao meu ", ("ao meu " if gm else "à minha ") if number == "s"
+             else ("aos meus " if gm else "às minhas ")),
+            ("no meu ", ("no meu " if gm else "na minha ") if number == "s"
+             else ("nos meus " if gm else "nas minhas ")),
+            ("seu ", m_s if gm else f_s),
+            ("meu ", m_m if gm else f_m),
+            ("um ", ("um " if gm else "uma ") if number == "s"
+             else ("uns " if gm else "umas ")),
+            ("o ", ("a " if not gm else "o ") if number == "s"
+             else ("as " if not gm else "os ")),
+            ("esse ", ("essa " if not gm else "esse ") if number == "s"
+             else ("essas " if not gm else "esses ")),
+            ("este ", ("esta " if not gm else "este ") if number == "s"
+             else ("estas " if not gm else "estes ")),
+        ]
     for src, dst in pairs:
-        if src + slot in text:
-            return text.replace(src + slot, dst + slot, 1)
+        # Require a word boundary before the determiner so "estendendo meu"
+        # cannot be mistaken for "do meu" (the trailing "do" of "estendendo").
+        for needle, want in ((src + slot, dst + slot),
+                             (src.capitalize() + slot, dst.capitalize() + slot)):
+            idx = text.find(needle)
+            while idx != -1:
+                if idx == 0 or not text[idx - 1].isalpha():
+                    return text[:idx] + want + text[idx + len(needle):]
+                idx = text.find(needle, idx + 1)
     return text
 
 
@@ -444,10 +479,10 @@ BANKS4["en"] = {
     "word": ["secret", "wish", "confession", "fantasy", "promise", "fear",
              "desire", "memory", "truth", "longing", "question", "answer"],
     "clothing": ["button", "collar", "zipper", "belt", "cuff", "ribbon", "lace",
-                 "strap", "tie", "hem", "seam", "clasp"],
+                 "strap", "tie", "hairpin", "scarf", "clasp"],
     "crave": [
-        "contact", "presence", "voice", "eyes", "skin", "nearness",
-        "surrender", "closeness", "tenderness", "kiss on the lips",
+        "contact", "quiet laugh", "voice", "eyes", "skin", "hand in mine",
+        "warm palm", "eye contact", "warm shoulder", "kiss on the lips",
         "weight", "warmth"],
 }
 
@@ -466,11 +501,11 @@ CYCLES4["en"] = [
      ["body_you", "body_me", "touch", "feeling", "word", "clothing", "crave"], [
          "Would you let me get closer to your {X}?",
          "Is your {X} something I should ask about first?",
-         "If I tell you how much I want your {X}, what do you say?"]],
+         "If I told you how much your {X} gets to me, what would you say?"]],
     ["TRUTH", 3, ["deep_talk", "physical_light"], 0,
      ["body_you", "body_me", "touch", "feeling", "word", "clothing", "crave"], [
          "What is it about your {X} that I keep coming back to?",
-         "Do you want me to want your {X} more?",
+         "Do you want me to pay more attention to your {X}?",
          "When I bring up your {X}, what do you feel?"]],
     ["DARE", 3, ["physical_light"], 0,
      ["body_you", "body_me", "touch", "feeling", "word", "clothing", "crave"], [
@@ -525,7 +560,7 @@ CYCLES4["en"] = [
     ["TRUTH", 3, ["playful", "deep_talk"], 0,
      ["body_you", "body_me", "touch", "feeling", "word", "clothing", "crave"], [
          "What name would you give your {X}?",
-         "When your {X} makes you want more, what do you say?",
+         "When your {X} makes me want more, what do you say?",
          "When you're honest about your {X}, what changes in you?"]],
     ["CONNECTION", 3, ["deep_talk", "physical_light"], 0,
      ["body_you", "body_me", "touch", "feeling", "word", "clothing", "crave"], [
@@ -544,9 +579,9 @@ CYCLES4["en"] = [
          "Give me one fantasy about your {X}."]],
     ["CONNECTION", 2, ["deep_talk"], 0,
      ["body_you", "body_me", "touch", "feeling", "word", "clothing", "crave"], [
-         "How can I take care of your {X}?",
-         "What does your {X} need from me right now?",
-         "Tell me when your {X} feels safe with me."]],
+         "How can I respond to your {X}?",
+         "What would you like me to do when I feel your {X} right now?",
+         "When you think about your {X}, what makes you feel safe with me?"]],
     ["DARE", 3, ["physical_light", "eye_contact"], 0,
      ["body_you", "body_me", "touch", "feeling", "word", "clothing", "crave"], [
          "Focus only on your {X} for the next minute.",
@@ -568,9 +603,9 @@ BANKS4["zh"] = {
     "word": ["秘密", "心愿", "告白", "幻想", "承诺", "顾虑",
              "欲望", "回忆", "真心", "想念", "疑问", "回答"],
     "clothing": ["纽扣", "衣领", "拉链", "腰带", "袖口", "丝带", "蕾丝",
-                 "肩带", "领结", "衣摆", "缝线", "搭扣"],
+                 "肩带", "领结", "发夹", "围巾", "搭扣"],
     "crave": [
-        "依偎", "柔情", "声音", "双眼", "皮肤", "轻喘", "缠绵", "贴近", "温柔", "唇上的吻",
+        "肩窝", "手心", "声音", "双眼", "皮肤", "轻喘", "额角", "目光", "鼻尖", "唇上的吻",
         "重量", "体温"],
 }
 
@@ -589,11 +624,11 @@ CYCLES4["zh"] = [
      ["body_you", "body_me", "touch", "feeling", "word", "clothing", "crave"], [
          "你愿意让我再靠近你的{X}一点吗？",
          "你的{X}，是不是应该先问过你？",
-         "如果我告诉你我有多想要你的{X}，你会怎么说？"]],
+         "如果我告诉你，我有多在意你的{X}，你会怎么说？"]],
     ["TRUTH", 3, ["deep_talk", "physical_light"], 0,
      ["body_you", "body_me", "touch", "feeling", "word", "clothing", "crave"], [
          "你的{X}到底哪里让我总想回来？",
-         "你希望我更想要你的{X}吗？",
+         "你希望我更在意你的{X}吗？",
          "当我提起你的{X}，你是什么感觉？"]],
     ["DARE", 3, ["physical_light"], 0,
      ["body_you", "body_me", "touch", "feeling", "word", "clothing", "crave"], [
@@ -648,7 +683,7 @@ CYCLES4["zh"] = [
     ["TRUTH", 3, ["playful", "deep_talk"], 0,
      ["body_you", "body_me", "touch", "feeling", "word", "clothing", "crave"], [
          "你会给自己的{X}起什么名字？",
-         "当你的{X}让你想要更多时，你会怎么说？",
+         "当你的{X}让我想要更多时，你会怎么说？",
          "当你坦诚面对自己的{X}，你会有什么变化？"]],
     ["CONNECTION", 3, ["deep_talk", "physical_light"], 0,
      ["body_you", "body_me", "touch", "feeling", "word", "clothing", "crave"], [
@@ -667,9 +702,9 @@ CYCLES4["zh"] = [
          "给我一个关于你{X}的幻想。"]],
     ["CONNECTION", 2, ["deep_talk"], 0,
      ["body_you", "body_me", "touch", "feeling", "word", "clothing", "crave"], [
-         "我该怎么照顾你的{X}？",
-         "此刻你的{X}需要我做什么？",
-         "什么时候你的{X}会对我感到安心？"]],
+         "我该怎么回应你的{X}？",
+         "此刻，感觉到你的{X}时，你希望我做什么？",
+         "当你想到你的{X}时，会不会觉得在我面前是安全的？"]],
     ["DARE", 3, ["physical_light", "eye_contact"], 0,
      ["body_you", "body_me", "touch", "feeling", "word", "clothing", "crave"], [
          "接下来一分钟，只想着你的{X}。",
@@ -691,9 +726,9 @@ BANKS4["zh_tw"] = {
     "word": ["秘密", "心願", "告白", "幻想", "承諾", "顧慮",
              "欲望", "回憶", "真心", "想念", "疑問", "回答"],
     "clothing": ["鈕扣", "衣領", "拉鍊", "腰帶", "袖口", "絲帶", "蕾絲",
-                 "肩帶", "領結", "衣襬", "縫線", "扣環"],
+                 "肩帶", "領結", "髮夾", "圍巾", "扣環"],
     "crave": [
-        "依偎", "柔情", "聲音", "雙眼", "皮膚", "輕喘", "纏綿", "貼近", "溫柔", "唇上的吻",
+        "肩窩", "手心", "聲音", "雙眼", "皮膚", "輕喘", "額角", "目光", "鼻尖", "唇上的吻",
         "重量", "體溫"],
 }
 
@@ -712,11 +747,11 @@ CYCLES4["zh_tw"] = [
      ["body_you", "body_me", "touch", "feeling", "word", "clothing", "crave"], [
          "你願意讓我再靠近你的{X}一點嗎？",
          "你的{X}，是不是應該先問過你？",
-         "如果我告訴你我有多想要你的{X}，你會怎麼說？"]],
+         "如果我告訴你，我有多在意你的{X}，你會怎麼說？"]],
     ["TRUTH", 3, ["deep_talk", "physical_light"], 0,
      ["body_you", "body_me", "touch", "feeling", "word", "clothing", "crave"], [
          "你的{X}到底哪裡讓我總想回來？",
-         "你希望我更想要你的{X}嗎？",
+         "你希望我更在意你的{X}嗎？",
          "當我提起你的{X}，你是什麼感覺？"]],
     ["DARE", 3, ["physical_light"], 0,
      ["body_you", "body_me", "touch", "feeling", "word", "clothing", "crave"], [
@@ -771,7 +806,7 @@ CYCLES4["zh_tw"] = [
     ["TRUTH", 3, ["playful", "deep_talk"], 0,
      ["body_you", "body_me", "touch", "feeling", "word", "clothing", "crave"], [
          "你會給自己的{X}起什麼名字？",
-         "當你的{X}讓你想要更多時，你會怎麼說？",
+         "當你的{X}讓我想要更多時，你會怎麼說？",
          "當你坦誠面對自己的{X}，你會有什麼變化？"]],
     ["CONNECTION", 3, ["deep_talk", "physical_light"], 0,
      ["body_you", "body_me", "touch", "feeling", "word", "clothing", "crave"], [
@@ -790,9 +825,9 @@ CYCLES4["zh_tw"] = [
          "給我一個關於你{X}的幻想。"]],
     ["CONNECTION", 2, ["deep_talk"], 0,
      ["body_you", "body_me", "touch", "feeling", "word", "clothing", "crave"], [
-         "我該怎麼照顧你的{X}？",
-         "此刻你的{X}需要我做什麼？",
-         "什麼時候你的{X}會對我感到安心？"]],
+         "我該怎麼回應你的{X}？",
+         "此刻，感覺到你的{X}時，你希望我做什麼？",
+         "當你想到你的{X}時，會不會覺得在我面前是安全的？"]],
     ["DARE", 3, ["physical_light", "eye_contact"], 0,
      ["body_you", "body_me", "touch", "feeling", "word", "clothing", "crave"], [
          "接下來一分鐘，只想著你的{X}。",
@@ -814,9 +849,9 @@ BANKS4["ja"] = {
     "word": ["秘密", "願い", "告白", "幻想", "約束", "ためらい",
              "欲望", "記憶", "本音", "恋しさ", "問い", "答え"],
     "clothing": ["ボタン", "襟", "ファスナー", "ベルト", "カフス", "リボン", "レース",
-                 "ストラップ", "ネクタイ", "裾", "縫い目", "留め金"],
+                 "ストラップ", "ネクタイ", "ヘアピン", "スカーフ", "留め金"],
     "crave": [
-        "触れ合い", "吐息", "声", "目", "肌", "息づかい", "包み込むこと", "密着", "優しさ",
+        "触れ合い", "吐息", "声", "目", "肌", "息づかい", "手のぬくもり", "視線", "優しさ",
         "唇のキス", "重み", "体温"],
 }
 
@@ -835,11 +870,11 @@ CYCLES4["ja"] = [
      ["body_you", "body_me", "touch", "feeling", "word", "clothing", "crave"], [
          "あなたの{X}にもっと近づいていい？",
          "あなたの{X}は、先に聞いてからがいい？",
-         "僕があなたの{X}が欲しいって言ったら、何て返す？"]],
+         "僕があなたの{X}にこれほど惹かれているって言ったら、何て返す？"]],
     ["TRUTH", 3, ["deep_talk", "physical_light"], 0,
      ["body_you", "body_me", "touch", "feeling", "word", "clothing", "crave"], [
          "あなたの{X}のどこに、僕は何度も引き返すの？",
-         "僕にあなたの{X}をもっと欲しがってほしい？",
+         "僕にもっとあなたの{X}に気づいてほしい？",
          "僕があなたの{X}のことを話すと、どんな気持ち？"]],
     ["DARE", 3, ["physical_light"], 0,
      ["body_you", "body_me", "touch", "feeling", "word", "clothing", "crave"], [
@@ -894,7 +929,7 @@ CYCLES4["ja"] = [
     ["TRUTH", 3, ["playful", "deep_talk"], 0,
      ["body_you", "body_me", "touch", "feeling", "word", "clothing", "crave"], [
          "あなたの{X}に、どんな名前をつける？",
-         "あなたの{X}がもっと欲しくなったとき、何て言う？",
+         "あなたの{X}を感じて、もっと近づきたくなったとき、何て言う？",
          "自分の{X}について正直に言うと、何が変わる？"]],
     ["CONNECTION", 3, ["deep_talk", "physical_light"], 0,
      ["body_you", "body_me", "touch", "feeling", "word", "clothing", "crave"], [
@@ -913,9 +948,9 @@ CYCLES4["ja"] = [
          "あなたの{X}について、一つ妄想を聞かせて。"]],
     ["CONNECTION", 2, ["deep_talk"], 0,
      ["body_you", "body_me", "touch", "feeling", "word", "clothing", "crave"], [
-         "あなたの{X}を、どう大事にすればいい？",
-         "今、あなたの{X}は僕に何を求めてる？",
-         "あなたの{X}が僕のそばで安心するのは、どんなとき？"]],
+         "あなたの{X}に、どう応えればいい？",
+         "今、あなたの{X}を感じたとき、僕に何をしてほしい？",
+         "あなたの{X}を思うと、僕の前で安心できるのはどんなとき？"]],
     ["DARE", 3, ["physical_light", "eye_contact"], 0,
      ["body_you", "body_me", "touch", "feeling", "word", "clothing", "crave"], [
          "次の一分、あなたの{X}だけを考えて。",
@@ -940,9 +975,9 @@ BANKS4["ko"] = {
     "word": ["비밀", "소원", "고백", "환상", "약속", "망설임",
              "욕망", "기억", "진심", "그리움", "질문", "대답"],
     "clothing": ["단추", "칼라", "지퍼", "벨트", "소매", "리본", "레이스",
-                 "끈", "넥타이", "밀단", "솔기", "고리"],
+                 "끈", "넥타이", "헤어핀", "스카프", "고리"],
     "crave": [
-        "접촉", "미소", "목소리", "눈", "피부", "숨", "어루만짐", "밀착", "다정함",
+        "접촉", "미소", "목소리", "눈", "피부", "숨", "어루만짐", "눈빛", "다정함",
         "입술 위의 키스", "무게", "체온"],
 }
 
@@ -961,11 +996,11 @@ CYCLES4["ko"] = [
      ["body_you", "body_me", "touch", "feeling", "word", "clothing", "crave"], [
          "네 {X}에 더 가까이 가도 될까?",
          "네 {X}은 먼저 물어보고 나서야 하지 않을까?",
-         "내가 네 {X}을 정말 좋아한다고 말하면, 뭐라고 해?"]],
+         "내가 네 {X}에 이렇게 끌린다고 말하면, 뭐라고 해?"]],
     ["TRUTH", 3, ["deep_talk", "physical_light"], 0,
      ["body_you", "body_me", "touch", "feeling", "word", "clothing", "crave"], [
-         "네 {X}의 어디에 자꾸 돌아오게 되는 거야?",
-         "내가 네 {X}을 더 원했으면 해?",
+         "네 {X} 중 어디에 자꾸 돌아오게 되는 거야?",
+         "내가 네 {X}에 더 신경을 써줬으면 해?",
          "내가 네 {X}을 꺼내서 말하면, 어떤 기분이 들어?"]],
     ["DARE", 3, ["physical_light"], 0,
      ["body_you", "body_me", "touch", "feeling", "word", "clothing", "crave"], [
@@ -1020,7 +1055,7 @@ CYCLES4["ko"] = [
     ["TRUTH", 3, ["playful", "deep_talk"], 0,
      ["body_you", "body_me", "touch", "feeling", "word", "clothing", "crave"], [
          "네 {X}에 어떤 이름을 붙여줄래?",
-         "네 {X}이 더 보고 싶어질 때, 뭐라고 해?",
+         "네 {X}에 반응하면서 더 가까워지고 싶어질 때, 뭐라고 해?",
          "네 {X}에 대해 솔직히 말하면, 뭐가 달라져?"]],
     ["CONNECTION", 3, ["deep_talk", "physical_light"], 0,
      ["body_you", "body_me", "touch", "feeling", "word", "clothing", "crave"], [
@@ -1035,13 +1070,13 @@ CYCLES4["ko"] = [
     ["TRUTH", 3, ["deep_talk"], 0,
      ["body_you", "body_me", "touch", "feeling", "word", "clothing", "crave"], [
          "네 상상 속에서 나는 네 {X}을 어떻게 할까?",
-         "네 {X}이 말 한 번도 한 적 없는 그거야?",
+         "네 {X}은 아직 입 밖에 내지 않은 거지?",
          "네 {X}에 관한 상상 하나를 들려줘."]],
     ["CONNECTION", 2, ["deep_talk"], 0,
      ["body_you", "body_me", "touch", "feeling", "word", "clothing", "crave"], [
-         "네 {X}을 어떻게 돌봐줄까?",
-         "지금 네 {X}이 내게 무엇을 원해?",
-         "네 {X}이 내 옆에서 편안해지는 건 언제야?"]],
+         "네 {X}에 어떻게 반응해줄까?",
+         "지금 네 {X}에 대해, 내가 뭘 해주길 바라?",
+         "네 {X}을 떠올리면 내 앞에서 편안해지는 건 언제야?"]],
     ["DARE", 3, ["physical_light", "eye_contact"], 0,
      ["body_you", "body_me", "touch", "feeling", "word", "clothing", "crave"], [
          "다음 일 분 동안 네 {X}만 생각해.",
@@ -1072,10 +1107,10 @@ BANKS4["es"] = {
     "clothing": [
         "botón", "cuello de camisa", "cremallera", "cinturón",
         "puño de manga", "cinta", "encaje", "tirante", "corbata",
-        "dobladillo", "costura", "broche"],
+        "horquilla", "pañuelo", "broche"],
     "crave": [
-        "contacto", "presencia", "voz", "ojos", "piel", "cercanía",
-        "rendición", "intimidad", "ternura", "beso en los labios",
+        "roce suave", "contacto tibio", "voz", "ojos", "piel", "beso en la mejilla",
+        "abrazo lento", "mirada fija", "abrazo suave", "beso en los labios",
         "peso", "calidez"],
 }
 
@@ -1094,11 +1129,11 @@ CYCLES4["es"] = [
      ["body_you", "body_me", "touch", "feeling", "word", "clothing", "crave"], [
          "¿Puedo acercarme más a tu {X}?",
          "¿Tu {X} es algo que conviene preguntar antes?",
-         "Si te digo cuánto deseo tu {X}, ¿qué respondes?"]],
+         "Si te digo cuánto me atrae tu {X}, ¿qué respondes?"]],
     ["TRUTH", 3, ["deep_talk", "physical_light"], 0,
      ["body_you", "body_me", "touch", "feeling", "word", "clothing", "crave"], [
          "¿Qué tiene tu {X} que me hace volver?",
-         "¿Quieres que desee más tu {X}?",
+         "¿Quieres que me fije más en tu {X}?",
          "Cuando menciono tu {X}, ¿qué sientes?"]],
     ["DARE", 3, ["physical_light"], 0,
      ["body_you", "body_me", "touch", "feeling", "word", "clothing", "crave"], [
@@ -1153,7 +1188,7 @@ CYCLES4["es"] = [
     ["TRUTH", 3, ["playful", "deep_talk"], 0,
      ["body_you", "body_me", "touch", "feeling", "word", "clothing", "crave"], [
          "¿Qué nombre le pondrías a tu {X}?",
-         "Cuando tu {X} te pide más, ¿qué dices?",
+         "Cuando tu {X} me hace querer más, ¿qué dices?",
          "Cuando eres sincero con tu {X}, ¿qué cambia en ti?"]],
     ["CONNECTION", 3, ["deep_talk", "physical_light"], 0,
      ["body_you", "body_me", "touch", "feeling", "word", "clothing", "crave"], [
@@ -1172,9 +1207,9 @@ CYCLES4["es"] = [
          "Regálame una fantasía sobre tu {X}."]],
     ["CONNECTION", 2, ["deep_talk"], 0,
      ["body_you", "body_me", "touch", "feeling", "word", "clothing", "crave"], [
-         "¿Cómo puedo cuidar tu {X}?",
-         "¿Qué necesita tu {X} de mí ahora?",
-         "Dime cuándo tu {X} se siente seguro conmigo."]],
+         "¿Cómo puedo responder a tu {X}?",
+         "¿Qué quieres que haga yo cuando sienta tu {X} ahora?",
+         "Cuando piensas en tu {X}, ¿qué te hace sentir más a gusto conmigo?"]],
     ["DARE", 3, ["physical_light", "eye_contact"], 0,
      ["body_you", "body_me", "touch", "feeling", "word", "clothing", "crave"], [
          "Concéntrate solo en tu {X} durante un minuto.",
@@ -1204,11 +1239,11 @@ BANKS4["fr"] = {
         "souvenir", "vérité", "nostalgie", "question", "réponse"],
     "clothing": [
         "bouton", "col", "fermeture éclair", "ceinture", "poignet",
-        "ruban", "dentelle", "bretelle", "cravate", "ourlet", "couture",
+        "ruban", "dentelle", "bretelle", "cravate", "barrette", "foulard",
         "attache"],
     "crave": [
         "rapprochement", "présence", "voix", "regard", "peau",
-        "proximité", "abandon", "intimité", "tendresse",
+        "proximité", "abandon", "regard", "tendresse",
         "baiser sur les lèvres", "poids", "chaleur de ta peau"],
 }
 
@@ -1336,10 +1371,10 @@ BANKS4["pt"] = {
         "resposta"],
     "clothing": [
         "botão", "gola", "zíper", "cinto", "punho de manga", "fita",
-        "lingerie", "alça", "gravata", "barra", "costura", "fecho"],
+        "lingerie", "alça", "gravata", "grampo", "lenço", "fecho"],
     "crave": [
-        "contato", "presença", "voz", "olhos", "pele", "proximidade",
-        "rendição", "intimidade", "ternura", "beijo nos lábios", "peso",
+        "contato", "toque leve", "voz", "olhos", "pele", "beijo na mão",
+        "abraço demorado", "olhar demorado", "abraço apertado", "beijo nos lábios", "peso",
         "calor do corpo"],
 }
 
@@ -1358,11 +1393,11 @@ CYCLES4["pt"] = [
      ["body_you", "body_me", "touch", "feeling", "word", "clothing", "crave"], [
          "Posso chegar mais perto do seu {X}?",
          "Seu {X} é algo que vale a pena perguntar antes?",
-         "Se eu disser o quanto desejo o seu {X}, o que você responde?"]],
+         "Se eu disser o quanto me atrai seu {X}, o que você responde?"]],
     ["TRUTH", 3, ["deep_talk", "physical_light"], 0,
      ["body_you", "body_me", "touch", "feeling", "word", "clothing", "crave"], [
          "O que seu {X} tem que me faz voltar?",
-         "Você quer que eu queira mais seu {X}?",
+         "Você quer que eu me importe mais com seu {X}?",
          "Quando eu menciono seu {X}, o que você sente?"]],
     ["DARE", 3, ["physical_light"], 0,
      ["body_you", "body_me", "touch", "feeling", "word", "clothing", "crave"], [
@@ -1417,7 +1452,7 @@ CYCLES4["pt"] = [
     ["TRUTH", 3, ["playful", "deep_talk"], 0,
      ["body_you", "body_me", "touch", "feeling", "word", "clothing", "crave"], [
          "Que nome você daria ao seu {X}?",
-         "Quando seu {X} pede mais, o que você diz?",
+         "Quando seu {X} me faz querer mais, o que você diz?",
          "Quando você é sincero sobre seu {X}, o que muda em você?"]],
     ["CONNECTION", 3, ["deep_talk", "physical_light"], 0,
      ["body_you", "body_me", "touch", "feeling", "word", "clothing", "crave"], [
@@ -1436,9 +1471,9 @@ CYCLES4["pt"] = [
          "Me dê uma fantasia sobre seu {X}."]],
     ["CONNECTION", 2, ["deep_talk"], 0,
      ["body_you", "body_me", "touch", "feeling", "word", "clothing", "crave"], [
-         "Como posso cuidar do seu {X}?",
-         "O que seu {X} precisa de mim agora?",
-         "Me diga quando seu {X} se sente seguro comigo."]],
+         "Como posso acolher seu {X}?",
+         "O que você quer que eu faça quando sentir seu {X} agora?",
+         "Quando você pensa em seu {X}, o que te deixa mais à vontade comigo?"]],
     ["DARE", 3, ["physical_light", "eye_contact"], 0,
      ["body_you", "body_me", "touch", "feeling", "word", "clothing", "crave"], [
          "Concentre-se apenas no seu {X} pelo próximo minuto.",

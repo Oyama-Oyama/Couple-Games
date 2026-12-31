@@ -45,6 +45,24 @@ CANTONESE_LEAK_RE = re.compile(r"(望住|唔该|嘅|咗|冇|啲|喺)")
 HANGUL_RE = re.compile(r"[가-힣]")
 PORTUGUESE_ONLY_RE = re.compile(r"[ãõç]", re.IGNORECASE)
 SPANISH_ONLY_RE = re.compile(r"[ñ¿¡]", re.IGNORECASE)
+# 表述质量：编码丢失（重音字符变成 ?）、双空格、韩语玩家名后直接接主格助词
+MOJIBAKE_RE = re.compile(r"[A-Za-zÀ-ÿ]\?[A-Za-zÀ-ÿ]|\s\?(?=\s|$)")
+DOUBLE_SPACE_RE = re.compile(r" {2,}")
+KO_PARTICLE_RE = re.compile(r"\{p1\}(이|가|은|는)")
+# 葡语介词 + 定冠词必须缩合（para 除外，para o/a 是正确用法）
+PT_UNCONTRACTED_RE = re.compile(r"\b(de|em|por|a) (o|a|os|as)\b", re.IGNORECASE)
+
+# 人称视角防回归：题干必须以用户第一人称（我们/我）为基准，
+# 不得出现把用户放到旁观者位置的第二人称复数（你们/vocês/ustedes/you both）。
+POV_PLURAL_RE = {
+    "en": re.compile(r"\b(?:you both|you two|yourselves)\b"),
+    "zh": re.compile(r"你们"),
+    "zh_tw": re.compile(r"你們"),
+    "ja": re.compile(r"あなた達|あなたたち"),
+    "ko": re.compile(r"여러분|당신들"),
+    "pt_br": re.compile(r"\bvocês\b"),
+    "es": re.compile(r"\b(?:ustedes|vosotros)\b"),
+}
 
 GRAMMAR_RE = {
     "en": re.compile(r"(\bwhat (we would|feels safest as)\b|\bways of (who|the way|how|our|a)\b)"),
@@ -58,64 +76,118 @@ GRAMMAR_RE = {
 
 TOPICS_BY_TIER: Dict[int, List[Tuple[str, str, str, str, str, str, str, str, str]]] = {
     1: [
-        ("daily_rhythm", "daily rhythm", "日常节奏", "日常節奏", "毎日のリズム", "일상 리듬", "ritmo do dia a dia", "ritmo diario", "timing"),
-        ("small_gesture", "small everyday gestures", "日常小举动", "日常小舉動", "ささやかな気遣い", "작은 일상 배려", "pequenos gestos", "pequeños gestos", "touch"),
-        ("morning_ritual", "morning rituals", "早晨的小仪式", "早晨的小儀式", "朝の小さな習慣", "아침의 작은 의식", "rituais da manhã", "rituales matutinos", "comfort"),
+        ("daily_rhythm", "the moment we finally sit down after a long day", "忙了一整天终于坐下来的那一刻", "忙了一整天終於坐下來那一刻", "長い一日の終わりにやっと座る瞬間", "긴 하루 끝에 마침내 앉는 순간", "o momento em que finalmente nos sentamos após um longo dia", "el momento en que por fin nos sentamos tras un largo día", "timing"),
+        ("small_gesture", "the blanket edge you quietly tuck in for me", "你顺手帮我掖好的被角", "你順手幫我掖好的被角", "あなたがさりげなく直してくれる掛け布団の端", "네가 슬쩍 정리해 주는 이불 끝자락", "a ponta da manta que você ajeita para mim discretamente", "la punta de la manta que me acomodas sin hacer ruido", "touch"),
+        ("morning_ritual", "the first warm drink you hand me after we wake up", "醒来后你递给我的第一杯温水", "醒來後你遞給我的第一杯溫水", "目が覚めたあとあなたが手渡してくれる最初の温かい一杯", "눈을 뜬 뒤 네가 건네는 첫 따뜻한 물 한 잔", "a primeira bebida quente que você me entrega ao acordar", "la primera bebida caliente que me pasas al despertar", "comfort"),
         ("shared_playlist", "a playlist we share", "一起听的歌单", "一起聽的歌單", "二人で聴くプレイリスト", "함께 듣는 플레이리스트", "playlist compartilhada", "lista compartida", "ambience"),
-        ("quiet_company", "quiet company", "安静的陪伴", "安靜的陪伴", "静かな寄り添い", "조용히 함께하는 시간", "companhia silenciosa", "compañía silenciosa", "comfort"),
+        ("quiet_company", "the quiet minutes we spend side by side on the couch", "并排窝在沙发里不说话的那几分钟", "並排窩在沙發裡不說話的那幾分鐘", "ソファに並んで黙って過ごす静かな時間", "소파에 나란히 앉아 말없이 보내는 조용한 시간", "os minutos silenciosos que passamos lado a lado no sofá", "los minutos de silencio que pasamos juntos en el sofá", "comfort"),
         ("inside_humor", "inside jokes", "只有我们懂的梗", "只有我們懂的哏", "内輪ネタ", "우리만 아는 농담", "piadas internas", "bromas internas", "words"),
         ("weekend_walk", "a slow weekend walk", "周末慢慢散步", "週末慢慢散步", "週末のゆっくり散歩", "주말의 느린 산책", "caminhada lenta no fim de semana", "paseo lento de fin de semana", "timing"),
-        ("comfort_food", "small comforts we share", "彼此照顾的小事", "彼此照顧的小事", "二人でほっとする時間", "서로를 편안하게 해주는 작은 배려", "pequenos gestos de carinho", "pequeños gestos de cariño", "comfort"),
+        ("comfort_food", "the last bite of a dish you saved for me", "你特意留给我最后一口的那盘菜", "你特意留給我最後一口的那盤菜", "あなたが私のために残しておいてくれた最後の一口", "네가 나를 위해 남겨둔 마지막 한 입", "a última garfada de um prato que você guardou para mim", "el último bocado de un plato que me guardaste", "comfort"),
         ("sleepy_talk", "bedtime pillow talk", "睡前轻声细语", "睡前輕聲細語", "寝る前のリラックス時間", "잠들기 전 도란도란한 시간", "conversa calma antes de dormir", "charla tranquila antes de dormir", "words"),
     ],
     2: [
-        ("date_vibe", "date-night atmosphere", "约会氛围", "約會氛圍", "デートの雰囲気", "데이트 분위기", "clima de encontro", "ambiente de cita", "ambience"),
-        ("first_move", "making the first move", "主动靠近的方式", "主動靠近的方式", "先に近づくタイミング", "먼저 다가가는 방식", "dar o primeiro passo", "dar el primer paso", "initiation"),
-        ("compliments", "compliments and flirting", "夸奖与轻撩", "誇獎與輕撩", "褒め方と軽い駆け引き", "칭찬과 가벼운 플러팅", "elogios e flerte leve", "elogios y coqueteo", "words"),
+        ("date_vibe", "the little shop in the alley you picked for our date", "你挑的那家巷子里的小店", "你挑的那家巷子裡的小店", "デートであなたが選んだ路地裏の小さなお店", "데이트로 네가 고른 골목 안의 작은 가게", "a pequena loja na ruela que você escolheu para o encontro", "la pequeña tienda en el callejón que elegiste para la cita", "ambience"),
+        ("first_move", "the hand you reach out to me first", "你先向我伸出来的那只手", "你先向我伸出來的那隻手", "あなたが先に差し出してくれる手", "네가 먼저 내게 내밀어 주는 손", "a mão que você estende para mim primeiro", "la mano que me ofreces primero", "initiation"),
+        ("compliments", "the sweet thing you say with a smile", "你笑着夸我的那句话", "你笑著誇我的那句話", "あなたが笑顔で褒めてくれる一言", "네가 웃으며 해주는 칭찬 한마디", "a coisa doce que você diz com um sorriso", "lo dulce que dices con una sonrisa", "words"),
         ("eye_contact", "lingering eye contact", "温柔的对视", "溫柔的對視", "長い見つめ合い", "오래 이어지는 눈맞춤", "um olhar demorado", "una mirada sostenida", "tease"),
-        ("hand_holding", "holding hands", "牵手的方式", "牽手的方式", "手のつなぎ方", "손잡는 방식", "o jeito de dar as mãos", "la forma de darse la mano", "touch"),
+        ("hand_holding", "our fingers laced together as we walk", "走路时十指扣在一起的手", "走路時十指扣在一起的手", "歩きながら指を絡め合う手", "걸으면서 손가락을 깍지 끼운 손", "nossos dedos entrelaçados enquanto caminhamos", "nuestros dedos entrelazados mientras caminamos", "touch"),
         ("surprise_note", "a surprise note", "意外的小纸条", "意外的小紙條", "思いがけないメモ", "뜻밖의 쪽지", "bilhete surpresa", "nota sorpresa", "words"),
         ("dance_together", "a slow dance together", "两人的慢舞", "兩人的慢舞", "二人のスローダンス", "함께 추는 느린 춤", "uma dança lenta juntos", "un baile lento juntos", "ambience"),
         ("neck_kiss", "a soft kiss on the neck", "落在颈侧的轻吻", "落在頸側的輕吻", "首筋へのやさしいキス", "목에 하는 부드러운 키스", "beijo suave no pescoço", "beso suave en el cuello", "tease"),
-        ("public_affection", "affection in public", "公开场合的亲密", "公開場合的親密", "人前でのスキンシップ", "공개적인 애정 표현", "carinho em público", "cariño en público", "public"),
+        ("public_affection", "the way you squeeze my hand in a crowd", "在人群里你握紧我的那一下", "在人群裡你握緊我的那一下", "人混みであなたが手を握りしめる瞬間", "사람들 속에서 네가 내 손을 꽉 쥐는 순간", "o modo como você aperta minha mão numa multidão", "la forma en que me aprietas la mano entre la gente", "public"),
     ],
     3: [
-        ("sensory_focus", "sensory details", "感官细节", "感官細節", "感覚の細部", "감각적인 순간", "detalhes sensoriais", "detalles sensoriales", "sensory"),
-        ("anticipation", "build-up and teasing", "铺垫与悬念", "鋪墊與懸念", "焦らしと前振り", "기대감과 밀당", "antecipação e provocação", "anticipación y juego", "tease"),
-        ("whisper_words", "whispers and low voice", "低语与轻声", "低語與輕聲", "ささやきと低い声", "속삭임과 낮은 목소리", "sussurros e voz baixa", "susurros y voz baja", "words"),
-        ("slow_touch", "slow, unhurried touch", "不慌不忙的触碰", "不慌不忙的觸碰", "ゆっくりした触れ方", "서두르지 않는 다정한 손길", "toque devagar", "contacto despacio", "touch"),
-        ("lighting_scent", "the mood of a shared space", "两个人相处时的氛围", "兩個人相處時的氛圍", "二人で過ごす空間の雰囲気", "둘이 함께하는 공간의 분위기", "o clima de um espaço a dois", "el ambiente de un espacio compartido", "ambience"),
-        ("playful_role", "a playful role switch", "玩笑式的角色对调", "玩笑式的角色對調", "遊び心のある役割交代", "장난스러운 역할 교대", "troca de papéis brincalhona", "cambio de roles juguetón", "fantasy"),
-        ("timing_pace", "timing and pace", "时机与节奏", "時機與節奏", "タイミングとテンポ", "타이밍과 템포", "timing e ritmo", "tiempo y ritmo", "pace"),
+        ("sensory_focus", "the smell of laundry dried in the sun", "刚晒过被子的那股味道", "剛曬過被子的那股味道", "太陽に干した布の香り", "햇볕에 말린 이불 냄새", "o cheiro da roupa seca ao sol", "el olor de la ropa secada al sol", "sensory"),
+        ("anticipation", "the two seconds you pause before the kiss", "吻落下来之前你停的那两秒", "吻落下來之前你停的那兩秒", "キスの前にあなたが一拍おく瞬間", "키스 직전에 네가 한 박자 멈추는 순간", "os dois segundos que você pausa antes do beijo", "los dos segundos que te detienes antes del beso", "tease"),
+        ("whisper_words", "the words you say close to my ear", "贴着我耳边说的那句话", "貼著我耳邊說的那句話", "耳もとでささやいてくれる言葉", "귓가에 속삭여 주는 말", "as palavras que você diz bem perto do meu ouvido", "las palabras que me dices al oído", "words"),
+        ("slow_touch", "the slow circle your palm traces on my back", "你掌心在我背上慢慢画出的圈", "你掌心在我背上慢慢畫出的圈", "あなたの手のひらが背中にゆっくり描く円", "네 손바닥이 내 등에 천천히 그리는 원", "o círculo lento que sua palma traça nas minhas costas", "el círculo lento que tu palma traza en mi espalda", "touch"),
+        ("lighting_scent", "the room with just one small lamp left on", "只留一盏小灯的那间屋子", "只留一盞小燈的那間屋子", "小さなランプ一つだけが灯る部屋", "작은 램프 하나만 켜져 있는 방", "o quarto com apenas uma pequena luz acesa", "la habitación con solo una pequeña lámpara encendida", "ambience"),
+        ("playful_role", "the line you say when you suddenly switch tone", "你忽然换个语气说的那句话", "你忽然換個語氣說的那句話", "あなたが突然口調を変えて言う一言", "네가 갑자기 말투를 바꿔 하는 한마디", "a fala que você diz quando muda de tom de repente", "la frase que dices cuando cambias de tono de repente", "fantasy"),
+        ("timing_pace", "the dance we share when the music slows down", "音乐慢下来时我们跳的那支舞", "音樂慢下來時我們跳的那支舞", "音楽がゆっくりになったときの二人のダンス", "음악이 느려질 때 함께 추는 춤", "a dança que compartilhamos quando a música desacelera", "el baile que compartimos cuando la música baja el ritmo", "pace"),
         ("favorite_place", "our favorite private spot", "我们最喜欢的私密角落", "我們最喜歡的私密角落", "二人のお気に入りの場所", "둘만의 아늑한 공간", "nosso cantinho preferido", "nuestro rincón favorito", "ambience"),
-        ("fantasy_share", "a shared fantasy", "心底的小心愿", "心底的小心願", "二人で分かち合う小さな願い", "함께 나누는 작은 상상", "um desejo compartilhado", "un deseo compartido", "fantasy"),
+        ("fantasy_share", "the one thing you said you'd like to do with me", "你说过想和我一起做的那件事", "你說過想和我一起做的那件事", "あなたが私としたいと言ってくれたあのこと", "네가 나와 함께 하고 싶다고 말한 그 일", "a única coisa que você disse querer fazer comigo", "lo único que dijiste que te gustaría hacer conmigo", "fantasy"),
     ],
     4: [
-        ("boundaries", "clear and soft boundaries", "清楚而柔和的边界", "清楚而柔和的界線", "はっきりした境界線", "명확하지만 부드러운 경계", "limites claros e suaves", "límites claros y suaves", "consent"),
+        ("boundaries", "the words you use when you don't want to go on", "你不想继续时说的那句话", "你不想繼續時說的那句話", "続けたくないときに言う一言", "계속하고 싶지 않을 때 하는 말", "as palavras que você usa quando não quer continuar", "las palabras que usas cuando no quieres continuar", "consent"),
         ("safe_signal", "a safe signal", "一个安全暗号", "一個安全暗號", "セーフサイン", "안전 신호", "sinal de segurança", "señal de seguridad", "consent"),
-        ("check_in", "a quick check-in", "中途的贴心确认", "中途的貼心確認", "途中のやさしい確認", "중간 상태 확인", "uma pausa para confirmar", "una breve pausa para confirmar", "consent"),
-        ("bold_wish", "a slightly bolder wish", "一个稍微大胆的愿望", "一個稍微大膽的願望", "少し大胆な願い", "조금 대담한 소망", "desejo um pouco ousado", "deseo algo atrevido", "fantasy"),
-        ("aftercare", "aftercare and winding down", "收尾与情绪照料", "收尾與情緒照料", "アフターケア", "마무리 케어", "cuidado depois", "cuidado posterior", "care"),
-        ("revisit", "our favorite moments", "心动瞬间的回味", "心動瞬間的回味", "お気に入りの思い出", "좋았던 순간 회상", "nossos momentos favoritos", "nuestros momentos favoritos", "words"),
-        ("novelty", "a safe new experiment", "安全感满满的新尝试", "安全感滿滿的新嘗試", "安心できる新しい試み", "안전한 새로운 시도", "uma novidade segura", "una novedad segura", "fantasy"),
-        ("energy_match", "a comfortable pace together", "两个人都舒服的相处节奏", "兩個人都舒服的相處步調", "二人に合ったペース", "서로 맞춰 가는 속도", "um ritmo confortável para os dois", "un ritmo cómodo para ambos", "pace"),
-        ("privacy", "our private intimacy", "只属于两人的私密感", "只屬於兩人的私密感", "二人だけの秘密の時間", "둘만의 비밀 시간", "nossa intimidade a sós", "nuestra intimidad a solas", "consent"),
+        ("check_in", "the soft 'are you okay' you ask me halfway through", "你中途轻声问的那句还好吗", "你中途輕聲問的那句還好嗎", "途中でそっと聞いてくれる『大丈夫？』", "도중에 조용히 묻는 '괜찮아?'", "o 'você está bem?' que você me pergunta no meio", "el '¿estás bien?' que me preguntas a mitad", "consent"),
+        ("bold_wish", "the request you wrote on the sticky note", "你写在便签上的那个请求", "你寫在便籤上的那個請求", "付箋に書いてくれたお願い", "메모지에 적어준 그 부탁", "o pedido que você escreveu no bilhete adesivo", "la petición que escribiste en la nota adhesiva", "fantasy"),
+        ("aftercare", "the blanket you pull over me afterward", "事后你盖在我身上的那条毯子", "事後你蓋在我身上的那條毯子", "あとでかけてくれる毛布", "끝나고 내 위에 덮어주는 담요", "a manta que você puxa sobre mim depois", "la manta que me echas encima después", "care"),
+        ("revisit", "the moment that makes you smile when you recall it", "你一提起来就笑的那个瞬间", "你一提起來就笑的那個瞬間", "思い出すだけで笑ってしまう瞬間", "떠올리기만 해도 웃게 되는 순간", "o momento que faz você sorrir só de lembrar", "el momento que te hace sonreír con solo recordarlo", "words"),
+        ("novelty", "the first new thing you ever tried with me", "你第一次带我试的那件新鲜事", "你第一次帶我試的那件新鮮事", "あなたが初めて私と試してくれた新しいこと", "네가 처음으로 나와 시도해 본 새로운 일", "a primeira coisa nova que você experimentou comigo", "lo primero nuevo que probaste conmigo", "fantasy"),
+        ("energy_match", "the afternoon when neither of us is in a hurry", "我们都不用赶时间的那个下午", "我們都不用趕時間的那個下午", "お互い急がずに過ごした午後", "서로 서두르지 않았던 그 오후", "a tarde em que nenhum dos dois tem pressa", "la tarde en que ninguno de los dos tiene prisa", "pace"),
+        ("privacy", "the time after the door closes when it's just us", "关上门后只剩我们俩的那段时间", "關上門後只剩我們倆的那段時間", "ドアを閉めたあと二人だけの時間", "문을 닫은 뒤 둘만 남은 시간", "o tempo depois que a porta se fecha e só ficamos nós", "el tiempo después de cerrar la puerta, cuando solo estamos nosotros", "consent"),
     ],
 }
 
+# 西/葡语主题词的带冠词形式。模板里 {topic} 出现在介词之后，
+# 缺少冠词会出现 "sobre beso suave en el cuello" 这类不自然表述。
+# 这里只列出需要补冠词的主題；已有冠词或动词短语的主题保持原样。
+TOPIC_ARTICLE: Dict[str, Dict[str, str]] = {
+    "daily_rhythm": {"es": "el momento en que por fin nos sentamos tras un largo día", "pt_br": "o momento em que finalmente nos sentamos após um longo dia"},
+    "small_gesture": {"es": "la punta de la manta que me acomodas sin hacer ruido", "pt_br": "a ponta da manta que você ajeita para mim discretamente"},
+    "morning_ritual": {"es": "la primera bebida caliente que me pasas al despertar", "pt_br": "a primeira bebida quente que você me entrega ao acordar"},
+    "shared_playlist": {"es": "la lista compartida", "pt_br": "a playlist compartilhada"},
+    "quiet_company": {"es": "los minutos de silencio que pasamos juntos en el sofá", "pt_br": "os minutos silenciosos que passamos lado a lado no sofá"},
+    "inside_humor":    {"es": "las bromas internas", "pt_br": "as piadas internas"},
+    "weekend_walk":    {"es": "el paseo lento de fin de semana", "pt_br": "a caminhada lenta no fim de semana"},
+    "comfort_food": {"es": "el último bocado de un plato que me guardaste", "pt_br": "a última garfada de um prato que você guardou para mim"},
+    "sleepy_talk":     {"es": "la charla tranquila antes de dormir", "pt_br": "a conversa calma antes de dormir"},
+    "date_vibe": {"es": "la pequeña tienda en el callejón que elegiste para la cita", "pt_br": "a pequena loja na ruela que você escolheu para o encontro"},
+    "compliments": {"es": "lo dulce que dices con una sonrisa", "pt_br": "a coisa doce que você diz com um sorriso"},
+    "surprise_note":   {"es": "la nota sorpresa", "pt_br": "o bilhete surpresa"},
+    "neck_kiss":       {"es": "el beso suave en el cuello", "pt_br": "o beijo suave no pescoço"},
+    "public_affection": {"es": "la forma en que me aprietas la mano entre la gente", "pt_br": "o modo como você aperta minha mão numa multidão"},
+    "sensory_focus": {"es": "el olor de la ropa secada al sol", "pt_br": "o cheiro da roupa seca ao sol"},
+    "anticipation": {"es": "los dos segundos que te detienes antes del beso", "pt_br": "os dois segundos que você pausa antes do beijo"},
+    "whisper_words": {"es": "las palabras que me dices al oído", "pt_br": "as palavras que você diz bem perto do meu ouvido"},
+    "slow_touch": {"es": "el círculo lento que tu palma traza en mi espalda", "pt_br": "o círculo lento que sua palma traça nas minhas costas"},
+    "playful_role": {"es": "la frase que dices cuando cambias de tono de repente", "pt_br": "a fala que você diz quando muda de tom de repente"},
+    "timing_pace": {"es": "el baile que compartimos cuando la música baja el ritmo", "pt_br": "a dança que compartilhamos quando a música desacelera"},
+    "boundaries": {"es": "las palabras que usas cuando no quieres continuar", "pt_br": "as palavras que você usa quando não quer continuar"},
+    "safe_signal":     {"es": "la señal de seguridad", "pt_br": "o sinal de segurança"},
+    "bold_wish": {"es": "la petición que escribiste en la nota adhesiva", "pt_br": "o pedido que você escreveu no bilhete adesivo"},
+    "aftercare": {"es": "la manta que me echas encima después", "pt_br": "a manta que você puxa sobre mim depois"},
+}
+
+
+def fix_article_contractions(text: str, lang: str) -> str:
+    """介词 + 定冠词缩合：de el -> del, de o -> do 等。"""
+    pairs = {
+        "es": [(r"\bde el\b", "del"), (r"\ba el\b", "al")],
+        "pt_br": [
+            (r"\bde o\b", "do"), (r"\bde a\b", "da"),
+            (r"\bde os\b", "dos"), (r"\bde as\b", "das"),
+            (r"\bem o\b", "no"), (r"\bem a\b", "na"),
+            (r"\bem os\b", "nos"), (r"\bem as\b", "nas"),
+            (r"\bpor o\b", "pelo"), (r"\bpor a\b", "pela"),
+            (r"\bpor os\b", "pelos"), (r"\bpor as\b", "pelas"),
+            (r"\ba o\b", "ao"), (r"\ba a\b", "à"),
+            (r"\ba os\b", "aos"), (r"\ba as\b", "às"),
+        ],
+    }
+    for pattern, repl in pairs.get(lang, []):
+        text = re.sub(pattern, repl, text)
+    return text
+
+
+# 全语言统一使用「我们/我们」的第一人称视角：题库是用户在双人同屏时
+# 阅读的，第二人称复数（你们 / vocês / ustedes / you both）会把用户
+# 放到旁观者位置，与同句里的「我 / 我方 / {p1}」冲突。
 SETTINGS: List[Tuple[str, str, str, str, str, str, str]] = [
-    ("when you have a quiet moment together", "你们安静地待在一起时", "你們安靜地待在一起時", "二人で静かに過ごせるとき", "둘이 조용히 함께할 때", "quando vocês têm um momento tranquilo juntos", "cuando comparten un momento tranquilo"),
-    ("when you both feel playful", "你们都想轻松玩闹时", "你們都想輕鬆玩鬧時", "二人とも少し遊び心があるとき", "둘 다 장난스러운 기분일 때", "quando vocês estão com vontade de brincar", "cuando a los dos les apetece jugar"),
-    ("when you're winding down together", "你们一起放松下来时", "你們一起放鬆下來時", "二人でくつろいでいるとき", "함께 느긋하게 쉴 때", "quando vocês estão relaxando juntos", "cuando se relajan juntos"),
-    ("when you have time to yourselves", "你们有独处时间时", "你們有獨處時間時", "二人きりで過ごせるとき", "둘만의 시간을 보낼 때", "quando vocês têm um tempo só para vocês", "cuando tienen un rato a solas"),
-    ("when you can take your time together", "你们可以不慌不忙地相处时", "你們可以不慌不忙地相處時", "二人でゆっくり過ごせるとき", "서두르지 않고 함께 있을 때", "quando vocês podem aproveitar o tempo sem pressa", "cuando pueden disfrutar sin prisa"),
-    ("when you feel especially close", "你们格外亲近时", "你們格外親近時", "いつもより親密に感じるとき", "유난히 가까워졌다고 느낄 때", "quando vocês se sentem especialmente próximos", "cuando se sienten especialmente unidos"),
-    ("when you're catching up at the end of the day", "你们在一天结束时聊聊近况", "你們在一天結束時聊聊近況", "一日の終わりに近況を話すとき", "하루를 마무리하며 이야기를 나눌 때", "quando vocês conversam no fim do dia", "cuando se ponen al día al final del día"),
-    ("when you'd like to make each other smile", "你们想逗对方开心时", "你們想逗對方開心時", "二人で笑い合いたいとき", "서로를 웃게 해주고 싶을 때", "quando vocês querem fazer o outro sorrir", "cuando quieren sacarse una sonrisa"),
-    ("when you're enjoying a little closeness", "你们享受亲密相伴时", "你們享受親密相伴時", "寄り添って過ごすとき", "다정하게 기대어 있을 때", "quando vocês estão curtindo a proximidade", "cuando disfrutan de estar cerca"),
-    ("when you're in the mood to talk", "你们想聊聊天时", "你們想聊聊天時", "ゆっくり話したいとき", "편하게 이야기를 나누고 싶을 때", "quando vocês estão com vontade de conversar", "cuando les apetece conversar"),
-    ("when you're reconnecting after time apart", "你们分别一阵后重新靠近时", "你們分開一陣後重新靠近時", "久しぶりに一緒に過ごすとき", "한동안 떨어져 있다가 다시 만났을 때", "quando vocês se reconectam depois de um tempo separados", "cuando vuelven a conectar tras pasar un tiempo separados"),
-    ("when you're open to trying something new", "你们愿意一起尝试新鲜事时", "你們願意一起嘗試新鮮事時", "新しいことを一緒に試してみたいとき", "새로운 것을 함께 시도해보고 싶을 때", "quando vocês estão abertos a experimentar algo novo", "cuando les apetece probar algo nuevo"),
+    ("when we have a quiet moment together", "我们安静地待在一起时", "我們安靜地待在一起時", "二人で静かに過ごせるとき", "둘이 조용히 함께할 때", "quando a gente tem um momento tranquilo juntos", "cuando compartimos un momento tranquilo"),
+    ("when we both feel playful", "我们都想轻松玩闹时", "我們都想輕鬆玩鬧時", "二人とも少し遊び心があるとき", "둘 다 장난스러운 기분일 때", "quando a gente está com vontade de brincar", "cuando a los dos nos apetece jugar"),
+    ("when we're winding down together", "我们一起放松下来时", "我們一起放鬆下來時", "二人でくつろいでいるとき", "함께 느긋하게 쉴 때", "quando a gente está relaxando juntos", "cuando nos relajamos juntos"),
+    ("when we have time to ourselves", "我们有独处时间时", "我們有獨處時間時", "二人きりで過ごせるとき", "둘만의 시간을 보낼 때", "quando a gente tem um tempo só para nós", "cuando tenemos un rato a solas"),
+    ("when we can take our time together", "我们可以不慌不忙地相处时", "我們可以不慌不忙地相處時", "二人でゆっくり過ごせるとき", "서두르지 않고 함께 있을 때", "quando a gente pode aproveitar o tempo sem pressa", "cuando podemos disfrutar sin prisa"),
+    ("when we feel especially close", "我们格外亲近时", "我們格外親近時", "いつもより親密に感じるとき", "유난히 가까워졌다고 느낄 때", "quando a gente se sente especialmente próximos", "cuando nos sentimos especialmente unidos"),
+    ("when we're catching up at the end of the day", "我们在一天结束时聊聊近况", "我們在一天結束時聊聊近況", "一日の終わりに近況を話すとき", "하루를 마무리하며 이야기를 나눌 때", "quando a gente conversa no fim do dia", "cuando nos ponemos al día al final del día"),
+    ("when we want to make each other smile", "我们想逗对方开心时", "我們想逗對方開心時", "二人で笑い合いたいとき", "서로를 웃게 해주고 싶을 때", "quando a gente quer fazer o outro sorrir", "cuando queremos sacarnos una sonrisa"),
+    ("when we're enjoying a little closeness", "我们享受亲密相伴时", "我們享受親密相伴時", "寄り添って過ごすとき", "다정하게 기대어 있을 때", "quando a gente está curtindo a proximidade", "cuando disfrutamos de estar cerca"),
+    ("when we're in the mood to talk", "我们想聊聊天时", "我們想聊聊天時", "ゆっくり話したいとき", "편하게 이야기를 나누고 싶을 때", "quando a gente está com vontade de conversar", "cuando nos apetece conversar"),
+    ("when we're reconnecting after time apart", "我们分别一阵后重新靠近时", "我們分開一陣後重新靠近時", "久しぶりに一緒に過ごすとき", "한동안 떨어져 있다가 다시 만났을 때", "quando a gente se reconecta depois de um tempo separados", "cuando volvemos a conectar tras pasar un tiempo separados"),
+    ("when we're open to trying something new", "我们愿意一起尝试新鲜事时", "我們願意一起嘗試新鮮事時", "新しいことを一緒に試してみたいとき", "새로운 것을 함께 시도해보고 싶을 때", "quando a gente se abre para experimentar algo novo", "cuando nos apetece probar algo nuevo"),
 ]
 
 OPTION_ARCHETYPES: Dict[str, List[Tuple[str, str, str, str, str, str, str]]] = {
@@ -229,7 +301,7 @@ OPTION_ARCHETYPES: Dict[str, List[Tuple[str, str, str, str, str, str, str]]] = {
     ],
     "note": [
         ("Leave a handwritten note where they will find it", "手写一张小纸条，放在对方会发现的地方", "手寫一張小紙條，放在對方會發現的地方", "相手が見つける場所に手書きのメモを残す", "상대가 발견할 곳에 손편지 남기기", "Deixar um bilhete escrito à mão onde a pessoa vai encontrar", "Dejar una nota escrita a mano donde la encontrará"),
-        ("Write one thing you would love to do together", "写下一件你们想一起做的事", "寫下一件你們想一起做的事", "一緒にしたいことを一つ書く", "함께 하고 싶은 일을 하나 적기", "Escrever algo que vocês gostariam de fazer juntos", "Escribir algo que les gustaría hacer juntos"),
+        ("Write one thing we would love to do together", "写下一件我们想一起做的事", "寫下一件我們想一起做的事", "一緒にしたいことを一つ書く", "함께 하고 싶은 일을 하나 적기", "Escrever algo que a gente gostaria de fazer juntos", "Escribir algo que nos gustaría hacer juntos"),
         ("Hide a playful message in their pocket", "在对方口袋里藏一张俏皮的小纸条", "在對方口袋裡藏一張俏皮的小紙條", "相手のポケットに遊び心のあるメモを忍ばせる", "상대 주머니에 장난스러운 쪽지 숨겨두기", "Esconder um recado brincalhão no bolso da pessoa", "Esconder un mensaje juguetón en el bolsillo de tu pareja"),
         ("Send a short voice note with a sweet thought", "发一段简短语音，说句贴心的话", "傳一段簡短語音，說句貼心的話", "優しい一言を短いボイスメッセージで送る", "다정한 말을 짧은 음성 메시지로 보내기", "Enviar um áudio curto com uma mensagem carinhosa", "Enviar una nota de voz breve con un mensaje cariñoso"),
     ],
@@ -276,74 +348,74 @@ TOPIC_OPTION_GROUPS: Dict[str, str] = {
 
 PROMPT_TEMPLATES: Dict[str, List[str]] = {
     "en": [
-        "{setting}, which choice about {topic} would {p1} enjoy most?",
+        "{setting}, which option for {topic} would {p1} enjoy most?",
         "{setting}, what about {topic} would feel most natural to {p1}?",
-        "{setting}, which part of {topic} would {p1} enjoy most?",
+        "{setting}, which part of {topic} would {p1} like most?",
         "{setting}, what would make {topic} feel meaningful to {p1}?",
-        "{setting}, how would {p1} prefer to approach {topic}?",
-        "{setting}, which option about {topic} would {p1} choose first?",
+        "{setting}, how would {p1} like to start with {topic}?",
+        "{setting}, which option for {topic} would {p1} pick first?",
         "{setting}, what would help {p1} feel at ease with {topic}?",
-        "{setting}, which choice about {topic} feels most like {p1}?",
-        "{setting}, what small detail about {topic} would {p1} notice most?",
-        "{setting}, what about {topic} could help you and {p1} feel closer?",
+        "{setting}, which option for {topic} feels most like {p1}?",
+        "{setting}, what small detail about {topic} would {p1} notice first?",
+        "{setting}, what about {topic} could bring you and {p1} closer?",
         "{setting}, what would {p1} like you to understand about {topic}?",
         "{setting}, where would you and {p1} begin with {topic}?",
     ],
     "zh": [
-        "{setting}，聊到{topic}，哪种选择最合{p1}心意？",
-        "{setting}，关于{topic}，{p1}最在意的是什么？",
-        "{setting}，如果由{p1}来选，{topic}会是什么样子？",
-        "{setting}，聊起{topic}，{p1}最期待哪一部分？",
-        "{setting}，关于{topic}，怎样做会让{p1}更安心？",
-        "{setting}，{p1}会怎样描述理想中的{topic}？",
-        "{setting}，在{topic}这件事上，{p1}希望你留意什么？",
-        "{setting}，关于{topic}，{p1}最先在意什么？",
-        "{setting}，哪种关于{topic}的选择最符合{p1}的心意？",
-        "{setting}，怎样安排{topic}，会让{p1}觉得舒服自在？",
-        "{setting}，关于{topic}，{p1}更喜欢怎样的节奏？",
-        "{setting}，如果能一起决定{topic}，{p1}会先选什么？",
+        "{setting}，说到{topic}，哪个选择最合{p1}心意？",
+        "{setting}，关于{topic}，{p1}觉得最自然的是什么？",
+        "{setting}，关于{topic}，{p1}最喜欢其中哪一点？",
+        "{setting}，怎样做会让{topic}对{p1}更有意义？",
+        "{setting}，关于{topic}，{p1}想怎么开始？",
+        "{setting}，关于{topic}，{p1}会先选哪一个？",
+        "{setting}，在{topic}这件事上，怎样做会让{p1}更安心？",
+        "{setting}，关于{topic}，哪个选择最像{p1}的风格？",
+        "{setting}，关于{topic}，{p1}最先注意到什么小细节？",
+        "{setting}，关于{topic}，做什么会让你和{p1}更亲近？",
+        "{setting}，关于{topic}，{p1}最想让你明白什么？",
+        "{setting}，关于{topic}，你和{p1}会从哪里开始？",
     ],
     "zh_tw": [
-        "{setting}，聊到{topic}，哪種選擇最合{p1}心意？",
-        "{setting}，關於{topic}，{p1}最在意的是什麼？",
-        "{setting}，如果由{p1}來選，{topic}會是什麼樣子？",
-        "{setting}，聊起{topic}，{p1}最期待哪一部分？",
-        "{setting}，關於{topic}，怎麼做會讓{p1}更安心？",
-        "{setting}，{p1}會怎麼描述理想中的{topic}？",
-        "{setting}，在{topic}這件事上，{p1}希望你留意什麼？",
-        "{setting}，關於{topic}，{p1}最先在意什麼？",
-        "{setting}，哪種關於{topic}的選擇最符合{p1}的心意？",
-        "{setting}，怎麼安排{topic}，會讓{p1}覺得舒服自在？",
-        "{setting}，關於{topic}，{p1}更喜歡怎樣的步調？",
-        "{setting}，如果能一起決定{topic}，{p1}會先選什麼？",
+        "{setting}，說到{topic}，哪個選擇最合{p1}心意？",
+        "{setting}，關於{topic}，{p1}覺得最自然的是什麼？",
+        "{setting}，關於{topic}，{p1}最喜歡其中哪一點？",
+        "{setting}，怎麼做會讓{topic}對{p1}更有意義？",
+        "{setting}，關於{topic}，{p1}想怎麼開始？",
+        "{setting}，關於{topic}，{p1}會先選哪一個？",
+        "{setting}，在{topic}這件事上，怎麼做會讓{p1}更安心？",
+        "{setting}，關於{topic}，哪個選擇最像{p1}的風格？",
+        "{setting}，關於{topic}，{p1}最先注意到什麼小細節？",
+        "{setting}，關於{topic}，做什麼會讓你和{p1}更親近？",
+        "{setting}，關於{topic}，{p1}最想讓你明白什麼？",
+        "{setting}，關於{topic}，你和{p1}會從哪裡開始？",
     ],
     "ja": [
-        "{setting}、{topic}について{p1}が心地よく感じるのはどれ？",
-        "{setting}、{topic}の中で{p1}が大切にしたいのは？",
-        "{setting}、{p1}なら{topic}をどう楽しみたい？",
-        "{setting}、{topic}について{p1}が一番楽しみにするのは？",
-        "{setting}、{topic}で{p1}が安心できるのはどんな形？",
-        "{setting}、{p1}にとって理想の{topic}はどんな感じ？",
-        "{setting}、{topic}について{p1}が気にかけてほしいことは？",
-        "{setting}、{topic}なら{p1}は何を選びたい？",
-        "{setting}、{topic}について{p1}が最初に思い浮かべるのは？",
-        "{setting}、{p1}にとって{topic}が心地よくなる工夫は？",
-        "{setting}、二人らしい{topic}にするなら、{p1}は何を選ぶ？",
-        "{setting}、{topic}について{p1}があなたに知ってほしいのは？",
+        "{setting}、{topic}について{p1}が一番心地よいと感じるのはどれ？",
+        "{setting}、{topic}について{p1}が最も自然だと感じるのは？",
+        "{setting}、{topic}の中で{p1}が一番気に入っているのはどこ？",
+        "{setting}、何があれば{topic}が{p1}にとって意味のあるものになる？",
+        "{setting}、{p1}は{topic}をどう始めたい？",
+        "{setting}、{topic}について{p1}が最初に選ぶのはどれ？",
+        "{setting}、{topic}について{p1}が安心できるのはどんなとき？",
+        "{setting}、{topic}について{p1}らしい選び方はどれ？",
+        "{setting}、{topic}について{p1}がまず気づく小さなポイントは？",
+        "{setting}、{topic}について何があなたと{p1}の距離を縮めてくれる？",
+        "{setting}、{topic}について{p1}があなたに伝えたいことは？",
+        "{setting}、{topic}を二人で始めるなら、まずどこから？",
     ],
     "ko": [
-        "{setting}, {topic}에 관해 {p1}에게 가장 잘 맞는 선택은 무엇일까?",
-        "{setting}, {topic}에 관한 선택 중 {p1}의 마음에 가장 드는 것은?",
-        "{setting}, {topic}에 대해 {p1}에게 가장 중요한 건 무엇일까?",
-        "{setting}, {topic}에 관해 {p1}에게 가장 편안한 방식은 무엇일까?",
-        "{setting}, {p1}의 취향에 가장 가까운 {topic}의 모습은 무엇일까?",
-        "{setting}, {topic}에 관해 {p1}에게 부담이 적은 시작은 무엇일까?",
-        "{setting}, {topic}에서 {p1}에게 가장 기대되는 부분은 무엇일까?",
-        "{setting}, {topic}에 관해 {p1}에게 가장 자연스러운 선택은 무엇일까?",
-        "{setting}, {topic}에 관해 {p1}의 마음을 가장 잘 보여 주는 선택은?",
-        "{setting}, {topic}에 관해 {p1}에게 작은 설렘을 줄 선택은 무엇일까?",
-        "{setting}, {topic}에 관해 {p1}에게 가장 편안한 속도는 어느 쪽일까?",
-        "{setting}, {topic}에 관해 {p1}의 마음을 읽으려면 무엇을 살펴야 할까?",
+        "{setting}, {topic}에 관해 {p1}의 마음에 가장 드는 선택은 무엇일까?",
+        "{setting}, {topic}에 관해 {p1}에게 가장 자연스러운 것은 무엇일까?",
+        "{setting}, {topic}에서 {p1}의 마음이 가장 끌리는 부분은 어디일까?",
+        "{setting}, {topic}에 관해 무엇이 {p1}에게 더 의미 있게 느껴질까?",
+        "{setting}, {topic}에 관해 어떤 방식을 먼저 떠올리게 될까?",
+        "{setting}, {topic}에 관해 {p1}의 손이 가장 먼저 가는 선택은 무엇일까?",
+        "{setting}, {topic}에 관해 {p1}에게 편안함을 주는 것은 무엇일까?",
+        "{setting}, {topic}에 관해 {p1}다운 선택은 무엇일까?",
+        "{setting}, {topic}에서 {p1}의 눈에 가장 먼저 들어오는 작은 부분은?",
+        "{setting}, {topic}에 관해 당신과 {p1}의 거리가 더 가까워지려면 무엇이 필요할까?",
+        "{setting}, {topic}에 관해 {p1}에게 전하고 싶은 진심은 무엇일까?",
+        "{setting}, {topic}에 관해 당신과 {p1}의 첫걸음은 어디일까?",
     ],
     "pt_br": [
         "{setting}, qual escolha sobre {topic} combina mais com {p1}?",
@@ -416,11 +488,19 @@ def passes_quality_gate(prompts: Dict[str, str], options: Dict[str, List[str]]) 
         blob = prompts[lang] + " " + " ".join(opts)
         if RAW_KEY_LEAK_RE.search(blob):
             return False
+        if MOJIBAKE_RE.search(blob) or DOUBLE_SPACE_RE.search(blob):
+            return False
+        if lang == "ko" and KO_PARTICLE_RE.search(prompts[lang]):
+            return False
         if GRAMMAR_RE[lang].search(prompts[lang]):
+            return False
+        if POV_PLURAL_RE[lang].search(blob):
             return False
         if lang == "es" and PORTUGUESE_ONLY_RE.search(blob):
             return False
         if lang == "pt_br" and SPANISH_ONLY_RE.search(blob):
+            return False
+        if lang == "pt_br" and PT_UNCONTRACTED_RE.search(prompts[lang]):
             return False
     ja_blob = prompts["ja"] + " " + " ".join(options["ja"])
     zh_blob = prompts["zh"] + " " + " ".join(options["zh"])
@@ -520,11 +600,13 @@ def build_matrix_candidates(target_count: int, seed: int = 2026):
         options: Dict[str, List[str]] = {}
         for lang in LOCALES:
             pos = lang_index[lang]
+            topic_text = TOPIC_ARTICLE.get(topic[0], {}).get(lang, topic[pos + 1])
             prompts[lang] = PROMPT_TEMPLATES[lang][tmpl_idx].format(
                 p1="{p1}",
-                topic=topic[pos + 1],
+                topic=topic_text,
                 setting=setting[pos],
             )
+            prompts[lang] = fix_article_contractions(prompts[lang], lang)
             if lang in ("en", "pt_br", "es"):
                 core = prompts[lang]
                 for ci, ch in enumerate(core):
@@ -634,6 +716,8 @@ def validate_bundles(bundles: Dict[str, List[QuizItem]], min_per_locale: int = 1
                 errors.append(f"[{lang}] {it.id} 检测到未解析占位符/内部 KEY")
             if GRAMMAR_RE[lang].search(it.prompt):
                 warnings.append(f"[{lang}] {it.id} 命中语法检查规则")
+            if POV_PLURAL_RE[lang].search(blob):
+                errors.append(f"[{lang}] {it.id} 人称视角错误：出现第二人称复数")
             if lang == "es" and PORTUGUESE_ONLY_RE.search(blob):
                 errors.append(f"[{lang}] {it.id} 疑似混入葡萄牙语字符")
             if lang == "pt_br" and SPANISH_ONLY_RE.search(blob):

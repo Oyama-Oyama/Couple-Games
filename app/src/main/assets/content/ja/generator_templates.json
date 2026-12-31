@@ -51,7 +51,7 @@
         "indoor"
       ],
       "durationSec": 45,
-      "pattern": "{constraint}ながら、パートナーの{safe_zone}を{duration}秒間ゆっくり{action_gentle}してください。  ここは二人だけ。言ってくれれば止めるよ。"
+      "pattern": "{constraint}ながら、パートナーの{safe_zone}を{duration}秒間ゆっくり{action_gentle}してください。 ここは二人だけ。言ってくれれば止めるよ。"
     },
     {
       "id": "gen_flirty_02",
@@ -62,7 +62,7 @@
         "physical_light"
       ],
       "durationSec": 0,
-      "pattern": "{date_setting}で最初の視線から{feeling}ムードを作るなら、どんな演出をしますか？  他はおいておこう。いつでもやめていいよ。"
+      "pattern": "{date_setting}で最初の視線から{feeling}ムードを作るなら、どんな演出をしますか？ 他はおいておこう。いつでもやめていいよ。"
     },
     {
       "id": "gen_bold_01",
@@ -74,7 +74,7 @@
         "timed"
       ],
       "durationSec": 60,
-      "pattern": "二人とも事前に同意している場合に限り、パートナーに目を閉じて身を委ねてもらい、焦らず{safe_zone}を{duration}秒間{action_gentle}してください。  ここは二人だけ。言ってくれれば止めるよ。"
+      "pattern": "二人とも事前に同意している場合に限り、パートナーに目を閉じて身を委ねてもらい、焦らず{safe_zone}を{duration}秒間{action_gentle}してください。 ここは二人だけ。言ってくれれば止めるよ。"
     },
     {
       "id": "gen_bold_02",
@@ -86,7 +86,7 @@
         "indoor"
       ],
       "durationSec": 45,
-      "pattern": "{date_setting}で目が合った初対面の2人を演じ、{constraint}ながら{duration}秒間相手を惹きつけて。  他はおいておこう。いつでもやめていいよ。"
+      "pattern": "{date_setting}で目が合った初対面の2人を演じ、{constraint}ながら{duration}秒間相手を惹きつけて。 他はおいておこう。いつでもやめていいよ。"
     },
     {
       "id": "gen_hot_01",
@@ -147,7 +147,7 @@
         "indoor"
       ],
       "durationSec": 45,
-      "pattern": "服の裾から温かい掌を滑り込ませ、{constraint}ながら{explore_start}から{explore_end}まで{duration}秒間じっくり探索して。  ここは二人だけ。言ってくれれば止めるよ。"
+      "pattern": "服の裾から温かい掌を滑り込ませ、{constraint}ながら{explore_start}から{explore_end}まで{duration}秒間じっくり探索して。 ここは二人だけ。言ってくれれば止めるよ。"
     },
     {
       "id": "gen_explore_02",
@@ -185,7 +185,7 @@
         "indoor"
       ],
       "durationSec": 45,
-      "pattern": "{tease_tool}だけで{garment_piece}をゆっくりずらすか脱がせ、現れた{explore_end}へ{duration}秒間熱いキスを落として。  他はおいておこう。いつでもやめていいよ。"
+      "pattern": "{tease_tool}だけで{garment_piece}をゆっくりずらすか脱がせ、現れた{explore_end}へ{duration}秒間熱いキスを落として。 他はおいておこう。いつでもやめていいよ。"
     },
     {
       "id": "gen_explore_05",
@@ -198,7 +198,7 @@
         "indoor"
       ],
       "durationSec": 60,
-      "pattern": "二人とも事前に同意している場合に限り、目隠しボディ探索：{sensory_item}で{explore_start}から{explore_end}をなぞり、すぐ熱いキスで追いかけて（{duration}秒）。  ここは二人だけ。言ってくれれば止めるよ。"
+      "pattern": "二人とも事前に同意している場合に限り、目隠しボディ探索：{sensory_item}で{explore_start}から{explore_end}をなぞり、すぐ熱いキスで追いかけて（{duration}秒）。 ここは二人だけ。言ってくれれば止めるよ。"
     },
     {
       "id": "gen_explore_06",
@@ -223,7 +223,7 @@
         "indoor"
       ],
       "durationSec": 45,
-      "pattern": "鏡か間接照明の前で後ろから抱きしめ、視線を外さず{explore_start}から{explore_end}へ{duration}秒間ゆっくり愛撫して。  ここは二人だけ。言ってくれれば止めるよ。"
+      "pattern": "鏡か間接照明の前で後ろから抱きしめ、視線を外さず{explore_start}から{explore_end}へ{duration}秒間ゆっくり愛撫して。 ここは二人だけ。言ってくれれば止めるよ。"
     },
     {
       "id": "gen_explore_08",
@@ -387,7 +387,7 @@
         "physical_light"
       ],
       "durationSec": 0,
-      "pattern": "本音を逃さない：{secret_question} —— 答えた直後に{intimate_zone}で{duration}秒だけ実演プレビュー。  ここは二人だけ。言ってくれれば止めるよ。"
+      "pattern": "本音を逃さない：{secret_question} —— 答えた直後に{intimate_zone}で{duration}秒だけ実演プレビュー。 ここは二人だけ。言ってくれれば止めるよ。"
     },
     {
       "id": "gen_flirty_04",
@@ -399,7 +399,7 @@
         "indoor"
       ],
       "durationSec": 40,
-      "pattern": "{room_spot}で「{touch_contrast}」を使い、{explore_start}から{explore_end}まで{duration}秒探索。条件：{tempo_rule}。  他はおいておこう。いつでもやめていいよ。"
+      "pattern": "{room_spot}で「{touch_contrast}」を使い、{explore_start}から{explore_end}まで{duration}秒探索。条件：{tempo_rule}。 他はおいておこう。いつでもやめていいよ。"
     },
     {
       "id": "gen_flirty_05",
@@ -424,7 +424,7 @@
         "indoor"
       ],
       "durationSec": 45,
-      "pattern": "{tease_tool}だけで{garment_piece}をゆっくりずらし、露わになった{explore_end}を{duration}秒攻めて（{tempo_rule}）。  他はおいておこう。いつでもやめていいよ。"
+      "pattern": "{tease_tool}だけで{garment_piece}をゆっくりずらし、露わになった{explore_end}を{duration}秒攻めて（{tempo_rule}）。 他はおいておこう。いつでもやめていいよ。"
     },
     {
       "id": "gen_flirty_07",
@@ -437,7 +437,7 @@
         "indoor"
       ],
       "durationSec": 50,
-      "pattern": "二人とも事前に同意している場合に限り、{room_spot}で相手に目隠しをして、{sensory_item}を{intimate_zone}と{explore_end}へ{duration}秒滑らせて。  ここは二人だけ。言ってくれれば止めるよ。"
+      "pattern": "二人とも事前に同意している場合に限り、{room_spot}で相手に目隠しをして、{sensory_item}を{intimate_zone}と{explore_end}へ{duration}秒滑らせて。 ここは二人だけ。言ってくれれば止めるよ。"
     },
     {
       "id": "gen_flirty_08",
@@ -448,7 +448,7 @@
         "roleplay"
       ],
       "durationSec": 0,
-      "pattern": "秘密のシナリオ提案：{fantasy_hook} —— 最初の60秒で相手の{explore_end}をどう責めるか耳元で語って。  他はおいておこう。いつでもやめていいよ。"
+      "pattern": "秘密のシナリオ提案：{fantasy_hook} —— 最初の60秒で相手の{explore_end}をどう責めるか耳元で語って。 他はおいておこう。いつでもやめていいよ。"
     },
     {
       "id": "gen_flirty_09",
@@ -474,7 +474,7 @@
         "indoor"
       ],
       "durationSec": 50,
-      "pattern": "二人とも事前に同意している場合に限り、{room_spot}で{restraint_pose}、「{touch_contrast}」を{explore_start}と{explore_end}に{duration}秒交互に与えて。  他はおいておこう。いつでもやめていいよ。"
+      "pattern": "二人とも事前に同意している場合に限り、{room_spot}で{restraint_pose}、「{touch_contrast}」を{explore_start}と{explore_end}に{duration}秒交互に与えて。 他はおいておこう。いつでもやめていいよ。"
     },
     {
       "id": "gen_explore_10",
@@ -511,7 +511,7 @@
         "restraint_light"
       ],
       "durationSec": 0,
-      "pattern": "二人とも事前に同意している場合に限り、真夜中の限界告白：{secret_question} —— 話し終えたら{duration}秒委ね、相手のちょっとした挑戦：{playful_dare_twist}を受け入れて。  ここは二人だけ。言ってくれれば止めるよ。"
+      "pattern": "二人とも事前に同意している場合に限り、真夜中の限界告白：{secret_question} —— 話し終えたら{duration}秒委ね、相手のちょっとした挑戦：{playful_dare_twist}を受け入れて。 ここは二人だけ。言ってくれれば止めるよ。"
     },
     {
       "id": "gen_explore_13",
@@ -871,7 +871,7 @@
         ],
         "category": "DARE",
         "title": "{intimate_zone}の軌跡",
-        "pattern": "{intimate_zone}から{explore_end}へ{duration}秒間{action_bold}——条件：{tempo_rule}。  ここは二人だけ。言ってくれれば止めるよ。"
+        "pattern": "{intimate_zone}から{explore_end}へ{duration}秒間{action_bold}——条件：{tempo_rule}。 ここは二人だけ。言ってくれれば止めるよ。"
       },
       {
         "id": "ms_d4",
@@ -884,7 +884,7 @@
         ],
         "category": "DARE",
         "title": "真夜中の支配",
-        "pattern": "二人とも事前に同意している場合に限り、{restraint_pose}、相手の{intimate_zone}と{explore_end}を{duration}秒間{action_bold}。  他はおいておこう。いつでもやめていいよ。"
+        "pattern": "二人とも事前に同意している場合に限り、{restraint_pose}、相手の{intimate_zone}と{explore_end}を{duration}秒間{action_bold}。 他はおいておこう。いつでもやめていいよ。"
       },
       {
         "id": "ms_l1",
@@ -908,7 +908,7 @@
         ],
         "category": "LOCATION",
         "title": "{room_spot}の不意打ち",
-        "pattern": "{room_spot}へ引き寄せ、{intimate_zone}を{duration}秒間{action_bold}（{tempo_rule}）。  ここは二人だけ。言ってくれれば止めるよ。"
+        "pattern": "{room_spot}へ引き寄せ、{intimate_zone}を{duration}秒間{action_bold}（{tempo_rule}）。 ここは二人だけ。言ってくれれば止めるよ。"
       },
       {
         "id": "ms_l3",
@@ -920,7 +920,7 @@
         ],
         "category": "LOCATION",
         "title": "{room_spot}でゆるめる",
-        "pattern": "{room_spot}で{tease_tool}だけを使い{garment_piece}をずらし、{explore_end}へ{duration}秒キス。  他はおいておこう。いつでもやめていいよ。"
+        "pattern": "{room_spot}で{tease_tool}だけを使い{garment_piece}をずらし、{explore_end}へ{duration}秒キス。 他はおいておこう。いつでもやめていいよ。"
       },
       {
         "id": "ms_f1",
@@ -945,7 +945,7 @@
         ],
         "category": "FANTASY",
         "title": "目隠し感覚ハント",
-        "pattern": "二人とも事前に同意している場合に限り、{room_spot}で目隠しをし、{sensory_item}と熱いキスを{explore_start}〜{explore_end}に{duration}秒交互に。  ここは二人だけ。言ってくれれば止めるよ。"
+        "pattern": "二人とも事前に同意している場合に限り、{room_spot}で目隠しをし、{sensory_item}と熱いキスを{explore_start}〜{explore_end}に{duration}秒交互に。 ここは二人だけ。言ってくれれば止めるよ。"
       },
       {
         "id": "ms_f3",
@@ -958,7 +958,7 @@
         ],
         "category": "FANTASY",
         "title": "完全委ねファンタジー",
-        "pattern": "二人とも事前に同意している場合に限り、「{intimate_pose}」の体勢で{tease_tool}を使い{garment_piece}をずらし、{explore_end}を{duration}秒{action_bold}。  他はおいておこう。いつでもやめていいよ。"
+        "pattern": "二人とも事前に同意している場合に限り、「{intimate_pose}」の体勢で{tease_tool}を使い{garment_piece}をずらし、{explore_end}を{duration}秒{action_bold}。 他はおいておこう。いつでもやめていいよ。"
       }
     ],
     "bomb": [
@@ -996,7 +996,7 @@
         "tags": [
           "bite_lick"
         ],
-        "pattern": "相手の{intimate_zone}を2秒だけ{action_bold}して即パス！  ここは二人だけ。言ってくれれば止めるよ。"
+        "pattern": "相手の{intimate_zone}を2秒だけ{action_bold}して即パス！ ここは二人だけ。言ってくれれば止めるよ。"
       },
       {
         "id": "mb_5",
@@ -1005,7 +1005,7 @@
         "tags": [
           "clothing_dare"
         ],
-        "pattern": "{tease_tool}で{garment_piece}を素早く少しずらして即パス！  他はおいておこう。いつでもやめていいよ。"
+        "pattern": "{tease_tool}で{garment_piece}を素早く少しずらして即パス！ 他はおいておこう。いつでもやめていいよ。"
       },
       {
         "id": "mb_6",
@@ -1015,7 +1015,7 @@
           "restraint_light",
           "bite_lick"
         ],
-        "pattern": "二人とも事前に同意している場合に限り、相手の{explore_end}を3秒{action_bold}して爆発前にパス！  ここは二人だけ。言ってくれれば止めるよ。"
+        "pattern": "二人とも事前に同意している場合に限り、相手の{explore_end}を3秒{action_bold}して爆発前にパス！ ここは二人だけ。言ってくれれば止めるよ。"
       },
       {
         "id": "mb_v2_1",
@@ -1081,7 +1081,7 @@
         "tags": [
           "bite_lick"
         ],
-        "pattern": "震えても離さないで！{intimate_zone}を{action_bold}——先に指が離れたら負け！  他はおいておこう。いつでもやめていいよ。"
+        "pattern": "震えても離さないで！{intimate_zone}を{action_bold}——先に指が離れたら負け！ 他はおいておこう。いつでもやめていいよ。"
       },
       {
         "id": "mh_4",
@@ -1090,7 +1090,7 @@
         "tags": [
           "clothing_dare"
         ],
-        "pattern": "片手チャレンジ：そっと包みたまま{garment_piece}をずらし、{explore_end}に触れ続けて！  ここは二人だけ。言ってくれれば止めるよ。"
+        "pattern": "片手チャレンジ：そっと包みたまま{garment_piece}をずらし、{explore_end}に触れ続けて！ ここは二人だけ。言ってくれれば止めるよ。"
       },
       {
         "id": "mh_5",
@@ -1099,7 +1099,7 @@
         "tags": [
           "restraint_light"
         ],
-        "pattern": "二人とも事前に同意している場合に限り、耐久テスト：ゲージ満タンまで{intimate_zone}を「{touch_contrast}」で攻め続けて！  他はおいておこう。いつでもやめていいよ。"
+        "pattern": "二人とも事前に同意している場合に限り、耐久テスト：ゲージ満タンまで{intimate_zone}を「{touch_contrast}」で攻め続けて！ 他はおいておこう。いつでもやめていいよ。"
       },
       {
         "id": "mh_v2_1",
@@ -1155,7 +1155,7 @@
         "tags": [
           "bite_lick"
         ],
-        "pattern": "{duration}秒：{intimate_zone}と{explore_end}を{action_bold}  ここは二人だけ。言ってくれれば止めるよ。"
+        "pattern": "{duration}秒：{intimate_zone}と{explore_end}を{action_bold} ここは二人だけ。言ってくれれば止めるよ。"
       },
       {
         "id": "mj_4",
@@ -1164,7 +1164,7 @@
         "tags": [
           "clothing_dare"
         ],
-        "pattern": "{tease_tool}で{garment_piece}を外す＋{explore_end}へ{duration}秒キス  他はおいておこう。いつでもやめていいよ。"
+        "pattern": "{tease_tool}で{garment_piece}を外す＋{explore_end}へ{duration}秒キス 他はおいておこう。いつでもやめていいよ。"
       },
       {
         "id": "mj_5",
@@ -1173,7 +1173,7 @@
         "tags": [
           "restraint_light"
         ],
-        "pattern": "二人とも事前に同意している場合に限り、{restraint_pose}＋{intimate_zone}を{duration}秒{action_bold}  ここは二人だけ。言ってくれれば止めるよ。"
+        "pattern": "二人とも事前に同意している場合に限り、{restraint_pose}＋{intimate_zone}を{duration}秒{action_bold} ここは二人だけ。言ってくれれば止めるよ。"
       }
     ],
     "auction": [
@@ -1205,7 +1205,7 @@
           "bite_lick"
         ],
         "title": "{intimate_zone}の饗宴",
-        "pattern": "勝者は{duration}秒間、{intimate_zone}と{explore_end}を思う存分{action_bold}（{tempo_rule}）。  他はおいておこう。いつでもやめていいよ。"
+        "pattern": "勝者は{duration}秒間、{intimate_zone}と{explore_end}を思う存分{action_bold}（{tempo_rule}）。 他はおいておこう。いつでもやめていいよ。"
       },
       {
         "id": "ma_4",
@@ -1215,7 +1215,7 @@
           "clothing_dare"
         ],
         "title": "スローゆるめる契約",
-        "pattern": "勝者は{tease_tool}だけで{garment_piece}をずらし、{explore_end}を{duration}秒探索します。  ここは二人だけ。言ってくれれば止めるよ。"
+        "pattern": "勝者は{tease_tool}だけで{garment_piece}をずらし、{explore_end}を{duration}秒探索します。 ここは二人だけ。言ってくれれば止めるよ。"
       },
       {
         "id": "ma_5",
@@ -1258,7 +1258,7 @@
           "bite_lick",
           "indoor"
         ],
-        "pattern": "焦らず{duration}秒間、{intimate_zone}と{explore_end}を{action_bold}（{tempo_rule}）。  ここは二人だけ。言ってくれれば止めるよ。"
+        "pattern": "焦らず{duration}秒間、{intimate_zone}と{explore_end}を{action_bold}（{tempo_rule}）。 ここは二人だけ。言ってくれれば止めるよ。"
       },
       {
         "id": "md_4",
@@ -1268,7 +1268,7 @@
           "roleplay",
           "indoor"
         ],
-        "pattern": "2人で本気の深夜ロールプレイ：{fantasy_hook} —— 最後は{room_spot}でとろける。  他はおいておこう。いつでもやめていいよ。"
+        "pattern": "2人で本気の深夜ロールプレイ：{fantasy_hook} —— 最後は{room_spot}でとろける。 他はおいておこう。いつでもやめていいよ。"
       },
       {
         "id": "md_5",
@@ -1279,7 +1279,7 @@
           "physical_light",
           "indoor"
         ],
-        "pattern": "二人とも事前に同意している場合に限り、目隠し感覚ナイト（{duration}秒）：{sensory_item}と熱いキスで{explore_start}〜{explore_end}を探索。  ここは二人だけ。言ってくれれば止めるよ。"
+        "pattern": "二人とも事前に同意している場合に限り、目隠し感覚ナイト（{duration}秒）：{sensory_item}と熱いキスで{explore_start}〜{explore_end}を探索。 ここは二人だけ。言ってくれれば止めるよ。"
       },
       {
         "id": "md_6",
@@ -1290,7 +1290,7 @@
           "clothing_dare",
           "indoor"
         ],
-        "pattern": "二人とも事前に同意している場合に限り、「{intimate_pose}」を試す：{tease_tool}で{garment_piece}をずらし、{explore_end}を{duration}秒探索。  他はおいておこう。いつでもやめていいよ。"
+        "pattern": "二人とも事前に同意している場合に限り、「{intimate_pose}」を試す：{tease_tool}で{garment_piece}をずらし、{explore_end}を{duration}秒探索。 他はおいておこう。いつでもやめていいよ。"
       }
     ],
     "props": [
@@ -1303,7 +1303,7 @@
           "indoor"
         ],
         "category": "ice",
-        "pattern": "溶けかけの氷を{explore_start}から{explore_end}へ滑らせ、直後に{action_bold}で温めて（{duration}秒）。  ここは二人だけ。言ってくれれば止めるよ。"
+        "pattern": "溶けかけの氷を{explore_start}から{explore_end}へ滑らせ、直後に{action_bold}で温めて（{duration}秒）。 ここは二人だけ。言ってくれれば止めるよ。"
       },
       {
         "id": "mp_blind",
@@ -1315,7 +1315,7 @@
           "indoor"
         ],
         "category": "blindfold",
-        "pattern": "二人とも事前に同意している場合に限り、{room_spot}で目隠しをして、{intimate_zone}と{explore_end}へ「{touch_contrast}」（{duration}秒・{tempo_rule}）。  他はおいておこう。いつでもやめていいよ。"
+        "pattern": "二人とも事前に同意している場合に限り、{room_spot}で目隠しをして、{intimate_zone}と{explore_end}へ「{touch_contrast}」（{duration}秒・{tempo_rule}）。 他はおいておこう。いつでもやめていいよ。"
       },
       {
         "id": "mp_oil",
@@ -1337,7 +1337,7 @@
           "indoor"
         ],
         "category": "tie",
-        "pattern": "二人とも事前に同意している場合に限り、シルクのネクタイやスカーフで{restraint_pose}、{intimate_zone}と{explore_end}を{duration}秒{action_bold}。  ここは二人だけ。言ってくれれば止めるよ。"
+        "pattern": "二人とも事前に同意している場合に限り、シルクのネクタイやスカーフで{restraint_pose}、{intimate_zone}と{explore_end}を{duration}秒{action_bold}。 ここは二人だけ。言ってくれれば止めるよ。"
       },
       {
         "id": "mp_honey",
@@ -1348,7 +1348,7 @@
           "indoor"
         ],
         "category": "honey",
-        "pattern": "{intimate_zone}と{explore_end}にはちみつやお酒を一滴垂らし、息で丁寧に息をそっと寄せて取って（{duration}秒）。  他はおいておこう。いつでもやめていいよ。"
+        "pattern": "{intimate_zone}と{explore_end}にはちみつやお酒を一滴垂らし、息で丁寧に拭い取って（{duration}秒）。 他はおいておこう。いつでもやめていいよ。"
       },
       {
         "id": "mp_mirror",
@@ -1480,7 +1480,7 @@
           "bite_lick"
         ],
         "title": "{intimate_zone}",
-        "pattern": "{intimate_zone}を{duration}秒{action_bold}（{tempo_rule}）。  ここは二人だけ。言ってくれれば止めるよ。"
+        "pattern": "{intimate_zone}を{duration}秒{action_bold}（{tempo_rule}）。 ここは二人だけ。言ってくれれば止めるよ。"
       },
       {
         "id": "mc_4",
@@ -1490,7 +1490,7 @@
           "clothing_dare"
         ],
         "title": "{explore_end}",
-        "pattern": "{tease_tool}で{garment_piece}をずらし{explore_end}へキス（{duration}秒）。  他はおいておこう。いつでもやめていいよ。"
+        "pattern": "{tease_tool}で{garment_piece}をずらし{explore_end}へキス（{duration}秒）。 他はおいておこう。いつでもやめていいよ。"
       },
       {
         "id": "mc_5",
@@ -1500,7 +1500,7 @@
           "restraint_light"
         ],
         "title": "{room_spot}",
-        "pattern": "二人とも事前に同意している場合に限り、{room_spot}で{restraint_pose}、{intimate_zone}を焦らす（{duration}秒）。  ここは二人だけ。言ってくれれば止めるよ。"
+        "pattern": "二人とも事前に同意している場合に限り、{room_spot}で{restraint_pose}、{intimate_zone}を焦らす（{duration}秒）。 ここは二人だけ。言ってくれれば止めるよ。"
       },
       {
         "id": "mc_6",
@@ -1511,7 +1511,7 @@
           "restraint_light"
         ],
         "title": "⚡{explore_end}",
-        "pattern": "二人とも事前に同意している場合に限り、「{intimate_pose}」で{explore_end}を{duration}秒{action_bold}。  他はおいておこう。いつでもやめていいよ。"
+        "pattern": "二人とも事前に同意している場合に限り、「{intimate_pose}」で{explore_end}を{duration}秒{action_bold}。 他はおいておこう。いつでもやめていいよ。"
       }
     ],
     "ladder": [
@@ -1545,7 +1545,7 @@
           "bite_lick",
           "deep_talk"
         ],
-        "pattern": "{duration}秒間ノンストップで{intimate_zone}と{explore_end}を{action_bold}！  ここは二人だけ。言ってくれれば止めるよ。",
+        "pattern": "{duration}秒間ノンストップで{intimate_zone}と{explore_end}を{action_bold}！ ここは二人だけ。言ってくれれば止めるよ。",
         "secondaryPattern": "{secret_question}"
       },
       {
@@ -1557,7 +1557,7 @@
           "bite_lick",
           "deep_talk"
         ],
-        "pattern": "二人とも事前に同意している場合に限り、{restraint_pose}、{intimate_zone}と{explore_end}を{duration}秒ずっと{action_bold}！  他はおいておこう。いつでもやめていいよ。",
+        "pattern": "二人とも事前に同意している場合に限り、{restraint_pose}、{intimate_zone}と{explore_end}を{duration}秒ずっと{action_bold}！ 他はおいておこう。いつでもやめていいよ。",
         "secondaryPattern": "{secret_question}"
       }
     ],
@@ -1587,7 +1587,7 @@
         "tags": [
           "bite_lick"
         ],
-        "pattern": "「{whisper_topic}」を囁きながら相手の「{zone}」を{duration}秒{action_bold}。  ここは二人だけ。言ってくれれば止めるよ。"
+        "pattern": "「{whisper_topic}」を囁きながら相手の「{zone}」を{duration}秒{action_bold}。 ここは二人だけ。言ってくれれば止めるよ。"
       },
       {
         "id": "mbn_v2_1",
@@ -1626,7 +1626,7 @@
           "bite_lick",
           "physical_light"
         ],
-        "pattern": "🔥 大当たりゾーン！「{touch_contrast}」と熱い吐息で「{zone}」を{duration}秒責め尽くして！  他はおいておこう。いつでもやめていいよ。"
+        "pattern": "🔥 大当たりゾーン！「{touch_contrast}」と熱い吐息で「{zone}」を{duration}秒責め尽くして！ 他はおいておこう。いつでもやめていいよ。"
       },
       {
         "id": "mbh_3",
@@ -1636,7 +1636,7 @@
           "restraint_light",
           "bite_lick"
         ],
-        "pattern": "二人とも事前に同意している場合に限り、🔥 真夜中ヒット！{restraint_pose}、相手の「{zone}」を{duration}秒無理のないペースで{action_bold}！  ここは二人だけ。言ってくれれば止めるよ。"
+        "pattern": "二人とも事前に同意している場合に限り、🔥 真夜中ヒット！{restraint_pose}、相手の「{zone}」を{duration}秒無理のないペースで{action_bold}！ ここは二人だけ。言ってくれれば止めるよ。"
       },
       {
         "id": "mbh_v2_1",
@@ -1701,7 +1701,7 @@
           "bite_lick"
         ],
         "durationSec": 0,
-        "pattern": "私の{safe_zone}をゆっくり{action_gentle}してほしいと密かに思ったことがある。  他はおいておこう。いつでもやめていいよ。"
+        "pattern": "私の{safe_zone}をゆっくり{action_gentle}してほしいと密かに思ったことがある。 他はおいておこう。いつでもやめていいよ。"
       },
       {
         "id": "nh_t3_2",
@@ -1710,7 +1710,7 @@
           "roleplay"
         ],
         "durationSec": 0,
-        "pattern": "{date_setting}で{fantasy_hook}を試してみたいと頭の中で描いたことがある。  ここは二人だけ。言ってくれれば止めるよ。"
+        "pattern": "{date_setting}で{fantasy_hook}を試してみたいと頭の中で描いたことがある。 ここは二人だけ。言ってくれれば止めるよ。"
       },
       {
         "id": "nh_t4_1",
@@ -1719,7 +1719,7 @@
           "clothing_dare"
         ],
         "durationSec": 0,
-        "pattern": "{garment_piece}姿の相手に見惚れて、思わず言葉を失ったことがある。  他はおいておこう。いつでもやめていいよ。"
+        "pattern": "{garment_piece}姿の相手に見惚れて、思わず言葉を失ったことがある。 他はおいておこう。いつでもやめていいよ。"
       },
       {
         "id": "nh_t4_2",
@@ -1728,7 +1728,7 @@
           "restraint_light"
         ],
         "durationSec": 0,
-        "pattern": "二人とも事前に同意している場合に限り、{room_spot}で{touch_contrast}を試したらどんな顔をするか想像したことがある。  ここは二人だけ。言ってくれれば止めるよ。"
+        "pattern": "二人とも事前に同意している場合に限り、{room_spot}で{touch_contrast}を試したらどんな顔をするか想像したことがある。 ここは二人だけ。言ってくれれば止めるよ。"
       },
       {
         "id": "nh_v2_1",
@@ -1790,7 +1790,7 @@
           "indoor"
         ],
         "title": "唇の軌跡 · {intimate_zone}",
-        "pattern": "{intimate_zone}から{explore_end}へ{action_bold}（{tempo_rule}・{duration}秒）。  他はおいておこう。いつでもやめていいよ。"
+        "pattern": "{intimate_zone}から{explore_end}へ{action_bold}（{tempo_rule}・{duration}秒）。 他はおいておこう。いつでもやめていいよ。"
       },
       {
         "id": "mfp_4",
@@ -1802,7 +1802,7 @@
           "indoor"
         ],
         "title": "真夜中の解放 · {explore_end}",
-        "pattern": "二人とも事前に同意している場合に限り、{restraint_pose}、{tease_tool}で{garment_piece}をずらし{explore_end}を{action_bold}（{duration}秒）。  ここは二人だけ。言ってくれれば止めるよ。"
+        "pattern": "二人とも事前に同意している場合に限り、{restraint_pose}、{tease_tool}で{garment_piece}をずらし{explore_end}を{action_bold}（{duration}秒）。 ここは二人だけ。言ってくれれば止めるよ。"
       }
     ],
     "roleplay": [
@@ -1837,7 +1837,7 @@
           "bite_lick"
         ],
         "title": "境界を越える夜 · {date_setting}",
-        "pattern": "深夜ドラマ：{fantasy_hook}。{room_spot}で「{whisper_topic}」を囁き{intimate_zone}を{action_bold}。  他はおいておこう。いつでもやめていいよ。"
+        "pattern": "深夜ドラマ：{fantasy_hook}。{room_spot}で「{whisper_topic}」を囁き{intimate_zone}を{action_bold}。 他はおいておこう。いつでもやめていいよ。"
       },
       {
         "id": "mrp_4",
@@ -1849,7 +1849,7 @@
           "clothing_dare"
         ],
         "title": "真夜中の支配 · {room_spot}",
-        "pattern": "二人とも事前に同意している場合に限り、濃厚劇：{fantasy_hook}。{room_spot}で{restraint_pose}、{garment_piece}を{tease_tool}でずらし{explore_end}を{action_bold}。  ここは二人だけ。言ってくれれば止めるよ。"
+        "pattern": "二人とも事前に同意している場合に限り、濃厚劇：{fantasy_hook}。{room_spot}で{restraint_pose}、{garment_piece}を{tease_tool}でずらし{explore_end}を{action_bold}。 ここは二人だけ。言ってくれれば止めるよ。"
       }
     ],
     "positions": [
@@ -1889,7 +1889,7 @@
         ],
         "category": "3",
         "title": "真夜中の深擁 · {room_spot}",
-        "pattern": "{room_spot}で「{intimate_pose}」へ導き、{intimate_zone}と{explore_end}をじっくり{action_bold}。  他はおいておこう。いつでもやめていいよ。",
+        "pattern": "{room_spot}で「{intimate_pose}」へ導き、{intimate_zone}と{explore_end}をじっくり{action_bold}。 他はおいておこう。いつでもやめていいよ。",
         "secondaryPattern": "「{touch_contrast}」を交えて息が止まるたび3秒焦らして。"
       }
     ]

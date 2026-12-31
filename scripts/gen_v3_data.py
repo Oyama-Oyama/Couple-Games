@@ -1,9 +1,17 @@
 # -*- coding: utf-8 -*-
-"""Named slot"Diga em voz alta: o que você quer é {X}.",,
-         "Diga com clareza: {X} é o que você mais quer.",,
-         "Convença-me de que você merece {X} hoje à noite.", soir.",s, so one idea is
-expressed in more than one sentence shape. All copy is written in the target
-language; no machine translation is performed at build time.
+"""Named-slot generator for the v3 deck family.
+
+Structure
+---------
+``BANKS[lang][bankName]`` holds the slot values. ``ROTATION[lang]`` is a list
+of families shaped as::
+
+    [type, tier, tags, durationSec, bankName, [template, template, template]]
+
+Every template carries exactly one ``{X}`` placeholder that is filled from the
+family's bank. The same idea is expressed in more than one sentence shape so a
+concept never repeats as a single fixed phrasing. All copy is written in the
+target language; no machine translation is performed at build time.
 """
 
 BANKS = {}
@@ -28,9 +36,9 @@ BANKS["en"] = {
                "melt", "reach for me", "go still", "say my name"],
     "word": ["secret", "wish", "confession", "fantasy", "promise", "fear", "desire", "memory", "truth"],
     "pace": ["slowly", "without a word", "in the dark", "with your eyes closed", "bit by bit",
-             "until you say stop", "while you watch", "like you mean it", "without hurry"],
+             "until you say stop", "while I watch", "like you mean it", "without hurry"],
     "crave": ["your hands", "your mouth", "your low voice", "your eyes", "your warm skin",
-              "your breath", "your touch", "your closeness", "your lips"],
+              "your breath", "your touch", "your steady gaze", "your lips"],
     "clothing": ["button", "collar", "zipper", "belt", "cuff", "ribbon", "lace", "strap", "tie"],
     "promise": ["tonight", "tomorrow", "always", "our next kiss", "this moment",
                 "every time", "when we're alone", "from now on", "just for you"],
@@ -108,8 +116,8 @@ ROTATION["en"] = [
         "Take your time with the {X}. I'll wait."]],
     ["DARE", 3, ["physical_light", "timed"], 20, "pace", [
         "Do it {X}. I want to see the difference.",
-        "This time, {X} — and tell me how it feels.",
-        "{X}, even though you want to rush."]],
+        "This time, do it {X} — and tell me how it feels.",
+        "Even though you want to rush, do it {X}."]],
     ["DARE", 2, ["physical_light"], 0, "body_me", [
         "Put your hand on my {X} and keep it there.",
         "Kiss my {X}, then look up at me.",
@@ -121,7 +129,7 @@ ROTATION["en"] = [
     ["DARE", 3, ["physical_light"], 0, "touch", [
         "Choose {X} and give it to me now.",
         "I'll give you {X} — you tell me when.",
-        "Show me what {X} looks like on you."]],
+        "Show me how {X} feels when it comes from you."]],
     ["DARE", 3, ["deep_talk"], 0, "crave", [
         "Tell me out loud: what you want is {X}.",
         "Say it: what you want most is {X}.",
@@ -154,7 +162,7 @@ ROTATION["en"] = [
     ["CONNECTION", 2, ["deep_talk", "physical_light"], 0, "touch", [
         "Which of these do you want us to share: {X}?",
         "Tell me which of these feels most like us: {X}.",
-        "If we could keep {X} for ourselves, which would it be?"]],
+        "If we could keep just one thing for ourselves, would it be {X}?"]],
     ["CONNECTION", 2, ["deep_talk", "eye_contact"], 0, "signal", [
         "When you {X}, what do you want me to know?",
         "Do {X} again, and tell me what it means.",
@@ -184,9 +192,9 @@ BANKS["zh"] = {
                "整个人软下来", "伸手够我", "忽然僵住", "念我的名字"],
     "word": ["秘密", "心愿", "坦白", "幻想", "承诺", "顾虑", "欲望", "回忆", "真心话"],
     "pace": ["慢慢地", "一句话也不说", "在黑暗中", "闭着眼睛", "一点一点地",
-             "直到你说停", "在你注视下", "认真地", "不慌不忙地"],
+             "直到你说停", "在我注视下", "认真地", "不慌不忙地"],
     "crave": ["你的手掌", "你的嘴唇", "你低哑的嗓音", "你望着我的眼神", "你温热的皮肤",
-              "你的呼吸", "你的触碰", "你的靠近", "你的唇"],
+              "你的呼吸", "你的触碰", "你的体温", "你的唇"],
     "clothing": ["扣子", "衣领", "拉链", "腰带", "袖口", "系带", "蕾丝", "肩带", "领结"],
     "promise": ["今晚", "明天", "每时每刻", "下一次接吻", "此刻",
                 "每一次", "只有我们时", "从今以后", "只为你"],
@@ -263,9 +271,9 @@ ROTATION["zh"] = [
         "碰一下{X}，告诉我你在想什么。",
         "慢慢来弄{X}。我等着。"]],
     ["DARE", 3, ["physical_light", "timed"], 20, "pace", [
-        "{X}地做，我想看到区别。",
-        "这一次，{X}——然后告诉我感觉。",
-        "{X}，即使你想快点。"]],
+        "{X}，别急着加快，我想看看差别。",
+        "这一次{X}，然后告诉我感觉怎么变。",
+        "{X}，就算你想快点，也别抢拍。"]],
     ["DARE", 2, ["physical_light"], 0, "body_me", [
         "把手放在我的{X}上，别移开。",
         "吻我的{X}，然后抬头看我。",
@@ -275,7 +283,7 @@ ROTATION["zh"] = [
         "把刚才那阵{X}表现出来。",
         "给我一个{X}，同时念我的名字。"]],
     ["DARE", 3, ["physical_light"], 0, "touch", [
-        "选一个{X}，现在就给我。",
+        "选{X}，现在就给我。",
         "我给你{X}——什么时候，由你说。",
         "让我看看{X}落在你身上是什么样。"]],
     ["DARE", 3, ["deep_talk"], 0, "crave", [
@@ -309,8 +317,8 @@ ROTATION["zh"] = [
         "如果我们永远{X}，会有什么改变？"]],
     ["CONNECTION", 2, ["deep_talk", "physical_light"], 0, "touch", [
         "这些里你想让我们共享哪个：{X}？",
-        "告诉我哪种{X}才像我们。",
-        "如果只能留住一种{X}，你会选哪个？"]],
+        "告诉我，{X}是不是最像我们。",
+        "如果只能留住一种，会是{X}吗？"]],
     ["CONNECTION", 2, ["deep_talk", "eye_contact"], 0, "signal", [
         "当你{X}时，你想让我知道什么？",
         "再做一次{X}，然后告诉我它的意思。",
@@ -340,9 +348,9 @@ BANKS["zh_tw"] = {
                "整個人軟下來", "伸手夠我", "忽然僵住", "念我的名字"],
     "word": ["秘密", "心願", "坦白", "幻想", "承諾", "顧慮", "欲望", "回憶", "真心話"],
     "pace": ["慢慢地", "一句話也不說", "在黑暗中", "閉著眼睛", "一點一點地",
-             "直到你說停", "在你注視下", "認真地", "不慌不忙地"],
+             "直到你說停", "在我注視下", "認真地", "不慌不忙地"],
     "crave": ["你的手掌", "你的嘴唇", "你低啞的嗓音", "你望著我的眼神", "你溫熱的皮膚",
-              "你的呼吸", "你的觸碰", "你的靠近", "你的唇"],
+              "你的呼吸", "你的觸碰", "你的體溫", "你的唇"],
     "clothing": ["扣子", "衣領", "拉鍊", "腰帶", "袖口", "繫帶", "蕾絲", "肩帶", "領結"],
     "promise": ["今晚", "明天", "每時每刻", "下一次接吻", "此刻",
                 "每一次", "只有我們時", "從今以後", "只為你"],
@@ -419,9 +427,9 @@ ROTATION["zh_tw"] = [
         "碰一下{X}，告訴你在想什麼。",
         "慢慢來弄{X}。我等著。"]],
     ["DARE", 3, ["physical_light", "timed"], 20, "pace", [
-        "{X}地做，我想看到區別。",
-        "這一次，{X}——然後告訴我感覺。",
-        "{X}，即使你想快點。"]],
+        "{X}，別急著加快，我想看看差別。",
+        "這一次{X}，然後告訴我感覺怎麼變。",
+        "{X}，就算你想快點，也別搶拍。"]],
     ["DARE", 2, ["physical_light"], 0, "body_me", [
         "把手放在我的{X}上，別移開。",
         "吻我的{X}，然後抬頭看我。",
@@ -431,7 +439,7 @@ ROTATION["zh_tw"] = [
         "把剛才那陣{X}表現出來。",
         "給我一個{X}，同時念我的名字。"]],
     ["DARE", 3, ["physical_light"], 0, "touch", [
-        "選一個{X}，現在就給我。",
+        "選{X}，現在就給我。",
         "我給你{X}——什麼時候，由你說。",
         "讓我看看{X}落在你身上是什麼樣。"]],
     ["DARE", 3, ["deep_talk"], 0, "crave", [
@@ -465,8 +473,8 @@ ROTATION["zh_tw"] = [
         "如果我們永遠{X}，會有什麼改變？"]],
     ["CONNECTION", 2, ["deep_talk", "physical_light"], 0, "touch", [
         "這些裡你想讓我們共享哪個：{X}？",
-        "告訴我哪種{X}才像我們。",
-        "如果只能留住一種{X}，你會選哪個？"]],
+        "告訴我，{X}是不是最像我們。",
+        "如果只能留住一種，會是{X}嗎？"]],
     ["CONNECTION", 2, ["deep_talk", "eye_contact"], 0, "signal", [
         "當你{X}時，你想讓我知道什麼？",
         "再做一次{X}，然後告訴我它的意思。",
@@ -497,9 +505,9 @@ BANKS["ja"] = {
                "体をゆるめる", "手を伸ばす", "突然固まる", "名前を呼ぶ"],
     "word": ["秘密", "願い", "告白", "空想", "約束", "迷い", "欲望", "思い出", "本音"],
     "pace": ["ゆっくりと", "一言も言わずに", "暗闇の中", "目を閉じて", "少しずつ",
-             "君が止まるまで", "君が見ている中", "熱心に", "急がずに"],
+             "君が止まるまで", "僕が見ている前で", "熱心に", "急がずに"],
     "crave": ["君の手", "君の唇", "君の低い声", "君に見つめられること", "君の温かい肌",
-              "君の息", "君の触れ方", "君の近さ", "君の唇先"],
+              "君の息", "君の触れ方", "君の指先", "君の唇先"],
     "clothing": ["ボタン", "襟", "ファスナー", "ベルト", "カフス", "リボン", "レース", "ストラップ", "ネクタイ"],
     "promise": ["今夜", "明日", "いつも", "次のキス", "この瞬間",
                 "毎回", "二人だけのとき", "これから", "君だけに"],
@@ -527,9 +535,9 @@ ROTATION["ja"] = [
         "今、小さな声で言うなら、どんな{X}？",
         "誰にも言ったことのない{X}は？"]],
     ["TRUTH", 2, ["deep_talk", "physical_light"], 0, "whisper", [
-        "僕が{X}したら、次に何をしてほしい？",
+        "僕が{X}あと、次に何をしてほしい？",
         "僕が{X}するとき、どんな気持ち？",
-        "僕が{X}すると、気持ちは変わる？"]],
+        "僕が{X}瞬間、気持ちは変わる？"]],
     ["TRUTH", 3, ["deep_talk", "physical_light"], 0, "signal", [
         "君が{X}とき、僕に何を期待してる？",
         "無意識に{X}こと、ある？",
@@ -566,7 +574,7 @@ ROTATION["ja"] = [
     ["DARE", 2, ["physical_light", "timed"], 30, "whisper", [
         "{X}ときのことを、僕に感じられるほど近くで。",
         "今、{X}。目を逸らさないで。",
-        "{X}して、それから感じたことを話して。"]],
+        "{X}、それから感じたことを話して。"]],
     ["DARE", 3, ["physical_light", "eye_contact"], 0, "signal", [
         "僕が欲しいって見せて：{X}、ゆっくり。",
         "言葉なしで、{X}——そのまま保って。",
@@ -576,9 +584,9 @@ ROTATION["ja"] = [
         "{X}に触れて、何を思ってるか話して。",
         "時間をかけて{X}を。僕は待ってる。"]],
     ["DARE", 3, ["physical_light", "timed"], 20, "pace", [
-        "{X}やって。違いを見せて。",
-        "今度は{X}——そして感じたことを話して。",
-        "急ぎたくても、{X}やって。"]],
+        "{X}、そのまま続けて。違いを見せて。",
+        "今度は{X}、そのままやって——感じたことを話して。",
+        "急ぎたくても、{X}、そのペースを保って。"]],
     ["DARE", 2, ["physical_light"], 0, "body_me", [
         "僕の{X}に手を置いて、離さないで。",
         "僕の{X}にキスして、それから顔を見上げて。",
@@ -654,9 +662,9 @@ BANKS["ko"] = {
                "몸이 풀리는", "손을 뻗는", "갑자기 굳어버리는", "내 이름을 부르는"],
     "word": ["비밀", "소원", "고백", "환상", "약속", "망설임", "갈망", "기억", "진심"],
     "pace": ["천천히", "말 없이", "어둠 속에서", "눈을 감고", "조금씩",
-             "네가 멈추라고 할 때까지", "네가 보는 앞에서", "진심으로", "서두르지 않고"],
+             "네가 멈추라고 할 때까지", "내가 보는 앞에서", "진심으로", "서두르지 않고"],
     "crave": ["네 손", "네 입술이", "네 낮은 목소리가", "네가 쳐다보는 게", "네 따뜻한 피부가",
-              "네 숨결이", "네 손길이", "네 가까움이", "네 입술 끝이"],
+              "네 숨결이", "네 손길이", "네 손끝이", "네 입술 끝이"],
     "clothing": ["단추를", "칼라를", "지퍼를", "벨트를", "소매를", "리본을", "레이스를", "끈을", "넥타이를"],
     "promise": ["오늘 밤", "내일", "언제나", "다음 키스", "이 순간",
                 "매번", "둘만 있을 때", "이제부터", "너만을 위해"],
@@ -664,9 +672,9 @@ BANKS["ko"] = {
 
 ROTATION["ko"] = [
     ["TRUTH", 3, ["deep_talk", "physical_light"], 0, "body_you", [
-        "내가 네 {X} 먼저 키스해 줄까?",
-        "진짜 {X} 원해?",
-        "{X} 어떻게 만지면 좋을 것 같아?"]],
+        "내가 네 {X}부터 키스해 줄까?",
+        "진짜 네 {X}이 보고 싶어?",
+        "네 {X}는 어떻게 만져주면 좋을 것 같아?"]],
     ["TRUTH", 3, ["deep_talk"], 0, "crave", [
         "{X} 어떤 점이 날 더 가까이 오고 싶게 만들어?",
         "솔직히——떨어져 있을 때 {X} 생각나?",
@@ -684,21 +692,21 @@ ROTATION["ko"] = [
         "지금 낮은 소리로 말한다면, 어떤 {X}?",
         "누구에게도 말한 적 없는 {X} 있어?"]],
     ["TRUTH", 2, ["deep_talk", "physical_light"], 0, "whisper", [
-        "내가 {X} 하면, 그다음 뭐 원해?",
-        "내가 {X} 할 때 기분 어때?",
-        "내가 {X} 하면 마음이 달라져?"]],
+        "내가 {X} 순간, 그다음 뭐가 좋아?",
+        "내가 {X} 순간 기분이 어때?",
+        "내가 {X} 순간 마음이 달라져?"]],
     ["TRUTH", 3, ["deep_talk", "physical_light"], 0, "signal", [
-        "네가 {X} 때, 내가 뭐 하길 바래?",
-        "무의식적으로 {X} 하지?",
-        "날 원할 때 넌 {X}게 돼, 알아?"]],
+        "네가 {X} 동안, 내가 뭐 해주길 바래?",
+        "무의식적으로 {X} 거 있어?",
+        "날 원할 때 넌 {X} 거야, 알아?"]],
     ["TRUTH", 3, ["deep_talk", "physical_light"], 0, "body_me", [
-        "{X} 계속 쳐다보는 거야?",
-        "한 곳만 만진다면 {X}일까?",
-        "내 {X}로 뭐 하고 싶어?"]],
+        "내 {X}을 계속 쳐다보는 거야?",
+        "한 곳만 만진다면 내 {X}일까?",
+        "내 {X}으로 뭐 하고 싶어?"]],
     ["TRUTH", 3, ["deep_talk", "physical_light"], 0, "touch", [
-        "{X} 줄 거면 뭐가 먼저야?",
-        "뭐가 필요해? {X}.",
-        "{X} 주면 그게 무슨 뜻이 돼?"]],
+        "{X}으로 시작한다면 뭐가 먼저야?",
+        "뭐가 필요해? {X} 같은 거.",
+        "{X} 해 준 뒤에는 무슨 느낌이 들지?"]],
     ["TRUTH", 3, ["physical_light"], 0, "pace", [
         "{X} 데려가길 원해?",
         "내가 {X} 하면 멈추라고 할래?",
@@ -717,44 +725,44 @@ ROTATION["ko"] = [
         "{X}일 때 손이 어디로 가고 싶어?"]],
 
     ["DARE", 3, ["physical_light", "bite_lick"], 0, "body_you", [
-        "네 {X} 키스하고 내가 멈추라고 할 때까지 안 떼.",
-        "손끝으로 내 {X} 그리며 느낌을 말해줘.",
+        "네 {X}에 입술을 대고, 내가 멈추라고 할 때까지 안 떼.",
+        "손끝으로 내 {X}을 천천히 그으며 느낌을 말해줘.",
         "소리 없이 내 {X}에 입술을 대줘."]],
     ["DARE", 2, ["physical_light", "timed"], 30, "whisper", [
         "{X} — 내가 느낄 만큼 가까이서.",
         "지금 {X}. 눈 돌리지 마.",
         "{X} 하고 나서 느낀 걸 말해줘."]],
     ["DARE", 3, ["physical_light", "eye_contact"], 0, "signal", [
-        "내가 필요해 보이게 해줘: 네가 {X} 때, 천천히.",
-        "말 없이 {X} 한 다음 그대로 있어.",
-        "{X} 한 뒤 내 반응을 기다려."]],
+        "내가 필요해 보이게 해줘: 네가 {X} 천천히.",
+        "말 없이 {X} 그대로 있어.",
+        "{X} 내 반응을 기다려."]],
     ["DARE", 3, ["clothing_dare", "physical_light"], 0, "clothing", [
         "{X} 풀어줘 — 천천히, 날 보면서.",
         "{X} 만지면서 무슨 생각 하는지 말해줘.",
         "시간 들여 {X} 풀어줘. 난 기다릴게."]],
     ["DARE", 3, ["physical_light", "timed"], 20, "pace", [
         "{X} 해줘. 그 차이를 보여줘.",
-        "이번엔 {X} — 그리고 느낌을 말해줘.",
+        "이번엔 {X} 해보고 느낌을 말해줘.",
         "서두르고 싶어도 {X} 해줘."]],
     ["DARE", 2, ["physical_light"], 0, "body_me", [
-        "{X} 잡고 안 떼.",
-        "{X}에 키스한 다음 올려다봐.",
-        "{X} 잡고 움직이지 말라고 해."]],
+        "내 {X}을 잡고 안 떼.",
+        "내 {X}에 키스한 다음 올려다봐.",
+        "내 {X}을 잡고 움직이지 말라고 해."]],
     ["DARE", 3, ["physical_light"], 0, "feeling", [
         "{X} 보여줘. 숨기지 마.",
         "방금 그 {X} 다시 한 번 보여줘.",
         "{X} 주면서 내 이름 불러줘."]],
     ["DARE", 3, ["physical_light"], 0, "touch", [
         "{X} 골라서 지금 줘.",
-        "내가 {X} 줄게 — 언제할지는 네가 정해.",
-        "{X}가 네게 어떻게 보이는지 보여줘."]],
+        "내가 {X} 해 줄게 — 언제할지는 네가 정해.",
+        "{X} 네게 어떻게 보이는지 보여줘."]],
     ["DARE", 3, ["deep_talk"], 0, "crave", [
         "소리 내어 말해: {X}가 네 소원이라고.",
         "또렷하게 말해: 제일 원하는 건 {X}이야.",
         "오늘 밤 {X} 받을 자격 있다고 날 설득해."]],
     ["DARE", 3, ["physical_light", "restraint_light"], 0, "body_you", [
         "내 입술이 네 {X} 찾게 해줘. 유도하지 마.",
-        "네 {X} 내보이고 꼼짝 마.",
+        "네 {X} 드러내고 꼼짝 마.",
         "네 {X} 내게 맡겨 — 속도는 우리 함께 정해."]],
     ["DARE", 3, ["physical_light"], 0, "whisper", [
         "{X} — 한 마디 한 마디 진심으로.",
@@ -782,9 +790,9 @@ ROTATION["ko"] = [
         "어떤 {X}이 우리답게 느껴져?",
         "{X} 하나만 남긴다면 뭐야?"]],
     ["CONNECTION", 2, ["deep_talk", "eye_contact"], 0, "signal", [
-        "네가 {X} 때 뭐를 알아줬으면 해?",
-        "{X} 다시 해주고 그 뜻을 말해줘.",
-        "어떤 {X}이 날 원한다고 말해주는 거야?"]],
+        "네가 {X} 동안, 뭐를 알아줬으면 해?",
+        "{X} 다시 해 주고 그 뜻을 말해줘.",
+        "{X} 순간이 나를 원한다는 걸 말해주는 거야?"]],
     ["CONNECTION", 3, ["deep_talk"], 0, "pace", [
         "오늘 밤 {X}로 하자?",
         "어느 쪽이 우리다워? {X}.",
@@ -814,9 +822,9 @@ BANKS["es"] = {
     "word": ["secreto", "deseo", "confesión", "fantasía", "promesa",
              "duda", "anhelo", "recuerdo", "verdad"],
     "pace": ["despacio", "sin decir palabra", "en la oscuridad", "con los ojos cerrados", "poco a poco",
-             "hasta que digas basta", "mientras me miras", "como si fuera en serio", "sin prisa"],
+             "hasta que digas basta", "mientras te miro", "como si fuera en serio", "sin prisa"],
     "crave": ["tus manos", "tu boca", "tu voz ronca", "tu mirada en mí", "tu piel cálida",
-              "tu aliento", "tu forma de tocarme", "tu cercanía", "tus labios"],
+              "tu aliento", "tu forma de tocarme", "tu abrazo", "tus labios"],
     "clothing": ["el botón", "el cuello", "la cremallera", "el cinturón", "el puño",
                  "el lazo", "el encaje", "la tira", "la corbata"],
     "promise": ["esta noche", "mañana", "siempre", "nuestro próximo beso", "este momento",
@@ -831,7 +839,7 @@ ROTATION["es"] = [
     ["TRUTH", 3, ["deep_talk"], 0, "crave", [
         "¿Qué tiene {X} que te hace quererme más cerca?",
         "Sé honesta: ¿piensas en {X} cuando estamos lejos?",
-        "Lo que más quieres esta noche es {X}?"]],
+        "¿Qué quieres más esta noche: {X}?"]],
     ["TRUTH", 2, ["deep_talk", "physical_light"], 0, "feeling", [
         "Cuando me acerco, ¿cuál sientes primero: {X}?",
         "¿Sientes {X} y nunca me lo dices?",
@@ -895,8 +903,8 @@ ROTATION["es"] = [
         "Tómate tu tiempo con {X}. Yo espero."]],
     ["DARE", 3, ["physical_light", "timed"], 20, "pace", [
         "Hazlo {X}. Quiero ver la diferencia.",
-        "Esta vez, {X} — y dime cómo se siente.",
-        "{X}, aunque quieras apresurarte."]],
+        "Esta vez, hazlo {X} — y dime cómo se siente.",
+        "Aunque quieras apresurarte, hazlo {X}."]],
     ["DARE", 2, ["physical_light"], 0, "body_me", [
         "Pon tu mano en {X} y no la retires.",
         "Besa {X} y luego mírame a los ojos.",
@@ -1136,9 +1144,9 @@ BANKS["pt"] = {
     "word": ["segredo", "desejo", "confissão", "fantasia", "promessa",
              "dúvida", "vontade", "lembrança", "verdade"],
     "pace": ["devagar", "sem dizer palavra", "no escuro", "de olhos fechados", "pouco a pouco",
-             "até você dizer para parar", "enquanto você me olha", "como se fosse sério", "sem pressa"],
+             "até você dizer para parar", "enquanto eu te olho", "como se fosse sério", "sem pressa"],
     "crave": ["suas mãos", "sua boca", "sua voz rouca", "seu olhar em mim", "sua pele quente",
-              "seu hálito", "seu jeito de me tocar", "sua proximidade", "seus lábios"],
+              "seu hálito", "seu jeito de me tocar", "seu abraço", "seus lábios"],
     "clothing": ["o botão", "a gola", "o zíper", "o cinto", "o punho",
                  "o laço", "a renda", "a alça", "a gravata"],
     "promise": ["hoje à noite", "amanhã", "sempre", "nosso próximo beijo", "este momento",
@@ -1151,9 +1159,9 @@ ROTATION["pt"] = [
         "Se eu só pudesse ficar em um lugar, seria {X}?",
         "Quando meus lábios chegam a {X}, o que você sente?"]],
     ["TRUTH", 3, ["deep_talk"], 0, "crave", [
-        "O que em {X} faz você querer me mais perto?",
-        "Seja honesta: você pensa em {X} quando estamos separados?",
-        "O que você mais quer hoje à noite: {X}?"]],
+        "O que você sente em {X} que te faz querer ficar mais perto de mim?",
+        "Sinceramente: você pensa em {X} quando estamos longe?",
+        "Hoje à noite, o que você mais quer: {X}?"]],
     ["TRUTH", 2, ["deep_talk", "physical_light"], 0, "feeling", [
         "Quando eu me aproximo, qual você sente primeiro: {X}?",
         "Você sente {X} e nunca me conta?",
@@ -1217,8 +1225,8 @@ ROTATION["pt"] = [
         "Vá com calma com {X}. Eu espero."]],
     ["DARE", 3, ["physical_light", "timed"], 20, "pace", [
         "Faça {X}. Quero ver a diferença.",
-        "Desta vez, {X} — e diga como se sente.",
-        "{X}, mesmo querendo apressar."]],
+        "Desta vez, faça {X} — e diga como se sente.",
+        "Mesmo querendo apressar, faça {X}."]],
     ["DARE", 2, ["physical_light"], 0, "body_me", [
         "Coloque sua mão em {X} e não a retire.",
         "Beije {X} e depois olhe para mim.",
@@ -1507,6 +1515,218 @@ V3_TEMPLATE_REPAIRS = {
         ],
     },
 }
+
+# ---------------------------------------------------------------------------
+# 逐语言独立润色补充：
+#   16 服装槽误配节奏句式、21 渴望槽人称颠倒、29 信号槽名词化错配、
+#   以及西/葡性别化称呼与繁简串味。
+# ---------------------------------------------------------------------------
+BANKS["ko"]["crave_bare"] = [
+    "네 손", "네 입술", "네 낮은 목소리", "네가 쳐다보는 것", "네 따뜻한 피부",
+    "네 숨결", "네 손길", "네 가까움", "네 입술 끝",
+]
+ROTATION["ko"][21][4] = "crave_bare"
+ROTATION["fr"][21][4] = "crave"
+
+# ---------------------------------------------------------------------------
+# 韩语槽位形态修正：
+#   韩语的助词（을/를、이/가、은/는、으로/로）取决于前词有无收音，因此
+#   一批槽位不能同时充当主语、宾语和工具格。旧版把带助词的槽位直接塞进
+#   需要裸名词或动词原形的句式，产生了「내 귓불을에」「내 내 손을으로」
+#   「날 쳐다보는 한 다음」这类病句。
+#   这里为韩语按家族提供形态自洽的槽位：身体部位一律用裸名词，由模板
+#   携带助词，再由 correct_korean_particles() 按收音统一修正。
+# ---------------------------------------------------------------------------
+BANKS["ko"]["body_you_bare"] = [
+    "귀", "목", "어깨", "턱", "쇄골", "볼", "관자놀이", "손등", "손목",
+]
+BANKS["ko"]["body_me_bare"] = [
+    "손", "입술", "가슴", "팔", "목", "어깨", "손가락", "허리", "등",
+]
+# 动作（-는 形）：用于「네가 {X} 동안」「…하고 있을 때」
+BANKS["ko"]["signal_prog"] = [
+    "나를 쳐다보는", "숨을 멈추는", "다가오는", "입술을 살짝 벌리는",
+    "몸이 굳는", "몸이 풀리는", "손을 뻗는", "갑자기 굳어버리는", "내 이름을 부르는",
+]
+# 动作（-아/어 形）：用于「…해 주세요」「…하고 나서」
+BANKS["ko"]["signal_conn"] = [
+    "나를 쳐다보며", "숨을 멈추며", "다가오며", "입술을 살짝 벌리며",
+    "몸을 굳히며", "몸을 풀며", "손을 뻗으며", "갑자기 멈추며", "내 이름을 부르며",
+]
+# 触碰动作（纯名词）：韩语名词化「~하는 것」无法直接接动词，因此这里
+# 只保留可作主语/宾语的名词短语。
+BANKS["ko"]["touch_nom"] = [
+    "천천한 키스", "오래 머무는 손길", "살짝 깨무는 이빨",
+    "손끝으로 더듬는 손끝", "따뜻한 포옹", "낮은 속삭임",
+    "깊이 마주치는 시선", "살짝 닿는 입술", "꽉 잡아주는 손",
+]
+# 耳语动作（-는 形）：用于「내가 {X} 때」
+BANKS["ko"]["whisper_prog"] = [
+    "네 이름을 부르는", "네 귀에 키스하는", "네 피부에 숨 쉬는",
+    "네 턱을 그리는", "네 손을 잡는", "네 머리를 쓸어 넘기는",
+    "네가 내 거라고 말하는", "가지 말라고 하는", "허락을 구하는",
+]
+# 耳语动作（-아/어 形）：用于「지금 {X}.」「{X} 하고 나서」
+BANKS["ko"]["whisper_conn"] = [
+    "네 이름을 불러", "네 귀에 키스해", "네 피부에 숨 쉬어",
+    "네 턱을 그려", "네 손을 잡아", "네 머리를 쓸어 넘겨",
+    "네가 내 거라고 말해", "가지 말라고 해", "허락을 구해",
+]
+
+# 韩语各家族的槽位改写（按家族逐条指定形态）
+KO_FAMILY_BANKS = {
+    0: "body_you_bare",      # 내가 네 {X} — 宾格
+    5: "whisper_prog",       # 내가 {X} 때 — 进行形
+    6: "signal_prog",        # 네가 {X} — 进行形
+    7: "body_me_bare",       # 내 {X} — 宾格/工具格
+    8: "touch_nom",          # {X} — 名词化
+    13: "body_you_bare",     # 네 {X} — 宾格
+    14: "whisper_conn",      # {X} — 连接形
+    15: "signal_conn",       # 말 없이 {X} — 连接形
+    18: "body_me_bare",      # {X} 잡고 — 宾格
+    20: "touch_nom",         # {X} — 名词化
+    22: "body_you_bare",     # 네 {X} — 宾格
+    23: "whisper_conn",      # {X} — 连接形
+    29: "signal_prog",       # 네가 {X} — 进行形
+    28: "touch_nom",         # {X} — 纯名词
+}
+for _fam, _bank in KO_FAMILY_BANKS.items():
+    ROTATION["ko"][_fam][4] = _bank
+
+V3_EXTRA_REPAIRS = {
+    "en": {
+        16: [
+            "Touch the {X} first, then tell me how it feels.",
+            "This time, start with the {X} and take your time.",
+            "If you want to rush, pause at the {X} instead.",
+        ],
+        21: [
+            "Tell me out loud: what I want most is {X}.",
+            "Say it: tonight I'm craving {X}.",
+            "Say it out loud: {X} — that's what I can't stop thinking about tonight.",
+        ],
+        29: [
+            "When you {X}, what do you want me to know?",
+            "Do it again — {X} — and tell me what it means.",
+            "Do you realise what you give away when you {X}?",
+        ],
+    },
+    "zh": {
+        16: [
+            "先碰碰{X}，再告诉我那是什么感觉。",
+            "这一次，从{X}开始，慢慢来。",
+            "如果想快一点，先在{X}那里停一下。",
+        ],
+        21: [
+            "说出口吧：我最想要的是{X}。",
+            "今晚我最惦记的，是{X}。",
+            "我是不是已经把想要{X}写在脸上了？",
+        ],
+        29: [
+            "你{X}的时候，是不是也在告诉我你想要我？",
+            "你{X}，我会知道你想要我吗？",
+            "你{X}的那一刻，算不算一种无声的告白？",
+        ],
+        31: [
+            "当你有{X}的感觉时，希望我怎么做？",
+            "如果我感觉到{X}，你会让我帮忙吗？",
+            "哪一种{X}是你想让我们共享的？",
+        ],
+    },
+    "zh_tw": {
+        16: [
+            "先碰碰{X}，再告訴我那是什麼感覺。",
+            "這一次，從{X}開始，慢慢來。",
+            "如果想快一點，先在{X}那裡停一下。",
+        ],
+        21: [
+            "說出口吧：我最想要的是{X}。",
+            "今晚我最惦記的，是{X}。",
+            "我是不是已經把想要{X}寫在臉上了？",
+        ],
+        29: [
+            "你{X}的時候，是不是也在告訴我你想要我？",
+            "你{X}，我會知道你想要我嗎？",
+            "你{X}的那一刻，算不算一種無聲的告白？",
+        ],
+    },
+    "ja": {
+        16: [
+            "まず{X}に触れて、感じたことを教えて。",
+            "今度は{X}から始めて、ゆっくり進めて。",
+            "急ぎたければ、{X}のところで一度止まって。",
+        ],
+        21: [
+            "声に出して言って：一番欲しいのは{X}だと。",
+            "今夜いちばん求めているのは{X}。",
+            "僕が{X}を欲しがっているの、伝わってる？",
+        ],
+        29: [
+            "{X}とき、それが『欲しい』のサインだと気づいて？",
+            "{X}のが、いちばん率直な告げ方だったりする？",
+            "{X}——その仕草で、僕に何を伝えたい？",
+        ],
+    },
+    "ko": {
+        16: [
+            "먼저 {X} 만져보고 느낌을 말해줘.",
+            "이번엔 {X} 천천히 풀어줘.",
+            "서두르고 싶으면 {X} 만진 채로 잠시 멈춰줘.",
+        ],
+        21: [
+            "소리 내어 말해: 내가 제일 원하는 건 {X}.",
+            "오늘 밤 내가 가장 바라는 건 {X}.",
+            "{X} 얼마나 원하는지 너도 알아?",
+        ],
+    },
+    "es": {
+        1: [
+            "¿Qué tiene {X} que te hace quererme más cerca?",
+            "Responde con honestidad: ¿piensas en {X} cuando estamos lejos?",
+            "¿Qué quieres más esta noche: {X}?",
+        ],
+        16: [
+            "Toca {X} primero y dime cómo se siente.",
+            "Esta vez, empieza por {X} sin prisa.",
+            "Si quieres apresurarte, detente un momento en {X}.",
+        ],
+        21: [
+            "Dilo en voz alta: lo que más quiero es {X}.",
+            "Di que esta noche deseo {X}.",
+            "¿Notas cuánto quiero {X} esta noche?",
+        ],
+        29: [
+            "Cuando {X}, ¿qué quieres que sepa?",
+            "Vuelve a hacerlo: {X}, y dime qué significa.",
+            "¿Te das cuenta de lo que delatas cuando {X}?",
+        ],
+    },
+    "pt": {
+        1: [
+            "O que você sente em {X} que te faz querer ficar mais perto de mim?",
+            "Sinceramente: você pensa em {X} quando estamos longe?",
+            "Hoje à noite, o que você mais quer: {X}?",
+        ],
+        16: [
+            "Toque {X} primeiro e me diga como é.",
+            "Desta vez, toque {X} sem pressa e conte como se sente.",
+            "Se quiser apressar, segure {X} por um instante.",
+        ],
+        21: [
+            "Diga em voz alta: o que mais quero é {X}.",
+            "Diga que hoje à noite desejo {X}.",
+            "Você percebe o quanto quero {X} hoje?",
+        ],
+        29: [
+            "Quando você {X}, o que quer que eu saiba?",
+            "De novo: {X}, e me diga o que isso significa.",
+            "Você percebe o que entrega quando {X}?",
+        ],
+    },
+}
+
+for _lang, _families in V3_EXTRA_REPAIRS.items():
+    V3_TEMPLATE_REPAIRS.setdefault(_lang, {}).update(_families)
 
 for _lang, _families in V3_TEMPLATE_REPAIRS.items():
     for _family_index, _templates in _families.items():
